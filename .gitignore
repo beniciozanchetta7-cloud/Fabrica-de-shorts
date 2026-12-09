@@ -5,3 +5,4 @@ runs/*/work/
 *.wav
 *.mp3
 .env*
+pruebas-voz/
