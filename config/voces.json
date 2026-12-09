@@ -1,0 +1,16 @@
+{
+  "regla": "Una sola voz por video, sin cambiar a mitad de narración. Rota entre las voces aprobadas, sin repetir la misma voz dos noches seguidas. Solo entran voces que el usuario aprobó.",
+  "aprobadas": [
+    {"nombre": "Eric", "proveedor": "elevenlabs", "voice_id": "cjVigY5qzO86Huf0OWal", "modelo": "eleven_multilingual_v2", "aprobada": "2026-12-09"},
+    {"nombre": "Puck", "proveedor": "gemini", "voice": "Puck", "modelo": "gemini-3.1-flash-tts-preview", "aprobada": "2026-12-09"}
+  ],
+  "candidatas_pendientes": [
+    {"nombre": "Will", "proveedor": "elevenlabs", "voice_id": "bIHbv24MWmeRgasZH58o", "parecida_a": "Eric"},
+    {"nombre": "Roger", "proveedor": "elevenlabs", "voice_id": "CwhRBWXzGAHq8TQ4Fs17", "parecida_a": "Eric"},
+    {"nombre": "Fenrir", "proveedor": "gemini", "voice": "Fenrir", "parecida_a": "Puck"},
+    {"nombre": "Sadachbia", "proveedor": "gemini", "voice": "Sadachbia", "parecida_a": "Puck"},
+    {"nombre": "Achird", "proveedor": "gemini", "voice": "Achird", "parecida_a": "Puck"},
+    {"nombre": "Zubenelgenubi", "proveedor": "gemini", "voice": "Zubenelgenubi", "parecida_a": "Puck"}
+  ],
+  "respaldo": "Si ElevenLabs se queda sin caracteres gratis, la noche usa una voz aprobada de Gemini."
+}
