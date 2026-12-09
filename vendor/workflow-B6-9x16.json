@@ -1,0 +1,250 @@
+{
+  "schema": "b-style-installed-workflow/1",
+  "read_only": true,
+  "style": "B6",
+  "ratio": "9:16",
+  "status": "guide_only",
+  "quality_verified": false,
+  "guide": "/home/user/fabrica-shorts/vendor/skill/references/b-style-installed-workflow.md",
+  "production": {
+    "documents": [
+      "/home/user/fabrica-shorts/vendor/skill/references/autopilot.md",
+      "/home/user/fabrica-shorts/vendor/skill/references/autopilot-production-qa.md",
+      "/home/user/fabrica-shorts/vendor/skill/references/autopilot-sound-system.md",
+      "/home/user/fabrica-shorts/vendor/skill/references/b-delivery-completeness.md",
+      "/home/user/fabrica-shorts/vendor/skill/references/b6-dynamic-meme.md",
+      "/home/user/fabrica-shorts/vendor/skill/references/b6-installed-production.md",
+      "/home/user/fabrica-shorts/vendor/skill/references/b6-art-direction.md",
+      "/home/user/fabrica-shorts/vendor/skill/references/b6-character-binding.md",
+      "/home/user/fabrica-shorts/vendor/skill/references/b6-puppet-api.md",
+      "/home/user/fabrica-shorts/vendor/skill/references/b6-native-formats.md",
+      "/home/user/fabrica-shorts/vendor/skill/references/b6-code-runtime.md"
+    ],
+    "authoring": "Author new painted characters and wide layered worlds, calibrate per-view cuff/head/neck/limb/prop contacts, test action at a fixed camera, then native camera. Preserve irregular ink, meme expressions, soft light and Sample 1 relative limb weight. Walking needs authored stance/view/foot-contact work; the helper does not generate gait."
+  },
+  "acceptance": {
+    "documents": [
+      "/home/user/fabrica-shorts/vendor/skill/references/b6-sample-1-acceptance.md",
+      "/home/user/fabrica-shorts/vendor/skill/references/b6-motion-review.md"
+    ],
+    "rule": "Compare actual encoded playback with the selected approved references. Technical checks, independent creative review and genuine user acceptance remain separate. Repair observed failures within existing authorization; a missing tool/review stays disclosed and pending, never a fabricated pass."
+  },
+  "references": [
+    {
+      "path": "/home/user/fabrica-shorts/vendor/skill/assets/b6/reference/eiffel-portrait-v44.mp4",
+      "role": "strict-primary-style-and-animation",
+      "usage": "Compare at original speed with sound; not new-story production footage or an asset bank."
+    },
+    {
+      "path": "/home/user/fabrica-shorts/vendor/skill/assets/b6/reference/hong-kong-v90-20s.mp4",
+      "role": "secondary-binding-engineering",
+      "usage": "Compare at original speed with sound; not new-story production footage or an asset bank."
+    }
+  ],
+  "templates": {
+    "rule": "Generated only from the current encoded candidate. Use these real schemas, not a generic static template. Agents complete actual observations; users need not fill JSON. Rebuild stale evidence after bound input/media changes.",
+    "items": [
+      {
+        "phase": "preview",
+        "track": "motion-35-subchecks",
+        "path": "<NEW_PROJECT_DIR>/outputs/review-01/motion-review.json",
+        "created_by": "review-pack",
+        "initial_status": "pending"
+      },
+      {
+        "phase": "film",
+        "track": "motion-35-subchecks",
+        "path": "<NEW_PROJECT_DIR>/outputs/film-review-01/motion-review.json",
+        "created_by": "film-review-pack",
+        "initial_status": "pending"
+      }
+    ]
+  },
+  "commands": [
+    {
+      "id": "doctor",
+      "argv": [
+        "/opt/node22/bin/node",
+        "/home/user/fabrica-shorts/vendor/skill/scripts/autopilot.mjs",
+        "doctor",
+        "--style",
+        "B6"
+      ],
+      "condition": "Verify local dependencies; provider access, quota and paid generation need their own actual checks/authorization."
+    },
+    {
+      "id": "init",
+      "argv": [
+        "/opt/node22/bin/node",
+        "/home/user/fabrica-shorts/vendor/skill/scripts/autopilot.mjs",
+        "init",
+        "<NEW_PROJECT_DIR>",
+        "--style",
+        "B6",
+        "--ratio",
+        "9:16"
+      ],
+      "condition": "Fresh production authoring project, not a copied calibration/test/example."
+    },
+    {
+      "id": "validate",
+      "argv": [
+        "/opt/node22/bin/node",
+        "/home/user/fabrica-shorts/vendor/skill/scripts/autopilot.mjs",
+        "validate",
+        "<NEW_PROJECT_DIR>/project.json",
+        "--ratio",
+        "9:16"
+      ],
+      "condition": "Complete authored metadata, full-duration native plans/captions and original-speed mix first, even for a shorter preview."
+    },
+    {
+      "id": "preview",
+      "argv": [
+        "<PYTHON_EXECUTABLE>",
+        "<NEW_PROJECT_DIR>/run.py",
+        "preview",
+        "<NEW_PROJECT_DIR>",
+        "--ratio",
+        "9:16",
+        "--trusted-code",
+        "--seconds",
+        "<PREVIEW_SECONDS>",
+        "--output",
+        "outputs/preview-01"
+      ],
+      "condition": "Inspect scene.py first. Calibrate actual art/contacts at a fixed camera before testing the planned camera."
+    },
+    {
+      "id": "review-pack",
+      "argv": [
+        "<PYTHON_EXECUTABLE>",
+        "<NEW_PROJECT_DIR>/run.py",
+        "review-pack",
+        "<NEW_PROJECT_DIR>",
+        "--ratio",
+        "9:16",
+        "--report",
+        "outputs/preview-01/report.json",
+        "--output",
+        "outputs/review-01"
+      ]
+    },
+    {
+      "id": "check-preview-review",
+      "argv": [
+        "<PYTHON_EXECUTABLE>",
+        "<NEW_PROJECT_DIR>/run.py",
+        "check-review",
+        "<NEW_PROJECT_DIR>",
+        "--ratio",
+        "9:16",
+        "--report",
+        "outputs/preview-01/report.json",
+        "--review",
+        "outputs/review-01/motion-review.json"
+      ],
+      "condition": "Inspect the actual current preview and primary reference at original speed with sound, all cast/contacts and all 35 subchecks. Use an independent reviewer when available/permitted; otherwise record the actual inspector and limitation. Unviewed or failing effects remain pending and block a matched-quality claim."
+    },
+    {
+      "id": "approve-preview",
+      "argv": [
+        "<PYTHON_EXECUTABLE>",
+        "<NEW_PROJECT_DIR>/run.py",
+        "approve",
+        "<NEW_PROJECT_DIR>",
+        "--ratio",
+        "9:16",
+        "--report",
+        "outputs/preview-01/report.json",
+        "--review",
+        "outputs/review-01/motion-review.json",
+        "--note",
+        "<ACTUAL_USER_APPROVAL_CONTEXT>"
+      ],
+      "condition": "Only with genuine user approval of this exact preview and authorization for the remaining production. Never copy this placeholder as an approval note."
+    },
+    {
+      "id": "render-film",
+      "argv": [
+        "<PYTHON_EXECUTABLE>",
+        "<NEW_PROJECT_DIR>/run.py",
+        "render",
+        "<NEW_PROJECT_DIR>",
+        "--ratio",
+        "9:16",
+        "--trusted-code",
+        "--output",
+        "outputs/film-01"
+      ]
+    },
+    {
+      "id": "film-review-pack",
+      "argv": [
+        "<PYTHON_EXECUTABLE>",
+        "<NEW_PROJECT_DIR>/run.py",
+        "review-pack",
+        "<NEW_PROJECT_DIR>",
+        "--ratio",
+        "9:16",
+        "--report",
+        "outputs/film-01/report.json",
+        "--output",
+        "outputs/film-review-01"
+      ]
+    },
+    {
+      "id": "check-film-review",
+      "argv": [
+        "<PYTHON_EXECUTABLE>",
+        "<NEW_PROJECT_DIR>/run.py",
+        "check-review",
+        "<NEW_PROJECT_DIR>",
+        "--ratio",
+        "9:16",
+        "--report",
+        "outputs/film-01/report.json",
+        "--review",
+        "outputs/film-review-01/motion-review.json"
+      ],
+      "condition": "Inspect the actual current preview and primary reference at original speed with sound, all cast/contacts and all 35 subchecks. Use an independent reviewer when available/permitted; otherwise record the actual inspector and limitation. Unviewed or failing effects remain pending and block a matched-quality claim."
+    },
+    {
+      "id": "init-delivery-completeness",
+      "argv": [
+        "/opt/node22/bin/node",
+        "/home/user/fabrica-shorts/vendor/skill/scripts/b-delivery-completeness.mjs",
+        "init",
+        "--style",
+        "B6",
+        "--ratio",
+        "9:16",
+        "--media",
+        "<CURRENT_ENCODED_MP4>",
+        "--output",
+        "<NEW_COMPLETENESS_REVIEW_JSON>"
+      ],
+      "condition": "Every preview and final scope: prepare after encoding; all fields remain unchecked until actual selected-sample comparison, picture playback and encoded-audio listening."
+    },
+    {
+      "id": "check-delivery-completeness",
+      "argv": [
+        "/opt/node22/bin/node",
+        "/home/user/fabrica-shorts/vendor/skill/scripts/b-delivery-completeness.mjs",
+        "check",
+        "<COMPLETED_COMPLETENESS_REVIEW_JSON>"
+      ],
+      "condition": "Mandatory alongside original style gates before claiming complete delivery; default captions, meaningful SFX and music must actually be present. Missing tools/review/source rights remain incomplete."
+    }
+  ],
+  "delivery": [
+    "Whole-film playback with original-speed sound; semantic captions cover actual speech in order; inspect all cast/contact/cut boundaries.",
+    "Preserve the original approved showcase. Deliver the requested new story plus containing-folder link, sidecars, source/checkpoint and truthful QA scope.",
+    "No command here creates user approval, extra budget, paid calls, uploads or publication authority."
+  ],
+  "limitations": [
+    "The full project is fingerprinted; later authored input/plan/audio changes invalidate its approval. Each ratio needs its own current preview/review/approval.",
+    "The primary Sample 1 remains portrait V44 even for native landscape. All 35 subchecks, original-speed AV and final visible character evidence are required.",
+    "Select the Python interpreter verified by doctor (B6_PYTHON/venv). The full film is outputs/film-01/preview.mp4; its technical report remains pending until the final actual-media review."
+  ]
+}

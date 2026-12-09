@@ -1,0 +1,163 @@
+{
+  "schema": "b-style-installed-workflow/1",
+  "read_only": true,
+  "style": "B5",
+  "ratio": "9:16",
+  "status": "guide_only",
+  "quality_verified": false,
+  "guide": "/home/user/fabrica-shorts/vendor/skill/references/b-style-installed-workflow.md",
+  "production": {
+    "documents": [
+      "/home/user/fabrica-shorts/vendor/skill/references/autopilot.md",
+      "/home/user/fabrica-shorts/vendor/skill/references/autopilot-production-qa.md",
+      "/home/user/fabrica-shorts/vendor/skill/references/autopilot-sound-system.md",
+      "/home/user/fabrica-shorts/vendor/skill/references/b-delivery-completeness.md",
+      "/home/user/fabrica-shorts/vendor/skill/references/b5-first-preview.md",
+      "/home/user/fabrica-shorts/vendor/skill/references/b5-character-explainer.md",
+      "/home/user/fabrica-shorts/vendor/skill/references/b5-accepted-baselines.md",
+      "/home/user/fabrica-shorts/vendor/skill/references/b5-avatar-motion.md",
+      "/home/user/fabrica-shorts/vendor/skill/references/b5-left-stage-motion.md",
+      "/home/user/fabrica-shorts/vendor/skill/references/b5-production-gate.md",
+      "/home/user/fabrica-shorts/vendor/skill/references/b5-sound-qa.md"
+    ],
+    "authoring": "Start from the neutral new-story stage. Read/view the latest approved Mei filled example, sample and actual source/rig, original prompt and scene template once. Fill the current script plan, author native layout and production metadata using approved voice/timings, then render and encode an internal candidate. One actual-candidate audiovisual review is the default; strict evidence/plan-lock/blind PNG workflows are opt-in."
+  },
+  "acceptance": {
+    "documents": [
+      "/home/user/fabrica-shorts/vendor/skill/references/b5-first-preview.md"
+    ],
+    "rule": "Compare actual encoded playback with the selected approved references. Technical checks, independent creative review and genuine user acceptance remain separate. Repair observed failures within existing authorization; a missing tool/review stays disclosed and pending, never a fabricated pass."
+  },
+  "references": [
+    {
+      "path": "/home/user/fabrica-shorts/vendor/skill/assets/b5/local-baselines/mei-event-relay/approved-sample.mp4",
+      "role": "approved-effect-comparison",
+      "usage": "Compare at original speed with sound; not new-story production footage or an asset bank."
+    },
+    {
+      "path": "/home/user/fabrica-shorts/vendor/skill/assets/b5/approved-sample.mp4",
+      "role": "approved-effect-comparison",
+      "usage": "Compare at original speed with sound; not new-story production footage or an asset bank."
+    }
+  ],
+  "templates": {
+    "rule": "Ordinary preview: a concise actual-review note is sufficient; no generated QA JSON is required. Strict formal evidence templates remain opt-in.",
+    "items": []
+  },
+  "commands": [
+    {
+      "id": "doctor",
+      "argv": [
+        "/opt/node22/bin/node",
+        "/home/user/fabrica-shorts/vendor/skill/scripts/autopilot.mjs",
+        "doctor",
+        "--style",
+        "B5"
+      ],
+      "condition": "Verify local dependencies; provider access, quota and paid generation need their own actual checks/authorization."
+    },
+    {
+      "id": "init",
+      "argv": [
+        "/opt/node22/bin/node",
+        "/home/user/fabrica-shorts/vendor/skill/scripts/autopilot.mjs",
+        "init",
+        "<NEW_PROJECT_DIR>",
+        "--style",
+        "B5"
+      ],
+      "condition": "Neutral new-story stage. Read/view the latest approved Mei filled example, actual sample, source/rig and original prompt; fill the Mei scene plan. Set scene/config.json and layout for the requested native ratio. Historical --reference-scaffold is inspection only."
+    },
+    {
+      "id": "validate",
+      "argv": [
+        "/opt/node22/bin/node",
+        "/home/user/fabrica-shorts/vendor/skill/scripts/character-explainer.mjs",
+        "validate",
+        "<NEW_PROJECT_DIR>"
+      ],
+      "condition": "Author the current script, Mei visual relay, production.json, identity, timing and approved mix. Structured reference-study, independent storyboard rehearsal and plan-lock are optional strict QA."
+    },
+    {
+      "id": "frames",
+      "argv": [
+        "/opt/node22/bin/node",
+        "/home/user/fabrica-shorts/vendor/skill/scripts/character-explainer.mjs",
+        "frames",
+        "<NEW_PROJECT_DIR>",
+        "--all",
+        "--output",
+        "<NEW_FRAMES_DIR>",
+        "--trusted-code"
+      ],
+      "condition": "Inspect authored local code before executing. Use fresh external output directories. Do not produce a mandatory blind PNG review pack for an ordinary requested preview."
+    },
+    {
+      "id": "encode-candidate",
+      "argv": [
+        "/opt/node22/bin/node",
+        "/home/user/fabrica-shorts/vendor/skill/scripts/character-explainer.mjs",
+        "encode",
+        "<NEW_PROJECT_DIR>",
+        "--frames-dir",
+        "<NEW_FRAMES_DIR>",
+        "--audio",
+        "<APPROVED_FINAL_MIX>",
+        "--output",
+        "<NEW_CANDIDATE_DIR>"
+      ],
+      "condition": "Encode an internal candidate, then perform the single actual-candidate review described in preview_review. Encoding is not visual acceptance."
+    }
+  ],
+  "preview_review": {
+    "mode": "standard_preview",
+    "scope": "One normal-speed review of the actual requested candidate with sound: compare successive lead-visual handoffs, richness, figure proportions/contact, captions and audio with the approved standard. Inspect suspect frames only as needed.",
+    "repair": "Repair observed failures locally, then check the affected interval and its neighbors. Reuse unchanged reviewed material. Do not restart full blind review or create strict JSON merely to deliver a requested preview.",
+    "record": "Save a short truthful note identifying the candidate, observed issues/fixes and actual review scope. If continuous playback/listening is unavailable, disclose it and return the requested preview for user review without claiming a matched-quality pass; do not substitute repeated full image-review loops.",
+    "completeness": "Use this same review to inspect complete semantic captions, meaningful SFX and background music against the selected B5 sample. Retain the existing script, spotting and actual source/rights records; include findings, fixes and listening limits in the concise candidate note. No extra review round or completeness JSON is required for an ordinary requested preview. Missing or unresolved elements remain disclosed and pending.",
+    "strict_qa": {
+      "opt_in": true,
+      "completeness_commands": [
+        {
+          "id": "init-delivery-completeness",
+          "argv": [
+            "/opt/node22/bin/node",
+            "/home/user/fabrica-shorts/vendor/skill/scripts/b-delivery-completeness.mjs",
+            "init",
+            "--style",
+            "B5",
+            "--ratio",
+            "9:16",
+            "--media",
+            "<CURRENT_ENCODED_MP4>",
+            "--output",
+            "<NEW_COMPLETENESS_REVIEW_JSON>"
+          ],
+          "condition": "Every preview and final scope: prepare after encoding; all fields remain unchecked until actual selected-sample comparison, picture playback and encoded-audio listening."
+        },
+        {
+          "id": "check-delivery-completeness",
+          "argv": [
+            "/opt/node22/bin/node",
+            "/home/user/fabrica-shorts/vendor/skill/scripts/b-delivery-completeness.mjs",
+            "check",
+            "<COMPLETED_COMPLETENESS_REVIEW_JSON>"
+          ],
+          "condition": "Mandatory alongside original style gates before claiming complete delivery; default captions, meaningful SFX and music must actually be present. Missing tools/review/source rights remain incomplete."
+        }
+      ],
+      "guide": "/home/user/fabrica-shorts/vendor/skill/references/b5-visual-acceptance.md",
+      "selector": "encode --strict-review (PNG review flags also select strict mode)",
+      "note": "Formal plan-lock, independent blind PNG/seal/contextual evidence and per-event review packs remain available for explicit full QA or targeted diagnosis."
+    }
+  },
+  "delivery": [
+    "Whole-film playback with original-speed sound; semantic captions cover actual speech in order; inspect all cast/contact/cut boundaries.",
+    "Preserve the original approved showcase. Deliver the requested new story plus containing-folder link, sidecars, source/checkpoint and truthful QA scope.",
+    "No command here creates user approval, extra budget, paid calls, uploads or publication authority."
+  ],
+  "limitations": [
+    "Review the requested preview before extending to a full film when the user asked for a preview first. Update affected output when inputs change; formal evidence invalidation applies only to the selected strict workflow. There is no generic B5 approve/render command.",
+    "Outputs/reviews belong outside the project; adding them changes its fingerprint. No default repeat cold start, independent blind audit or publication is implied."
+  ]
+}

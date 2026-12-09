@@ -1,0 +1,269 @@
+{
+  "schema": "b-style-installed-workflow/1",
+  "read_only": true,
+  "style": "B4",
+  "ratio": "9:16",
+  "status": "guide_only",
+  "quality_verified": false,
+  "guide": "/home/user/fabrica-shorts/vendor/skill/references/b-style-installed-workflow.md",
+  "production": {
+    "documents": [
+      "/home/user/fabrica-shorts/vendor/skill/references/autopilot.md",
+      "/home/user/fabrica-shorts/vendor/skill/references/autopilot-production-qa.md",
+      "/home/user/fabrica-shorts/vendor/skill/references/autopilot-sound-system.md",
+      "/home/user/fabrica-shorts/vendor/skill/references/b-delivery-completeness.md",
+      "/home/user/fabrica-shorts/vendor/skill/references/b4-survival-storytelling.md",
+      "/home/user/fabrica-shorts/vendor/skill/references/b4-asset-origin.md",
+      "/home/user/fabrica-shorts/vendor/skill/references/b4-picture-animation.md",
+      "/home/user/fabrica-shorts/vendor/skill/references/b4-audio-direction.md",
+      "/home/user/fabrica-shorts/vendor/skill/references/b4-opening-direction.md",
+      "/home/user/fabrica-shorts/vendor/skill/references/autopilot-runtime.md"
+    ],
+    "authoring": "Read the complete white-glove style lock and five drawing anchors. Create new story artwork, opening, local picture-state changes, text motion, native-rate Brian audio unless overridden, sound and production ledger. Every principal picture state/shot stays within the existing three-second gate."
+  },
+  "acceptance": {
+    "documents": [
+      "/home/user/fabrica-shorts/vendor/skill/references/b4-repeatability-check.md",
+      "/home/user/fabrica-shorts/vendor/skill/references/b4-typography-acceptance.md",
+      "/home/user/fabrica-shorts/vendor/skill/references/b4-picture-animation.md"
+    ],
+    "rule": "Compare actual encoded playback with the selected approved references. Technical checks, independent creative review and genuine user acceptance remain separate. Repair observed failures within existing authorization; a missing tool/review stays disclosed and pending, never a fabricated pass."
+  },
+  "references": [
+    {
+      "path": "/home/user/fabrica-shorts/vendor/skill/assets/b4/public-showcases/b4-dispatch.mp4",
+      "role": "approved-effect-comparison",
+      "usage": "Compare at original speed with sound; not new-story production footage or an asset bank."
+    },
+    {
+      "path": "/home/user/fabrica-shorts/vendor/skill/assets/b4/public-showcases/b4-death-clock.mp4",
+      "role": "approved-effect-comparison",
+      "usage": "Compare at original speed with sound; not new-story production footage or an asset bank."
+    },
+    {
+      "path": "/home/user/fabrica-shorts/vendor/skill/assets/b4/portrait-opening-approved.mp4",
+      "role": "approved-effect-comparison",
+      "usage": "Compare at original speed with sound; not new-story production footage or an asset bank."
+    }
+  ],
+  "templates": {
+    "rule": "Generated only from the current encoded candidate. Use these real schemas, not a generic static template. Agents complete actual observations; users need not fill JSON. Rebuild stale evidence after bound input/media changes.",
+    "items": [
+      {
+        "phase": "preview",
+        "track": "picture",
+        "path": "<NEW_PROJECT_DIR>/output/preview-picture/review-template.json",
+        "created_by": "preview",
+        "initial_status": "unknown"
+      },
+      {
+        "phase": "preview",
+        "track": "typography",
+        "path": "<NEW_PROJECT_DIR>/output/preview-typography/review-template.json",
+        "created_by": "preview",
+        "initial_status": "unknown"
+      },
+      {
+        "phase": "film",
+        "track": "picture",
+        "path": "<NEW_PROJECT_DIR>/output/film-picture/review-template.json",
+        "created_by": "render",
+        "initial_status": "unknown"
+      },
+      {
+        "phase": "film",
+        "track": "typography",
+        "path": "<NEW_PROJECT_DIR>/output/film-typography/review-template.json",
+        "created_by": "render",
+        "initial_status": "unknown"
+      }
+    ]
+  },
+  "commands": [
+    {
+      "id": "doctor",
+      "argv": [
+        "/opt/node22/bin/node",
+        "/home/user/fabrica-shorts/vendor/skill/scripts/autopilot.mjs",
+        "doctor",
+        "--style",
+        "B4"
+      ],
+      "condition": "Verify local dependencies; provider access, quota and paid generation need their own actual checks/authorization."
+    },
+    {
+      "id": "init",
+      "argv": [
+        "/opt/node22/bin/node",
+        "/home/user/fabrica-shorts/vendor/skill/scripts/autopilot.mjs",
+        "init",
+        "<NEW_PROJECT_DIR>",
+        "--style",
+        "B4",
+        "--ratio",
+        "9:16"
+      ],
+      "condition": "Fresh external directory only; then author the script, assets, semantic captions, original-rate audio and native shots."
+    },
+    {
+      "id": "drawing-lock",
+      "argv": [
+        "/opt/node22/bin/node",
+        "/home/user/fabrica-shorts/vendor/skill/scripts/b4-style-lock.mjs"
+      ]
+    },
+    {
+      "id": "opening",
+      "argv": [
+        "/opt/node22/bin/node",
+        "/home/user/fabrica-shorts/vendor/skill/scripts/b4-opening.mjs",
+        "<NEW_PROJECT_DIR>/approved-opening.json",
+        "<NEW_PROJECT_DIR>/opening-layers.json"
+      ],
+      "condition": "Author the actual opening input and merge the helper output into project.json; this helper does not author the body."
+    },
+    {
+      "id": "planning-ledger",
+      "argv": [
+        "/opt/node22/bin/node",
+        "/home/user/fabrica-shorts/vendor/skill/scripts/b4-production-check.mjs",
+        "<NEW_PROJECT_DIR>/b4-ledger.json",
+        "--planning"
+      ],
+      "condition": "Author the story-specific ledger. Planning mode cannot establish the final mix or sound review."
+    },
+    {
+      "id": "validate-preview",
+      "argv": [
+        "/opt/node22/bin/node",
+        "/home/user/fabrica-shorts/vendor/skill/scripts/autopilot.mjs",
+        "validate",
+        "<NEW_PROJECT_DIR>/project.json",
+        "--seconds",
+        "<PREVIEW_SECONDS>"
+      ]
+    },
+    {
+      "id": "preview",
+      "argv": [
+        "/opt/node22/bin/node",
+        "/home/user/fabrica-shorts/vendor/skill/scripts/autopilot.mjs",
+        "preview",
+        "<NEW_PROJECT_DIR>/project.json",
+        "--seconds",
+        "<PREVIEW_SECONDS>"
+      ],
+      "condition": "Finish a representative range, normally about 20 seconds or the full opening when shorter; include the hard action, picture/text transitions and sound."
+    },
+    {
+      "id": "preview-audio",
+      "argv": [
+        "/opt/node22/bin/node",
+        "/home/user/fabrica-shorts/vendor/skill/scripts/b4-opening-audio-check.mjs",
+        "<NEW_PROJECT_DIR>/output/preview.mp4"
+      ]
+    },
+    {
+      "id": "approve-preview",
+      "argv": [
+        "/opt/node22/bin/node",
+        "/home/user/fabrica-shorts/vendor/skill/scripts/autopilot.mjs",
+        "approve",
+        "<NEW_PROJECT_DIR>/project.json",
+        "--text-review",
+        "<EXTERNAL_REVIEWS_DIR>/b4-preview-text.json",
+        "--picture-review",
+        "<EXTERNAL_REVIEWS_DIR>/b4-preview-picture.json",
+        "--note",
+        "<ACTUAL_USER_APPROVAL_CONTEXT>"
+      ],
+      "condition": "Only after an independent reviewer inspects the current encoded media, full original-speed sound and actual reference playback; pending/failing observations require repair and fresh evidence. Only with genuine user approval of this exact preview and authorization for the remaining production. Never copy this placeholder as an approval note."
+    },
+    {
+      "id": "render-film",
+      "argv": [
+        "/opt/node22/bin/node",
+        "/home/user/fabrica-shorts/vendor/skill/scripts/autopilot.mjs",
+        "render",
+        "<NEW_PROJECT_DIR>/project.json"
+      ],
+      "condition": "After current preview review and genuine user authorization; complete later shots at the same quality."
+    },
+    {
+      "id": "film-audio",
+      "argv": [
+        "/opt/node22/bin/node",
+        "/home/user/fabrica-shorts/vendor/skill/scripts/b4-opening-audio-check.mjs",
+        "<NEW_PROJECT_DIR>/output/film.mp4"
+      ]
+    },
+    {
+      "id": "production-ledger",
+      "argv": [
+        "/opt/node22/bin/node",
+        "/home/user/fabrica-shorts/vendor/skill/scripts/b4-production-check.mjs",
+        "<NEW_PROJECT_DIR>/b4-ledger.json"
+      ],
+      "condition": "Complete real final-mix/critical-SFX evidence and sound review; do not substitute --planning for the final check."
+    },
+    {
+      "id": "accept-film-text",
+      "argv": [
+        "/opt/node22/bin/node",
+        "/home/user/fabrica-shorts/vendor/skill/scripts/autopilot.mjs",
+        "accept-text",
+        "<NEW_PROJECT_DIR>/project.json",
+        "--review",
+        "<EXTERNAL_REVIEWS_DIR>/b4-film-text.json"
+      ],
+      "condition": "Only after an independent reviewer inspects the current encoded media, full original-speed sound and actual reference playback; pending/failing observations require repair and fresh evidence."
+    },
+    {
+      "id": "accept-film-picture",
+      "argv": [
+        "/opt/node22/bin/node",
+        "/home/user/fabrica-shorts/vendor/skill/scripts/autopilot.mjs",
+        "accept-picture",
+        "<NEW_PROJECT_DIR>/project.json",
+        "--review",
+        "<EXTERNAL_REVIEWS_DIR>/b4-film-picture.json"
+      ],
+      "condition": "Only after an independent reviewer inspects the current encoded media, full original-speed sound and actual reference playback; pending/failing observations require repair and fresh evidence."
+    },
+    {
+      "id": "init-delivery-completeness",
+      "argv": [
+        "/opt/node22/bin/node",
+        "/home/user/fabrica-shorts/vendor/skill/scripts/b-delivery-completeness.mjs",
+        "init",
+        "--style",
+        "B4",
+        "--ratio",
+        "9:16",
+        "--media",
+        "<CURRENT_ENCODED_MP4>",
+        "--output",
+        "<NEW_COMPLETENESS_REVIEW_JSON>"
+      ],
+      "condition": "Every preview and final scope: prepare after encoding; all fields remain unchecked until actual selected-sample comparison, picture playback and encoded-audio listening."
+    },
+    {
+      "id": "check-delivery-completeness",
+      "argv": [
+        "/opt/node22/bin/node",
+        "/home/user/fabrica-shorts/vendor/skill/scripts/b-delivery-completeness.mjs",
+        "check",
+        "<COMPLETED_COMPLETENESS_REVIEW_JSON>"
+      ],
+      "condition": "Mandatory alongside original style gates before claiming complete delivery; default captions, meaningful SFX and music must actually be present. Missing tools/review/source rights remain incomplete."
+    }
+  ],
+  "delivery": [
+    "Whole-film playback with original-speed sound; semantic captions cover actual speech in order; inspect all cast/contact/cut boundaries.",
+    "Preserve the original approved showcase. Deliver the requested new story plus containing-folder link, sidecars, source/checkpoint and truthful QA scope.",
+    "No command here creates user approval, extra budget, paid calls, uploads or publication authority."
+  ],
+  "limitations": [
+    "The initialized empty manifest does not author native compositions or media. Preview and full film have different evidence/review records."
+  ]
+}

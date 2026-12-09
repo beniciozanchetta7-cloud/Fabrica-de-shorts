@@ -1,0 +1,7 @@
+vendor/skill/
+node_modules/
+runs/*/work/
+*.mp4
+*.wav
+*.mp3
+.env*
