@@ -1,0 +1,10 @@
+{
+  "kind": "speech",
+  "model": "gemini-3.1-flash-tts-preview",
+  "requested_at": "2026-12-09T21:36:35.136Z",
+  "request_id": "3f86af94-cb3d-4f21-a629-d7d5e14aa816",
+  "status": "complete",
+  "warning": "One request only; inspect provider history before retrying",
+  "output": "/home/user/fabrica-de-shorts/runs/2026-12-09-muestra-B3/audio/narracion-original.wav",
+  "sha256": "176d494b9c1e7db9bb12ca56f978a2796fa58d77e502b2d392e861a013c58f14"
+}

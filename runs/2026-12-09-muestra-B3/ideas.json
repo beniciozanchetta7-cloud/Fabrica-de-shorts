@@ -1,0 +1,174 @@
+{
+  "fecha": "2026-12-09",
+  "fuentes_consultadas": [
+    {
+      "url": "https://ads.tiktok.com/business/creativecenter/inspiration/popular/hashtag/pc/es?region=AR",
+      "consultado": "2026-12-09",
+      "hallazgo": "No se pudo usar: la página cargó pero sin datos de tendencias (solo enlaces de navegación; el contenido se genera con JavaScript y no es accesible desde este entorno). No hay hashtags ni métricas de Creative Center para AR/MX/ES en esta corrida."
+    },
+    {
+      "url": "https://www.que.es/2026/12/01/trends-tiktok-diciembre-2026/",
+      "consultado": "2026-12-09",
+      "hallazgo": "Trends de diciembre 2026: 'Brr basket' (#burrbasket, 39.500 videos), baile 'Jingle Bell Rock Brazil' (sonido con 753.400 videos), 'Lunch in my city', transición 'wipe the lens'. Dice que los trends ligados a momentos culturales (Adviento, Navidad, Hanukkah) duran 2 a 3 semanas, y los de audio alcanzan su pico en 7 a 10 días. No menciona formatos educativos ni de curiosidades."
+    },
+    {
+      "url": "https://newsroom.tiktok.com/tiktok-next-report-2026-latam?lang=es-419",
+      "consultado": "2026-12-09",
+      "hallazgo": "TikTok Next 2026 LATAM: la tendencia 'Descubrimiento fuera de la ruta' describe la curiosidad como nueva moneda; 1 de cada 4 usuarios inicia una búsqueda en los primeros 30 segundos y 'el 52% continúa explorando en la plataforma'. 'Dosis de realidad': historias auténticas que hacen reír o reflexionar. No menciona nostalgia ni contenido retro."
+    },
+    {
+      "url": "https://www.scientificamerican.com/article/cosmic-radio-background",
+      "consultado": "2026-12-09",
+      "hallazgo": "Una TV analógica sin canal muestra estática, 'part of which is energy left over from the hot primordial universe' (fondo cósmico de microondas)."
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Noise_(video)",
+      "consultado": "2026-12-09",
+      "hallazgo": "Parte del ruido blanco de la TV es radiación del fondo cósmico de microondas; cita a NASA ('part of the static you will see is the afterglow of the big bang'). No da porcentaje."
+    },
+    {
+      "url": "https://physics.nus.edu.sg/cosmic-microwave-background",
+      "consultado": "2026-12-09",
+      "hallazgo": "Según el resultado de búsqueda, dice que el CMB aporta 'about 1%' de la estática de TV; al abrir la página, el contenido vino vacío, así que no pude confirmarlo. Por eso NO se usa el número en las ideas."
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Flyback_transformer",
+      "consultado": "2026-12-09",
+      "hallazgo": "La magnetostricción del núcleo del transformador flyback produce un 'high-pitched whine'; en los televisores la frecuencia es de unos 15 kHz (15,625 kHz PAL; 15,734 kHz NTSC)."
+    },
+    {
+      "url": "https://repairfaq.org/samnew/tvfaq/tvwhine.htm",
+      "consultado": "2026-12-09",
+      "hallazgo": "FAQ técnica de reparación de TV sobre el pitido de los CRT a la frecuencia de barrido horizontal (solo leí el resultado de búsqueda, no abrí la página)."
+    },
+    {
+      "url": "https://www.dictionary.com/e/december/",
+      "consultado": "2026-12-09",
+      "hallazgo": "Diciembre viene del latín decem ('diez'); el calendario romano antiguo tenía 10 meses y empezaba en marzo; enero y febrero se agregaron después y quedaron al principio con el calendario juliano (45 a. C.)."
+    },
+    {
+      "url": "https://www.rae.es/noticia/septiembre-y-octubre-ii",
+      "consultado": "2026-12-09",
+      "hallazgo": "Blog de la RAE: según el resultado de búsqueda, noviembre y diciembre conservan sus nombres por las mismas razones que septiembre y octubre. La página devolvió HTTP 403 al abrirla, así que solo se vio el extracto de la búsqueda."
+    },
+    {
+      "url": "https://www.etymonline.com/word/december",
+      "consultado": "2026-12-09",
+      "hallazgo": "No accesible (HTTP 403)."
+    },
+    {
+      "url": "https://www.timeanddate.com/sun/argentina/buenos-aires?month=12&year=2026",
+      "consultado": "2026-12-09",
+      "hallazgo": "Buenos Aires, diciembre de 2026: solsticio el 21/12 a las 17:50 hora local, con el día más largo (14 h 28 min 51 s). 'The earliest sunrise is on December 5 or December 6' (05:33). El atardecer sigue atrasándose después del solsticio: 20:06 el 21/12 y 20:09 el 31/12."
+    },
+    {
+      "url": "https://www.timeanddate.com/astronomy/earliest-sunset.html",
+      "consultado": "2026-12-09",
+      "hallazgo": "Explica que, por la ecuación del tiempo, el amanecer más temprano y el atardecer más tardío no caen el mismo día que el solsticio (solo leí el resultado de búsqueda)."
+    },
+    {
+      "url": "https://bigthink.com/starts-with-a-bang/big-bang-old-tv/",
+      "consultado": "2026-12-09",
+      "hallazgo": "No accesible (HTTP 403)."
+    },
+    {
+      "url": "https://www.highdefdigest.com/news/show/tv-static-comes-from-a-surprising-source-the-big-bang/39610",
+      "consultado": "2026-12-09",
+      "hallazgo": "No accesible (HTTP 403)."
+    }
+  ],
+  "señales_del_usuario": "Sin comentarios todavía (comentarios_usuario y temas_recientes vacíos). Esta corrida es la muestra de aprobación maestra del estilo B3 (TV retro: fondo oscuro, siluetas blanco/gris, diagramas que se construyen, estética de TV vieja), así que se priorizaron ideas que se lucen con esa estética, sobre todo las que tratan de la propia TV vieja.",
+  "ideas": [
+    {
+      "id": "idea-1",
+      "titulo": "La nieve de la tele vieja tenía un pedacito del Big Bang",
+      "tipo": "curiosidad",
+      "gancho": "¿Sabías que en la 'lluvia' de la tele vieja había luz del origen del universo?",
+      "resumen": "Cuando una TV analógica no agarraba ningún canal, mostraba esa nieve gris que todos recordamos. Casi toda venía de ruido eléctrico y de interferencias, pero una pequeña parte era el fondo cósmico de microondas: el resplandor que dejó el universo recién nacido, descubierto en 1965 justamente como un 'ruido' que no se podía eliminar. El cierre: con las teles digitales esa ventanita al Big Bang desapareció de los livings.",
+      "por_que_ahora": "TikTok Next 2026 LATAM destaca la curiosidad como 'nueva moneda' (1 de cada 4 usuarios busca algo en los primeros 30 segundos; 52% sigue explorando): newsroom.tiktok.com/tiktok-next-report-2026-latam. No hay dato de popularidad del tema en sí: sin dato. Encaja perfecto con la muestra B3.",
+      "fuentes_del_dato": [
+        "https://www.scientificamerican.com/article/cosmic-radio-background",
+        "https://en.wikipedia.org/wiki/Noise_(video)"
+      ],
+      "hashtags_sugeridos": ["#sabiasque", "#curiosidades", "#bigbang", "#ciencia", "#nostalgia"],
+      "estilos_que_le_quedan": [
+        {
+          "estilo": "B3",
+          "motivo": "El tema ES una TV vieja: la estática puede ser el fondo real del video, con un stickman frente a la tele, un zoom al ruido que se convierte en un diagrama del universo que se expande y una línea de tiempo que se construye en blanco sobre fondo oscuro."
+        }
+      ],
+      "riesgos": "Precisión: NO decir 'el 1%' (la cifra circula, pero no pude confirmarla en una fuente primaria). Decir 'una pequeña parte'. Aclarar que la mayor parte de la estática era ruido terrestre y electrónico.",
+      "puntaje": { "gancho": 9, "tendencia": 6, "afinidad_usuario": 9, "facilidad_visual": 9, "total": 8.25 }
+    },
+    {
+      "id": "idea-2",
+      "titulo": "Diciembre significa 'diez', pero es el mes 12",
+      "tipo": "explicacion",
+      "gancho": "Diciembre quiere decir 'el décimo'… entonces, ¿por qué es el mes doce?",
+      "resumen": "El nombre viene del latín decem (diez) porque el calendario romano antiguo tenía 10 meses y arrancaba en marzo: septiembre era el 7.º, octubre el 8.º, noviembre el 9.º y diciembre el 10.º. Después se agregaron enero y febrero, que con el calendario juliano (45 a. C.) quedaron al principio, y los nombres viejos nunca se corrigieron.",
+      "por_que_ahora": "Es diciembre y los trends ligados a momentos del calendario duran de 2 a 3 semanas, según que.es (https://www.que.es/2026/12/01/trends-tiktok-diciembre-2026/). Respaldo general de la curiosidad: TikTok Next 2026 LATAM. Popularidad del tema: sin dato.",
+      "fuentes_del_dato": [
+        "https://www.dictionary.com/e/december/",
+        "https://www.rae.es/noticia/septiembre-y-octubre-ii"
+      ],
+      "hashtags_sugeridos": ["#sabiasque", "#diciembre", "#historia", "#curiosidades", "#etimologia"],
+      "estilos_que_le_quedan": [
+        {
+          "estilo": "B3",
+          "motivo": "Un calendario de 10 casilleros que se dibuja en blanco sobre fondo oscuro, al que se le 'empujan' enero y febrero, mientras los números se corren: es un diagrama que se construye, ideal para B3. Se puede presentar como un viejo programa educativo de TV."
+        }
+      ],
+      "riesgos": "Precisión: el calendario de 10 meses 'de Rómulo' es tradición romana, no un registro documentado; decir 'según la tradición'. La fecha exacta en que se agregaron enero y febrero (atribuida a Numa) es incierta: no afirmar un año.",
+      "puntaje": { "gancho": 8, "tendencia": 8, "afinidad_usuario": 7, "facilidad_visual": 8, "total": 7.75 }
+    },
+    {
+      "id": "idea-3",
+      "titulo": "El pitido que solo los chicos escuchaban en las teles viejas",
+      "tipo": "explicacion",
+      "gancho": "Si de chico escuchabas un pitido agudo con la tele prendida, no estabas loco.",
+      "resumen": "Las TV de tubo tenían un transformador (el 'flyback') que vibraba unas 15.600 veces por segundo para mover el haz que dibujaba la imagen línea por línea. Esa vibración se oía como un silbido muy agudo, cerca del límite del oído humano: por eso muchos chicos lo escuchaban y muchos adultos no.",
+      "por_que_ahora": "Formato '¿por qué pasaba X?' respaldado por la tendencia de curiosidad de TikTok Next 2026 LATAM; la nostalgia de la infancia conecta con 'Dosis de realidad' (experiencias humanas reales). Popularidad del tema: sin dato.",
+      "fuentes_del_dato": [
+        "https://en.wikipedia.org/wiki/Flyback_transformer",
+        "https://repairfaq.org/samnew/tvfaq/tvwhine.htm"
+      ],
+      "hashtags_sugeridos": ["#sabiasque", "#nostalgia", "#tecnologia", "#curiosidades", "#infancia"],
+      "estilos_que_le_quedan": [
+        {
+          "estilo": "B3",
+          "motivo": "Estética de TV vieja literal: un corte esquemático del tubo con el haz barriendo líneas, una onda de sonido que se dibuja y la silueta de un chico tapándose los oídos frente a un adulto que no escucha nada. Todo en blanco y gris sobre negro."
+        }
+      ],
+      "riesgos": "Precisión: la frecuencia en Argentina (PAL-N) es de unos 15,6 kHz; decir 'unos 15.000 a 16.000 por segundo'. Lo de 'los chicos sí, los adultos no' es una tendencia general de la pérdida auditiva con la edad, no una regla: formularlo como 'muchos'. Evitar cualquier tono de consejo médico sobre el oído.",
+      "puntaje": { "gancho": 8, "tendencia": 5, "afinidad_usuario": 9, "facilidad_visual": 8, "total": 7.5 }
+    },
+    {
+      "id": "idea-4",
+      "titulo": "El día más largo del año no tiene el amanecer más temprano",
+      "tipo": "explicacion",
+      "gancho": "El 21 de diciembre es el día más largo del año… pero ese día no amanece más temprano.",
+      "resumen": "En Buenos Aires, el solsticio de 2026 es el 21 de diciembre (el día más largo, con 14 h 28 min de luz), pero el amanecer más temprano es el 5 o 6 de diciembre, y el atardecer sigue atrasándose hasta pasado fin de año. La razón es la 'ecuación del tiempo': la órbita de la Tierra es elíptica y su eje está inclinado, así que el mediodía solar no coincide siempre con las 12 del reloj.",
+      "por_que_ahora": "El solsticio llega en 12 días (21/12/2026) y es un momento del calendario (que.es indica que esos trends duran de 2 a 3 semanas). Datos de timeanddate para Buenos Aires 2026. Popularidad del tema: sin dato.",
+      "fuentes_del_dato": [
+        "https://www.timeanddate.com/sun/argentina/buenos-aires?month=12&year=2026",
+        "https://www.timeanddate.com/astronomy/earliest-sunset.html"
+      ],
+      "hashtags_sugeridos": ["#solsticio", "#sabiasque", "#astronomia", "#verano", "#curiosidades"],
+      "estilos_que_le_quedan": [
+        {
+          "estilo": "B3",
+          "motivo": "Funciona como un 'boletín' de TV vieja: un gráfico de amaneceres y atardeceres que se traza punto por punto y un diagrama de la órbita elíptica que se dibuja en blanco sobre negro. Es menos 'TV retro temática' que las ideas 1 y 3."
+        }
+      ],
+      "riesgos": "Explicar la ecuación del tiempo en menos de 55 segundos es difícil: hay riesgo de simplificar de más. Los horarios dependen de la ciudad: aclarar que los datos son de Buenos Aires. Para México o España (hemisferio norte) el fenómeno se invierte (atardecer más temprano antes del solsticio de invierno).",
+      "puntaje": { "gancho": 7, "tendencia": 7, "afinidad_usuario": 6, "facilidad_visual": 7, "total": 6.75 }
+    }
+  ],
+  "descartadas": [
+    { "tema": "Trend 'Brr basket' / canastas de invierno (que.es)", "motivo": "Es un formato de regalos y productos (consumo y marcas), sin narración ni curiosidad; además, en Argentina diciembre es verano." },
+    { "tema": "Baile 'Jingle Bell Rock Brazil' y sonidos en tendencia (Tate McRae, etc.)", "motivo": "Son trends de baile y audio, no narrados; dependen de música con derechos y de personas reales. No encajan con stickman narrado." },
+    { "tema": "Trend 'Lunch in my city' / #MustEatInMyCity", "motivo": "Reseñas de restaurantes reales: comercios y marcas como protagonistas, y requiere filmación real." },
+    { "tema": "'El 1% de la estática de la TV es el Big Bang' (con la cifra)", "motivo": "No pude verificar el porcentaje en una fuente primaria accesible; la idea se mantiene (idea-1) pero sin el número." },
+    { "tema": "Resumen 'El año en TikTok 2026'", "motivo": "Se centra en canciones, artistas y marcas; además TikTok no informó la métrica usada (según cut.pro), así que no es verificable." }
+  ]
+}

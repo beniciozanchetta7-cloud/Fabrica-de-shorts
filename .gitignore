@@ -6,3 +6,4 @@ runs/*/work/
 *.mp3
 .env*
 pruebas-voz/
+__pycache__/

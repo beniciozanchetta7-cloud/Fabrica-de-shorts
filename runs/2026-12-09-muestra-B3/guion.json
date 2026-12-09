@@ -1,0 +1,92 @@
+{
+  "idea_elegida": "idea-1",
+  "por_que": "Es la de mayor puntaje y el tema es literalmente una TV vieja, así que la estética B3 no es un adorno sino el contenido: ideal para una muestra de aprobación del estilo. Además, sus datos se pueden respaldar sin cifras dudosas; la idea-2 depende de una tradición romana incierta, y la idea-4 es difícil de explicar en menos de un minuto.",
+  "titulo": "La nieve de la tele vieja tenía un pedacito del Big Bang",
+  "narracion": "La nieve de la tele vieja tenía un pedacito del Big Bang. Cuando la tele no sintonizaba ningún canal, aparecía esa lluvia gris. Casi toda venía de aparatos eléctricos, de la atmósfera y de la propia tele. Pero una pequeña parte llegaba de mucho más lejos. Era el fondo cósmico de microondas: la luz que dejó el universo recién nacido. En los años sesenta, dos científicos la encontraron sin buscarla. Su antena captaba un ruido que no podían eliminar. Hasta sacaron a unas palomas. El ruido seguía ahí. Era el eco del Big Bang, y les valió un Premio Nobel. Así que, cada vez que mirabas la nieve de la tele, veías un poquito del comienzo de todo. ¿Llegaste a ver esa lluvia en tu casa?",
+  "beats": [
+    {
+      "id": "b1",
+      "parte": "gancho",
+      "texto": "La nieve de la tele vieja tenía un pedacito del Big Bang.",
+      "idea_visual": "Stickman frente a una TV de tubo con estática; la estática hace zoom y aparece un pequeño destello."
+    },
+    {
+      "id": "b2",
+      "parte": "desarrollo",
+      "texto": "Cuando la tele no sintonizaba ningún canal, aparecía esa lluvia gris.",
+      "idea_visual": "Mano girando la perilla de canales; pantalla llena de nieve."
+    },
+    {
+      "id": "b3",
+      "parte": "desarrollo",
+      "texto": "Casi toda venía de aparatos eléctricos, de la atmósfera y de la propia tele.",
+      "idea_visual": "Íconos en silueta: licuadora, cables, nubes y los circuitos de la tele, con flechas hacia la pantalla."
+    },
+    {
+      "id": "b4",
+      "parte": "desarrollo",
+      "texto": "Pero una pequeña parte llegaba de mucho más lejos.",
+      "idea_visual": "La cámara se aleja de la casa, el planeta, la galaxia."
+    },
+    {
+      "id": "b5",
+      "parte": "desarrollo",
+      "texto": "Era el fondo cósmico de microondas: la luz que dejó el universo recién nacido.",
+      "idea_visual": "Diagrama de un círculo que se expande y una línea de tiempo desde el Big Bang, con ondas que viajan hasta la antena de la tele."
+    },
+    {
+      "id": "b6",
+      "parte": "desarrollo",
+      "texto": "En los años sesenta, dos científicos la encontraron sin buscarla.",
+      "idea_visual": "Dos siluetas junto a una enorme antena con forma de cuerno."
+    },
+    {
+      "id": "b7",
+      "parte": "desarrollo",
+      "texto": "Su antena captaba un ruido que no podían eliminar.",
+      "idea_visual": "Medidor con una aguja que no baja; signo de pregunta sobre los científicos."
+    },
+    {
+      "id": "b8",
+      "parte": "desarrollo",
+      "texto": "Hasta sacaron a unas palomas.",
+      "idea_visual": "Palomas saliendo volando de la antena; un científico con una escoba."
+    },
+    {
+      "id": "b9",
+      "parte": "desarrollo",
+      "texto": "El ruido seguía ahí. Era el eco del Big Bang, y les valió un Premio Nobel.",
+      "idea_visual": "La aguja sigue igual; se dibuja una medalla."
+    },
+    {
+      "id": "b10",
+      "parte": "cierre",
+      "texto": "Así que, cada vez que mirabas la nieve de la tele, veías un poquito del comienzo de todo.",
+      "idea_visual": "Vuelta al stickman frente a la TV; la estática se ordena brevemente en un universo en expansión."
+    },
+    {
+      "id": "b11",
+      "parte": "cierre",
+      "texto": "¿Llegaste a ver esa lluvia en tu casa?",
+      "idea_visual": "La TV se apaga con el punto blanco que se achica en el centro."
+    }
+  ],
+  "palabras": 126,
+  "duracion_estimada_s": 50,
+  "fuentes": [
+    "https://www.scientificamerican.com/article/cosmic-radio-background",
+    "https://en.wikipedia.org/wiki/Noise_(video)",
+    "https://en.wikipedia.org/wiki/Cosmic_microwave_background",
+    "https://www.aps.org/apsnews/2002/07/discovery-cosmic-microwave-background"
+  ],
+  "caption": "Esa nieve gris de la tele sin canal escondía luz del origen del universo. ¿Llegaste a verla en tu casa?",
+  "hashtags": [
+    "#sabiasque",
+    "#curiosidades",
+    "#bigbang",
+    "#ciencia",
+    "#nostalgia"
+  ],
+  "creditos": [],
+  "verificacion": "1) Una TV analógica sin canal muestra estática y una parte es energía que quedó del universo primitivo (fondo cósmico de microondas): Scientific American ('part of which is energy left over from the hot primordial universe') y Wikipedia 'Noise (video)' ('some of the white noise is the television receiving microwaves from the cosmic microwave background'). 2) La mayor parte viene de otras fuentes (interferencias atmosféricas, aparatos electrónicos cercanos y el propio circuito de la tele): Wikipedia 'Noise (video)'. No se usa ninguna cifra (el '1%' no está verificado) y se dice 'casi toda' / 'una pequeña parte', como pide el riesgo de la idea. 3) 'Luz que dejó el universo recién nacido': Scientific American ('energy left over from the hot primordial universe'); Wikipedia 'Cosmic microwave background' (emitida unos 380.000 años después del Big Bang). 4) Dos científicos (Penzias y Wilson) la descubrieron en los años sesenta sin buscarla, como un ruido que no podían eliminar, y llegaron a sacar palomas de la antena: APS News ('annoying background noise… still the background radiation remained'; 'pigeon trap'); las fuentes dan 1963, 1964 o 1965, por eso se dice 'en los años sesenta'. 5) Premio Nobel de Física de 1978 por ese descubrimiento: APS News. 6) 'Eco del Big Bang' es una forma divulgativa de nombrar el fondo cósmico de microondas, que es un rastro del Big Bang (Wikipedia 'Noise (video)'). Se quitó del cierre que las teles digitales ya no muestran esa nieve, porque las fuentes no lo afirman."
+}

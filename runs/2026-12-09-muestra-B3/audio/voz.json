@@ -1,0 +1,10 @@
+{
+  "voz": "Zubenelgenubi",
+  "proveedor": "gemini",
+  "modelo": "gemini-3.1-flash-tts-preview",
+  "id": "Zubenelgenubi",
+  "caracteres": 685,
+  "duracion_s": 46.32,
+  "alineacion": "whisper small (local) alineado al texto exacto",
+  "intentos_fallidos": []
+}
