@@ -22,7 +22,10 @@ import {createRequire} from 'node:module';
 const root = path.resolve(path.dirname(new URL(import.meta.url).pathname), '..');
 const ACCOUNT = process.env.CLOUDFLARE_ACCOUNT_ID || '6db6058415b86b7a2881b36a7cddfbc7';
 const MODELS = {'klein-4b': '@cf/black-forest-labs/flux-2-klein-4b', 'klein-9b': '@cf/black-forest-labs/flux-2-klein-9b'};
-const DAILY_LIMIT = Number(process.env.CLOUDFLARE_PEDIDOS_DIA || 60); // margen bajo el cupo gratis
+// Cupo gratis: 10.000 neuronas por día (se reinicia 00:00 UTC = 21:00 en Buenos Aires).
+// Costo medido el 2026-12-11: klein-9b con 2-3 referencias a 768x1024 ≈ 470 neuronas (21 imágenes agotaron el día).
+const NEURONAS_DIA = Number(process.env.CLOUDFLARE_NEURONAS_DIA || 9400);
+const COSTO = {'klein-9b': 480, 'klein-4b': 130};
 
 const args = process.argv.slice(2);
 const val = f => { const i = args.indexOf(f); return i >= 0 ? args[i + 1] : undefined; };
@@ -45,7 +48,9 @@ const usagePath = path.join(root, 'runs', 'cloudflare-uso.json');
 const today = new Date().toISOString().slice(0, 10);
 const usage = fs.existsSync(usagePath) ? JSON.parse(fs.readFileSync(usagePath, 'utf8')) : {};
 usage[today] = usage[today] || {pedidos: 0, por_modelo: {}};
-if (usage[today].pedidos >= DAILY_LIMIT) throw new Error(`Cupo diario propio alcanzado (${DAILY_LIMIT} pedidos); se sigue mañana`);
+usage[today].neuronas_estimadas = usage[today].neuronas_estimadas || 0;
+if (usage[today].neuronas_estimadas + COSTO[modelKey] > NEURONAS_DIA)
+  throw new Error(`Cupo gratis del día casi agotado (${usage[today].neuronas_estimadas} de ${NEURONAS_DIA} neuronas estimadas); se sigue después de las 00:00 UTC`);
 
 const sharp = createRequire(path.join(root, 'vendor/skill/package.json'))('sharp');
 const form = new FormData();
@@ -63,7 +68,7 @@ const record = {provider: 'cloudflare-workers-ai', model: MODELS[modelKey], widt
   requested_at: new Date().toISOString(), request_id: crypto.randomUUID(), status: 'submitted_or_unknown',
   warning: 'Un solo envío; revisar este recibo antes de reintentar'};
 fs.writeFileSync(receipt, JSON.stringify(record, null, 2), {flag: 'wx'});
-usage[today].pedidos++; usage[today].por_modelo[modelKey] = (usage[today].por_modelo[modelKey] || 0) + 1;
+usage[today].pedidos++; usage[today].por_modelo[modelKey] = (usage[today].por_modelo[modelKey] || 0) + 1; usage[today].neuronas_estimadas += COSTO[modelKey];
 fs.mkdirSync(path.dirname(usagePath), {recursive: true});
 fs.writeFileSync(usagePath, JSON.stringify(usage, null, 2));
 

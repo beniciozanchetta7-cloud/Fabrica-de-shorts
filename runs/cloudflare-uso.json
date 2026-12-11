@@ -1,9 +1,10 @@
 {
   "2026-12-11": {
-    "pedidos": 21,
+    "pedidos": 30,
     "por_modelo": {
-      "klein-9b": 16
+      "klein-9b": 25
     },
-    "nota": "incluye 5 pruebas manuales previas al adaptador"
+    "nota": "cupo agotado: 21 imagenes 9B + pruebas; 9 pedidos rechazados por 429 (sin costo)",
+    "neuronas_estimadas": 10000
   }
 }

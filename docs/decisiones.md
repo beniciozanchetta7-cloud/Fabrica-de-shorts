@@ -28,3 +28,7 @@
   - El de imágenes va último y por separado: si falla, los otros dos llegan igual al portal.
   - Voz: ElevenLabs gratis se agota en pocos videos al mes; después pasa solo a las voces Gemini aprobadas.
 - B3: la estática de la tele cambia cada 0,2 s con fundidos que nunca llegan a cero, para que el control de pintura de la skill tarde minutos y no horas.
+- CUPO REAL DE CLOUDFLARE (medido): klein-9b ≈ 470 neuronas por imagen → unas 20 imágenes por día, no 80. El cupo se agotó el 2026-12-11 con la muestra B1.
+  - Para la noche: un video de imágenes con 10-15 imágenes entra justo, sin margen para muchas repeticiones.
+  - El adaptador ahora frena por neuronas estimadas (9.400 de 10.000).
+  - Si hace falta más, probar klein-4b (≈130) para objetos y dejar 9B para el personaje.
