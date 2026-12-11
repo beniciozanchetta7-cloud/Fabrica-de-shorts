@@ -382,7 +382,7 @@ for k in range(4):
         keys.append({'t': round(t, 3), 'alpha': 1 if int(round(t / 0.2)) % 4 == k else 0.25}); t += 0.2
     wave.append(dict(type='line', id=f's7-wave{k}', points=wave_pts(34, k * 1.3), lineWidth=4, color=LIGHT, keys=keys))
 fly_a = [{'t': 0, 'x': 0, 'y': 0, 'alpha': 1}, {'t': R(W(80)), 'x': 0, 'y': 0, 'alpha': 1}, {'t': R(W(83) + 0.2), 'x': -560, 'y': -200, 'alpha': 1}, {'t': R(W(83) + 0.2) + 0.01, 'x': -560, 'y': -200, 'alpha': 0}]  # se pierde de vista al llegar al borde de la zona
-fly_b = [{'t': 0, 'x': 0, 'y': 0, 'alpha': 1}, {'t': R(W(81)), 'x': 0, 'y': 0, 'alpha': 1}, {'t': R(W(83) + 0.5), 'x': -420, 'y': -290, 'alpha': 1}, {'t': R(W(83) + 0.5) + 0.01, 'x': -420, 'y': -290, 'alpha': 0}]
+fly_b = [{'t': 0, 'x': 0, 'y': 0, 'alpha': 1}, {'t': R(W(81)), 'x': 0, 'y': 0, 'alpha': 1}, {'t': R(W(83) + 0.5), 'x': -320, 'y': -170, 'alpha': 1}, {'t': R(W(83) + 0.5) + 0.01, 'x': -320, 'y': -170, 'alpha': 0}]
 still = [{'t': 0, 'alpha': 0, 'y': 40}, {'t': R(W(84)), 'alpha': 1, 'y': 40}, {'t': R(W(85)), 'alpha': 1, 'y': 0}]
 sh = {'start': s6, 'end': e6, 'layers': [
     group('s7-scene', 0, 0, [

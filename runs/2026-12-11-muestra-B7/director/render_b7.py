@@ -32,7 +32,7 @@ from b7_reflective_ending import EndingPlan, key_samples  # noqa: E402
 
 FPS = 24
 W, H, SCALE = 180, 320, 6
-DUR = 50.0
+DUR = 51.0
 NFRAMES = int(DUR * FPS)
 FLOOR = 206            # suelo lógico
 AFLOOR = FLOOR / 2     # suelo en la capa de actores (2x)
@@ -131,8 +131,8 @@ EVENTS = [
 ]
 EV = {e['id']: e['t'] for e in EVENTS}
 
-WALK_T, WALK_L = 0.30, 7.0
-A_X0, B_X0, A_T0, B_T0 = 5.5, -8.5, 22.80, 22.95
+WALK_T, WALK_L = 0.30, 8.5
+A_X0, B_X0, A_T0, B_T0 = -8.75, -24.75, 22.80, 22.95
 for _n in range(1, 7):
     EVENTS.append(dict(id=f'step-a{_n}', t=round(A_T0 + _n * WALK_T, 3),
                        sfx=f'kenney-impact/footstep_concrete_00{_n % 2}.ogg', gain=-17))
@@ -146,7 +146,7 @@ SHOTS = [  # id, inicio, fin
     ('tv-on', 0.0, 4.4), ('dial', 4.4, 8.6), ('sources', 8.6, 13.5), ('far', 13.5, 17.2),
     ('cmb', 17.2, 22.6), ('scientists', 22.6, 27.3), ('receiver', 27.3, 30.4),
     ('pigeons', 30.4, 32.4), ('still-noise', 32.4, 34.4), ('nobel', 34.4, 38.5),
-    ('return', 38.5, 43.8), ('question', 43.8, 46.3), ('ending', 46.3, 50.0),
+    ('return', 38.5, 43.8), ('question', 43.8, 46.0), ('ending', 46.0, 51.0),
 ]
 
 # ---------------------------------------------------------------- subtítulos
@@ -179,7 +179,7 @@ def build_captions():
     if i != len(words):
         raise SystemExit('Faltan palabras en los subtítulos')
     for k, c in enumerate(caps):
-        c['end'] = caps[k + 1]['start'] if k + 1 < len(caps) else 46.3
+        c['end'] = caps[k + 1]['start'] if k + 1 < len(caps) else 46.0
         c['id'] = f'c{k + 1:02d}'
     return caps
 
@@ -238,6 +238,9 @@ class Cast:
         p = make_pose(hip, mode='idle', look=look, lean=lean, feet=feet, hand_offsets=hands,
                       knee_bends=knees)
         draw_actor(self.layer, p, look=look, expression=expr, blink=blink)
+        for side in ('left', 'right'):   # punta del pie hacia donde mira (perfil legible)
+            fx, fy = round(p[side + '_foot'][0]), round(p[side + '_foot'][1])
+            self.d.point((fx + 3 * look, fy), fill=WHITE if side == 'left' else '#c7cbd1')
         hx, hy = round(p['head'][0]), round(p['head'][1])
         d = self.d
         if acc == 'beanie':      # gorro de lana turquesa con pompón
@@ -297,13 +300,13 @@ def walk_state(x0, t, steps, look=1):
     f = u - k
     p = lambda n: x0 + look * n * WALK_L
     sw = lerp(p(k - 1), p(k + 1), ease(f))
-    lift = math.sin(math.pi * f) * 2.2 if u < steps else 0.0
+    lift = math.sin(math.pi * f) * 3.0 if u < steps else 0.0
     if k % 2 == 0:
         feet = {'left': (sw, AFLOOR - lift), 'right': (p(k), AFLOOR)}
     else:
         feet = {'right': (sw, AFLOOR - lift), 'left': (p(k), AFLOOR)}
     hipx = x0 + look * (u - 0.5) * WALK_L
-    hipy = AFLOOR - 16.5 + 0.5 * abs(math.sin(math.pi * f))
+    hipy = AFLOOR - 16.0 + 0.6 * abs(math.sin(math.pi * f))
     s = math.sin(math.pi * u) * (1 if u < steps else 0)
     hands = {'left': (s * 3, 14.1), 'right': (-s * 3, 14.1)}
     knees = {'left': -look, 'right': -look}
@@ -316,8 +319,8 @@ SCREEN = (30, 133, 64, 165)
 KNOB = (72, 141)
 BUTTON = (72, 157)
 CAB = (20, 172, 86, FLOOR)
-HOME_HIP = (49.5, HIP_Y)       # cadera del actor de casa (capa 2x) = x lógico 99
-HOME_FEET = {'left': (47.5, AFLOOR), 'right': (51.5, AFLOOR)}
+HOME_HIP = (46.0, HIP_Y)       # cadera del actor de casa (capa 2x) = x lógico 92
+HOME_FEET = {'left': (44.0, AFLOOR), 'right': (48.0, AFLOOR)}
 
 _cache = {}
 
@@ -461,7 +464,7 @@ def shot_dial(t, frame):
     home_actor(cast, t, hands={'right': right}, lean=-0.08 * u_in + 0.08 * u_out,
                expr='sad' if 6.3 <= t < 7.2 else 'neutral', blink=blink_at(t))
     stage = cast.paste(img)
-    out, _ = zoom2(stage, 62, 177)
+    out, _ = zoom2(stage, 64, 177)
     return out
 
 
@@ -539,7 +542,9 @@ def shot_far(t, frame):
     tilt = int(round(lerp(40, 0, ease(seg(t, 13.6, 14.9)))))
     gy = 206 + tilt
     # casa con techo y antena
-    rect(d, (40, gy - 46, 150, H - 1), '#2b2740', INK)
+    rect(d, (0, gy, W - 1, H - 1), '#1b2a24')
+    d.line((0, gy, W - 1, gy), fill='#2f4a3c')
+    rect(d, (40, gy - 46, 150, gy), '#2b2740', INK)
     d.polygon([(32, gy - 46), (95, gy - 78), (158, gy - 46)], fill='#4a3b52', outline=INK)
     rect(d, (60, gy - 30, 92, gy - 6), '#3c4f6a', INK)
     rect(d, (62, gy - 28, 90, gy - 8), '#5f86a0')
@@ -558,7 +563,7 @@ def shot_far(t, frame):
             q = lerp2(star, ant, ease(max(0, u - k * 0.03)))
             img.putpixel((round(q[0] + 6 * math.sin(max(0, u - k * 0.03) * 9)), round(q[1])),
                          hex_rgb(TEAL if k == 0 else '#3f7d7a'))
-        sparkle(img, x, p[1], 1 + (frame // 2) % 2, TEAL)
+        sparkle(img, x, p[1], 2 + (frame // 2) % 2, TEAL)
     if EV['far-dot-arrive'] <= t < EV['far-dot-arrive'] + 0.35:
         sparkle(img, ant[0], ant[1], 3, TEAL)
     return img
@@ -636,9 +641,9 @@ def field_bg(night=False):
         y = int(176 + 6 * math.sin(x * 0.05) + 3 * math.sin(x * 0.13))
         d.line((x, y, x, FLOOR - 1), fill='#2a3a4a' if night else '#6f9a83')
     # cartel 1964
-    rect(d, (8, 156, 44, 170), '#5a3e2e' if not night else '#3a2a20', INK)
-    draw_label(d, (14, 158), '1964', CREAM, 1, True, G)
-    d.line((26, 171, 26, FLOOR), fill=INK)
+    rect(d, (8, 92, 44, 106), '#5a3e2e' if not night else '#3a2a20', INK)
+    draw_label(d, (14, 94), '1964', CREAM, 1, True, G)
+    d.line((10, 107, 10, FLOOR), fill=INK)
     # antena de cuerno
     horn = [(104, 106), (124, 114), (174, 136), (174, 150), (124, 172), (104, 180)]
     d.polygon(horn, fill='#cfc9b9' if not night else '#8d8a80', outline=INK)
@@ -764,10 +769,12 @@ def shot_receiver(t, frame):
     cast = Cast()
     cast.actor(A_RX_HIP, look=1, hands={'right': right}, expr='sad' if t > 29.4 else 'neutral',
                acc='glasses', blink=blink_at(t, 0.9))
-    lookb = 1
+    lookb, leanb = 1, 0.0
     if 29.6 <= t < 30.3:
         lookb = -1 if int((t - 29.6) / 0.18) % 2 else 1
-    cast.actor(B_RX_HIP, look=lookb, acc='bowtie', blink=blink_at(t, 0.2))
+        leanb = 0.12 * lookb
+    cast.actor(B_RX_HIP, look=lookb, lean=leanb, acc='bowtie', blink=blink_at(t, 0.2),
+               expr='sad' if t >= 29.6 else 'neutral')
     return cast.paste(img)
 
 
@@ -792,10 +799,10 @@ B_PIG_HIP = (40.0, HIP_Y)
 def shot_pigeons(t, frame):
     img = field_bg()
     push = ease(seg(t, 30.55, EV['broom-push'])) - 0.6 * ease(seg(t, 31.4, 31.9))
-    hand_target = (lerp(98, 104, push), 156)
-    hands = reach(B_PIG_HIP, 1, hand_target)
-    left_t = (hand_target[0] - 8, hand_target[1] + 3)
-    hands_l = reach(B_PIG_HIP, 1, left_t)
+    hand_target = (lerp(96, 108, push), 156)
+    hands = reach(B_PIG_HIP, 1, hand_target, lean=0.1 * push)
+    left_t = (hand_target[0] - 9, hand_target[1] + 1)
+    hands_l = reach(B_PIG_HIP, 1, left_t, lean=0.1 * push)
     d = ImageDraw.Draw(img)
     for k, (t0, dy) in enumerate(((EV['pigeon-1'], -4), (EV['pigeon-2'], 6))):
         if t >= t0 - 0.05:
@@ -814,7 +821,7 @@ def shot_pigeons(t, frame):
     hx, hy = p['right_hand'][0] * 2, p['right_hand'][1] * 2
     tip = (hx + 20, hy - 1)
     stage = cast.paste(img)
-    px_line(stage, round(hx - 10), round(hy + 3), round(tip[0]), round(tip[1]), '#a5763f')
+    px_line(stage, round(hx - 14), round(hy + 2), round(tip[0]), round(tip[1]), '#a5763f')
     for k in range(-3, 4):
         px_line(stage, round(tip[0]), round(tip[1]), round(tip[0] + 5), round(tip[1] + k), '#d7b46a')
     out, _ = zoom2(stage, 104, 177)
@@ -835,10 +842,10 @@ def shot_still_noise(t, frame):
     return cast.paste(img)
 
 
-A_END = (44.0, HIP_Y)
-B_END = (30.0, HIP_Y)
-A_FEET = {'left': (40.5, AFLOOR), 'right': (47.5, AFLOOR)}
-B_FEET = {'left': (26.5, AFLOOR), 'right': (33.5, AFLOOR)}
+A_END = (38.0, AFLOOR - 16.0)
+B_END = (22.0, AFLOOR - 16.0)
+A_FEET = {'left': (33.75, AFLOOR), 'right': (42.25, AFLOOR)}
+B_FEET = {'left': (17.75, AFLOOR), 'right': (26.25, AFLOOR)}
 
 
 def shot_nobel(t, frame):
@@ -858,23 +865,25 @@ def shot_nobel(t, frame):
         d.line((104, 106, 104, 180), fill=TEAL)
         d.line((103, 110, 103, 176), fill='#3f7d7a')
     jump = 0.0
+    crouch = 1.8 * (ease(seg(t, 35.75, 36.0)) - ease(seg(t, 36.0, 36.08))) \
+        + 1.8 * (ease(seg(t, EV['jump-land'], 36.68)) - ease(seg(t, 36.75, 36.95)))
     if 36.0 <= t < EV['jump-land']:
         q = seg(t, 36.0, EV['jump-land'])
         jump = 4 * 5 * q * (1 - q)
     happy = t >= EV['echo-arrive']
     medal_t = seg(t, 36.9, EV['medal-catch'])
     reach_up = ease(seg(t, 36.8, 37.3))
-    a_hand = blend_hand(IDLE_R, (4, -12.5), reach_up)
+    a_hand = blend_hand(IDLE_R, (9.5, -9.5), reach_up)
     cast = Cast()
     for who, hip, feet, acc in (('b', B_END, B_FEET, 'bowtie'), ('a', A_END, A_FEET, 'glasses')):
-        h = (hip[0], hip[1] - jump)
+        h = (hip[0], hip[1] - jump + crouch)
         f = {k: (x, y - jump) for k, (x, y) in feet.items()}
         hands = None
         if who == 'a':
             hands = {'right': a_hand}
         elif t >= 37.8:
             c = 0.5 + 0.5 * math.sin((t - 37.8) * 18)
-            hands = {'left': (lerp(2, 9, c), 6), 'right': (lerp(12, 10, c), 6)}
+            hands = {'left': (lerp(4, 7, c), 4), 'right': (lerp(11, 8, c), 4)}
         p = cast.actor(h, look=1, hands=hands, feet=f, expr='happy' if happy else 'shock' if t > 35.5 else 'neutral',
                        acc=acc, blink=blink_at(t, 0.9 if who == 'a' else 0.2))
         if who == 'a':
@@ -882,13 +891,15 @@ def shot_nobel(t, frame):
     stage = cast.paste(img)
     if t >= 36.9:
         start = (hand_world[0], -10)
-        pos = lerp2(start, (hand_world[0], hand_world[1] - 4), ease(medal_t))
+        hang = (hand_world[0], hand_world[1] + 9)
+        pos = lerp2(start, hang, ease(medal_t))
         if t >= EV['medal-catch']:
-            pos = (hand_world[0], hand_world[1] - 4)
+            pos = hang
         x, y = round(pos[0]), round(pos[1])
-        px_line(stage, x - 3, y - 6, x, y - 2, RED)
-        px_line(stage, x + 3, y - 6, x, y - 2, '#2f5fa8')
-        px_circle(stage, x, y + 1, 3, fill=GOLD, outline=INK)
+        px_line(stage, x - 3, y - 9, x, y - 4, RED)       # cinta (arriba queda en la mano)
+        px_line(stage, x + 3, y - 9, x, y - 4, '#2f5fa8')
+        px_circle(stage, x, y + 1, 5, fill=GOLD, outline=INK)
+        px_circle(stage, x, y + 1, 2, outline='#b8862e')
         if t >= EV['medal-catch'] and (frame // 4) % 2:
             stage.putpixel((x - 1, y), hex_rgb(WHITE))
     return stage
@@ -897,9 +908,9 @@ def shot_nobel(t, frame):
 def shot_return(t, frame):
     if t < 39.86:
         img = room_bg()
-        hip, feet, hands, knees = walk_state(63.5, t - 38.6, 2, look=-1)
+        hip, feet, hands, knees = walk_state(59.75, t - 38.6, 2, look=-1)
         if t < 38.6:
-            hip, feet, hands, knees = walk_state(63.5, 0, 2, look=-1)
+            hip, feet, hands, knees = walk_state(59.75, 0, 2, look=-1)
         lean = -0.12 * ease(seg(t, 39.3, 39.8))
         draw_tv_dynamic(img, frame, t, 0.0)
         cast = Cast()
@@ -921,16 +932,16 @@ def shot_return(t, frame):
             px_circle(img, p[0], p[1], r - 3, outline='#e79b5a')
         sparkle(img, p[0], p[1], 2, CREAM)
     cast = Cast()
-    cast.actor((56.5, HIP_Y), look=-1, feet={'left': (53.0, AFLOOR), 'right': (60.0, AFLOOR)},
+    cast.actor((46.0, AFLOOR - 16.2), look=-1, feet={'left': (42.75, AFLOOR), 'right': (51.25, AFLOOR)},
                lean=-0.12, expr='happy' if t >= EV['mini-bang'] else 'neutral', acc='beanie',
                blink=blink_at(t))
     stage = cast.paste(img)
-    out, _ = zoom2(stage, 58, 177)
+    out, _ = zoom2(stage, 63, 177)
     return out
 
 
-Q_HIP = (56.5, HIP_Y)
-Q_FEET = {'left': (53.0, AFLOOR), 'right': (60.0, AFLOOR)}
+Q_HIP = (46.0, AFLOOR - 16.2)
+Q_FEET = {'left': (42.75, AFLOOR), 'right': (51.25, AFLOOR)}
 
 
 def question_actor(cast, t, frame):
@@ -952,7 +963,7 @@ def shot_question(t, frame):
     return cast.paste(img)
 
 
-ENDING = EndingPlan(lines=('HASTA EL RUIDO', 'TIENE HISTORIA.'), start_frame=round(46.4 * FPS),
+ENDING = EndingPlan(lines=('HASTA EL RUIDO', 'TIENE HISTORIA.'), start_frame=round(46.0 * FPS),
                     fps=Fraction(FPS, 1), frames_per_character=2, canvas=(W, H), font_scale=1,
                     line_y=(40, 54), margin=20)
 
@@ -960,9 +971,10 @@ ENDING = EndingPlan(lines=('HASTA EL RUIDO', 'TIENE HISTORIA.'), start_frame=rou
 def shot_ending(t, frame):
     img = shot_question(t, frame)
     dim = Image.new('RGB', (W, H), '#0b0d16')
-    img = Image.blend(img, dim, 0.35 * ease(seg(t, 46.3, 46.8)))
+    img = Image.blend(img, dim, 0.35 * ease(seg(t, 46.0, 46.5)))
     ImageDraw.Draw(img).rectangle((22, 33, 157, 68), fill=NAVY, outline='#232b3d')
-    return ENDING.draw(img, frame)
+    img = ENDING.draw(img, frame)
+    return Image.blend(img, Image.new('RGB', (W, H), '#000000'), ease(seg(t, 50.3, 51.0)))
 
 
 SHOT_FN = {
@@ -990,7 +1002,7 @@ def render_frame(frame):
             break
     d = ImageDraw.Draw(img)
     c = caption_at(t)
-    if t < 46.3:
+    if t < 46.0:
         d.rectangle(BAND, fill=NAVY)
         d.line((0, BAND[1], W - 1, BAND[1]), fill='#232b3d')
     if c:

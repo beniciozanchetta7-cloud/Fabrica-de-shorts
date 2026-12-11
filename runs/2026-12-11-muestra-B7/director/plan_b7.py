@@ -28,7 +28,7 @@ BEATS = {
                 ['src-blender', 'src-cloud', 'src-tv']),
     'far': ('Una pequeña parte llega de mucho más lejos: un punto baja desde una estrella hasta la antena',
             'Punto turquesa, estrella lejana, antena del techo', 'Casa de noche, cámara baja',
-            'Punto llegó a la antena, destello', (13.6, 15.0), 15.2, (15.2, 16.9), 17.1, [[13.6, 14.9], [15.0, 17.1]],
+            'Punto llegó a la antena, destello', (13.6, 15.0), 15.2, (15.2, 16.9), 17.1, [[15.0, 17.1]],
             ['far-dot-arrive']),
     'cmb': ('El fondo cósmico: un estallido se expande y se enfría en el mapa ovalado que llega a la Tierra',
             'Estallido, anillo que crece, óvalo moteado, Tierra', 'Espacio negro', 'Óvalo del fondo cósmico y ondas llegando a la Tierra',
@@ -57,14 +57,14 @@ BEATS = {
               [[34.8, 36.6], [36.8, 38.5]], ['echo-arrive', 'jump-land', 'medal-catch']),
     'return': ('Volver a casa: el chico se acerca a la nieve y un punto se vuelve un pequeño comienzo de todo',
                'Chico, pantalla, punto que estalla', 'Chico lejos de la tele', 'Mini estallido en la pantalla, chico contento',
-               (38.6, 39.2), E['dot-glow'], (41.5, 43.4), 43.6, [[38.6, 39.86], [39.86, 40.4], [41.5, 43.6]],
+               (38.6, 39.2), E['dot-glow'], (41.5, 43.4), 43.6, [[38.6, 39.86], [41.5, 43.6]],
                ['home-step1', 'home-step2', 'home-snow', 'dot-glow', 'mini-bang']),
     'question': ('Pregunta al espectador: el chico se da vuelta y ofrece la palma', 'Chico, mano abierta',
                  'Chico mirando la tele', 'Chico mirando al espectador con la palma abierta', (43.8, 44.0), 44.0,
                  (44.4, 45.6), 45.8, [[44.0, 45.0], [45.2, 45.6]], []),
     'ending': ('Reflexión final tipeada después de la última frase', 'Texto pixel, chico, tele',
-               'Pregunta hecha', 'Reflexión completa pulsando; chico mira la tele y baja la mano', (46.3, 46.4), 46.4,
-               (46.4, 48.8), 49.5, [[46.4, 48.8], [47.9, 48.2], [49.0, 49.5]], []),
+               'Pregunta hecha', 'Reflexión completa pulsando; chico mira la tele y baja la mano', (46.0, 46.04), 46.04,
+               (46.04, 48.4), 50.3, [[46.04, 48.4], [47.9, 48.2], [49.0, 49.5], [50.3, 51.0]], []),
 }
 
 

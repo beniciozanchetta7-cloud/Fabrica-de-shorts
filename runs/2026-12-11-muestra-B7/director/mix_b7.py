@@ -59,10 +59,10 @@ def main(picture, out):
     music = load(LIB / 'music/bgm-bit-quest.mp3')[:N]
     music = np.pad(music, (0, N - len(music)))
     t = np.arange(N) / SR
-    gain_db = -14 - 8 * speaking                      # debajo de la voz
-    gain_db = np.where(t > 46.0, -14 + 8 * np.clip((t - 46.0) / 0.8, 0, 1), gain_db)        # sube tras la última frase
+    gain_db = -5 - 9 * speaking                      # debajo de la voz
+    gain_db = np.where(t > 46.0, -5 + 4 * np.clip((t - 46.0) / 0.8, 0, 1), gain_db)        # sube tras la última frase
     m = music * db(gain_db)
-    m *= np.clip(t / 0.6, 0, 1) * np.clip((R.DUR - t) / 1.2, 0, 1)
+    m *= np.clip(t / 0.6, 0, 1) * np.clip((R.DUR - t) / 1.4, 0, 1)
 
     sfx = np.zeros(N, np.float32)
     static = load(RUN / 'sfx/estatica-tv-sintetizada.wav')
