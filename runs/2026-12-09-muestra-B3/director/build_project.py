@@ -139,7 +139,7 @@ def burst(id, x, y, keys, reason, size=1.0):
     for i in range(10):
         a = i * math.pi / 5; r0, r1 = 46, 110 if i % 2 == 0 else 82
         rays.append(path(f'{id}-ray{i}', [['M', r0 * math.cos(a), r0 * math.sin(a)], ['L', r1 * math.cos(a), r1 * math.sin(a)]], stroke=WHITE, lw=10))
-    core = [ell(f'{id}-glow', -60, -60, 120, 120, fill='#3a3d42'), ell(f'{id}-core', -34, -34, 68, 68, fill=WHITE)]
+    core = [ell(f'{id}-glow', -60, -60, 120, 120, fill=MID), ell(f'{id}-core', -34, -34, 68, 68, fill=WHITE)]
     return group(id, x, y, core + rays, scaleX=size, scaleY=size, keys=keys, motion=motion('information', reason))
 
 def stars(id, n, box, seed):
@@ -173,8 +173,8 @@ rel = lambda shot_start, t: round(t - shot_start, 3)
 
 # ===== TOMA 1 · Gancho: la tele con nieve y el Big Bang escondido (0 – "Cuando") =====
 s0, e0 = B[0], B[1]; R = lambda t: rel(s0, t)
-burst_keys = [{'t': 0, 'scaleX': 0.05, 'scaleY': 0.05, 'alpha': 0}, {'t': R(W(8)), 'scaleX': 0.05, 'scaleY': 0.05, 'alpha': 0},
-              {'t': R(W(8) + 0.25), 'scaleX': 0.3, 'scaleY': 0.3, 'alpha': 1}, {'t': R(W(10)), 'scaleX': 0.3, 'scaleY': 0.3, 'alpha': 1},
+burst_keys = [{'t': 0, 'scaleX': 0.15, 'scaleY': 0.15, 'alpha': 0}, {'t': R(W(8)), 'scaleX': 0.15, 'scaleY': 0.15, 'alpha': 0},
+              {'t': R(W(8)) + 0.01, 'scaleX': 0.15, 'scaleY': 0.15, 'alpha': 1}, {'t': R(W(8) + 0.25), 'scaleX': 0.3, 'scaleY': 0.3, 'alpha': 1}, {'t': R(W(10)), 'scaleX': 0.3, 'scaleY': 0.3, 'alpha': 1},
               {'t': R(W(11) + 0.15), 'scaleX': 1, 'scaleY': 1, 'alpha': 1}]
 S1_ON, S1_FULL = R(W(0)), R(W(0) + 0.5)
 sh = {'start': s0, 'end': e0, 'layers': [
@@ -289,7 +289,7 @@ for t in (t_a, t_b, t_c):
 
 # ===== TOMA 4 · Una pequeña parte llegaba de mucho más lejos =====
 s3, e3 = B[3], B[4]; R = lambda t: rel(s3, t)
-dot_keys = [{'t': 0, 'y': 330, 'alpha': 0}, {'t': R(W(41) - 0.2), 'y': 330, 'alpha': 1}, {'t': R(W(45) + 0.3), 'y': 1240, 'alpha': 1}]
+dot_keys = [{'t': 0, 'y': 330, 'alpha': 0}, {'t': R(W(41) - 0.2) - 0.01, 'y': 330, 'alpha': 0}, {'t': R(W(41) - 0.2), 'y': 330, 'alpha': 1}, {'t': R(W(45) + 0.3), 'y': 1240, 'alpha': 1}]
 sh = {'start': s3, 'end': e3, 'layers': [
     stars('s4-stars', 60, (90, 200, 1110, 1000), 21),
     group('s4-scene', 0, 0, [
@@ -319,7 +319,7 @@ for i in range(3):
     t_in = W(53) + i * 0.25
     rings.append(group(f's5-ring{i}', 640, 900, [ell(f's5-ring{i}-e', -120, -120, 240, 240, fill='none', stroke=LIGHT if i == 0 else GRAY, lineWidth=6)],
                        scaleX=0.4, scaleY=0.4,
-                       keys=[{'t': 0, 'scaleX': 0.4, 'scaleY': 0.4, 'alpha': 0}, {'t': R(t_in), 'scaleX': 0.4, 'scaleY': 0.4, 'alpha': 1},
+                       keys=[{'t': 0, 'scaleX': 0.4, 'scaleY': 0.4, 'alpha': 0}, {'t': R(t_in) - 0.01, 'scaleX': 0.4, 'scaleY': 0.4, 'alpha': 0}, {'t': R(t_in), 'scaleX': 0.4, 'scaleY': 0.4, 'alpha': 1},
                              {'t': R(t_in + 1.6), 'scaleX': 2.4 + i * 0.6, 'scaleY': 2.4 + i * 0.6, 'alpha': 0.55}],
                        motion=motion('information', 'La luz del universo recién nacido se expande hacia afuera')))
 sh = {'start': s4, 'end': e4, 'layers': [
@@ -389,7 +389,7 @@ sh = {'start': s6, 'end': e6, 'layers': [
         group('s7-antenna', 520, 330, [path('s7-horn-shape', [['M', 0, 150], ['L', 380, 0], ['L', 380, 300], ['Z']], fill=WHITE, stroke='none', lw=1),
                                        rect('s7-horn-mouth', 365, 0, 28, 300, fill=LIGHT, r=10)]),
         group('s7-incoming', 960, 380, [path(f's7-in{k}', [['M', 40 + 34 * k, 0], ['Q', 10 + 34 * k, 100, 40 + 34 * k, 200]], stroke=LIGHT, lw=6) for k in range(3)],
-              keys=[{'t': 0, 'x': 1060, 'alpha': 0}, {'t': R(W(71)), 'x': 1060, 'alpha': 1}, {'t': R(W(74) + 0.1), 'x': 930, 'alpha': 1}],
+              keys=[{'t': 0, 'x': 1060, 'alpha': 0}, {'t': R(W(71)) - 0.01, 'x': 1060, 'alpha': 0}, {'t': R(W(71)), 'x': 1060, 'alpha': 1}, {'t': R(W(74) + 0.1), 'x': 930, 'alpha': 1}],
               motion=motion('information', 'Las ondas del ruido entran en la boca de la antena')),
         group('s7-birds', 830, 470, [group('s7-bird-a-wrap', 0, 0, [bird('s7-bird-a', 0, 0, None)], keys=fly_a,
                                            motion=motion('actor', 'La primera paloma sale de la antena')),
@@ -460,7 +460,8 @@ sfx.append({'kind': 'file', 'path': 'sfx/biblioteca/audio/kenney-rpg/handleCoins
 
 # ===== TOMA 9 · Cada vez que mirabas la nieve, veías el comienzo de todo =====
 s8, e8 = B[8], B[9]; R = lambda t: rel(s8, t)
-spark = burst('s9-spark', 110, 90, [{'t': 0, 'scaleX': 0.05, 'scaleY': 0.05, 'alpha': 0}, {'t': R(W(114)), 'scaleX': 0.05, 'scaleY': 0.05, 'alpha': 0},
+spark = burst('s9-spark', 110, 90, [{'t': 0, 'scaleX': 0.12, 'scaleY': 0.12, 'alpha': 0}, {'t': R(W(114)), 'scaleX': 0.12, 'scaleY': 0.12, 'alpha': 0},
+                                     {'t': R(W(114)) + 0.01, 'scaleX': 0.12, 'scaleY': 0.12, 'alpha': 1},
                                      {'t': R(W(116)), 'scaleX': 0.45, 'scaleY': 0.45, 'alpha': 1}], 'Dentro de la nieve aparece el comienzo de todo', size=0.45)
 sh = {'start': s8, 'end': e8, 'layers': [
     group('s9-room', 0, 0, [path('s9-floor', [['M', 90, 1520], ['L', 1110, 1520]], stroke=DARK, lw=6), text('s9-time', '03:00', 860, 450, size=44, color=LIGHT)]),
