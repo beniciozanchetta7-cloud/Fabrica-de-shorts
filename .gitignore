@@ -9,3 +9,4 @@ pruebas-voz/
 __pycache__/
 pruebas-imagen/
 runs/*/output/
+runs/*/qa/revisor*/all/
