@@ -1,0 +1,1017 @@
+{
+  "schema_version": 1,
+  "purpose": "project_selected_audio",
+  "catalog_sha256": "83e5eae2452b5010e8b62eceeacefddfd28aba5fc85f976f788ddb9d3497fdf6",
+  "assets": [
+    {
+      "id": "bgm-bit-quest",
+      "title": "Bit Quest",
+      "kind": "music",
+      "category": "8bit",
+      "tags": [
+        "8bit",
+        "adventure",
+        "bright"
+      ],
+      "recommended_use_zh": "像素冒险、探索、任务推进、游戏式解释",
+      "author": "Kevin MacLeod",
+      "source_id": "bgm-bit-quest",
+      "source_url": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1500073",
+      "path": "audio/music/bgm-bit-quest.mp3",
+      "sha256": "6467ae09a7ed2e95e021031d230cfc71175b9081845d2778c2c0240feb8f3c94",
+      "original_sha256": "6467ae09a7ed2e95e021031d230cfc71175b9081845d2778c2c0240feb8f3c94",
+      "original_filename": "Bit Quest.mp3",
+      "bytes": 6147935,
+      "duration": 192.05225,
+      "sample_rate": 44100,
+      "channels": 2,
+      "license": {
+        "id": "CC-BY-4.0",
+        "url": "https://creativecommons.org/licenses/by/4.0/",
+        "evidence_paths": [
+          "licenses/CC-BY-4.0.txt",
+          "evidence/bgm-bit-quest/official-record.json",
+          "evidence/bgm-bit-quest/acquisition.json"
+        ],
+        "attribution_required": true,
+        "attribution": "\"Bit Quest\" Kevin MacLeod (incompetech.com)\nLicensed under Creative Commons: By Attribution 4.0 License\nhttp://creativecommons.org/licenses/by/4.0/\nSource: https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1500073\nLibrary copy: original MP3 unchanged. In a finished video, disclose actual edits/synchronization.",
+        "commercial_use": true,
+        "redistribution": true,
+        "modifications_allowed": true
+      },
+      "modifications": [],
+      "verified_at": "2026-11-14",
+      "qa": {
+        "decode": "pass"
+      },
+      "official_metadata": {
+        "length": "00:03:12",
+        "bpm": "100",
+        "instruments": "Synths, Percussion",
+        "feel": "Bouncy, Bright",
+        "uploaded": "2015-10-28"
+      },
+      "roles": [
+        "pixel-bed"
+      ],
+      "style_hints": [
+        "B7"
+      ]
+    },
+    {
+      "id": "kenney-interface-switch-001",
+      "title": "Switch 001",
+      "kind": "sfx",
+      "category": "ui-feedback",
+      "tags": [
+        "diagram",
+        "interface",
+        "switch",
+        "反馈",
+        "提示音"
+      ],
+      "author": "Kenney",
+      "source_id": "kenney-interface",
+      "source_url": "https://kenney.nl/assets/interface-sounds",
+      "path": "audio/kenney-interface/switch_001.ogg",
+      "sha256": "3b74efad87f1e69dbd1d05c5ad952ab90859b5a3d11da6ec5bd79b4f03b42afa",
+      "original_sha256": "3b74efad87f1e69dbd1d05c5ad952ab90859b5a3d11da6ec5bd79b4f03b42afa",
+      "original_filename": "switch_001.ogg",
+      "canonical_pcm_sha256": "3e0c73d99e43270071ef869404cd865d32ade6e8d99af5573469dd2cae3536c5",
+      "duration": 0.617664,
+      "sample_rate": 44100,
+      "channels": 2,
+      "bytes": 6753,
+      "license": {
+        "id": "CC0-1.0",
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "evidence_paths": [
+          "licenses/CC0-1.0-legalcode.html.txt",
+          "evidence/kenney-interface/original-license-1.txt",
+          "evidence/kenney-interface/acquisition.json"
+        ],
+        "attribution_required": false,
+        "attribution": "Interface Sounds — Kenney (CC0 1.0)",
+        "commercial_use": true,
+        "redistribution": true,
+        "modifications_allowed": true
+      },
+      "modifications": [],
+      "verified_at": "2026-11-14",
+      "qa": {
+        "decode": "pass",
+        "peak_dbfs": 1.98,
+        "rms_dbfs": -24.31,
+        "near_full_scale_samples": 10
+      },
+      "roles": [
+        "diagram-feedback"
+      ],
+      "style_hints": [
+        "B1",
+        "B3",
+        "B7",
+        "B9"
+      ]
+    },
+    {
+      "id": "kenney-interface-click-001",
+      "title": "Click 001",
+      "kind": "sfx",
+      "category": "ui-feedback",
+      "tags": [
+        "click",
+        "diagram",
+        "interface",
+        "反馈",
+        "提示音"
+      ],
+      "author": "Kenney",
+      "source_id": "kenney-interface",
+      "source_url": "https://kenney.nl/assets/interface-sounds",
+      "path": "audio/kenney-interface/click_001.ogg",
+      "sha256": "ccfb7fa0cccdd9faec0eb16033c732b1e308d139d80f799161495d58f7adcdb9",
+      "original_sha256": "ccfb7fa0cccdd9faec0eb16033c732b1e308d139d80f799161495d58f7adcdb9",
+      "original_filename": "click_001.ogg",
+      "canonical_pcm_sha256": "9c119f4d2e83594ece5ca69f938080908836b09569f97d4b17ef97d98ba06285",
+      "duration": 0.100023,
+      "sample_rate": 44100,
+      "channels": 1,
+      "bytes": 4876,
+      "license": {
+        "id": "CC0-1.0",
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "evidence_paths": [
+          "licenses/CC0-1.0-legalcode.html.txt",
+          "evidence/kenney-interface/original-license-1.txt",
+          "evidence/kenney-interface/acquisition.json"
+        ],
+        "attribution_required": false,
+        "attribution": "Interface Sounds — Kenney (CC0 1.0)",
+        "commercial_use": true,
+        "redistribution": true,
+        "modifications_allowed": true
+      },
+      "modifications": [],
+      "verified_at": "2026-11-14",
+      "qa": {
+        "decode": "pass",
+        "peak_dbfs": -1.43,
+        "rms_dbfs": -26.4,
+        "near_full_scale_samples": 0
+      },
+      "roles": [
+        "diagram-feedback"
+      ],
+      "style_hints": [
+        "B1",
+        "B3",
+        "B7",
+        "B9"
+      ]
+    },
+    {
+      "id": "kenney-interface-glitch-002",
+      "title": "Glitch 002",
+      "kind": "transition",
+      "category": "ui-transition",
+      "tags": [
+        "diagram",
+        "glitch",
+        "interface",
+        "切换",
+        "界面"
+      ],
+      "author": "Kenney",
+      "source_id": "kenney-interface",
+      "source_url": "https://kenney.nl/assets/interface-sounds",
+      "path": "audio/kenney-interface/glitch_002.ogg",
+      "sha256": "1da06a2e63ce131f5e0316ca27c75fc0d672db7a8f9b986c70693f2bd992eabc",
+      "original_sha256": "1da06a2e63ce131f5e0316ca27c75fc0d672db7a8f9b986c70693f2bd992eabc",
+      "original_filename": "glitch_002.ogg",
+      "canonical_pcm_sha256": "33decc7108666c407a68596da82755717bfc3fcb6cfdfb35470f33c6f7cdffe5",
+      "duration": 0.030023,
+      "sample_rate": 44100,
+      "channels": 2,
+      "bytes": 5473,
+      "license": {
+        "id": "CC0-1.0",
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "evidence_paths": [
+          "licenses/CC0-1.0-legalcode.html.txt",
+          "evidence/kenney-interface/original-license-1.txt",
+          "evidence/kenney-interface/acquisition.json"
+        ],
+        "attribution_required": false,
+        "attribution": "Interface Sounds — Kenney (CC0 1.0)",
+        "commercial_use": true,
+        "redistribution": true,
+        "modifications_allowed": true
+      },
+      "modifications": [],
+      "verified_at": "2026-11-14",
+      "qa": {
+        "decode": "pass",
+        "peak_dbfs": 2.03,
+        "rms_dbfs": -10.66,
+        "near_full_scale_samples": 17
+      },
+      "roles": [
+        "interface-transition"
+      ],
+      "style_hints": [
+        "B1",
+        "B3",
+        "B7",
+        "B9"
+      ]
+    },
+    {
+      "id": "kenney-interface-glass-002",
+      "title": "Glass 002",
+      "kind": "sfx",
+      "category": "ui-feedback",
+      "tags": [
+        "diagram",
+        "glass",
+        "interface",
+        "反馈",
+        "提示音"
+      ],
+      "author": "Kenney",
+      "source_id": "kenney-interface",
+      "source_url": "https://kenney.nl/assets/interface-sounds",
+      "path": "audio/kenney-interface/glass_002.ogg",
+      "sha256": "08e972c73e53c91d6d310e107e80db60edce78ae47225889a028e628a6f3da49",
+      "original_sha256": "08e972c73e53c91d6d310e107e80db60edce78ae47225889a028e628a6f3da49",
+      "original_filename": "glass_002.ogg",
+      "canonical_pcm_sha256": "d0918505e645a5d796eb86d7754ced43660cf2fed5d23e94dfa500dcf067ffed",
+      "duration": 0.125306,
+      "sample_rate": 44100,
+      "channels": 1,
+      "bytes": 4917,
+      "license": {
+        "id": "CC0-1.0",
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "evidence_paths": [
+          "licenses/CC0-1.0-legalcode.html.txt",
+          "evidence/kenney-interface/original-license-1.txt",
+          "evidence/kenney-interface/acquisition.json"
+        ],
+        "attribution_required": false,
+        "attribution": "Interface Sounds — Kenney (CC0 1.0)",
+        "commercial_use": true,
+        "redistribution": true,
+        "modifications_allowed": true
+      },
+      "modifications": [],
+      "verified_at": "2026-11-14",
+      "qa": {
+        "decode": "pass",
+        "peak_dbfs": -0.99,
+        "rms_dbfs": -18.93,
+        "near_full_scale_samples": 0
+      },
+      "roles": [
+        "diagram-feedback"
+      ],
+      "style_hints": [
+        "B1",
+        "B3",
+        "B7",
+        "B9"
+      ]
+    },
+    {
+      "id": "kenney-interface-glass-004",
+      "title": "Glass 004",
+      "kind": "sfx",
+      "category": "ui-feedback",
+      "tags": [
+        "diagram",
+        "glass",
+        "interface",
+        "反馈",
+        "提示音"
+      ],
+      "author": "Kenney",
+      "source_id": "kenney-interface",
+      "source_url": "https://kenney.nl/assets/interface-sounds",
+      "path": "audio/kenney-interface/glass_004.ogg",
+      "sha256": "2379b58f953e3d86982aa8cddcae763022c6258e9820171bf905ce58b4e97766",
+      "original_sha256": "2379b58f953e3d86982aa8cddcae763022c6258e9820171bf905ce58b4e97766",
+      "original_filename": "glass_004.ogg",
+      "canonical_pcm_sha256": "082aa89b021e1ae444f13d7dcb80faae75177746d31361c1914f244cd288b436",
+      "duration": 0.692268,
+      "sample_rate": 44100,
+      "channels": 1,
+      "bytes": 8323,
+      "license": {
+        "id": "CC0-1.0",
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "evidence_paths": [
+          "licenses/CC0-1.0-legalcode.html.txt",
+          "evidence/kenney-interface/original-license-1.txt",
+          "evidence/kenney-interface/acquisition.json"
+        ],
+        "attribution_required": false,
+        "attribution": "Interface Sounds — Kenney (CC0 1.0)",
+        "commercial_use": true,
+        "redistribution": true,
+        "modifications_allowed": true
+      },
+      "modifications": [],
+      "verified_at": "2026-11-14",
+      "qa": {
+        "decode": "pass",
+        "peak_dbfs": -0.35,
+        "rms_dbfs": -17.97,
+        "near_full_scale_samples": 0
+      },
+      "roles": [
+        "diagram-feedback"
+      ],
+      "style_hints": [
+        "B1",
+        "B3",
+        "B7",
+        "B9"
+      ]
+    },
+    {
+      "id": "kenney-interface-maximize-006",
+      "title": "Maximize 006",
+      "kind": "transition",
+      "category": "ui-transition",
+      "tags": [
+        "diagram",
+        "interface",
+        "maximize",
+        "切换",
+        "界面"
+      ],
+      "author": "Kenney",
+      "source_id": "kenney-interface",
+      "source_url": "https://kenney.nl/assets/interface-sounds",
+      "path": "audio/kenney-interface/maximize_006.ogg",
+      "sha256": "f050b3bb77cb0b901bc8df43d2cc1872c353aebae10b4030cf8ae681726ad343",
+      "original_sha256": "f050b3bb77cb0b901bc8df43d2cc1872c353aebae10b4030cf8ae681726ad343",
+      "original_filename": "maximize_006.ogg",
+      "canonical_pcm_sha256": "59e029f19a0c180ba5f321ec440898356bd43a63efd3ea59a6b26afbfcb6f82e",
+      "duration": 0.379955,
+      "sample_rate": 44100,
+      "channels": 1,
+      "bytes": 11618,
+      "license": {
+        "id": "CC0-1.0",
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "evidence_paths": [
+          "licenses/CC0-1.0-legalcode.html.txt",
+          "evidence/kenney-interface/original-license-1.txt",
+          "evidence/kenney-interface/acquisition.json"
+        ],
+        "attribution_required": false,
+        "attribution": "Interface Sounds — Kenney (CC0 1.0)",
+        "commercial_use": true,
+        "redistribution": true,
+        "modifications_allowed": true
+      },
+      "modifications": [],
+      "verified_at": "2026-11-14",
+      "qa": {
+        "decode": "pass",
+        "peak_dbfs": -0.93,
+        "rms_dbfs": -14.2,
+        "near_full_scale_samples": 0
+      },
+      "roles": [
+        "interface-transition"
+      ],
+      "style_hints": [
+        "B1",
+        "B3",
+        "B7",
+        "B9"
+      ]
+    },
+    {
+      "id": "kenney-impact-footstep-concrete-000",
+      "title": "Footstep Concrete 000",
+      "kind": "sfx",
+      "category": "footstep",
+      "tags": [
+        "concrete",
+        "contact",
+        "walk",
+        "脚步"
+      ],
+      "author": "Kenney",
+      "source_id": "kenney-impact",
+      "source_url": "https://kenney.nl/assets/impact-sounds",
+      "path": "audio/kenney-impact/footstep_concrete_000.ogg",
+      "sha256": "d7267e183067757c92c169de2a379abea592cfca6b39bb2e8feea15221ad79fe",
+      "original_sha256": "d7267e183067757c92c169de2a379abea592cfca6b39bb2e8feea15221ad79fe",
+      "original_filename": "footstep_concrete_000.ogg",
+      "canonical_pcm_sha256": "31b33b0a369480cac66d88a3418c0127e4059af9ddc65e339e1a9c0053315664",
+      "duration": 0.105918,
+      "sample_rate": 44100,
+      "channels": 2,
+      "bytes": 5808,
+      "license": {
+        "id": "CC0-1.0",
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "evidence_paths": [
+          "licenses/CC0-1.0-legalcode.html.txt",
+          "evidence/kenney-impact/original-license-1.txt",
+          "evidence/kenney-impact/acquisition.json"
+        ],
+        "attribution_required": false,
+        "attribution": "Impact Sounds — Kenney (CC0 1.0)",
+        "commercial_use": true,
+        "redistribution": true,
+        "modifications_allowed": true
+      },
+      "modifications": [],
+      "verified_at": "2026-11-14",
+      "qa": {
+        "decode": "pass",
+        "peak_dbfs": 2.09,
+        "rms_dbfs": -17.84,
+        "near_full_scale_samples": 36
+      },
+      "roles": [
+        "walk"
+      ],
+      "style_hints": [
+        "B1",
+        "B2",
+        "B3",
+        "B4",
+        "B5",
+        "B6",
+        "B8"
+      ]
+    },
+    {
+      "id": "kenney-impact-footstep-concrete-001",
+      "title": "Footstep Concrete 001",
+      "kind": "sfx",
+      "category": "footstep",
+      "tags": [
+        "concrete",
+        "contact",
+        "walk",
+        "脚步"
+      ],
+      "author": "Kenney",
+      "source_id": "kenney-impact",
+      "source_url": "https://kenney.nl/assets/impact-sounds",
+      "path": "audio/kenney-impact/footstep_concrete_001.ogg",
+      "sha256": "507a75eb19b897087855a3be3cf11a12d7fa37d143ad535eeebe0b8031c7325d",
+      "original_sha256": "507a75eb19b897087855a3be3cf11a12d7fa37d143ad535eeebe0b8031c7325d",
+      "original_filename": "footstep_concrete_001.ogg",
+      "canonical_pcm_sha256": "2b1198c91a3070b4a7b6ac6f2fcf16aee615452d601896017e236efbf554c09a",
+      "duration": 0.107642,
+      "sample_rate": 44100,
+      "channels": 2,
+      "bytes": 6308,
+      "license": {
+        "id": "CC0-1.0",
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "evidence_paths": [
+          "licenses/CC0-1.0-legalcode.html.txt",
+          "evidence/kenney-impact/original-license-1.txt",
+          "evidence/kenney-impact/acquisition.json"
+        ],
+        "attribution_required": false,
+        "attribution": "Impact Sounds — Kenney (CC0 1.0)",
+        "commercial_use": true,
+        "redistribution": true,
+        "modifications_allowed": true
+      },
+      "modifications": [],
+      "verified_at": "2026-11-14",
+      "qa": {
+        "decode": "pass",
+        "peak_dbfs": 1.95,
+        "rms_dbfs": -19.35,
+        "near_full_scale_samples": 18
+      },
+      "roles": [
+        "walk"
+      ],
+      "style_hints": [
+        "B1",
+        "B2",
+        "B3",
+        "B4",
+        "B5",
+        "B6",
+        "B8"
+      ]
+    },
+    {
+      "id": "kenney-interface-scratch-004",
+      "title": "Scratch 004",
+      "kind": "sfx",
+      "category": "ui-feedback",
+      "tags": [
+        "diagram",
+        "interface",
+        "scratch",
+        "反馈",
+        "提示音"
+      ],
+      "author": "Kenney",
+      "source_id": "kenney-interface",
+      "source_url": "https://kenney.nl/assets/interface-sounds",
+      "path": "audio/kenney-interface/scratch_004.ogg",
+      "sha256": "26009c67ef90ee7a5a2bc458ef9e7f5a9da83da9397a830cff9e4a1813914687",
+      "original_sha256": "26009c67ef90ee7a5a2bc458ef9e7f5a9da83da9397a830cff9e4a1813914687",
+      "original_filename": "scratch_004.ogg",
+      "canonical_pcm_sha256": "80c663877770df149e5334e6de235898eaa7d27339eb1a3bf170ba778cd753f9",
+      "duration": 0.325079,
+      "sample_rate": 44100,
+      "channels": 1,
+      "bytes": 16478,
+      "license": {
+        "id": "CC0-1.0",
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "evidence_paths": [
+          "licenses/CC0-1.0-legalcode.html.txt",
+          "evidence/kenney-interface/original-license-1.txt",
+          "evidence/kenney-interface/acquisition.json"
+        ],
+        "attribution_required": false,
+        "attribution": "Interface Sounds — Kenney (CC0 1.0)",
+        "commercial_use": true,
+        "redistribution": true,
+        "modifications_allowed": true
+      },
+      "modifications": [],
+      "verified_at": "2026-11-14",
+      "qa": {
+        "decode": "pass",
+        "peak_dbfs": -0.99,
+        "rms_dbfs": -20.49,
+        "near_full_scale_samples": 0
+      },
+      "roles": [
+        "diagram-feedback"
+      ],
+      "style_hints": [
+        "B1",
+        "B3",
+        "B7",
+        "B9"
+      ]
+    },
+    {
+      "id": "artisticdude-swishes-swish-2",
+      "title": "Swish 2",
+      "kind": "transition",
+      "category": "whoosh",
+      "tags": [
+        "swing",
+        "swish",
+        "whip",
+        "whoosh",
+        "掠过",
+        "转场"
+      ],
+      "author": "artisticdude",
+      "source_id": "artisticdude-swishes",
+      "source_url": "https://opengameart.org/content/swishes-sound-pack",
+      "path": "audio/artisticdude-swishes/swish-2.wav",
+      "sha256": "1ce7752cce3d43f16fc222ad7f7ffb69d9a5fc01e64b93d205765fc37b8e9b0d",
+      "original_sha256": "1ce7752cce3d43f16fc222ad7f7ffb69d9a5fc01e64b93d205765fc37b8e9b0d",
+      "original_filename": "swish-2.wav",
+      "canonical_pcm_sha256": "f5ddd34ef3c799dd61dc3b49ebac8aa8f5ba9cd1f0f841a472a31b96c7ed2c6a",
+      "duration": 0.095828,
+      "sample_rate": 44100,
+      "channels": 2,
+      "bytes": 26136,
+      "license": {
+        "id": "CC0-1.0",
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "evidence_paths": [
+          "licenses/CC0-1.0-legalcode.html.txt",
+          "evidence/artisticdude-swishes/acquisition.json"
+        ],
+        "attribution_required": false,
+        "attribution": "Swishes Sound Pack — artisticdude (CC0 1.0)",
+        "commercial_use": true,
+        "redistribution": true,
+        "modifications_allowed": true
+      },
+      "modifications": [],
+      "verified_at": "2026-11-14",
+      "qa": {
+        "decode": "pass",
+        "peak_dbfs": 2.85,
+        "rms_dbfs": -11.15,
+        "near_full_scale_samples": 109
+      },
+      "roles": [
+        "motion-transition"
+      ],
+      "style_hints": []
+    },
+    {
+      "id": "artisticdude-swishes-swish-3",
+      "title": "Swish 3",
+      "kind": "transition",
+      "category": "whoosh",
+      "tags": [
+        "swing",
+        "swish",
+        "whip",
+        "whoosh",
+        "掠过",
+        "转场"
+      ],
+      "author": "artisticdude",
+      "source_id": "artisticdude-swishes",
+      "source_url": "https://opengameart.org/content/swishes-sound-pack",
+      "path": "audio/artisticdude-swishes/swish-3.wav",
+      "sha256": "55b100e2c67fa43dad8510e31e85bbd51a68d5ce84a6e0259e21e19030083e24",
+      "original_sha256": "55b100e2c67fa43dad8510e31e85bbd51a68d5ce84a6e0259e21e19030083e24",
+      "original_filename": "swish-3.wav",
+      "canonical_pcm_sha256": "56145f8c5eb4fce26e01ca91aa58a379f27cba2d7e340a4daaf3419f105bf7a1",
+      "duration": 0.14585,
+      "sample_rate": 44100,
+      "channels": 2,
+      "bytes": 39390,
+      "license": {
+        "id": "CC0-1.0",
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "evidence_paths": [
+          "licenses/CC0-1.0-legalcode.html.txt",
+          "evidence/artisticdude-swishes/acquisition.json"
+        ],
+        "attribution_required": false,
+        "attribution": "Swishes Sound Pack — artisticdude (CC0 1.0)",
+        "commercial_use": true,
+        "redistribution": true,
+        "modifications_allowed": true
+      },
+      "modifications": [],
+      "verified_at": "2026-11-14",
+      "qa": {
+        "decode": "pass",
+        "peak_dbfs": 2.72,
+        "rms_dbfs": -8.06,
+        "near_full_scale_samples": 393
+      },
+      "roles": [
+        "motion-transition"
+      ],
+      "style_hints": []
+    },
+    {
+      "id": "kenney-jingles-jingles-nes03",
+      "title": "Jingles Nes03",
+      "kind": "stinger",
+      "category": "musical-stinger",
+      "tags": [
+        "8bit",
+        "jingles",
+        "musical",
+        "nes03",
+        "payoff",
+        "pixel",
+        "short-phrase"
+      ],
+      "author": "Kenney",
+      "source_id": "kenney-jingles",
+      "source_url": "https://kenney.nl/assets/music-jingles",
+      "path": "audio/kenney-jingles/jingles_NES03.ogg",
+      "sha256": "64b146c4b737d4a74d60316554bdb667cfbe20681a71722948c5f70f83af7d92",
+      "original_sha256": "64b146c4b737d4a74d60316554bdb667cfbe20681a71722948c5f70f83af7d92",
+      "original_filename": "jingles_NES03.ogg",
+      "canonical_pcm_sha256": "839d367d8042c23500a68178419166270fbe79cc1739b7b572dc395053fd1add",
+      "duration": 0.603719,
+      "sample_rate": 44100,
+      "channels": 2,
+      "bytes": 16573,
+      "license": {
+        "id": "CC0-1.0",
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "evidence_paths": [
+          "licenses/CC0-1.0-legalcode.html.txt",
+          "evidence/kenney-jingles/original-license-1.txt",
+          "evidence/kenney-jingles/acquisition.json"
+        ],
+        "attribution_required": false,
+        "attribution": "Music Jingles — Kenney (CC0 1.0)",
+        "commercial_use": true,
+        "redistribution": true,
+        "modifications_allowed": true
+      },
+      "modifications": [],
+      "verified_at": "2026-11-14",
+      "qa": {
+        "decode": "pass",
+        "peak_dbfs": -1.108378316855089,
+        "rms_dbfs": -10.751660004714559
+      },
+      "roles": [
+        "musical-payoff"
+      ],
+      "style_hints": [
+        "B5",
+        "B6",
+        "B7"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "bgm-bit-quest",
+      "title": "Bit Quest",
+      "author": "Kevin MacLeod",
+      "source_url": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1500073",
+      "download_url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Bit%20Quest.mp3",
+      "license_id": "CC-BY-4.0",
+      "evidence_paths": [
+        "licenses/CC-BY-4.0.txt",
+        "evidence/bgm-bit-quest/official-record.json",
+        "evidence/bgm-bit-quest/acquisition.json"
+      ]
+    },
+    {
+      "id": "kenney-interface",
+      "title": "Interface Sounds",
+      "author": "Kenney",
+      "source_url": "https://kenney.nl/assets/interface-sounds",
+      "download_url": "https://kenney.nl/download/6173736574732f696e746572666163652d736f756e6473/84873ce76aebba253661deaa156b7d1c3a7b035fece19a90c4eaab0f0e8e5b47?expires=1794639049",
+      "license_spdx": "CC0-1.0",
+      "verified_at": "2026-11-14",
+      "archive_sha256": "f2193d072726d6758a5f7871b2dcc54dcce0d5c35c6f0a62f92549b327c81232",
+      "archive_bytes": 834536,
+      "source_page_sha256": "e7cc3dfbaa28b3d2563a4ce9c24e862a959015905ae24b3e5cc1c4c08ed54382",
+      "note": "Download signatures may expire; use the source page. Original audio bytes retained. Web snapshots are inert text.",
+      "license_id": "CC0-1.0",
+      "evidence_paths": [
+        "licenses/CC0-1.0-legalcode.html.txt",
+        "evidence/kenney-interface/original-license-1.txt",
+        "evidence/kenney-interface/acquisition.json"
+      ]
+    },
+    {
+      "id": "kenney-impact",
+      "title": "Impact Sounds",
+      "author": "Kenney",
+      "source_url": "https://kenney.nl/assets/impact-sounds",
+      "download_url": "https://kenney.nl/download/6173736574732f696d706163742d736f756e6473/d8303d7a4447be023ad19dd0aadea4c571227b3052f44e8fae5d600bfc706eb2?expires=1794639049",
+      "license_spdx": "CC0-1.0",
+      "verified_at": "2026-11-14",
+      "archive_sha256": "029d734af1582474edf3a694d1b0cebc97c1c152f2f39fa34d4c2bafc5de77f8",
+      "archive_bytes": 800850,
+      "source_page_sha256": "a2957c50738113cfd5159fbd5c32b4fcbbe920fd6bb798a1383291afd759933d",
+      "note": "Download signatures may expire; use the source page. Original audio bytes retained. Web snapshots are inert text.",
+      "license_id": "CC0-1.0",
+      "evidence_paths": [
+        "licenses/CC0-1.0-legalcode.html.txt",
+        "evidence/kenney-impact/original-license-1.txt",
+        "evidence/kenney-impact/acquisition.json"
+      ]
+    },
+    {
+      "id": "artisticdude-swishes",
+      "title": "Swishes Sound Pack",
+      "author": "artisticdude",
+      "source_url": "https://opengameart.org/content/swishes-sound-pack",
+      "download_url": "https://lpc.opengameart.org/sites/default/files/swishes.zip",
+      "license_spdx": "CC0-1.0",
+      "verified_at": "2026-11-14",
+      "archive_sha256": "7980215241b739a787dcf26f660ce510bb237900968789395a86911619795693",
+      "archive_bytes": 385150,
+      "source_page_sha256": "c339326fbbcbecf4f631c22129a9aab1a577a6fe8a34439bbcbaea3962485f55",
+      "note": "Download signatures may expire; use the source page. Original audio bytes retained. Web snapshots are inert text.",
+      "license_id": "CC0-1.0",
+      "evidence_paths": [
+        "licenses/CC0-1.0-legalcode.html.txt",
+        "evidence/artisticdude-swishes/acquisition.json"
+      ]
+    },
+    {
+      "id": "kenney-jingles",
+      "title": "Music Jingles",
+      "author": "Kenney",
+      "source_url": "https://kenney.nl/assets/music-jingles",
+      "download_url": "https://kenney.nl/download-link/6173736574732f6d757369632d6a696e676c6573",
+      "license_spdx": "CC0-1.0",
+      "verified_at": "2026-11-14",
+      "archive_sha256": "b729ba57959bd58793d2c5cafa348aaf2655d354f3da35ec4729e03ec77197b8",
+      "archive_bytes": 1239525,
+      "source_page_sha256": "135a98945db96d547ecbf3925a1f3e26078db6947047277177e13f561bf77a70",
+      "note": "Use the official source page or download-resolution endpoint; expiring signed URLs are kept only in local acquisition records. Original audio unchanged.",
+      "license_id": "CC0-1.0",
+      "evidence_paths": [
+        "licenses/CC0-1.0-legalcode.html.txt",
+        "evidence/kenney-jingles/original-license-1.txt",
+        "evidence/kenney-jingles/acquisition.json"
+      ]
+    }
+  ],
+  "evidence_files": [
+    {
+      "path": "licenses/CC-BY-4.0.txt",
+      "sha256": "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411"
+    },
+    {
+      "path": "evidence/bgm-bit-quest/official-record.json",
+      "sha256": "491d231411af9b2dc7a28cfedb4a60ed8de15ae332d5ca4b92d7e38cac45d631"
+    },
+    {
+      "path": "evidence/bgm-bit-quest/acquisition.json",
+      "sha256": "81c30573171571977fe896938b45da06999151ae9f8cb25417da3e8253adbda7"
+    },
+    {
+      "path": "licenses/CC0-1.0-legalcode.html.txt",
+      "sha256": "b43732f4c1463b087cf10d4daf8d8766514b2bf8f21bc5ef50905f95be227726"
+    },
+    {
+      "path": "evidence/kenney-interface/original-license-1.txt",
+      "sha256": "f7966c773bbed0eca6a9c75081c44a178b38eae112724dbb5fdfbd4192d118a9"
+    },
+    {
+      "path": "evidence/kenney-interface/acquisition.json",
+      "sha256": "8d194a2b1223cd00c62b564861a31fb92594bd9437b7f070d16237ffdbb41499"
+    },
+    {
+      "path": "evidence/kenney-impact/original-license-1.txt",
+      "sha256": "b49aa9c56b04528b95913de13e506a0f7c5e807b9925db9bfef86af1f91120db"
+    },
+    {
+      "path": "evidence/kenney-impact/acquisition.json",
+      "sha256": "6bf5346b2072407a7d73e67b345c0ce6cdb8ca50f04d5a9212b1def8a711bed3"
+    },
+    {
+      "path": "evidence/artisticdude-swishes/acquisition.json",
+      "sha256": "37ddc32b5d8c014953b5f5076a226f0ab0e3cb2b629425540eea608c7a79b377"
+    },
+    {
+      "path": "evidence/kenney-jingles/original-license-1.txt",
+      "sha256": "373b1c880ee6c7a83c1ccf209f251cf45fc9ea9b1f0330844fa7be64a401adc4"
+    },
+    {
+      "path": "evidence/kenney-jingles/acquisition.json",
+      "sha256": "c7552a6b63b88538fa717bf2821ec251eb70fd4bb68e3c136994ca9c98fd4d0d"
+    }
+  ],
+  "required_credits_path": "CREDITS.md",
+  "files": [
+    {
+      "path": "audio/music/bgm-bit-quest.mp3",
+      "sha256": "6467ae09a7ed2e95e021031d230cfc71175b9081845d2778c2c0240feb8f3c94",
+      "bytes": 6147935,
+      "role": "audio"
+    },
+    {
+      "path": "licenses/CC-BY-4.0.txt",
+      "sha256": "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411",
+      "bytes": 18657,
+      "role": "license_evidence"
+    },
+    {
+      "path": "evidence/bgm-bit-quest/official-record.json",
+      "sha256": "491d231411af9b2dc7a28cfedb4a60ed8de15ae332d5ca4b92d7e38cac45d631",
+      "bytes": 859,
+      "role": "license_evidence"
+    },
+    {
+      "path": "evidence/bgm-bit-quest/acquisition.json",
+      "sha256": "81c30573171571977fe896938b45da06999151ae9f8cb25417da3e8253adbda7",
+      "bytes": 1054,
+      "role": "license_evidence"
+    },
+    {
+      "path": "audio/kenney-interface/switch_001.ogg",
+      "sha256": "3b74efad87f1e69dbd1d05c5ad952ab90859b5a3d11da6ec5bd79b4f03b42afa",
+      "bytes": 6753,
+      "role": "audio"
+    },
+    {
+      "path": "licenses/CC0-1.0-legalcode.html.txt",
+      "sha256": "b43732f4c1463b087cf10d4daf8d8766514b2bf8f21bc5ef50905f95be227726",
+      "bytes": 32223,
+      "role": "license_evidence"
+    },
+    {
+      "path": "evidence/kenney-interface/original-license-1.txt",
+      "sha256": "f7966c773bbed0eca6a9c75081c44a178b38eae112724dbb5fdfbd4192d118a9",
+      "bytes": 574,
+      "role": "license_evidence"
+    },
+    {
+      "path": "evidence/kenney-interface/acquisition.json",
+      "sha256": "8d194a2b1223cd00c62b564861a31fb92594bd9437b7f070d16237ffdbb41499",
+      "bytes": 718,
+      "role": "license_evidence"
+    },
+    {
+      "path": "audio/kenney-interface/click_001.ogg",
+      "sha256": "ccfb7fa0cccdd9faec0eb16033c732b1e308d139d80f799161495d58f7adcdb9",
+      "bytes": 4876,
+      "role": "audio"
+    },
+    {
+      "path": "audio/kenney-interface/glitch_002.ogg",
+      "sha256": "1da06a2e63ce131f5e0316ca27c75fc0d672db7a8f9b986c70693f2bd992eabc",
+      "bytes": 5473,
+      "role": "audio"
+    },
+    {
+      "path": "audio/kenney-interface/glass_002.ogg",
+      "sha256": "08e972c73e53c91d6d310e107e80db60edce78ae47225889a028e628a6f3da49",
+      "bytes": 4917,
+      "role": "audio"
+    },
+    {
+      "path": "audio/kenney-interface/glass_004.ogg",
+      "sha256": "2379b58f953e3d86982aa8cddcae763022c6258e9820171bf905ce58b4e97766",
+      "bytes": 8323,
+      "role": "audio"
+    },
+    {
+      "path": "audio/kenney-interface/maximize_006.ogg",
+      "sha256": "f050b3bb77cb0b901bc8df43d2cc1872c353aebae10b4030cf8ae681726ad343",
+      "bytes": 11618,
+      "role": "audio"
+    },
+    {
+      "path": "audio/kenney-impact/footstep_concrete_000.ogg",
+      "sha256": "d7267e183067757c92c169de2a379abea592cfca6b39bb2e8feea15221ad79fe",
+      "bytes": 5808,
+      "role": "audio"
+    },
+    {
+      "path": "evidence/kenney-impact/original-license-1.txt",
+      "sha256": "b49aa9c56b04528b95913de13e506a0f7c5e807b9925db9bfef86af1f91120db",
+      "bytes": 608,
+      "role": "license_evidence"
+    },
+    {
+      "path": "evidence/kenney-impact/acquisition.json",
+      "sha256": "6bf5346b2072407a7d73e67b345c0ce6cdb8ca50f04d5a9212b1def8a711bed3",
+      "bytes": 703,
+      "role": "license_evidence"
+    },
+    {
+      "path": "audio/kenney-impact/footstep_concrete_001.ogg",
+      "sha256": "507a75eb19b897087855a3be3cf11a12d7fa37d143ad535eeebe0b8031c7325d",
+      "bytes": 6308,
+      "role": "audio"
+    },
+    {
+      "path": "audio/kenney-interface/scratch_004.ogg",
+      "sha256": "26009c67ef90ee7a5a2bc458ef9e7f5a9da83da9397a830cff9e4a1813914687",
+      "bytes": 16478,
+      "role": "audio"
+    },
+    {
+      "path": "audio/artisticdude-swishes/swish-2.wav",
+      "sha256": "1ce7752cce3d43f16fc222ad7f7ffb69d9a5fc01e64b93d205765fc37b8e9b0d",
+      "bytes": 26136,
+      "role": "audio"
+    },
+    {
+      "path": "evidence/artisticdude-swishes/acquisition.json",
+      "sha256": "37ddc32b5d8c014953b5f5076a226f0ab0e3cb2b629425540eea608c7a79b377",
+      "bytes": 641,
+      "role": "license_evidence"
+    },
+    {
+      "path": "audio/artisticdude-swishes/swish-3.wav",
+      "sha256": "55b100e2c67fa43dad8510e31e85bbd51a68d5ce84a6e0259e21e19030083e24",
+      "bytes": 39390,
+      "role": "audio"
+    },
+    {
+      "path": "audio/kenney-jingles/jingles_NES03.ogg",
+      "sha256": "64b146c4b737d4a74d60316554bdb667cfbe20681a71722948c5f70f83af7d92",
+      "bytes": 16573,
+      "role": "audio"
+    },
+    {
+      "path": "evidence/kenney-jingles/original-license-1.txt",
+      "sha256": "373b1c880ee6c7a83c1ccf209f251cf45fc9ea9b1f0330844fa7be64a401adc4",
+      "bytes": 482,
+      "role": "license_evidence"
+    },
+    {
+      "path": "evidence/kenney-jingles/acquisition.json",
+      "sha256": "c7552a6b63b88538fa717bf2821ec251eb70fd4bb68e3c136994ca9c98fd4d0d",
+      "bytes": 665,
+      "role": "license_evidence"
+    },
+    {
+      "path": "CREDITS.md",
+      "sha256": "50654749798a1e2cf4810c4f5ab51bb45ab043db5b7d5e3ebcb3857f9b644c32",
+      "bytes": 3543,
+      "role": "credits"
+    }
+  ]
+}

@@ -1,0 +1,190 @@
+{
+  "schema": 1,
+  "style": "B7",
+  "evidence_sha256": "8485174083793eaf8684ec01068486d1e71b74ea5e8b43d2168ac4624276ad5a",
+  "reviewer": {
+    "id": "",
+    "method": "",
+    "independent": false,
+    "limitations": ""
+  },
+  "full_playback": {
+    "status": "pending",
+    "observations": [],
+    "speed": 1,
+    "ranges": []
+  },
+  "full_listening": {
+    "status": "pending",
+    "observations": [],
+    "speed": 1,
+    "ranges": []
+  },
+  "checks": {
+    "reference_match": {
+      "status": "pending",
+      "observations": []
+    },
+    "principal_motion": {
+      "status": "pending",
+      "observations": []
+    },
+    "geometry_contact": {
+      "status": "pending",
+      "observations": []
+    },
+    "continuity_story": {
+      "status": "pending",
+      "observations": []
+    },
+    "captions_semantics_sync": {
+      "status": "pending",
+      "observations": []
+    },
+    "sound_mix_rights": {
+      "status": "pending",
+      "observations": []
+    },
+    "ending": {
+      "status": "pending",
+      "observations": []
+    }
+  },
+  "audio_rights": [
+    {
+      "id": "narrator",
+      "status": "pending",
+      "source": "",
+      "license_or_permission": "",
+      "attribution": "",
+      "reason": ""
+    },
+    {
+      "id": "bgm",
+      "status": "pending",
+      "source": "",
+      "license_or_permission": "",
+      "attribution": "",
+      "reason": ""
+    },
+    {
+      "id": "tv-static",
+      "status": "pending",
+      "source": "",
+      "license_or_permission": "",
+      "attribution": "",
+      "reason": ""
+    },
+    {
+      "id": "ending-keys",
+      "status": "pending",
+      "source": "",
+      "license_or_permission": "",
+      "attribution": "",
+      "reason": ""
+    },
+    {
+      "id": "foley-swish-2",
+      "status": "pending",
+      "source": "",
+      "license_or_permission": "",
+      "attribution": "",
+      "reason": ""
+    },
+    {
+      "id": "foley-swish-3",
+      "status": "pending",
+      "source": "",
+      "license_or_permission": "",
+      "attribution": "",
+      "reason": ""
+    },
+    {
+      "id": "foley-footstep_concrete_000",
+      "status": "pending",
+      "source": "",
+      "license_or_permission": "",
+      "attribution": "",
+      "reason": ""
+    },
+    {
+      "id": "foley-footstep_concrete_001",
+      "status": "pending",
+      "source": "",
+      "license_or_permission": "",
+      "attribution": "",
+      "reason": ""
+    },
+    {
+      "id": "foley-click_001",
+      "status": "pending",
+      "source": "",
+      "license_or_permission": "",
+      "attribution": "",
+      "reason": ""
+    },
+    {
+      "id": "foley-glass_002",
+      "status": "pending",
+      "source": "",
+      "license_or_permission": "",
+      "attribution": "",
+      "reason": ""
+    },
+    {
+      "id": "foley-glass_004",
+      "status": "pending",
+      "source": "",
+      "license_or_permission": "",
+      "attribution": "",
+      "reason": ""
+    },
+    {
+      "id": "foley-glitch_002",
+      "status": "pending",
+      "source": "",
+      "license_or_permission": "",
+      "attribution": "",
+      "reason": ""
+    },
+    {
+      "id": "foley-maximize_006",
+      "status": "pending",
+      "source": "",
+      "license_or_permission": "",
+      "attribution": "",
+      "reason": ""
+    },
+    {
+      "id": "foley-scratch_004",
+      "status": "pending",
+      "source": "",
+      "license_or_permission": "",
+      "attribution": "",
+      "reason": ""
+    },
+    {
+      "id": "foley-switch_001",
+      "status": "pending",
+      "source": "",
+      "license_or_permission": "",
+      "attribution": "",
+      "reason": ""
+    },
+    {
+      "id": "foley-jingles_NES03",
+      "status": "pending",
+      "source": "",
+      "license_or_permission": "",
+      "attribution": "",
+      "reason": ""
+    }
+  ],
+  "user_acceptance": {
+    "status": "pending",
+    "required": false,
+    "by": "",
+    "evidence": "",
+    "media_sha256": "ae7a6017f4cc97d5b791c43432c3d2dfb4049b7fd53ab6f0d45dd2fa9ad51f8e"
+  }
+}

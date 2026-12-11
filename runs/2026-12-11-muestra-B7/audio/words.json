@@ -1,0 +1,761 @@
+{
+  "words": [
+    {
+      "word": "La",
+      "start": 0.0,
+      "end": 0.44,
+      "matched": true
+    },
+    {
+      "word": "nieve",
+      "start": 0.44,
+      "end": 0.76,
+      "matched": true
+    },
+    {
+      "word": "de",
+      "start": 0.76,
+      "end": 0.9,
+      "matched": true
+    },
+    {
+      "word": "la",
+      "start": 0.9,
+      "end": 1.02,
+      "matched": true
+    },
+    {
+      "word": "tele",
+      "start": 1.02,
+      "end": 1.24,
+      "matched": true
+    },
+    {
+      "word": "vieja",
+      "start": 1.24,
+      "end": 1.66,
+      "matched": true
+    },
+    {
+      "word": "tenía",
+      "start": 1.66,
+      "end": 2.1,
+      "matched": true
+    },
+    {
+      "word": "un",
+      "start": 2.1,
+      "end": 2.3,
+      "matched": true
+    },
+    {
+      "word": "pedacito",
+      "start": 2.3,
+      "end": 3.06,
+      "matched": true
+    },
+    {
+      "word": "del",
+      "start": 3.06,
+      "end": 3.28,
+      "matched": true
+    },
+    {
+      "word": "Big",
+      "start": 3.28,
+      "end": 3.56,
+      "matched": true
+    },
+    {
+      "word": "Bang.",
+      "start": 3.56,
+      "end": 3.82,
+      "matched": true
+    },
+    {
+      "word": "Cuando",
+      "start": 4.52,
+      "end": 4.78,
+      "matched": true
+    },
+    {
+      "word": "la",
+      "start": 4.78,
+      "end": 4.98,
+      "matched": true
+    },
+    {
+      "word": "tele",
+      "start": 4.98,
+      "end": 5.18,
+      "matched": true
+    },
+    {
+      "word": "no",
+      "start": 5.18,
+      "end": 5.38,
+      "matched": true
+    },
+    {
+      "word": "sintonizaba",
+      "start": 5.38,
+      "end": 6.0,
+      "matched": true
+    },
+    {
+      "word": "ningún",
+      "start": 6.0,
+      "end": 6.26,
+      "matched": true
+    },
+    {
+      "word": "canal,",
+      "start": 6.26,
+      "end": 6.64,
+      "matched": true
+    },
+    {
+      "word": "aparecía",
+      "start": 6.9,
+      "end": 7.38,
+      "matched": true
+    },
+    {
+      "word": "esa",
+      "start": 7.38,
+      "end": 7.6,
+      "matched": true
+    },
+    {
+      "word": "lluvia",
+      "start": 7.6,
+      "end": 7.96,
+      "matched": true
+    },
+    {
+      "word": "gris.",
+      "start": 7.96,
+      "end": 8.28,
+      "matched": true
+    },
+    {
+      "word": "Casi",
+      "start": 8.94,
+      "end": 9.2,
+      "matched": true
+    },
+    {
+      "word": "toda",
+      "start": 9.2,
+      "end": 9.48,
+      "matched": true
+    },
+    {
+      "word": "venía",
+      "start": 9.48,
+      "end": 9.9,
+      "matched": true
+    },
+    {
+      "word": "de",
+      "start": 9.9,
+      "end": 10.04,
+      "matched": true
+    },
+    {
+      "word": "aparatos",
+      "start": 10.04,
+      "end": 10.48,
+      "matched": true
+    },
+    {
+      "word": "eléctricos,",
+      "start": 10.48,
+      "end": 11.22,
+      "matched": true
+    },
+    {
+      "word": "de",
+      "start": 11.4,
+      "end": 11.48,
+      "matched": true
+    },
+    {
+      "word": "la",
+      "start": 11.48,
+      "end": 11.58,
+      "matched": true
+    },
+    {
+      "word": "atmósfera",
+      "start": 11.58,
+      "end": 12.14,
+      "matched": true
+    },
+    {
+      "word": "y",
+      "start": 12.14,
+      "end": 12.48,
+      "matched": true
+    },
+    {
+      "word": "de",
+      "start": 12.48,
+      "end": 12.58,
+      "matched": true
+    },
+    {
+      "word": "la",
+      "start": 12.58,
+      "end": 12.68,
+      "matched": true
+    },
+    {
+      "word": "propia",
+      "start": 12.68,
+      "end": 12.88,
+      "matched": true
+    },
+    {
+      "word": "tele.",
+      "start": 12.88,
+      "end": 13.2,
+      "matched": true
+    },
+    {
+      "word": "Pero",
+      "start": 13.72,
+      "end": 14.0,
+      "matched": true
+    },
+    {
+      "word": "una",
+      "start": 14.0,
+      "end": 14.22,
+      "matched": true
+    },
+    {
+      "word": "pequeña",
+      "start": 14.22,
+      "end": 14.76,
+      "matched": true
+    },
+    {
+      "word": "parte",
+      "start": 14.76,
+      "end": 15.28,
+      "matched": true
+    },
+    {
+      "word": "llegaba",
+      "start": 15.28,
+      "end": 15.82,
+      "matched": true
+    },
+    {
+      "word": "de",
+      "start": 15.82,
+      "end": 15.98,
+      "matched": true
+    },
+    {
+      "word": "mucho",
+      "start": 15.98,
+      "end": 16.36,
+      "matched": true
+    },
+    {
+      "word": "más",
+      "start": 16.36,
+      "end": 16.6,
+      "matched": true
+    },
+    {
+      "word": "lejos.",
+      "start": 16.6,
+      "end": 16.92,
+      "matched": true
+    },
+    {
+      "word": "Era",
+      "start": 17.4,
+      "end": 17.7,
+      "matched": true
+    },
+    {
+      "word": "el",
+      "start": 17.7,
+      "end": 17.92,
+      "matched": true
+    },
+    {
+      "word": "fondo",
+      "start": 17.92,
+      "end": 18.32,
+      "matched": true
+    },
+    {
+      "word": "cósmico",
+      "start": 18.32,
+      "end": 18.98,
+      "matched": true
+    },
+    {
+      "word": "de",
+      "start": 18.98,
+      "end": 19.12,
+      "matched": true
+    },
+    {
+      "word": "microondas:",
+      "start": 19.12,
+      "end": 19.7,
+      "matched": true
+    },
+    {
+      "word": "la",
+      "start": 20.14,
+      "end": 20.3,
+      "matched": true
+    },
+    {
+      "word": "luz",
+      "start": 20.3,
+      "end": 20.56,
+      "matched": true
+    },
+    {
+      "word": "que",
+      "start": 20.56,
+      "end": 20.76,
+      "matched": true
+    },
+    {
+      "word": "dejó",
+      "start": 20.76,
+      "end": 21.08,
+      "matched": true
+    },
+    {
+      "word": "el",
+      "start": 21.08,
+      "end": 21.18,
+      "matched": true
+    },
+    {
+      "word": "universo",
+      "start": 21.18,
+      "end": 21.6,
+      "matched": true
+    },
+    {
+      "word": "recién",
+      "start": 21.6,
+      "end": 22.26,
+      "matched": true
+    },
+    {
+      "word": "nacido.",
+      "start": 22.26,
+      "end": 22.6,
+      "matched": true
+    },
+    {
+      "word": "En",
+      "start": 22.6,
+      "end": 23.62,
+      "matched": true
+    },
+    {
+      "word": "los",
+      "start": 23.62,
+      "end": 23.74,
+      "matched": true
+    },
+    {
+      "word": "años",
+      "start": 23.74,
+      "end": 23.92,
+      "matched": true
+    },
+    {
+      "word": "sesenta,",
+      "start": 23.92,
+      "end": 24.4,
+      "matched": true
+    },
+    {
+      "word": "dos",
+      "start": 24.76,
+      "end": 24.86,
+      "matched": true
+    },
+    {
+      "word": "científicos",
+      "start": 24.86,
+      "end": 25.56,
+      "matched": true
+    },
+    {
+      "word": "la",
+      "start": 25.56,
+      "end": 25.66,
+      "matched": true
+    },
+    {
+      "word": "encontraron",
+      "start": 25.66,
+      "end": 26.2,
+      "matched": true
+    },
+    {
+      "word": "sin",
+      "start": 26.2,
+      "end": 26.42,
+      "matched": true
+    },
+    {
+      "word": "buscarla.",
+      "start": 26.42,
+      "end": 27.0,
+      "matched": true
+    },
+    {
+      "word": "Su",
+      "start": 27.6,
+      "end": 27.72,
+      "matched": true
+    },
+    {
+      "word": "antena",
+      "start": 27.72,
+      "end": 28.02,
+      "matched": true
+    },
+    {
+      "word": "captaba",
+      "start": 28.02,
+      "end": 28.38,
+      "matched": true
+    },
+    {
+      "word": "un",
+      "start": 28.38,
+      "end": 28.54,
+      "matched": true
+    },
+    {
+      "word": "ruido",
+      "start": 28.54,
+      "end": 28.84,
+      "matched": true
+    },
+    {
+      "word": "que",
+      "start": 28.84,
+      "end": 29.02,
+      "matched": true
+    },
+    {
+      "word": "no",
+      "start": 29.02,
+      "end": 29.26,
+      "matched": true
+    },
+    {
+      "word": "podían",
+      "start": 29.26,
+      "end": 29.62,
+      "matched": true
+    },
+    {
+      "word": "eliminar.",
+      "start": 29.62,
+      "end": 30.22,
+      "matched": true
+    },
+    {
+      "word": "Hasta",
+      "start": 30.56,
+      "end": 30.84,
+      "matched": true
+    },
+    {
+      "word": "sacaron",
+      "start": 30.84,
+      "end": 31.32,
+      "matched": true
+    },
+    {
+      "word": "a",
+      "start": 31.32,
+      "end": 31.44,
+      "matched": true
+    },
+    {
+      "word": "unas",
+      "start": 31.44,
+      "end": 31.62,
+      "matched": true
+    },
+    {
+      "word": "palomas.",
+      "start": 31.62,
+      "end": 32.04,
+      "matched": true
+    },
+    {
+      "word": "El",
+      "start": 32.64,
+      "end": 32.82,
+      "matched": true
+    },
+    {
+      "word": "ruido",
+      "start": 32.82,
+      "end": 33.18,
+      "matched": true
+    },
+    {
+      "word": "seguía",
+      "start": 33.18,
+      "end": 33.74,
+      "matched": true
+    },
+    {
+      "word": "ahí.",
+      "start": 33.74,
+      "end": 33.94,
+      "matched": true
+    },
+    {
+      "word": "Era",
+      "start": 34.6,
+      "end": 34.82,
+      "matched": true
+    },
+    {
+      "word": "el",
+      "start": 34.82,
+      "end": 35.12,
+      "matched": true
+    },
+    {
+      "word": "eco",
+      "start": 35.12,
+      "end": 35.38,
+      "matched": true
+    },
+    {
+      "word": "del",
+      "start": 35.38,
+      "end": 35.6,
+      "matched": true
+    },
+    {
+      "word": "Big",
+      "start": 35.6,
+      "end": 35.9,
+      "matched": true
+    },
+    {
+      "word": "Bang,",
+      "start": 35.9,
+      "end": 36.16,
+      "matched": true
+    },
+    {
+      "word": "y",
+      "start": 36.66,
+      "end": 36.74,
+      "matched": true
+    },
+    {
+      "word": "les",
+      "start": 36.74,
+      "end": 36.88,
+      "matched": true
+    },
+    {
+      "word": "valió",
+      "start": 36.88,
+      "end": 37.22,
+      "matched": true
+    },
+    {
+      "word": "un",
+      "start": 37.22,
+      "end": 37.36,
+      "matched": true
+    },
+    {
+      "word": "Premio",
+      "start": 37.36,
+      "end": 37.74,
+      "matched": true
+    },
+    {
+      "word": "Nobel.",
+      "start": 37.74,
+      "end": 37.98,
+      "matched": true
+    },
+    {
+      "word": "Así",
+      "start": 38.72,
+      "end": 38.92,
+      "matched": true
+    },
+    {
+      "word": "que,",
+      "start": 38.92,
+      "end": 39.12,
+      "matched": true
+    },
+    {
+      "word": "cada",
+      "start": 39.3,
+      "end": 39.5,
+      "matched": true
+    },
+    {
+      "word": "vez",
+      "start": 39.5,
+      "end": 39.72,
+      "matched": true
+    },
+    {
+      "word": "que",
+      "start": 39.72,
+      "end": 39.86,
+      "matched": true
+    },
+    {
+      "word": "mirabas",
+      "start": 39.86,
+      "end": 40.22,
+      "matched": true
+    },
+    {
+      "word": "la",
+      "start": 40.22,
+      "end": 40.34,
+      "matched": true
+    },
+    {
+      "word": "nieve",
+      "start": 40.34,
+      "end": 40.66,
+      "matched": true
+    },
+    {
+      "word": "de",
+      "start": 40.66,
+      "end": 40.78,
+      "matched": true
+    },
+    {
+      "word": "la",
+      "start": 40.78,
+      "end": 40.9,
+      "matched": true
+    },
+    {
+      "word": "tele,",
+      "start": 40.9,
+      "end": 41.12,
+      "matched": true
+    },
+    {
+      "word": "veías",
+      "start": 41.48,
+      "end": 41.82,
+      "matched": true
+    },
+    {
+      "word": "un",
+      "start": 41.82,
+      "end": 41.98,
+      "matched": true
+    },
+    {
+      "word": "poquito",
+      "start": 41.98,
+      "end": 42.44,
+      "matched": true
+    },
+    {
+      "word": "del",
+      "start": 42.44,
+      "end": 42.78,
+      "matched": true
+    },
+    {
+      "word": "comienzo",
+      "start": 42.78,
+      "end": 43.38,
+      "matched": true
+    },
+    {
+      "word": "de",
+      "start": 43.38,
+      "end": 43.5,
+      "matched": true
+    },
+    {
+      "word": "todo.",
+      "start": 43.5,
+      "end": 43.72,
+      "matched": true
+    },
+    {
+      "word": "¿Llegaste",
+      "start": 44.48,
+      "end": 44.84,
+      "matched": true
+    },
+    {
+      "word": "a",
+      "start": 44.84,
+      "end": 44.96,
+      "matched": true
+    },
+    {
+      "word": "ver",
+      "start": 44.96,
+      "end": 45.04,
+      "matched": true
+    },
+    {
+      "word": "esa",
+      "start": 45.04,
+      "end": 45.2,
+      "matched": true
+    },
+    {
+      "word": "lluvia",
+      "start": 45.2,
+      "end": 45.52,
+      "matched": true
+    },
+    {
+      "word": "en",
+      "start": 45.52,
+      "end": 45.6,
+      "matched": true
+    },
+    {
+      "word": "tu",
+      "start": 45.6,
+      "end": 45.7,
+      "matched": true
+    },
+    {
+      "word": "casa?",
+      "start": 45.7,
+      "end": 45.9,
+      "matched": true
+    }
+  ],
+  "method": "whisper small (local) alineado al texto exacto"
+}

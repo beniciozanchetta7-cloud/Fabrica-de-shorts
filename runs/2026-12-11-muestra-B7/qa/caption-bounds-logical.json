@@ -1,0 +1,314 @@
+{
+ "c01": {
+  "left": 38,
+  "top": 226,
+  "right": 142,
+  "bottom": 236
+ },
+ "c02": {
+  "left": 60,
+  "top": 226,
+  "right": 120,
+  "bottom": 236
+ },
+ "c03": {
+  "left": 59,
+  "top": 226,
+  "right": 121,
+  "bottom": 236
+ },
+ "c04": {
+  "left": 56,
+  "top": 226,
+  "right": 124,
+  "bottom": 236
+ },
+ "c05": {
+  "left": 50,
+  "top": 226,
+  "right": 130,
+  "bottom": 236
+ },
+ "c06": {
+  "left": 51,
+  "top": 226,
+  "right": 129,
+  "bottom": 236
+ },
+ "c07": {
+  "left": 54,
+  "top": 226,
+  "right": 125,
+  "bottom": 236
+ },
+ "c08": {
+  "left": 67,
+  "top": 226,
+  "right": 113,
+  "bottom": 236
+ },
+ "c09": {
+  "left": 48,
+  "top": 226,
+  "right": 132,
+  "bottom": 236
+ },
+ "c10": {
+  "left": 49,
+  "top": 226,
+  "right": 131,
+  "bottom": 236
+ },
+ "c11": {
+  "left": 58,
+  "top": 226,
+  "right": 122,
+  "bottom": 236
+ },
+ "c12": {
+  "left": 59,
+  "top": 226,
+  "right": 120,
+  "bottom": 236
+ },
+ "c13": {
+  "left": 47,
+  "top": 226,
+  "right": 133,
+  "bottom": 236
+ },
+ "c14": {
+  "left": 52,
+  "top": 226,
+  "right": 128,
+  "bottom": 236
+ },
+ "c15": {
+  "left": 77,
+  "top": 226,
+  "right": 103,
+  "bottom": 236
+ },
+ "c16": {
+  "left": 67,
+  "top": 226,
+  "right": 113,
+  "bottom": 236
+ },
+ "c17": {
+  "left": 52,
+  "top": 226,
+  "right": 128,
+  "bottom": 236
+ },
+ "c18": {
+  "left": 61,
+  "top": 226,
+  "right": 119,
+  "bottom": 236
+ },
+ "c19": {
+  "left": 46,
+  "top": 226,
+  "right": 134,
+  "bottom": 236
+ },
+ "c20": {
+  "left": 56,
+  "top": 226,
+  "right": 124,
+  "bottom": 236
+ },
+ "c21": {
+  "left": 70,
+  "top": 226,
+  "right": 110,
+  "bottom": 236
+ },
+ "c22": {
+  "left": 52,
+  "top": 226,
+  "right": 128,
+  "bottom": 236
+ },
+ "c23": {
+  "left": 48,
+  "top": 226,
+  "right": 132,
+  "bottom": 236
+ },
+ "c24": {
+  "left": 59,
+  "top": 226,
+  "right": 121,
+  "bottom": 236
+ },
+ "c25": {
+  "left": 53,
+  "top": 226,
+  "right": 127,
+  "bottom": 236
+ },
+ "c26": {
+  "left": 59,
+  "top": 226,
+  "right": 121,
+  "bottom": 236
+ },
+ "c27": {
+  "left": 67,
+  "top": 226,
+  "right": 112,
+  "bottom": 236
+ },
+ "c28": {
+  "left": 49,
+  "top": 226,
+  "right": 131,
+  "bottom": 236
+ },
+ "c29": {
+  "left": 49,
+  "top": 226,
+  "right": 131,
+  "bottom": 236
+ },
+ "c30": {
+  "left": 55,
+  "top": 226,
+  "right": 125,
+  "bottom": 236
+ },
+ "c31": {
+  "left": 41,
+  "top": 226,
+  "right": 139,
+  "bottom": 236
+ },
+ "c32": {
+  "left": 68,
+  "top": 226,
+  "right": 112,
+  "bottom": 236
+ },
+ "c33": {
+  "left": 54,
+  "top": 226,
+  "right": 126,
+  "bottom": 236
+ },
+ "c34": {
+  "left": 67,
+  "top": 226,
+  "right": 113,
+  "bottom": 236
+ },
+ "c35": {
+  "left": 52,
+  "top": 226,
+  "right": 128,
+  "bottom": 236
+ },
+ "c36": {
+  "left": 49,
+  "top": 226,
+  "right": 131,
+  "bottom": 236
+ },
+ "c37": {
+  "left": 68,
+  "top": 226,
+  "right": 112,
+  "bottom": 236
+ },
+ "c38": {
+  "left": 62,
+  "top": 226,
+  "right": 118,
+  "bottom": 236
+ },
+ "c39": {
+  "left": 62,
+  "top": 226,
+  "right": 118,
+  "bottom": 236
+ },
+ "c40": {
+  "left": 55,
+  "top": 226,
+  "right": 124,
+  "bottom": 236
+ },
+ "c41": {
+  "left": 60,
+  "top": 226,
+  "right": 120,
+  "bottom": 236
+ },
+ "c42": {
+  "left": 47,
+  "top": 226,
+  "right": 133,
+  "bottom": 236
+ },
+ "c43": {
+  "left": 69,
+  "top": 226,
+  "right": 110,
+  "bottom": 236
+ },
+ "c44": {
+  "left": 56,
+  "top": 226,
+  "right": 124,
+  "bottom": 236
+ },
+ "c45": {
+  "left": 46,
+  "top": 226,
+  "right": 134,
+  "bottom": 236
+ },
+ "c46": {
+  "left": 60,
+  "top": 226,
+  "right": 119,
+  "bottom": 236
+ },
+ "c47": {
+  "left": 46,
+  "top": 226,
+  "right": 134,
+  "bottom": 236
+ },
+ "c48": {
+  "left": 56,
+  "top": 226,
+  "right": 124,
+  "bottom": 236
+ },
+ "c49": {
+  "left": 69,
+  "top": 226,
+  "right": 111,
+  "bottom": 236
+ },
+ "c50": {
+  "left": 47,
+  "top": 226,
+  "right": 133,
+  "bottom": 236
+ },
+ "c51": {
+  "left": 62,
+  "top": 226,
+  "right": 118,
+  "bottom": 236
+ },
+ "c52": {
+  "left": 59,
+  "top": 226,
+  "right": 121,
+  "bottom": 236
+ }
+}

@@ -381,15 +381,15 @@ for k in range(4):
     while t <= e6 - s6:
         keys.append({'t': round(t, 3), 'alpha': 1 if int(round(t / 0.2)) % 4 == k else 0.25}); t += 0.2
     wave.append(dict(type='line', id=f's7-wave{k}', points=wave_pts(34, k * 1.3), lineWidth=4, color=LIGHT, keys=keys))
-fly_a = [{'t': 0, 'x': 0, 'y': 0}, {'t': R(W(80)), 'x': 0, 'y': 0}, {'t': R(W(83) + 0.2), 'x': -520, 'y': -560}]
-fly_b = [{'t': 0, 'x': 0, 'y': 0}, {'t': R(W(81)), 'x': 0, 'y': 0}, {'t': R(W(83) + 0.5), 'x': -380, 'y': -640}]
+fly_a = [{'t': 0, 'x': 0, 'y': 0, 'alpha': 1}, {'t': R(W(80)), 'x': 0, 'y': 0, 'alpha': 1}, {'t': R(W(83) + 0.2), 'x': -560, 'y': -200, 'alpha': 1}, {'t': R(W(83) + 0.2) + 0.01, 'x': -560, 'y': -200, 'alpha': 0}]  # se pierde de vista al llegar al borde de la zona
+fly_b = [{'t': 0, 'x': 0, 'y': 0, 'alpha': 1}, {'t': R(W(81)), 'x': 0, 'y': 0, 'alpha': 1}, {'t': R(W(83) + 0.5), 'x': -420, 'y': -290, 'alpha': 1}, {'t': R(W(83) + 0.5) + 0.01, 'x': -420, 'y': -290, 'alpha': 0}]
 still = [{'t': 0, 'alpha': 0, 'y': 40}, {'t': R(W(84)), 'alpha': 1, 'y': 40}, {'t': R(W(85)), 'alpha': 1, 'y': 0}]
 sh = {'start': s6, 'end': e6, 'layers': [
     group('s7-scene', 0, 0, [
         group('s7-antenna', 520, 330, [path('s7-horn-shape', [['M', 0, 150], ['L', 380, 0], ['L', 380, 300], ['Z']], fill=WHITE, stroke='none', lw=1),
                                        rect('s7-horn-mouth', 365, 0, 28, 300, fill=LIGHT, r=10)]),
         group('s7-incoming', 960, 380, [path(f's7-in{k}', [['M', 40 + 34 * k, 0], ['Q', 10 + 34 * k, 100, 40 + 34 * k, 200]], stroke=LIGHT, lw=6) for k in range(3)],
-              keys=[{'t': 0, 'x': 1060, 'alpha': 0}, {'t': R(W(71)) - 0.01, 'x': 1060, 'alpha': 0}, {'t': R(W(71)), 'x': 1060, 'alpha': 1}, {'t': R(W(74) + 0.1), 'x': 930, 'alpha': 1}],
+              keys=[{'t': 0, 'x': 830, 'alpha': 0}, {'t': R(W(71)) - 0.01, 'x': 830, 'alpha': 0}, {'t': R(W(71)), 'x': 830, 'alpha': 1}, {'t': R(W(74) + 0.1), 'x': 770, 'alpha': 1}],
               motion=motion('information', 'Las ondas del ruido entran en la boca de la antena')),
         group('s7-birds', 830, 470, [group('s7-bird-a-wrap', 0, 0, [bird('s7-bird-a', 0, 0, None)], keys=fly_a,
                                            motion=motion('actor', 'La primera paloma sale de la antena')),

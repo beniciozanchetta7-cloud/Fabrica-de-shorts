@@ -1,0 +1,2079 @@
+{
+ "schema": 1,
+ "style": "B7",
+ "author_id": "fabrica-director-claude",
+ "duration": 50.0,
+ "require_user_acceptance": false,
+ "narration": "La nieve de la tele vieja tenía un pedacito del Big Bang. Cuando la tele no sintonizaba ningún canal, aparecía esa lluvia gris. Casi toda venía de aparatos eléctricos, de la atmósfera y de la propia tele. Pero una pequeña parte llegaba de mucho más lejos. Era el fondo cósmico de microondas: la luz que dejó el universo recién nacido. En los años sesenta, dos científicos la encontraron sin buscarla. Su antena captaba un ruido que no podían eliminar. Hasta sacaron a unas palomas. El ruido seguía ahí. Era el eco del Big Bang, y les valió un Premio Nobel. Así que, cada vez que mirabas la nieve de la tele, veías un poquito del comienzo de todo. ¿Llegaste a ver esa lluvia en tu casa?",
+ "beats": [
+  {
+   "id": "tv-on",
+   "start": 0.0,
+   "end": 4.4,
+   "intent": "Prender la tele vieja y mostrar que en la nieve hay un pedacito del Big Bang",
+   "actor_object": "Chico de gorro turquesa, botón de la tele, chispa turquesa",
+   "before": "Tele apagada, chico quieto al lado",
+   "after": "Tele con nieve, chispa flotando arriba, chico sonriente",
+   "cue": {
+    "text": "La nieve de la tele vieja tenía un pedacito del Big Bang.",
+    "start": 0.0,
+    "end": 4.4
+   },
+   "anticipation": [
+    0.15,
+    0.55
+   ],
+   "trigger": 0.6,
+   "response": [
+    0.62,
+    3.8
+   ],
+   "settle": 4.1,
+   "principal_action": [
+    [
+     0.15,
+     1.6
+    ],
+    [
+     1.6,
+     2.4
+    ],
+    [
+     2.25,
+     4.3
+    ]
+   ],
+   "sfx": [
+    {
+     "id": "sfx-tv-power",
+     "event_id": "tv-on",
+     "resource_id": "foley-switch_001",
+     "offset": 0.0,
+     "time": 0.6,
+     "purpose": "Sonido causal del evento tv-power"
+    },
+    {
+     "id": "sfx-snow-on",
+     "event_id": "tv-on",
+     "resource_id": "tv-static",
+     "offset": 0.02,
+     "time": 0.62,
+     "purpose": "Sonido causal del evento snow-on"
+    },
+    {
+     "id": "sfx-star-rise",
+     "event_id": "tv-on",
+     "resource_id": "foley-glass_002",
+     "offset": 2.0,
+     "time": 2.6,
+     "purpose": "Sonido causal del evento star-rise"
+    }
+   ]
+  },
+  {
+   "id": "dial",
+   "start": 4.4,
+   "end": 8.6,
+   "intent": "Girar la perilla: ningún canal sintoniza y aparece la lluvia gris",
+   "actor_object": "Mano del chico sobre la perilla, pantalla",
+   "before": "Nieve fija, mano suelta",
+   "after": "Lluvia gris cayendo en la pantalla, mano soltó la perilla",
+   "cue": {
+    "text": "del Big Bang. Cuando la tele no sintonizaba ningún canal, aparecía esa lluvia gris.",
+    "start": 4.4,
+    "end": 8.6
+   },
+   "anticipation": [
+    4.5,
+    4.9
+   ],
+   "trigger": 5.2,
+   "response": [
+    5.2,
+    8.0
+   ],
+   "settle": 8.3,
+   "principal_action": [
+    [
+     4.5,
+     7.3
+    ],
+    [
+     6.95,
+     8.4
+    ]
+   ],
+   "sfx": [
+    {
+     "id": "sfx-knob-1",
+     "event_id": "dial",
+     "resource_id": "foley-click_001",
+     "offset": 0.0,
+     "time": 5.2,
+     "purpose": "Sonido causal del evento knob-1"
+    },
+    {
+     "id": "sfx-knob-2",
+     "event_id": "dial",
+     "resource_id": "foley-click_001",
+     "offset": 0.5,
+     "time": 5.7,
+     "purpose": "Sonido causal del evento knob-2"
+    },
+    {
+     "id": "sfx-knob-3",
+     "event_id": "dial",
+     "resource_id": "foley-click_001",
+     "offset": 1.0,
+     "time": 6.2,
+     "purpose": "Sonido causal del evento knob-3"
+    },
+    {
+     "id": "sfx-rain",
+     "event_id": "dial",
+     "resource_id": "tv-static",
+     "offset": 1.75,
+     "time": 6.95,
+     "purpose": "Sonido causal del evento rain"
+    }
+   ]
+  },
+  {
+   "id": "sources",
+   "start": 8.6,
+   "end": 13.5,
+   "intent": "Mostrar de dónde viene casi toda la nieve: aparatos, atmósfera y la propia tele",
+   "actor_object": "Chico que señala, licuadora, nube con relámpago, tele",
+   "before": "Chico mirando la tele",
+   "after": "Las tres fuentes mandaron ruido a la pantalla; chico de nuevo hacia la tele",
+   "cue": {
+    "text": "esa lluvia gris. Casi toda venía de aparatos eléctricos, de la atmósfera y de la propia tele.",
+    "start": 8.6,
+    "end": 13.5
+   },
+   "anticipation": [
+    9.7,
+    10.0
+   ],
+   "trigger": 10.0,
+   "response": [
+    10.0,
+    13.2
+   ],
+   "settle": 13.4,
+   "principal_action": [
+    [
+     9.7,
+     11.0
+    ],
+    [
+     11.3,
+     12.3
+    ],
+    [
+     12.5,
+     13.5
+    ]
+   ],
+   "sfx": [
+    {
+     "id": "sfx-src-blender",
+     "event_id": "sources",
+     "resource_id": "foley-glitch_002",
+     "offset": 0.0,
+     "time": 10.0,
+     "purpose": "Sonido causal del evento src-blender"
+    },
+    {
+     "id": "sfx-src-cloud",
+     "event_id": "sources",
+     "resource_id": "foley-glitch_002",
+     "offset": 1.6,
+     "time": 11.6,
+     "purpose": "Sonido causal del evento src-cloud"
+    },
+    {
+     "id": "sfx-src-tv",
+     "event_id": "sources",
+     "resource_id": "foley-glitch_002",
+     "offset": 2.7,
+     "time": 12.7,
+     "purpose": "Sonido causal del evento src-tv"
+    }
+   ]
+  },
+  {
+   "id": "far",
+   "start": 13.5,
+   "end": 17.2,
+   "intent": "Una pequeña parte llega de mucho más lejos: un punto baja desde una estrella hasta la antena",
+   "actor_object": "Punto turquesa, estrella lejana, antena del techo",
+   "before": "Casa de noche, cámara baja",
+   "after": "Punto llegó a la antena, destello",
+   "cue": {
+    "text": "tele. Pero una pequeña parte llegaba de mucho más lejos.",
+    "start": 13.5,
+    "end": 17.2
+   },
+   "anticipation": [
+    13.6,
+    15.0
+   ],
+   "trigger": 15.2,
+   "response": [
+    15.2,
+    16.9
+   ],
+   "settle": 17.1,
+   "principal_action": [
+    [
+     13.6,
+     14.9
+    ],
+    [
+     15.0,
+     17.1
+    ]
+   ],
+   "sfx": [
+    {
+     "id": "sfx-far-dot-arrive",
+     "event_id": "far",
+     "resource_id": "foley-glass_002",
+     "offset": 1.7,
+     "time": 16.9,
+     "purpose": "Sonido causal del evento far-dot-arrive"
+    }
+   ]
+  },
+  {
+   "id": "cmb",
+   "start": 17.2,
+   "end": 22.6,
+   "intent": "El fondo cósmico: un estallido se expande y se enfría en el mapa ovalado que llega a la Tierra",
+   "actor_object": "Estallido, anillo que crece, óvalo moteado, Tierra",
+   "before": "Espacio negro",
+   "after": "Óvalo del fondo cósmico y ondas llegando a la Tierra",
+   "cue": {
+    "text": "mucho más lejos. Era el fondo cósmico de microondas: la luz que dejó el universo recién nacido.",
+    "start": 17.2,
+    "end": 22.6
+   },
+   "anticipation": [
+    17.2,
+    17.4
+   ],
+   "trigger": 17.4,
+   "response": [
+    17.4,
+    21.0
+   ],
+   "settle": 22.5,
+   "principal_action": [
+    [
+     17.4,
+     19.6
+    ],
+    [
+     19.6,
+     21.0
+    ],
+    [
+     21.2,
+     22.6
+    ]
+   ],
+   "sfx": [
+    {
+     "id": "sfx-big-bang",
+     "event_id": "cmb",
+     "resource_id": "foley-maximize_006",
+     "offset": 0.0,
+     "time": 17.4,
+     "purpose": "Sonido causal del evento big-bang"
+    },
+    {
+     "id": "sfx-cmb-forms",
+     "event_id": "cmb",
+     "resource_id": "foley-glass_004",
+     "offset": 2.7,
+     "time": 20.1,
+     "purpose": "Sonido causal del evento cmb-forms"
+    }
+   ]
+  },
+  {
+   "id": "scientists",
+   "start": 22.6,
+   "end": 27.3,
+   "intent": "Dos científicos en 1964 llegan a la antena de cuerno y se topan con un ruido sin buscarlo",
+   "actor_object": "Científica de anteojos, científico de moño, antena de cuerno",
+   "before": "Campo vacío con la antena",
+   "after": "Ambos sorprendidos frente a la antena, uno se rasca la cabeza",
+   "cue": {
+    "text": "recién nacido. En los años sesenta, dos científicos la encontraron sin buscarla.",
+    "start": 22.6,
+    "end": 27.3
+   },
+   "anticipation": [
+    22.8,
+    24.6
+   ],
+   "trigger": 25.7,
+   "response": [
+    25.7,
+    27.2
+   ],
+   "settle": 27.2,
+   "principal_action": [
+    [
+     22.8,
+     24.75
+    ],
+    [
+     24.75,
+     25.7
+    ],
+    [
+     25.7,
+     27.3
+    ]
+   ],
+   "sfx": [
+    {
+     "id": "sfx-step-a1",
+     "event_id": "scientists",
+     "resource_id": "foley-footstep_concrete_001",
+     "offset": -2.6,
+     "time": 23.1,
+     "purpose": "Sonido causal del evento step-a1"
+    },
+    {
+     "id": "sfx-step-a2",
+     "event_id": "scientists",
+     "resource_id": "foley-footstep_concrete_000",
+     "offset": -2.3,
+     "time": 23.4,
+     "purpose": "Sonido causal del evento step-a2"
+    },
+    {
+     "id": "sfx-step-a3",
+     "event_id": "scientists",
+     "resource_id": "foley-footstep_concrete_001",
+     "offset": -2.0,
+     "time": 23.7,
+     "purpose": "Sonido causal del evento step-a3"
+    },
+    {
+     "id": "sfx-step-a4",
+     "event_id": "scientists",
+     "resource_id": "foley-footstep_concrete_000",
+     "offset": -1.7,
+     "time": 24.0,
+     "purpose": "Sonido causal del evento step-a4"
+    },
+    {
+     "id": "sfx-step-a5",
+     "event_id": "scientists",
+     "resource_id": "foley-footstep_concrete_001",
+     "offset": -1.4,
+     "time": 24.3,
+     "purpose": "Sonido causal del evento step-a5"
+    },
+    {
+     "id": "sfx-step-a6",
+     "event_id": "scientists",
+     "resource_id": "foley-footstep_concrete_000",
+     "offset": -1.1,
+     "time": 24.6,
+     "purpose": "Sonido causal del evento step-a6"
+    },
+    {
+     "id": "sfx-step-b1",
+     "event_id": "scientists",
+     "resource_id": "foley-footstep_concrete_000",
+     "offset": -2.45,
+     "time": 23.25,
+     "purpose": "Sonido causal del evento step-b1"
+    },
+    {
+     "id": "sfx-step-b2",
+     "event_id": "scientists",
+     "resource_id": "foley-footstep_concrete_001",
+     "offset": -2.15,
+     "time": 23.55,
+     "purpose": "Sonido causal del evento step-b2"
+    },
+    {
+     "id": "sfx-step-b3",
+     "event_id": "scientists",
+     "resource_id": "foley-footstep_concrete_000",
+     "offset": -1.85,
+     "time": 23.85,
+     "purpose": "Sonido causal del evento step-b3"
+    },
+    {
+     "id": "sfx-step-b4",
+     "event_id": "scientists",
+     "resource_id": "foley-footstep_concrete_001",
+     "offset": -1.55,
+     "time": 24.15,
+     "purpose": "Sonido causal del evento step-b4"
+    },
+    {
+     "id": "sfx-step-b5",
+     "event_id": "scientists",
+     "resource_id": "foley-footstep_concrete_000",
+     "offset": -1.25,
+     "time": 24.45,
+     "purpose": "Sonido causal del evento step-b5"
+    },
+    {
+     "id": "sfx-step-b6",
+     "event_id": "scientists",
+     "resource_id": "foley-footstep_concrete_001",
+     "offset": -0.95,
+     "time": 24.75,
+     "purpose": "Sonido causal del evento step-b6"
+    },
+    {
+     "id": "sfx-horn-signal",
+     "event_id": "scientists",
+     "resource_id": "tv-static",
+     "offset": 0.0,
+     "time": 25.7,
+     "purpose": "Sonido causal del evento horn-signal"
+    }
+   ]
+  },
+  {
+   "id": "receiver",
+   "start": 27.3,
+   "end": 30.4,
+   "intent": "Intentan eliminar el ruido girando la perilla del receptor; la aguja sigue bailando",
+   "actor_object": "Mano de la científica en la perilla, aguja, osciloscopio, colega",
+   "before": "Receptor con ruido",
+   "after": "Ruido igual; ella triste, él niega con la cabeza",
+   "cue": {
+    "text": "sin buscarla. Su antena captaba un ruido que no podían eliminar.",
+    "start": 27.3,
+    "end": 30.4
+   },
+   "anticipation": [
+    27.4,
+    27.75
+   ],
+   "trigger": 27.9,
+   "response": [
+    27.9,
+    30.3
+   ],
+   "settle": 30.3,
+   "principal_action": [
+    [
+     27.4,
+     29.9
+    ],
+    [
+     29.6,
+     30.4
+    ]
+   ],
+   "sfx": [
+    {
+     "id": "sfx-rx-knob-1",
+     "event_id": "receiver",
+     "resource_id": "foley-click_001",
+     "offset": 0.0,
+     "time": 27.9,
+     "purpose": "Sonido causal del evento rx-knob-1"
+    },
+    {
+     "id": "sfx-rx-knob-2",
+     "event_id": "receiver",
+     "resource_id": "foley-click_001",
+     "offset": 0.7,
+     "time": 28.6,
+     "purpose": "Sonido causal del evento rx-knob-2"
+    },
+    {
+     "id": "sfx-rx-knob-3",
+     "event_id": "receiver",
+     "resource_id": "foley-click_001",
+     "offset": 1.4,
+     "time": 29.3,
+     "purpose": "Sonido causal del evento rx-knob-3"
+    },
+    {
+     "id": "sfx-rx-hiss",
+     "event_id": "receiver",
+     "resource_id": "tv-static",
+     "offset": -0.5,
+     "time": 27.4,
+     "purpose": "Sonido causal del evento rx-hiss"
+    }
+   ]
+  },
+  {
+   "id": "pigeons",
+   "start": 30.4,
+   "end": 32.4,
+   "intent": "Hasta sacaron a unas palomas: la escoba entra en la boca del cuerno y salen volando",
+   "actor_object": "Científico con escoba, boca del cuerno, dos palomas",
+   "before": "Palomas adentro, escoba afuera",
+   "after": "Palomas volando lejos, escoba retirada",
+   "cue": {
+    "text": "eliminar. Hasta sacaron a unas palomas.",
+    "start": 30.4,
+    "end": 32.4
+   },
+   "anticipation": [
+    30.55,
+    30.9
+   ],
+   "trigger": 30.9,
+   "response": [
+    31.2,
+    32.3
+   ],
+   "settle": 32.3,
+   "principal_action": [
+    [
+     30.55,
+     31.9
+    ],
+    [
+     31.2,
+     32.4
+    ]
+   ],
+   "sfx": [
+    {
+     "id": "sfx-broom-push",
+     "event_id": "pigeons",
+     "resource_id": "foley-scratch_004",
+     "offset": 0.0,
+     "time": 30.9,
+     "purpose": "Sonido causal del evento broom-push"
+    },
+    {
+     "id": "sfx-pigeon-1",
+     "event_id": "pigeons",
+     "resource_id": "foley-swish-2",
+     "offset": 0.3,
+     "time": 31.2,
+     "purpose": "Sonido causal del evento pigeon-1"
+    },
+    {
+     "id": "sfx-pigeon-2",
+     "event_id": "pigeons",
+     "resource_id": "foley-swish-3",
+     "offset": 0.55,
+     "time": 31.45,
+     "purpose": "Sonido causal del evento pigeon-2"
+    }
+   ]
+  },
+  {
+   "id": "still-noise",
+   "start": 32.4,
+   "end": 34.4,
+   "intent": "El ruido seguía ahí: aguja todavía oscilando y los dos se desaniman",
+   "actor_object": "Aguja, científica, científico",
+   "before": "Esperanza tras sacar las palomas",
+   "after": "Ruido sigue; ella cabizbaja, él se encoge de hombros",
+   "cue": {
+    "text": "a unas palomas. El ruido seguía ahí.",
+    "start": 32.4,
+    "end": 34.4
+   },
+   "anticipation": [
+    32.45,
+    32.9
+   ],
+   "trigger": 32.9,
+   "response": [
+    32.9,
+    34.1
+   ],
+   "settle": 34.2,
+   "principal_action": [
+    [
+     32.9,
+     33.6
+    ],
+    [
+     33.2,
+     34.1
+    ]
+   ],
+   "sfx": [
+    {
+     "id": "sfx-rx-still",
+     "event_id": "still-noise",
+     "resource_id": "tv-static",
+     "offset": -0.45,
+     "time": 32.45,
+     "purpose": "Sonido causal del evento rx-still"
+    }
+   ]
+  },
+  {
+   "id": "nobel",
+   "start": 34.4,
+   "end": 38.5,
+   "intent": "Era el eco del Big Bang: la onda entra en la antena, saltan de alegría y reciben la medalla del Nobel",
+   "actor_object": "Destello en el cielo, onda, boca del cuerno, científicos, medalla",
+   "before": "Antena de noche",
+   "after": "Medalla en la mano de la científica, colega aplaude",
+   "cue": {
+    "text": "seguía ahí. Era el eco del Big Bang, y les valió un Premio Nobel.",
+    "start": 34.4,
+    "end": 38.5
+   },
+   "anticipation": [
+    34.8,
+    35.0
+   ],
+   "trigger": 35.9,
+   "response": [
+    35.9,
+    37.7
+   ],
+   "settle": 38.4,
+   "principal_action": [
+    [
+     34.8,
+     36.6
+    ],
+    [
+     36.8,
+     38.5
+    ]
+   ],
+   "sfx": [
+    {
+     "id": "sfx-echo-arrive",
+     "event_id": "nobel",
+     "resource_id": "foley-glass_004",
+     "offset": 0.0,
+     "time": 35.9,
+     "purpose": "Sonido causal del evento echo-arrive"
+    },
+    {
+     "id": "sfx-jump-land",
+     "event_id": "nobel",
+     "resource_id": "foley-footstep_concrete_001",
+     "offset": 0.7,
+     "time": 36.6,
+     "purpose": "Sonido causal del evento jump-land"
+    },
+    {
+     "id": "sfx-medal-catch",
+     "event_id": "nobel",
+     "resource_id": "foley-jingles_NES03",
+     "offset": 1.8,
+     "time": 37.7,
+     "purpose": "Sonido causal del evento medal-catch"
+    }
+   ]
+  },
+  {
+   "id": "return",
+   "start": 38.5,
+   "end": 43.8,
+   "intent": "Volver a casa: el chico se acerca a la nieve y un punto se vuelve un pequeño comienzo de todo",
+   "actor_object": "Chico, pantalla, punto que estalla",
+   "before": "Chico lejos de la tele",
+   "after": "Mini estallido en la pantalla, chico contento",
+   "cue": {
+    "text": "un Premio Nobel. Así que, cada vez que mirabas la nieve de la tele, veías un poquito del comienzo de todo.",
+    "start": 38.5,
+    "end": 43.8
+   },
+   "anticipation": [
+    38.6,
+    39.2
+   ],
+   "trigger": 41.5,
+   "response": [
+    41.5,
+    43.4
+   ],
+   "settle": 43.6,
+   "principal_action": [
+    [
+     38.6,
+     39.86
+    ],
+    [
+     39.86,
+     40.4
+    ],
+    [
+     41.5,
+     43.6
+    ]
+   ],
+   "sfx": [
+    {
+     "id": "sfx-home-step1",
+     "event_id": "return",
+     "resource_id": "foley-footstep_concrete_001",
+     "offset": -2.6,
+     "time": 38.9,
+     "purpose": "Sonido causal del evento home-step1"
+    },
+    {
+     "id": "sfx-home-step2",
+     "event_id": "return",
+     "resource_id": "foley-footstep_concrete_000",
+     "offset": -2.3,
+     "time": 39.2,
+     "purpose": "Sonido causal del evento home-step2"
+    },
+    {
+     "id": "sfx-home-snow",
+     "event_id": "return",
+     "resource_id": "tv-static",
+     "offset": -3.0,
+     "time": 38.5,
+     "purpose": "Sonido causal del evento home-snow"
+    },
+    {
+     "id": "sfx-dot-glow",
+     "event_id": "return",
+     "resource_id": "foley-glass_002",
+     "offset": 0.0,
+     "time": 41.5,
+     "purpose": "Sonido causal del evento dot-glow"
+    },
+    {
+     "id": "sfx-mini-bang",
+     "event_id": "return",
+     "resource_id": "foley-maximize_006",
+     "offset": 0.94,
+     "time": 42.44,
+     "purpose": "Sonido causal del evento mini-bang"
+    }
+   ]
+  },
+  {
+   "id": "question",
+   "start": 43.8,
+   "end": 46.3,
+   "intent": "Pregunta al espectador: el chico se da vuelta y ofrece la palma",
+   "actor_object": "Chico, mano abierta",
+   "before": "Chico mirando la tele",
+   "after": "Chico mirando al espectador con la palma abierta",
+   "cue": {
+    "text": "de todo. ¿Llegaste a ver esa lluvia en tu casa?",
+    "start": 43.8,
+    "end": 46.3
+   },
+   "anticipation": [
+    43.8,
+    44.0
+   ],
+   "trigger": 44.0,
+   "response": [
+    44.4,
+    45.6
+   ],
+   "settle": 45.8,
+   "principal_action": [
+    [
+     44.0,
+     45.0
+    ],
+    [
+     45.2,
+     45.6
+    ]
+   ],
+   "sfx": [],
+   "no_sfx_reason": "Gesto suave de palma abierta sin contacto material; la voz y la música llevan la pregunta"
+  },
+  {
+   "id": "ending",
+   "start": 46.3,
+   "end": 50.0,
+   "intent": "Reflexión final tipeada después de la última frase",
+   "actor_object": "Texto pixel, chico, tele",
+   "before": "Pregunta hecha",
+   "after": "Reflexión completa pulsando; chico mira la tele y baja la mano",
+   "cue": {
+    "text": "(sin voz: reflexión final tipeada)",
+    "start": 46.3,
+    "end": 50.0
+   },
+   "anticipation": [
+    46.3,
+    46.4
+   ],
+   "trigger": 46.4,
+   "response": [
+    46.4,
+    48.8
+   ],
+   "settle": 49.5,
+   "principal_action": [
+    [
+     46.4,
+     48.8
+    ],
+    [
+     47.9,
+     48.2
+    ],
+    [
+     49.0,
+     49.5
+    ]
+   ],
+   "sfx": [],
+   "no_sfx_reason": "El tecleo del final se mezcla desde ENDING.events (recurso ending-keys); no hay otro contacto material"
+  }
+ ],
+ "captions": [
+  {
+   "id": "c01",
+   "start": 0.0,
+   "end": 1.24,
+   "text": "La nieve de la tele",
+   "line_count": 1,
+   "drawn_width": 624,
+   "safe_width": 696,
+   "bounds": {
+    "left": 228,
+    "top": 1356,
+    "right": 852,
+    "bottom": 1416
+   },
+   "left_margin": 228,
+   "right_margin": 228
+  },
+  {
+   "id": "c02",
+   "start": 1.24,
+   "end": 2.1,
+   "text": "vieja tenía",
+   "line_count": 1,
+   "drawn_width": 360,
+   "safe_width": 696,
+   "bounds": {
+    "left": 360,
+    "top": 1356,
+    "right": 720,
+    "bottom": 1416
+   },
+   "left_margin": 360,
+   "right_margin": 360
+  },
+  {
+   "id": "c03",
+   "start": 2.1,
+   "end": 3.06,
+   "text": "un pedacito",
+   "line_count": 1,
+   "drawn_width": 372,
+   "safe_width": 696,
+   "bounds": {
+    "left": 354,
+    "top": 1356,
+    "right": 726,
+    "bottom": 1416
+   },
+   "left_margin": 354,
+   "right_margin": 354
+  },
+  {
+   "id": "c04",
+   "start": 3.06,
+   "end": 4.52,
+   "text": "del Big Bang.",
+   "line_count": 1,
+   "drawn_width": 408,
+   "safe_width": 696,
+   "bounds": {
+    "left": 336,
+    "top": 1356,
+    "right": 744,
+    "bottom": 1416
+   },
+   "left_margin": 336,
+   "right_margin": 336
+  },
+  {
+   "id": "c05",
+   "start": 4.52,
+   "end": 5.18,
+   "text": "Cuando la tele",
+   "line_count": 1,
+   "drawn_width": 480,
+   "safe_width": 696,
+   "bounds": {
+    "left": 300,
+    "top": 1356,
+    "right": 780,
+    "bottom": 1416
+   },
+   "left_margin": 300,
+   "right_margin": 300
+  },
+  {
+   "id": "c06",
+   "start": 5.18,
+   "end": 6.0,
+   "text": "no sintonizaba",
+   "line_count": 1,
+   "drawn_width": 468,
+   "safe_width": 696,
+   "bounds": {
+    "left": 306,
+    "top": 1356,
+    "right": 774,
+    "bottom": 1416
+   },
+   "left_margin": 306,
+   "right_margin": 306
+  },
+  {
+   "id": "c07",
+   "start": 6.0,
+   "end": 6.93,
+   "text": "ningún canal,",
+   "line_count": 1,
+   "drawn_width": 426,
+   "safe_width": 696,
+   "bounds": {
+    "left": 324,
+    "top": 1356,
+    "right": 750,
+    "bottom": 1416
+   },
+   "left_margin": 324,
+   "right_margin": 330
+  },
+  {
+   "id": "c08",
+   "start": 6.93,
+   "end": 7.38,
+   "text": "aparecía",
+   "line_count": 1,
+   "drawn_width": 276,
+   "safe_width": 696,
+   "bounds": {
+    "left": 402,
+    "top": 1356,
+    "right": 678,
+    "bottom": 1416
+   },
+   "left_margin": 402,
+   "right_margin": 402
+  },
+  {
+   "id": "c09",
+   "start": 7.38,
+   "end": 8.94,
+   "text": "esa lluvia gris.",
+   "line_count": 1,
+   "drawn_width": 504,
+   "safe_width": 696,
+   "bounds": {
+    "left": 288,
+    "top": 1356,
+    "right": 792,
+    "bottom": 1416
+   },
+   "left_margin": 288,
+   "right_margin": 288
+  },
+  {
+   "id": "c10",
+   "start": 8.94,
+   "end": 9.9,
+   "text": "Casi toda venía",
+   "line_count": 1,
+   "drawn_width": 492,
+   "safe_width": 696,
+   "bounds": {
+    "left": 294,
+    "top": 1356,
+    "right": 786,
+    "bottom": 1416
+   },
+   "left_margin": 294,
+   "right_margin": 294
+  },
+  {
+   "id": "c11",
+   "start": 9.9,
+   "end": 10.77,
+   "text": "de aparatos",
+   "line_count": 1,
+   "drawn_width": 384,
+   "safe_width": 696,
+   "bounds": {
+    "left": 348,
+    "top": 1356,
+    "right": 732,
+    "bottom": 1416
+   },
+   "left_margin": 348,
+   "right_margin": 348
+  },
+  {
+   "id": "c12",
+   "start": 10.77,
+   "end": 11.4,
+   "text": "eléctricos,",
+   "line_count": 1,
+   "drawn_width": 366,
+   "safe_width": 696,
+   "bounds": {
+    "left": 354,
+    "top": 1356,
+    "right": 720,
+    "bottom": 1416
+   },
+   "left_margin": 354,
+   "right_margin": 360
+  },
+  {
+   "id": "c13",
+   "start": 11.4,
+   "end": 12.14,
+   "text": "de la atmósfera",
+   "line_count": 1,
+   "drawn_width": 516,
+   "safe_width": 696,
+   "bounds": {
+    "left": 282,
+    "top": 1356,
+    "right": 798,
+    "bottom": 1416
+   },
+   "left_margin": 282,
+   "right_margin": 282
+  },
+  {
+   "id": "c14",
+   "start": 12.14,
+   "end": 12.88,
+   "text": "y de la propia",
+   "line_count": 1,
+   "drawn_width": 456,
+   "safe_width": 696,
+   "bounds": {
+    "left": 312,
+    "top": 1356,
+    "right": 768,
+    "bottom": 1416
+   },
+   "left_margin": 312,
+   "right_margin": 312
+  },
+  {
+   "id": "c15",
+   "start": 12.88,
+   "end": 13.72,
+   "text": "tele.",
+   "line_count": 1,
+   "drawn_width": 156,
+   "safe_width": 696,
+   "bounds": {
+    "left": 462,
+    "top": 1356,
+    "right": 618,
+    "bottom": 1416
+   },
+   "left_margin": 462,
+   "right_margin": 462
+  },
+  {
+   "id": "c16",
+   "start": 13.72,
+   "end": 14.31,
+   "text": "Pero una",
+   "line_count": 1,
+   "drawn_width": 276,
+   "safe_width": 696,
+   "bounds": {
+    "left": 402,
+    "top": 1356,
+    "right": 678,
+    "bottom": 1416
+   },
+   "left_margin": 402,
+   "right_margin": 402
+  },
+  {
+   "id": "c17",
+   "start": 14.31,
+   "end": 15.37,
+   "text": "pequeña parte",
+   "line_count": 1,
+   "drawn_width": 456,
+   "safe_width": 696,
+   "bounds": {
+    "left": 312,
+    "top": 1356,
+    "right": 768,
+    "bottom": 1416
+   },
+   "left_margin": 312,
+   "right_margin": 312
+  },
+  {
+   "id": "c18",
+   "start": 15.37,
+   "end": 15.98,
+   "text": "llegaba de",
+   "line_count": 1,
+   "drawn_width": 348,
+   "safe_width": 696,
+   "bounds": {
+    "left": 366,
+    "top": 1356,
+    "right": 714,
+    "bottom": 1416
+   },
+   "left_margin": 366,
+   "right_margin": 366
+  },
+  {
+   "id": "c19",
+   "start": 15.98,
+   "end": 17.4,
+   "text": "mucho más lejos.",
+   "line_count": 1,
+   "drawn_width": 528,
+   "safe_width": 696,
+   "bounds": {
+    "left": 276,
+    "top": 1356,
+    "right": 804,
+    "bottom": 1416
+   },
+   "left_margin": 276,
+   "right_margin": 276
+  },
+  {
+   "id": "c20",
+   "start": 17.4,
+   "end": 18.53,
+   "text": "Era el fondo",
+   "line_count": 1,
+   "drawn_width": 408,
+   "safe_width": 696,
+   "bounds": {
+    "left": 336,
+    "top": 1356,
+    "right": 744,
+    "bottom": 1416
+   },
+   "left_margin": 336,
+   "right_margin": 336
+  },
+  {
+   "id": "c21",
+   "start": 18.53,
+   "end": 18.98,
+   "text": "cósmico",
+   "line_count": 1,
+   "drawn_width": 240,
+   "safe_width": 696,
+   "bounds": {
+    "left": 420,
+    "top": 1356,
+    "right": 660,
+    "bottom": 1416
+   },
+   "left_margin": 420,
+   "right_margin": 420
+  },
+  {
+   "id": "c22",
+   "start": 18.98,
+   "end": 20.14,
+   "text": "de microondas:",
+   "line_count": 1,
+   "drawn_width": 456,
+   "safe_width": 696,
+   "bounds": {
+    "left": 312,
+    "top": 1356,
+    "right": 768,
+    "bottom": 1416
+   },
+   "left_margin": 312,
+   "right_margin": 312
+  },
+  {
+   "id": "c23",
+   "start": 20.14,
+   "end": 21.08,
+   "text": "la luz que dejó",
+   "line_count": 1,
+   "drawn_width": 504,
+   "safe_width": 696,
+   "bounds": {
+    "left": 288,
+    "top": 1356,
+    "right": 792,
+    "bottom": 1416
+   },
+   "left_margin": 288,
+   "right_margin": 288
+  },
+  {
+   "id": "c24",
+   "start": 21.08,
+   "end": 21.81,
+   "text": "el universo",
+   "line_count": 1,
+   "drawn_width": 372,
+   "safe_width": 696,
+   "bounds": {
+    "left": 354,
+    "top": 1356,
+    "right": 726,
+    "bottom": 1416
+   },
+   "left_margin": 354,
+   "right_margin": 354
+  },
+  {
+   "id": "c25",
+   "start": 21.81,
+   "end": 23.17,
+   "text": "recién nacido.",
+   "line_count": 1,
+   "drawn_width": 444,
+   "safe_width": 696,
+   "bounds": {
+    "left": 318,
+    "top": 1356,
+    "right": 762,
+    "bottom": 1416
+   },
+   "left_margin": 318,
+   "right_margin": 318
+  },
+  {
+   "id": "c26",
+   "start": 23.17,
+   "end": 23.95,
+   "text": "En los años",
+   "line_count": 1,
+   "drawn_width": 372,
+   "safe_width": 696,
+   "bounds": {
+    "left": 354,
+    "top": 1356,
+    "right": 726,
+    "bottom": 1416
+   },
+   "left_margin": 354,
+   "right_margin": 354
+  },
+  {
+   "id": "c27",
+   "start": 23.95,
+   "end": 24.76,
+   "text": "sesenta,",
+   "line_count": 1,
+   "drawn_width": 270,
+   "safe_width": 696,
+   "bounds": {
+    "left": 402,
+    "top": 1356,
+    "right": 672,
+    "bottom": 1416
+   },
+   "left_margin": 402,
+   "right_margin": 408
+  },
+  {
+   "id": "c28",
+   "start": 24.76,
+   "end": 25.56,
+   "text": "dos científicos",
+   "line_count": 1,
+   "drawn_width": 492,
+   "safe_width": 696,
+   "bounds": {
+    "left": 294,
+    "top": 1356,
+    "right": 786,
+    "bottom": 1416
+   },
+   "left_margin": 294,
+   "right_margin": 294
+  },
+  {
+   "id": "c29",
+   "start": 25.56,
+   "end": 26.2,
+   "text": "la encontraron",
+   "line_count": 1,
+   "drawn_width": 492,
+   "safe_width": 696,
+   "bounds": {
+    "left": 294,
+    "top": 1356,
+    "right": 786,
+    "bottom": 1416
+   },
+   "left_margin": 294,
+   "right_margin": 294
+  },
+  {
+   "id": "c30",
+   "start": 26.2,
+   "end": 27.6,
+   "text": "sin buscarla.",
+   "line_count": 1,
+   "drawn_width": 420,
+   "safe_width": 696,
+   "bounds": {
+    "left": 330,
+    "top": 1356,
+    "right": 750,
+    "bottom": 1416
+   },
+   "left_margin": 330,
+   "right_margin": 330
+  },
+  {
+   "id": "c31",
+   "start": 27.6,
+   "end": 28.38,
+   "text": "Su antena captaba",
+   "line_count": 1,
+   "drawn_width": 588,
+   "safe_width": 696,
+   "bounds": {
+    "left": 246,
+    "top": 1356,
+    "right": 834,
+    "bottom": 1416
+   },
+   "left_margin": 246,
+   "right_margin": 246
+  },
+  {
+   "id": "c32",
+   "start": 28.38,
+   "end": 28.84,
+   "text": "un ruido",
+   "line_count": 1,
+   "drawn_width": 264,
+   "safe_width": 696,
+   "bounds": {
+    "left": 408,
+    "top": 1356,
+    "right": 672,
+    "bottom": 1416
+   },
+   "left_margin": 408,
+   "right_margin": 408
+  },
+  {
+   "id": "c33",
+   "start": 28.84,
+   "end": 29.77,
+   "text": "que no podían",
+   "line_count": 1,
+   "drawn_width": 432,
+   "safe_width": 696,
+   "bounds": {
+    "left": 324,
+    "top": 1356,
+    "right": 756,
+    "bottom": 1416
+   },
+   "left_margin": 324,
+   "right_margin": 324
+  },
+  {
+   "id": "c34",
+   "start": 29.77,
+   "end": 30.56,
+   "text": "eliminar.",
+   "line_count": 1,
+   "drawn_width": 276,
+   "safe_width": 696,
+   "bounds": {
+    "left": 402,
+    "top": 1356,
+    "right": 678,
+    "bottom": 1416
+   },
+   "left_margin": 402,
+   "right_margin": 402
+  },
+  {
+   "id": "c35",
+   "start": 30.56,
+   "end": 31.32,
+   "text": "Hasta sacaron",
+   "line_count": 1,
+   "drawn_width": 456,
+   "safe_width": 696,
+   "bounds": {
+    "left": 312,
+    "top": 1356,
+    "right": 768,
+    "bottom": 1416
+   },
+   "left_margin": 312,
+   "right_margin": 312
+  },
+  {
+   "id": "c36",
+   "start": 31.32,
+   "end": 32.64,
+   "text": "a unas palomas.",
+   "line_count": 1,
+   "drawn_width": 492,
+   "safe_width": 696,
+   "bounds": {
+    "left": 294,
+    "top": 1356,
+    "right": 786,
+    "bottom": 1416
+   },
+   "left_margin": 294,
+   "right_margin": 294
+  },
+  {
+   "id": "c37",
+   "start": 32.64,
+   "end": 33.29,
+   "text": "El ruido",
+   "line_count": 1,
+   "drawn_width": 264,
+   "safe_width": 696,
+   "bounds": {
+    "left": 408,
+    "top": 1356,
+    "right": 672,
+    "bottom": 1416
+   },
+   "left_margin": 408,
+   "right_margin": 408
+  },
+  {
+   "id": "c38",
+   "start": 33.29,
+   "end": 34.6,
+   "text": "seguía ahí.",
+   "line_count": 1,
+   "drawn_width": 336,
+   "safe_width": 696,
+   "bounds": {
+    "left": 372,
+    "top": 1356,
+    "right": 708,
+    "bottom": 1416
+   },
+   "left_margin": 372,
+   "right_margin": 372
+  },
+  {
+   "id": "c39",
+   "start": 34.6,
+   "end": 35.38,
+   "text": "Era el eco",
+   "line_count": 1,
+   "drawn_width": 336,
+   "safe_width": 696,
+   "bounds": {
+    "left": 372,
+    "top": 1356,
+    "right": 708,
+    "bottom": 1416
+   },
+   "left_margin": 372,
+   "right_margin": 372
+  },
+  {
+   "id": "c40",
+   "start": 35.38,
+   "end": 36.66,
+   "text": "del Big Bang,",
+   "line_count": 1,
+   "drawn_width": 414,
+   "safe_width": 696,
+   "bounds": {
+    "left": 330,
+    "top": 1356,
+    "right": 744,
+    "bottom": 1416
+   },
+   "left_margin": 330,
+   "right_margin": 336
+  },
+  {
+   "id": "c41",
+   "start": 36.66,
+   "end": 37.22,
+   "text": "y les valió",
+   "line_count": 1,
+   "drawn_width": 360,
+   "safe_width": 696,
+   "bounds": {
+    "left": 360,
+    "top": 1356,
+    "right": 720,
+    "bottom": 1416
+   },
+   "left_margin": 360,
+   "right_margin": 360
+  },
+  {
+   "id": "c42",
+   "start": 37.22,
+   "end": 38.72,
+   "text": "un Premio Nobel.",
+   "line_count": 1,
+   "drawn_width": 516,
+   "safe_width": 696,
+   "bounds": {
+    "left": 282,
+    "top": 1356,
+    "right": 798,
+    "bottom": 1416
+   },
+   "left_margin": 282,
+   "right_margin": 282
+  },
+  {
+   "id": "c43",
+   "start": 38.72,
+   "end": 39.3,
+   "text": "Así que,",
+   "line_count": 1,
+   "drawn_width": 246,
+   "safe_width": 696,
+   "bounds": {
+    "left": 414,
+    "top": 1356,
+    "right": 660,
+    "bottom": 1416
+   },
+   "left_margin": 414,
+   "right_margin": 420
+  },
+  {
+   "id": "c44",
+   "start": 39.3,
+   "end": 39.86,
+   "text": "cada vez que",
+   "line_count": 1,
+   "drawn_width": 408,
+   "safe_width": 696,
+   "bounds": {
+    "left": 336,
+    "top": 1356,
+    "right": 744,
+    "bottom": 1416
+   },
+   "left_margin": 336,
+   "right_margin": 336
+  },
+  {
+   "id": "c45",
+   "start": 39.86,
+   "end": 40.66,
+   "text": "mirabas la nieve",
+   "line_count": 1,
+   "drawn_width": 528,
+   "safe_width": 696,
+   "bounds": {
+    "left": 276,
+    "top": 1356,
+    "right": 804,
+    "bottom": 1416
+   },
+   "left_margin": 276,
+   "right_margin": 276
+  },
+  {
+   "id": "c46",
+   "start": 40.66,
+   "end": 41.48,
+   "text": "de la tele,",
+   "line_count": 1,
+   "drawn_width": 354,
+   "safe_width": 696,
+   "bounds": {
+    "left": 360,
+    "top": 1356,
+    "right": 714,
+    "bottom": 1416
+   },
+   "left_margin": 360,
+   "right_margin": 366
+  },
+  {
+   "id": "c47",
+   "start": 41.48,
+   "end": 42.44,
+   "text": "veías un poquito",
+   "line_count": 1,
+   "drawn_width": 528,
+   "safe_width": 696,
+   "bounds": {
+    "left": 276,
+    "top": 1356,
+    "right": 804,
+    "bottom": 1416
+   },
+   "left_margin": 276,
+   "right_margin": 276
+  },
+  {
+   "id": "c48",
+   "start": 42.44,
+   "end": 43.38,
+   "text": "del comienzo",
+   "line_count": 1,
+   "drawn_width": 408,
+   "safe_width": 696,
+   "bounds": {
+    "left": 336,
+    "top": 1356,
+    "right": 744,
+    "bottom": 1416
+   },
+   "left_margin": 336,
+   "right_margin": 336
+  },
+  {
+   "id": "c49",
+   "start": 43.38,
+   "end": 44.48,
+   "text": "de todo.",
+   "line_count": 1,
+   "drawn_width": 252,
+   "safe_width": 696,
+   "bounds": {
+    "left": 414,
+    "top": 1356,
+    "right": 666,
+    "bottom": 1416
+   },
+   "left_margin": 414,
+   "right_margin": 414
+  },
+  {
+   "id": "c50",
+   "start": 44.48,
+   "end": 45.04,
+   "text": "¿Llegaste a ver",
+   "line_count": 1,
+   "drawn_width": 516,
+   "safe_width": 696,
+   "bounds": {
+    "left": 282,
+    "top": 1356,
+    "right": 798,
+    "bottom": 1416
+   },
+   "left_margin": 282,
+   "right_margin": 282
+  },
+  {
+   "id": "c51",
+   "start": 45.04,
+   "end": 45.52,
+   "text": "esa lluvia",
+   "line_count": 1,
+   "drawn_width": 336,
+   "safe_width": 696,
+   "bounds": {
+    "left": 372,
+    "top": 1356,
+    "right": 708,
+    "bottom": 1416
+   },
+   "left_margin": 372,
+   "right_margin": 372
+  },
+  {
+   "id": "c52",
+   "start": 45.52,
+   "end": 46.3,
+   "text": "en tu casa?",
+   "line_count": 1,
+   "drawn_width": 372,
+   "safe_width": 696,
+   "bounds": {
+    "left": 354,
+    "top": 1356,
+    "right": 726,
+    "bottom": 1416
+   },
+   "left_margin": 354,
+   "right_margin": 354
+  }
+ ],
+ "assets": [
+  {
+   "id": "asset-render-b7-src",
+   "path": "director/render_b7.py",
+   "role": "renderer/source"
+  },
+  {
+   "id": "asset-mix-b7-src",
+   "path": "director/mix_b7.py",
+   "role": "renderer/source"
+  },
+  {
+   "id": "asset-plan-b7-src",
+   "path": "director/plan_b7.py",
+   "role": "renderer/source"
+  },
+  {
+   "id": "asset-b7-pixel-primitives-src",
+   "path": "director/lib/b7_pixel_primitives.py",
+   "role": "renderer/source"
+  },
+  {
+   "id": "asset-b7-pure-pixel-kit-src",
+   "path": "director/lib/b7_pure_pixel_kit.py",
+   "role": "renderer/source"
+  },
+  {
+   "id": "asset-b7-reflective-ending-src",
+   "path": "director/lib/b7_reflective_ending.py",
+   "role": "renderer/source"
+  },
+  {
+   "id": "asset-narration",
+   "path": "audio/narration.wav",
+   "role": "production input"
+  },
+  {
+   "id": "asset-words",
+   "path": "audio/words.json",
+   "role": "production input"
+  },
+  {
+   "id": "asset-estatica-tv-sintetizada",
+   "path": "sfx/estatica-tv-sintetizada.wav",
+   "role": "production input"
+  },
+  {
+   "id": "asset-bgm-bit-quest",
+   "path": "sfx/biblioteca/audio/music/bgm-bit-quest.mp3",
+   "role": "production input"
+  },
+  {
+   "id": "asset-caption-bounds-logical",
+   "path": "qa/caption-bounds-logical.json",
+   "role": "production input"
+  },
+  {
+   "id": "asset-swish-2",
+   "path": "sfx/biblioteca/audio/artisticdude-swishes/swish-2.wav",
+   "role": "production input"
+  },
+  {
+   "id": "asset-swish-3",
+   "path": "sfx/biblioteca/audio/artisticdude-swishes/swish-3.wav",
+   "role": "production input"
+  },
+  {
+   "id": "asset-footstep-concrete-000",
+   "path": "sfx/biblioteca/audio/kenney-impact/footstep_concrete_000.ogg",
+   "role": "production input"
+  },
+  {
+   "id": "asset-footstep-concrete-001",
+   "path": "sfx/biblioteca/audio/kenney-impact/footstep_concrete_001.ogg",
+   "role": "production input"
+  },
+  {
+   "id": "asset-click-001",
+   "path": "sfx/biblioteca/audio/kenney-interface/click_001.ogg",
+   "role": "production input"
+  },
+  {
+   "id": "asset-glass-002",
+   "path": "sfx/biblioteca/audio/kenney-interface/glass_002.ogg",
+   "role": "production input"
+  },
+  {
+   "id": "asset-glass-004",
+   "path": "sfx/biblioteca/audio/kenney-interface/glass_004.ogg",
+   "role": "production input"
+  },
+  {
+   "id": "asset-glitch-002",
+   "path": "sfx/biblioteca/audio/kenney-interface/glitch_002.ogg",
+   "role": "production input"
+  },
+  {
+   "id": "asset-maximize-006",
+   "path": "sfx/biblioteca/audio/kenney-interface/maximize_006.ogg",
+   "role": "production input"
+  },
+  {
+   "id": "asset-scratch-004",
+   "path": "sfx/biblioteca/audio/kenney-interface/scratch_004.ogg",
+   "role": "production input"
+  },
+  {
+   "id": "asset-switch-001",
+   "path": "sfx/biblioteca/audio/kenney-interface/switch_001.ogg",
+   "role": "production input"
+  },
+  {
+   "id": "asset-jingles-nes03",
+   "path": "sfx/biblioteca/audio/kenney-jingles/jingles_NES03.ogg",
+   "role": "production input"
+  }
+ ],
+ "audio_resources": [
+  {
+   "id": "narrator",
+   "kind": "speech",
+   "provenance": "Gemini TTS voz Zubenelgenubi, grabación aprobada de la muestra B3 reutilizada sin cambios",
+   "asset_id": "asset-narration"
+  },
+  {
+   "id": "bgm",
+   "kind": "music",
+   "provenance": "Kevin MacLeod \"Bit Quest\", CC BY 4.0, biblioteca de la skill",
+   "asset_id": "asset-bgm-bit-quest"
+  },
+  {
+   "id": "tv-static",
+   "kind": "sfx",
+   "provenance": "Estática sintetizada por el proyecto",
+   "asset_id": "asset-estatica-tv-sintetizada"
+  },
+  {
+   "id": "ending-keys",
+   "kind": "sfx",
+   "provenance": "Tecleo determinístico de b7_reflective_ending.key_samples",
+   "asset_id": "asset-b7-reflective-ending-src"
+  },
+  {
+   "id": "foley-swish-2",
+   "kind": "sfx",
+   "provenance": "Biblioteca de la skill: artisticdude-swishes/swish-2.wav",
+   "asset_id": "asset-swish-2"
+  },
+  {
+   "id": "foley-swish-3",
+   "kind": "sfx",
+   "provenance": "Biblioteca de la skill: artisticdude-swishes/swish-3.wav",
+   "asset_id": "asset-swish-3"
+  },
+  {
+   "id": "foley-footstep_concrete_000",
+   "kind": "sfx",
+   "provenance": "Biblioteca de la skill: kenney-impact/footstep_concrete_000.ogg",
+   "asset_id": "asset-footstep-concrete-000"
+  },
+  {
+   "id": "foley-footstep_concrete_001",
+   "kind": "sfx",
+   "provenance": "Biblioteca de la skill: kenney-impact/footstep_concrete_001.ogg",
+   "asset_id": "asset-footstep-concrete-001"
+  },
+  {
+   "id": "foley-click_001",
+   "kind": "sfx",
+   "provenance": "Biblioteca de la skill: kenney-interface/click_001.ogg",
+   "asset_id": "asset-click-001"
+  },
+  {
+   "id": "foley-glass_002",
+   "kind": "sfx",
+   "provenance": "Biblioteca de la skill: kenney-interface/glass_002.ogg",
+   "asset_id": "asset-glass-002"
+  },
+  {
+   "id": "foley-glass_004",
+   "kind": "sfx",
+   "provenance": "Biblioteca de la skill: kenney-interface/glass_004.ogg",
+   "asset_id": "asset-glass-004"
+  },
+  {
+   "id": "foley-glitch_002",
+   "kind": "sfx",
+   "provenance": "Biblioteca de la skill: kenney-interface/glitch_002.ogg",
+   "asset_id": "asset-glitch-002"
+  },
+  {
+   "id": "foley-maximize_006",
+   "kind": "sfx",
+   "provenance": "Biblioteca de la skill: kenney-interface/maximize_006.ogg",
+   "asset_id": "asset-maximize-006"
+  },
+  {
+   "id": "foley-scratch_004",
+   "kind": "sfx",
+   "provenance": "Biblioteca de la skill: kenney-interface/scratch_004.ogg",
+   "asset_id": "asset-scratch-004"
+  },
+  {
+   "id": "foley-switch_001",
+   "kind": "sfx",
+   "provenance": "Biblioteca de la skill: kenney-interface/switch_001.ogg",
+   "asset_id": "asset-switch-001"
+  },
+  {
+   "id": "foley-jingles_NES03",
+   "kind": "sfx",
+   "provenance": "Biblioteca de la skill: kenney-jingles/jingles_NES03.ogg",
+   "asset_id": "asset-jingles-nes03"
+  }
+ ],
+ "portrait_layout": {
+  "native_recomposition": true,
+  "recomposition_evidence": "director/render_b7.py: escenas compuestas de forma nativa en 180x320 (tele a la izquierda y chico a su derecha, ventana alta, antena de cuerno vertical, receptor apilado); actores en capa 2x como la referencia vertical V3",
+  "logical_canvas": {
+   "width": 180,
+   "height": 320
+  },
+  "integer_scale": 6,
+  "resampling": "nearest-neighbor",
+  "caption_safe_area": {
+   "left": 192,
+   "top": 1320,
+   "right": 888,
+   "bottom": 1458
+  },
+  "caption_measurement": {
+   "font": "Alfabeto B7 aprobado (7 filas) a escala 1 + mapa explícito del proyecto con 2 filas de tildes (Á É Í Ó Ú Ñ Ü ¿ ¡)",
+   "method": "Límites reales devueltos por draw_caption de las primitivas (glifo + sombra), por cue, en el render",
+   "includes_shadow": true
+  },
+  "required_action_regions": [
+   {
+    "beat_id": "tv-on",
+    "bounds": {
+     "left": 120,
+     "top": 600,
+     "right": 726,
+     "bottom": 1242
+    }
+   },
+   {
+    "beat_id": "dial",
+    "bounds": {
+     "left": 0,
+     "top": 0,
+     "right": 1080,
+     "bottom": 1302
+    }
+   },
+   {
+    "beat_id": "sources",
+    "bounds": {
+     "left": 120,
+     "top": 300,
+     "right": 1074,
+     "bottom": 1242
+    }
+   },
+   {
+    "beat_id": "far",
+    "bounds": {
+     "left": 120,
+     "top": 60,
+     "right": 966,
+     "bottom": 1242
+    }
+   },
+   {
+    "beat_id": "cmb",
+    "bounds": {
+     "left": 48,
+     "top": 360,
+     "right": 1038,
+     "bottom": 1242
+    }
+   },
+   {
+    "beat_id": "scientists",
+    "bounds": {
+     "left": 0,
+     "top": 600,
+     "right": 1074,
+     "bottom": 1242
+    }
+   },
+   {
+    "beat_id": "receiver",
+    "bounds": {
+     "left": 60,
+     "top": 600,
+     "right": 1074,
+     "bottom": 1242
+    }
+   },
+   {
+    "beat_id": "pigeons",
+    "bounds": {
+     "left": 0,
+     "top": 0,
+     "right": 1080,
+     "bottom": 1302
+    }
+   },
+   {
+    "beat_id": "still-noise",
+    "bounds": {
+     "left": 60,
+     "top": 600,
+     "right": 1074,
+     "bottom": 1242
+    }
+   },
+   {
+    "beat_id": "nobel",
+    "bounds": {
+     "left": 120,
+     "top": 180,
+     "right": 1074,
+     "bottom": 1242
+    }
+   },
+   {
+    "beat_id": "return",
+    "bounds": {
+     "left": 0,
+     "top": 0,
+     "right": 1080,
+     "bottom": 1302
+    }
+   },
+   {
+    "beat_id": "question",
+    "bounds": {
+     "left": 120,
+     "top": 600,
+     "right": 846,
+     "bottom": 1242
+    }
+   },
+   {
+    "beat_id": "ending",
+    "bounds": {
+     "left": 120,
+     "top": 180,
+     "right": 966,
+     "bottom": 1242
+    }
+   }
+  ]
+ }
+}
