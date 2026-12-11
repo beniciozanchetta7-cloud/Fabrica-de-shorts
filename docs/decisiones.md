@@ -14,3 +14,17 @@
   - gemini-3.8-flash-tts responde, pero devuelve WAV y el adaptador de la skill espera PCM. Si hace falta, se escribe un adaptador propio en el proyecto.
   - Node necesita NODE_USE_ENV_PROXY=1 para pasar por el proxy.
 - ElevenLabs gratis: NO permite voces de la biblioteca por API (paid_plan_required). Solo voces predeterminadas, todas con acento de origen inglés: Eric, Sarah, George y Matilda probadas en español con eleven_multilingual_v2.
+
+## 2026-12-11
+- IMÁGENES GRATIS: SÍ con Cloudflare Workers AI (FLUX.2 klein 9B). Corrige lo anotado el 2026-12-09: este modelo SÍ acepta imágenes de referencia (hasta 4, achicadas a <512 px).
+  - Cuota gratis: 10.000 neuronas por día; en la cuenta gratis no hay cobro, solo se corta hasta el día siguiente.
+  - Tope propio: 60 pedidos por día (tools/cloudflare-imagen.mjs, conteo en runs/cloudflare-uso.json).
+  - Cuenta: Account ID en el adaptador. El token es un secreto de red de api.cloudflare.com y nunca va en archivos.
+- B1: al usuario le gustó el estilo de la muestra (runs/2026-12-11-muestra-B1). "Esta bueno el estilo de video, agregalo a la fábrica".
+  - La aprobación formal (`approve`) se registra cuando el revisor independiente termine, como exige la skill.
+- FÁBRICA: 3 videos por noche.
+  - 2 con estilos de código (B3, B7, B9), rotando para que ninguno salga más de 2 noches seguidas: B3+B7, B9+B3, B7+B9...
+  - 1 con un estilo de imágenes (por ahora B1; B2, B4, B5, B6 y B8 a medida que se aprueben sus muestras).
+  - El de imágenes va último y por separado: si falla, los otros dos llegan igual al portal.
+  - Voz: ElevenLabs gratis se agota en pocos videos al mes; después pasa solo a las voces Gemini aprobadas.
+- B3: la estática de la tele cambia cada 0,2 s con fundidos que nunca llegan a cero, para que el control de pintura de la skill tarde minutos y no horas.

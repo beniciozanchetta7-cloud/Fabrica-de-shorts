@@ -1,0 +1,16 @@
+{
+  "actualizado": "2026-12-11",
+  "regla_noche": {"videos_por_noche": 3, "de_codigo": 2, "de_imagenes": 1, "max_noches_seguidas_mismo_estilo": 2},
+  "estilos": {
+    "B1": {"tipo": "imagenes", "motor_imagen": "cloudflare-flux-2-klein-9b", "estado": "gustado_por_usuario_pendiente_aprobacion_formal", "muestra": "runs/2026-12-11-muestra-B1"},
+    "B3": {"tipo": "codigo", "estado": "muestra_en_validacion", "muestra": "runs/2026-12-09-muestra-B3"},
+    "B7": {"tipo": "codigo", "estado": "muestra_pendiente"},
+    "B9": {"tipo": "codigo", "estado": "muestra_pendiente"},
+    "B2": {"tipo": "imagenes", "estado": "muestra_pendiente"},
+    "B4": {"tipo": "imagenes", "estado": "muestra_pendiente"},
+    "B5": {"tipo": "imagenes", "estado": "muestra_pendiente"},
+    "B6": {"tipo": "imagenes", "estado": "muestra_pendiente"},
+    "B8": {"tipo": "imagenes", "estado": "muestra_pendiente"}
+  },
+  "nota": "Solo se usan en la fábrica los estilos con estado 'habilitado' (muestra aprobada por el usuario y registrada con approve)."
+}
