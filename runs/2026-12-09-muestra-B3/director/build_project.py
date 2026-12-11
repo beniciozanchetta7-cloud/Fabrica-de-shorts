@@ -75,8 +75,13 @@ def snow(id, x, y, w, h, t0, t1, density=46, seed=1):
     """Estática de TV: 3 patrones que se alternan rápido (rol 'signal', no cuenta como acción)."""
     r = random.Random(seed); kids = []
     for p in range(3):
-        bars = [rect(f'{id}-p{p}-{i}', r.uniform(0, w - 30), r.uniform(0, h - 4), r.uniform(8, 34), r.choice([3, 4, 5]),
-                     fill=r.choice(['#5b5f66', '#858990', '#a9acb1', '#c4c6c9']), r=2) for i in range(density)]
+        bars = []
+        for c, col in enumerate(['#6e7279', '#a9acb1']):   # cada patrón = 2 trazos (gris medio y claro) con muchas rayitas
+            cmds = []
+            for i in range(density // 2):
+                bx, by, bw, bh = r.uniform(0, w - 30), r.uniform(0, h - 5), r.uniform(8, 34), r.choice([3, 4, 5])
+                cmds += [['M', bx, by], ['L', bx + bw, by], ['L', bx + bw, by + bh], ['L', bx, by + bh], ['Z']]
+            bars.append(path(f'{id}-p{p}-{c}', cmds, fill=col, stroke='none', lw=1))
         keys, t, k = [], t0, 0
         while t <= t1 + 0.01:
             on = 1 if (k % 3) == p else 0   # cambio seco de patrón: sin fundidos parciales
