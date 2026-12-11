@@ -84,8 +84,8 @@ def snow(id, x, y, w, h, t0, t1, density=46, seed=1):
             bars.append(path(f'{id}-p{p}-{c}', cmds, fill=col, stroke='none', lw=1))
         keys, t, k = [], t0, 0
         while t <= t1 + 0.01:
-            on = 1 if (k % 3) == p else 0   # cambio seco de patrón: sin fundidos parciales
-            keys += [{'t': round(t, 3), 'alpha': on}, {'t': round(t + 0.086, 3), 'alpha': on}]; t += 0.09; k += 1
+            # 3 patrones que se relevan con fundido cruzado cada 0,2 s: brillo de estática con pocas claves
+            keys.append({'t': round(t, 3), 'alpha': 1 if (k % 3) == p else 0}); t += 0.2; k += 1
         kids.append(group(f'{id}-p{p}', 0, 0, bars, keys=keys))
     return group(id, x, y, kids)
 
@@ -379,7 +379,7 @@ wave = []
 for k in range(4):
     keys, t = [], 0.0
     while t <= e6 - s6:
-        keys.append({'t': round(t, 3), 'alpha': 1 if int(t / 0.12) % 4 == k else 0}); t += 0.12
+        keys.append({'t': round(t, 3), 'alpha': 1 if int(round(t / 0.2)) % 4 == k else 0}); t += 0.2
     wave.append(dict(type='line', id=f's7-wave{k}', points=wave_pts(34, k * 1.3), lineWidth=4, color=LIGHT, keys=keys))
 fly_a = [{'t': 0, 'x': 0, 'y': 0}, {'t': R(W(80)), 'x': 0, 'y': 0}, {'t': R(W(83) + 0.2), 'x': -520, 'y': -560}]
 fly_b = [{'t': 0, 'x': 0, 'y': 0}, {'t': R(W(81)), 'x': 0, 'y': 0}, {'t': R(W(83) + 0.5), 'x': -380, 'y': -640}]
@@ -525,6 +525,7 @@ def snap_alpha(layers):
     props = ['x', 'y', 'w', 'angle', 'progress', 'scaleX', 'scaleY']
     for l in layers:
         ks = l.get('keys') or []
+        if re.search(r'-snow-p\d$|^s7-wave\d$', l.get('id', '')): ks = []   # la estática se funde a propósito
         out = []
         for i, k in enumerate(ks):
             out.append(k)
