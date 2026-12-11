@@ -520,6 +520,29 @@ def tidy(layers, span):
         for f in ('from', 'to'):
             if f in l: l[f] = min(round(max(l[f], 0), 3), math.floor(span * 1000) / 1000)
         if l.get('type') == 'group': tidy(l['children'], span)
+def snap_alpha(layers):
+    """Apariciones/desapariciones graduales -> cortes de 0,01 s (un dibujo medio transparente no se lee en el celular)."""
+    props = ['x', 'y', 'w', 'angle', 'progress', 'scaleX', 'scaleY']
+    for l in layers:
+        ks = l.get('keys') or []
+        out = []
+        for i, k in enumerate(ks):
+            out.append(k)
+            if i + 1 < len(ks):
+                a, b = k, ks[i + 1]
+                if 'alpha' in a and 'alpha' in b and b['t'] - a['t'] > 0.03:
+                    lo, hi = (a, b) if a['alpha'] < 0.05 <= b['alpha'] else (None, None)
+                    up = lo is not None
+                    if up or (b['alpha'] < 0.05 <= a['alpha']):
+                        t = a['t'] + 0.01 if up else b['t'] - 0.01
+                        f = (t - a['t']) / (b['t'] - a['t'])
+                        mid = {'t': round(t, 3), 'alpha': b['alpha'] if up else a['alpha']}
+                        for pr in props:
+                            if pr in a and pr in b: mid[pr] = round(a[pr] + (b[pr] - a[pr]) * f, 4)
+                        out.append(mid)
+        if ks: l['keys'] = out
+        if l.get('type') == 'group': snap_alpha(l['children'])
+for s in shots: snap_alpha(s['layers'])
 for s in shots: tidy(s['layers'], s['end'] - s['start'])
 
 def snow_patterns(layers):
