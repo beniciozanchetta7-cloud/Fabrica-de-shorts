@@ -1,8 +1,8 @@
 {
   "2026-12-11": {
-    "pedidos": 6,
+    "pedidos": 21,
     "por_modelo": {
-      "klein-9b": 1
+      "klein-9b": 16
     },
     "nota": "incluye 5 pruebas manuales previas al adaptador"
   }

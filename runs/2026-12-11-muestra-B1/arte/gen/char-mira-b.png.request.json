@@ -1,0 +1,20 @@
+{
+  "provider": "cloudflare-workers-ai",
+  "model": "@cf/black-forest-labs/flux-2-klein-9b",
+  "width": 768,
+  "height": 1024,
+  "cutout": true,
+  "references": [
+    "vendor/skill/assets/b1/character-acting-reference.png",
+    "vendor/skill/assets/b1/approved-2026-10-23-motion-sheet.png"
+  ],
+  "prompt_sha256": "7fc590e84bf50c61c4113fe7388172643d7cfbee9613dd9d155ac5c0da730e31",
+  "requested_at": "2026-12-11T04:28:22.924Z",
+  "request_id": "2a64bd2e-2a6c-4475-ab13-c183219324aa",
+  "status": "completed",
+  "warning": "Un solo envío; revisar este recibo antes de reintentar",
+  "completed_at": "2026-12-11T04:28:27.962Z",
+  "output": "runs/2026-12-11-muestra-B1/arte/gen/char-mira-b.png",
+  "w": 263,
+  "h": 897
+}

@@ -1,0 +1,21 @@
+{
+  "provider": "cloudflare-workers-ai",
+  "model": "@cf/black-forest-labs/flux-2-klein-9b",
+  "width": 1024,
+  "height": 1024,
+  "cutout": true,
+  "references": [
+    "vendor/skill/assets/b1/idea-bulb-crayon.png",
+    "vendor/skill/assets/b1/calendar-crayon.png",
+    "vendor/skill/assets/b1/camera-handdrawn.png"
+  ],
+  "prompt_sha256": "7d3593ad8c8de0228091a0e335e0505ed6b62c7dd4ed8f698dff27036bc87d5e",
+  "requested_at": "2026-12-11T04:29:17.229Z",
+  "request_id": "9d75af40-7092-4c00-afc3-4722aaa5e64a",
+  "status": "completed",
+  "warning": "Un solo envío; revisar este recibo antes de reintentar",
+  "completed_at": "2026-12-11T04:29:22.585Z",
+  "output": "runs/2026-12-11-muestra-B1/arte/gen/bigbang.png",
+  "w": 767,
+  "h": 873
+}

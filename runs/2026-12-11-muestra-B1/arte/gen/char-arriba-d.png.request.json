@@ -1,0 +1,17 @@
+{
+  "provider": "cloudflare-workers-ai",
+  "model": "@cf/black-forest-labs/flux-2-klein-9b",
+  "width": 768,
+  "height": 1024,
+  "cutout": true,
+  "references": [
+    "vendor/skill/assets/b1/character-acting-reference.png",
+    "vendor/skill/assets/b1/approved-2026-10-23-motion-sheet.png"
+  ],
+  "prompt_sha256": "fe0225505d300031c66860e68b1c4e58d0c30d50c86e036c7a953edad3eb51ed",
+  "requested_at": "2026-12-11T04:29:53.190Z",
+  "request_id": "194555f2-dfa9-494d-a3ec-e81c42264b05",
+  "status": "failed",
+  "warning": "Un solo envío; revisar este recibo antes de reintentar",
+  "error": "Cloudflare respondió 400: [{\"message\":\"AiError: AiError: Your output has been flagged. Please choose another prompt / input image combination (700c55d7-26d2-49c4-af45-e504f5082eb8)\",\"code\":3030}]"
+}

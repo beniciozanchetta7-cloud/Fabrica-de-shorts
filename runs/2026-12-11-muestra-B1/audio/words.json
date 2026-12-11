@@ -1,0 +1,281 @@
+{
+ "words": [
+  {
+   "word": "La",
+   "start": 0.0,
+   "end": 0.44,
+   "matched": true
+  },
+  {
+   "word": "nieve",
+   "start": 0.44,
+   "end": 0.76,
+   "matched": true
+  },
+  {
+   "word": "de",
+   "start": 0.76,
+   "end": 0.9,
+   "matched": true
+  },
+  {
+   "word": "la",
+   "start": 0.9,
+   "end": 1.02,
+   "matched": true
+  },
+  {
+   "word": "tele",
+   "start": 1.02,
+   "end": 1.24,
+   "matched": true
+  },
+  {
+   "word": "vieja",
+   "start": 1.24,
+   "end": 1.66,
+   "matched": true
+  },
+  {
+   "word": "tenía",
+   "start": 1.66,
+   "end": 2.1,
+   "matched": true
+  },
+  {
+   "word": "un",
+   "start": 2.1,
+   "end": 2.3,
+   "matched": true
+  },
+  {
+   "word": "pedacito",
+   "start": 2.3,
+   "end": 3.06,
+   "matched": true
+  },
+  {
+   "word": "del",
+   "start": 3.06,
+   "end": 3.28,
+   "matched": true
+  },
+  {
+   "word": "Big",
+   "start": 3.28,
+   "end": 3.56,
+   "matched": true
+  },
+  {
+   "word": "Bang.",
+   "start": 3.56,
+   "end": 3.82,
+   "matched": true
+  },
+  {
+   "word": "Cuando",
+   "start": 4.52,
+   "end": 4.78,
+   "matched": true
+  },
+  {
+   "word": "la",
+   "start": 4.78,
+   "end": 4.98,
+   "matched": true
+  },
+  {
+   "word": "tele",
+   "start": 4.98,
+   "end": 5.18,
+   "matched": true
+  },
+  {
+   "word": "no",
+   "start": 5.18,
+   "end": 5.38,
+   "matched": true
+  },
+  {
+   "word": "sintonizaba",
+   "start": 5.38,
+   "end": 6.0,
+   "matched": true
+  },
+  {
+   "word": "ningún",
+   "start": 6.0,
+   "end": 6.26,
+   "matched": true
+  },
+  {
+   "word": "canal,",
+   "start": 6.26,
+   "end": 6.64,
+   "matched": true
+  },
+  {
+   "word": "aparecía",
+   "start": 6.9,
+   "end": 7.38,
+   "matched": true
+  },
+  {
+   "word": "esa",
+   "start": 7.38,
+   "end": 7.6,
+   "matched": true
+  },
+  {
+   "word": "lluvia",
+   "start": 7.6,
+   "end": 7.96,
+   "matched": true
+  },
+  {
+   "word": "gris.",
+   "start": 7.96,
+   "end": 8.28,
+   "matched": true
+  },
+  {
+   "word": "Casi",
+   "start": 8.94,
+   "end": 9.2,
+   "matched": true
+  },
+  {
+   "word": "toda",
+   "start": 9.2,
+   "end": 9.48,
+   "matched": true
+  },
+  {
+   "word": "venía",
+   "start": 9.48,
+   "end": 9.9,
+   "matched": true
+  },
+  {
+   "word": "de",
+   "start": 9.9,
+   "end": 10.04,
+   "matched": true
+  },
+  {
+   "word": "aparatos",
+   "start": 10.04,
+   "end": 10.48,
+   "matched": true
+  },
+  {
+   "word": "eléctricos,",
+   "start": 10.48,
+   "end": 11.22,
+   "matched": true
+  },
+  {
+   "word": "de",
+   "start": 11.4,
+   "end": 11.48,
+   "matched": true
+  },
+  {
+   "word": "la",
+   "start": 11.48,
+   "end": 11.58,
+   "matched": true
+  },
+  {
+   "word": "atmósfera",
+   "start": 11.58,
+   "end": 12.14,
+   "matched": true
+  },
+  {
+   "word": "y",
+   "start": 12.14,
+   "end": 12.48,
+   "matched": true
+  },
+  {
+   "word": "de",
+   "start": 12.48,
+   "end": 12.58,
+   "matched": true
+  },
+  {
+   "word": "la",
+   "start": 12.58,
+   "end": 12.68,
+   "matched": true
+  },
+  {
+   "word": "propia",
+   "start": 12.68,
+   "end": 12.88,
+   "matched": true
+  },
+  {
+   "word": "tele.",
+   "start": 12.88,
+   "end": 13.2,
+   "matched": true
+  },
+  {
+   "word": "Pero",
+   "start": 13.72,
+   "end": 14.0,
+   "matched": true
+  },
+  {
+   "word": "una",
+   "start": 14.0,
+   "end": 14.22,
+   "matched": true
+  },
+  {
+   "word": "pequeña",
+   "start": 14.22,
+   "end": 14.76,
+   "matched": true
+  },
+  {
+   "word": "parte",
+   "start": 14.76,
+   "end": 15.28,
+   "matched": true
+  },
+  {
+   "word": "llegaba",
+   "start": 15.28,
+   "end": 15.82,
+   "matched": true
+  },
+  {
+   "word": "de",
+   "start": 15.82,
+   "end": 15.98,
+   "matched": true
+  },
+  {
+   "word": "mucho",
+   "start": 15.98,
+   "end": 16.36,
+   "matched": true
+  },
+  {
+   "word": "más",
+   "start": 16.36,
+   "end": 16.6,
+   "matched": true
+  },
+  {
+   "word": "lejos.",
+   "start": 16.6,
+   "end": 16.92,
+   "matched": true
+  }
+ ],
+ "method": "whisper small (local) alineado al texto exacto"
+}

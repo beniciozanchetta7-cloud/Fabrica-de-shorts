@@ -8,3 +8,4 @@ runs/*/work/
 pruebas-voz/
 __pycache__/
 pruebas-imagen/
+runs/*/output/

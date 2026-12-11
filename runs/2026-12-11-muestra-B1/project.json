@@ -1,0 +1,2395 @@
+{
+ "version": 1,
+ "style": "B1",
+ "width": 1080,
+ "height": 1920,
+ "fps": 30,
+ "voice": {
+  "path": "audio/narration.wav",
+  "lead": 0.3,
+  "tail": 0.5
+ },
+ "captions": [
+  {
+   "start": 0.3,
+   "end": 1.94,
+   "text": "La nieve de la tele vieja"
+  },
+  {
+   "start": 1.96,
+   "end": 3.34,
+   "text": "tenía un pedacito"
+  },
+  {
+   "start": 3.36,
+   "end": 4.8,
+   "text": "del Big Bang."
+  },
+  {
+   "start": 4.82,
+   "end": 5.46,
+   "text": "Cuando la tele"
+  },
+  {
+   "start": 5.48,
+   "end": 6.28,
+   "text": "no sintonizaba"
+  },
+  {
+   "start": 6.3,
+   "end": 7.18,
+   "text": "ningún canal,"
+  },
+  {
+   "start": 7.2,
+   "end": 9.22,
+   "text": "aparecía esa lluvia gris."
+  },
+  {
+   "start": 9.24,
+   "end": 10.18,
+   "text": "Casi toda venía"
+  },
+  {
+   "start": 10.2,
+   "end": 11.68,
+   "text": "de aparatos eléctricos,"
+  },
+  {
+   "start": 11.7,
+   "end": 12.42,
+   "text": "de la atmósfera"
+  },
+  {
+   "start": 12.44,
+   "end": 14.0,
+   "text": "y de la propia tele."
+  },
+  {
+   "start": 14.02,
+   "end": 15.56,
+   "text": "Pero una pequeña parte"
+  },
+  {
+   "start": 15.58,
+   "end": 18.1,
+   "text": "llegaba de mucho más lejos."
+  }
+ ],
+ "shots": [
+  {
+   "start": 0,
+   "end": 4.7,
+   "layers": [
+    {
+     "type": "text",
+     "id": "s1-h1",
+     "text": "La nieve de la tele",
+     "x": 100,
+     "y": 220,
+     "size": 96,
+     "color": "#191916",
+     "bold": true,
+     "w": 1000
+    },
+    {
+     "type": "text",
+     "id": "s1-h2",
+     "text": "…y el Big Bang",
+     "x": 100,
+     "y": 330,
+     "size": 96,
+     "color": "#d94b3d",
+     "bold": true,
+     "w": 1000,
+     "from": 3.36
+    },
+    {
+     "type": "image",
+     "id": "s1-tv",
+     "path": "arte/final/tele.png",
+     "x": 110,
+     "y": 1000,
+     "w": 560,
+     "h": 562.83
+    },
+    {
+     "type": "image",
+     "id": "s1-est0",
+     "path": "arte/final/estatica-0.png",
+     "x": 110,
+     "y": 1000,
+     "w": 560,
+     "h": 562.83,
+     "keys": [
+      {
+       "t": 0.74,
+       "alpha": 1
+      },
+      {
+       "t": 0.94,
+       "alpha": 0.3
+      },
+      {
+       "t": 1.14,
+       "alpha": 0.3
+      },
+      {
+       "t": 1.34,
+       "alpha": 1
+      },
+      {
+       "t": 1.54,
+       "alpha": 0.3
+      },
+      {
+       "t": 1.74,
+       "alpha": 0.3
+      },
+      {
+       "t": 1.94,
+       "alpha": 1
+      },
+      {
+       "t": 2.14,
+       "alpha": 0.3
+      },
+      {
+       "t": 2.34,
+       "alpha": 0.3
+      },
+      {
+       "t": 2.54,
+       "alpha": 1
+      },
+      {
+       "t": 2.74,
+       "alpha": 0.3
+      },
+      {
+       "t": 2.94,
+       "alpha": 0.3
+      },
+      {
+       "t": 3.14,
+       "alpha": 1
+      },
+      {
+       "t": 3.34,
+       "alpha": 0.3
+      },
+      {
+       "t": 3.54,
+       "alpha": 0.3
+      },
+      {
+       "t": 3.74,
+       "alpha": 1
+      },
+      {
+       "t": 3.94,
+       "alpha": 0.3
+      },
+      {
+       "t": 4.14,
+       "alpha": 0.3
+      },
+      {
+       "t": 4.34,
+       "alpha": 1
+      },
+      {
+       "t": 4.54,
+       "alpha": 0.3
+      }
+     ],
+     "from": 0.74
+    },
+    {
+     "type": "image",
+     "id": "s1-est1",
+     "path": "arte/final/estatica-1.png",
+     "x": 110,
+     "y": 1000,
+     "w": 560,
+     "h": 562.83,
+     "keys": [
+      {
+       "t": 0.74,
+       "alpha": 0.3
+      },
+      {
+       "t": 0.94,
+       "alpha": 1
+      },
+      {
+       "t": 1.14,
+       "alpha": 0.3
+      },
+      {
+       "t": 1.34,
+       "alpha": 0.3
+      },
+      {
+       "t": 1.54,
+       "alpha": 1
+      },
+      {
+       "t": 1.74,
+       "alpha": 0.3
+      },
+      {
+       "t": 1.94,
+       "alpha": 0.3
+      },
+      {
+       "t": 2.14,
+       "alpha": 1
+      },
+      {
+       "t": 2.34,
+       "alpha": 0.3
+      },
+      {
+       "t": 2.54,
+       "alpha": 0.3
+      },
+      {
+       "t": 2.74,
+       "alpha": 1
+      },
+      {
+       "t": 2.94,
+       "alpha": 0.3
+      },
+      {
+       "t": 3.14,
+       "alpha": 0.3
+      },
+      {
+       "t": 3.34,
+       "alpha": 1
+      },
+      {
+       "t": 3.54,
+       "alpha": 0.3
+      },
+      {
+       "t": 3.74,
+       "alpha": 0.3
+      },
+      {
+       "t": 3.94,
+       "alpha": 1
+      },
+      {
+       "t": 4.14,
+       "alpha": 0.3
+      },
+      {
+       "t": 4.34,
+       "alpha": 0.3
+      },
+      {
+       "t": 4.54,
+       "alpha": 1
+      }
+     ],
+     "from": 0.74
+    },
+    {
+     "type": "image",
+     "id": "s1-est2",
+     "path": "arte/final/estatica-2.png",
+     "x": 110,
+     "y": 1000,
+     "w": 560,
+     "h": 562.83,
+     "keys": [
+      {
+       "t": 0.74,
+       "alpha": 0.3
+      },
+      {
+       "t": 0.94,
+       "alpha": 0.3
+      },
+      {
+       "t": 1.14,
+       "alpha": 1
+      },
+      {
+       "t": 1.34,
+       "alpha": 0.3
+      },
+      {
+       "t": 1.54,
+       "alpha": 0.3
+      },
+      {
+       "t": 1.74,
+       "alpha": 1
+      },
+      {
+       "t": 1.94,
+       "alpha": 0.3
+      },
+      {
+       "t": 2.14,
+       "alpha": 0.3
+      },
+      {
+       "t": 2.34,
+       "alpha": 1
+      },
+      {
+       "t": 2.54,
+       "alpha": 0.3
+      },
+      {
+       "t": 2.74,
+       "alpha": 0.3
+      },
+      {
+       "t": 2.94,
+       "alpha": 1
+      },
+      {
+       "t": 3.14,
+       "alpha": 0.3
+      },
+      {
+       "t": 3.34,
+       "alpha": 0.3
+      },
+      {
+       "t": 3.54,
+       "alpha": 1
+      },
+      {
+       "t": 3.74,
+       "alpha": 0.3
+      },
+      {
+       "t": 3.94,
+       "alpha": 0.3
+      },
+      {
+       "t": 4.14,
+       "alpha": 1
+      },
+      {
+       "t": 4.34,
+       "alpha": 0.3
+      },
+      {
+       "t": 4.54,
+       "alpha": 0.3
+      }
+     ],
+     "from": 0.74
+    },
+    {
+     "type": "image",
+     "id": "s1-mira",
+     "path": "arte/final/char-mira.png",
+     "x": 800,
+     "y": 760,
+     "w": 264,
+     "h": 900.41,
+     "keys": [
+      {
+       "t": 0,
+       "angle": 0,
+       "x": 800.0,
+       "y": 760.0
+      },
+      {
+       "t": 0.74,
+       "angle": 0,
+       "x": 800.0,
+       "y": 760.0
+      },
+      {
+       "t": 1.32,
+       "angle": -0.09,
+       "x": 719.61,
+       "y": 775.51
+      }
+     ],
+     "motion": {
+      "role": "actor",
+      "reason": "Se inclina con curiosidad hacia la tele cuando aparece la nieve"
+     },
+     "to": 3.58
+    },
+    {
+     "type": "image",
+     "id": "s1-sorpresa",
+     "path": "arte/final/char-sorpresa.png",
+     "x": 690,
+     "y": 900,
+     "w": 400,
+     "h": 650.87,
+     "keys": [
+      {
+       "t": 3.58,
+       "y": 960
+      },
+      {
+       "t": 3.76,
+       "y": 880
+      },
+      {
+       "t": 4.06,
+       "y": 930
+      }
+     ],
+     "motion": {
+      "role": "actor",
+      "reason": "Salta hacia atrás sorprendido cuando escucha \"Big Bang\""
+     },
+     "from": 3.58
+    },
+    {
+     "type": "arrow",
+     "id": "s1-flecha",
+     "x": 560,
+     "y": 1000,
+     "w": 454.53,
+     "angle": -0.8789,
+     "lineWidth": 4,
+     "color": "#d94b3d",
+     "keys": [
+      {
+       "t": 0,
+       "progress": 0
+      },
+      {
+       "t": 2.7,
+       "progress": 0
+      },
+      {
+       "t": 3.58,
+       "progress": 1
+      }
+     ],
+     "motion": {
+      "role": "information",
+      "reason": "Une la nieve de la pantalla con el Big Bang que esconde"
+     }
+    },
+    {
+     "type": "image",
+     "id": "s1-bang",
+     "path": "arte/final/bigbang.png",
+     "x": 0,
+     "y": 0,
+     "w": 120,
+     "keys": [
+      {
+       "t": 0,
+       "x": 875.0,
+       "y": 469.36,
+       "w": 110,
+       "alpha": 0
+      },
+      {
+       "t": 2.59,
+       "x": 875.0,
+       "y": 469.36,
+       "w": 110,
+       "alpha": 0
+      },
+      {
+       "t": 2.6,
+       "x": 875.0,
+       "y": 469.36,
+       "w": 110,
+       "alpha": 1
+      },
+      {
+       "t": 3.58,
+       "x": 875.0,
+       "y": 469.36,
+       "w": 110,
+       "alpha": 1
+      },
+      {
+       "t": 4.11,
+       "x": 750.0,
+       "y": 354.27,
+       "w": 360,
+       "alpha": 1
+      }
+     ],
+     "motion": {
+      "role": "prop",
+      "reason": "Un puntito de luz aparece y estalla en el Big Bang al nombrarlo"
+     }
+    }
+   ],
+   "portrait": {
+    "intent": "Título a mano arriba; la tele abajo a la izquierda con su nieve y el personaje a la derecha; la flecha roja sube de la tele al Big Bang arriba a la derecha.",
+    "background_ids": [],
+    "regions": [
+     {
+      "id": "s1-titulo",
+      "role": "information",
+      "layer_ids": [
+       "s1-h1",
+       "s1-h2"
+      ],
+      "region": {
+       "x": 90,
+       "y": 200,
+       "w": 1030,
+       "h": 260
+      },
+      "intent": "Título a mano y su remate rojo \"…y el Big Bang\" completos."
+     },
+     {
+      "id": "s1-tele",
+      "role": "prop",
+      "layer_ids": [
+       "s1-tv",
+       "s1-est0",
+       "s1-est1",
+       "s1-est2"
+      ],
+      "region": {
+       "x": 90,
+       "y": 980,
+       "w": 610,
+       "h": 640
+      },
+      "intent": "Tele completa con la nieve en la pantalla."
+     },
+     {
+      "id": "s1-actor",
+      "role": "actor",
+      "layer_ids": [
+       "s1-mira",
+       "s1-sorpresa"
+      ],
+      "region": {
+       "x": 640,
+       "y": 740,
+       "w": 480,
+       "h": 935
+      },
+      "intent": "Personaje entero, también en el salto."
+     },
+     {
+      "id": "s1-relacion",
+      "role": "information",
+      "layer_ids": [
+       "s1-flecha",
+       "s1-bang"
+      ],
+      "region": {
+       "x": 540,
+       "y": 300,
+       "w": 585,
+       "h": 720
+      },
+      "intent": "Flecha completa y estallido en su tamaño final."
+     }
+    ]
+   }
+  },
+  {
+   "start": 4.7,
+   "end": 9.120000000000001,
+   "layers": [
+    {
+     "type": "text",
+     "id": "s2-h1",
+     "text": "Sin señal",
+     "x": 100,
+     "y": 220,
+     "size": 96,
+     "color": "#191916",
+     "bold": true,
+     "w": 1000
+    },
+    {
+     "type": "image",
+     "id": "s2-tv",
+     "path": "arte/final/tele.png",
+     "x": 110,
+     "y": 1000,
+     "w": 560,
+     "h": 562.83
+    },
+    {
+     "type": "text",
+     "id": "s2-canal0",
+     "text": "3",
+     "x": 307.12389380530976,
+     "y": 1225.8407079646017,
+     "size": 160,
+     "color": "#e8e9ea",
+     "bold": true,
+     "w": 1000,
+     "from": 0.38,
+     "to": 0.78
+    },
+    {
+     "type": "text",
+     "id": "s2-canal1",
+     "text": "7",
+     "x": 307.12389380530976,
+     "y": 1225.8407079646017,
+     "size": 160,
+     "color": "#e8e9ea",
+     "bold": true,
+     "w": 1000,
+     "from": 0.78,
+     "to": 1.6
+    },
+    {
+     "type": "text",
+     "id": "s2-canal2",
+     "text": "12",
+     "x": 262.12389380530976,
+     "y": 1225.8407079646017,
+     "size": 160,
+     "color": "#e8e9ea",
+     "bold": true,
+     "w": 1000,
+     "from": 1.6,
+     "to": 1.86
+    },
+    {
+     "type": "image",
+     "id": "s2-est0",
+     "path": "arte/final/estatica-0.png",
+     "x": 110,
+     "y": 1000,
+     "w": 560,
+     "h": 562.83,
+     "keys": [
+      {
+       "t": 1.86,
+       "alpha": 1
+      },
+      {
+       "t": 2.06,
+       "alpha": 0.3
+      },
+      {
+       "t": 2.26,
+       "alpha": 0.3
+      },
+      {
+       "t": 2.46,
+       "alpha": 1
+      },
+      {
+       "t": 2.66,
+       "alpha": 0.3
+      },
+      {
+       "t": 2.86,
+       "alpha": 0.3
+      },
+      {
+       "t": 3.06,
+       "alpha": 1
+      },
+      {
+       "t": 3.26,
+       "alpha": 0.3
+      },
+      {
+       "t": 3.46,
+       "alpha": 0.3
+      },
+      {
+       "t": 3.66,
+       "alpha": 1
+      },
+      {
+       "t": 3.86,
+       "alpha": 0.3
+      },
+      {
+       "t": 4.06,
+       "alpha": 0.3
+      },
+      {
+       "t": 4.26,
+       "alpha": 1
+      }
+     ],
+     "from": 1.86
+    },
+    {
+     "type": "image",
+     "id": "s2-est1",
+     "path": "arte/final/estatica-1.png",
+     "x": 110,
+     "y": 1000,
+     "w": 560,
+     "h": 562.83,
+     "keys": [
+      {
+       "t": 1.86,
+       "alpha": 0.3
+      },
+      {
+       "t": 2.06,
+       "alpha": 1
+      },
+      {
+       "t": 2.26,
+       "alpha": 0.3
+      },
+      {
+       "t": 2.46,
+       "alpha": 0.3
+      },
+      {
+       "t": 2.66,
+       "alpha": 1
+      },
+      {
+       "t": 2.86,
+       "alpha": 0.3
+      },
+      {
+       "t": 3.06,
+       "alpha": 0.3
+      },
+      {
+       "t": 3.26,
+       "alpha": 1
+      },
+      {
+       "t": 3.46,
+       "alpha": 0.3
+      },
+      {
+       "t": 3.66,
+       "alpha": 0.3
+      },
+      {
+       "t": 3.86,
+       "alpha": 1
+      },
+      {
+       "t": 4.06,
+       "alpha": 0.3
+      },
+      {
+       "t": 4.26,
+       "alpha": 0.3
+      }
+     ],
+     "from": 1.86
+    },
+    {
+     "type": "image",
+     "id": "s2-est2",
+     "path": "arte/final/estatica-2.png",
+     "x": 110,
+     "y": 1000,
+     "w": 560,
+     "h": 562.83,
+     "keys": [
+      {
+       "t": 1.86,
+       "alpha": 0.3
+      },
+      {
+       "t": 2.06,
+       "alpha": 0.3
+      },
+      {
+       "t": 2.26,
+       "alpha": 1
+      },
+      {
+       "t": 2.46,
+       "alpha": 0.3
+      },
+      {
+       "t": 2.66,
+       "alpha": 0.3
+      },
+      {
+       "t": 2.86,
+       "alpha": 1
+      },
+      {
+       "t": 3.06,
+       "alpha": 0.3
+      },
+      {
+       "t": 3.26,
+       "alpha": 0.3
+      },
+      {
+       "t": 3.46,
+       "alpha": 1
+      },
+      {
+       "t": 3.66,
+       "alpha": 0.3
+      },
+      {
+       "t": 3.86,
+       "alpha": 0.3
+      },
+      {
+       "t": 4.06,
+       "alpha": 1
+      },
+      {
+       "t": 4.26,
+       "alpha": 0.3
+      }
+     ],
+     "from": 1.86
+    },
+    {
+     "type": "image",
+     "id": "s2-control",
+     "path": "arte/final/char-control.png",
+     "x": 650,
+     "y": 760,
+     "w": 420,
+     "h": 857.62,
+     "keys": [
+      {
+       "t": 0,
+       "angle": 0,
+       "x": 650.0,
+       "y": 760.0
+      },
+      {
+       "t": 0.38,
+       "angle": 0,
+       "x": 650.0,
+       "y": 760.0
+      },
+      {
+       "t": 0.5,
+       "angle": -0.05,
+       "x": 607.4,
+       "y": 771.57
+      },
+      {
+       "t": 0.68,
+       "angle": 0,
+       "x": 650.0,
+       "y": 760.0
+      },
+      {
+       "t": 0.78,
+       "angle": 0,
+       "x": 650.0,
+       "y": 760.0
+      },
+      {
+       "t": 0.9,
+       "angle": -0.05,
+       "x": 607.4,
+       "y": 771.57
+      },
+      {
+       "t": 1.08,
+       "angle": 0,
+       "x": 650.0,
+       "y": 760.0
+      },
+      {
+       "t": 1.6,
+       "angle": 0,
+       "x": 650.0,
+       "y": 760.0
+      },
+      {
+       "t": 1.72,
+       "angle": -0.05,
+       "x": 607.4,
+       "y": 771.57
+      },
+      {
+       "t": 1.9,
+       "angle": 0,
+       "x": 650.0,
+       "y": 760.0
+      },
+      {
+       "t": 2.5,
+       "angle": 0,
+       "x": 650.0,
+       "y": 760.0
+      },
+      {
+       "t": 3.2,
+       "angle": 0.05,
+       "x": 693.13,
+       "y": 750.58
+      }
+     ],
+     "motion": {
+      "role": "actor",
+      "reason": "Aprieta el control una y otra vez y después se echa atrás, frustrado, ante la lluvia gris"
+     }
+    }
+   ],
+   "portrait": {
+    "intent": "La tele a la izquierda cambia de canal con cada apretón del control del personaje, a la derecha, hasta que solo queda la lluvia gris.",
+    "background_ids": [],
+    "regions": [
+     {
+      "id": "s2-titulo",
+      "role": "information",
+      "layer_ids": [
+       "s2-h1"
+      ],
+      "region": {
+       "x": 90,
+       "y": 200,
+       "w": 600,
+       "h": 150
+      },
+      "intent": "Título escrito a mano \"Sin señal\" que anuncia el problema de la escena."
+     },
+     {
+      "id": "s2-tele",
+      "role": "prop",
+      "layer_ids": [
+       "s2-tv",
+       "s2-canal0",
+       "s2-canal1",
+       "s2-canal2",
+       "s2-est0",
+       "s2-est1",
+       "s2-est2"
+      ],
+      "region": {
+       "x": 90,
+       "y": 980,
+       "w": 610,
+       "h": 640
+      },
+      "intent": "Tele donde se ven los canales cambiar y después la lluvia gris."
+     },
+     {
+      "id": "s2-actor",
+      "role": "actor",
+      "layer_ids": [
+       "s2-control"
+      ],
+      "region": {
+       "x": 560,
+       "y": 690,
+       "w": 565,
+       "h": 985
+      },
+      "intent": "Personaje con el control, incluido el gesto hacia atrás."
+     }
+    ]
+   }
+  },
+  {
+   "start": 9.120000000000001,
+   "end": 13.9,
+   "layers": [
+    {
+     "type": "text",
+     "id": "s3-h1",
+     "text": "¿De dónde venía?",
+     "x": 100,
+     "y": 220,
+     "size": 96,
+     "color": "#191916",
+     "bold": true,
+     "w": 1000
+    },
+    {
+     "type": "image",
+     "id": "s3-tv",
+     "path": "arte/final/tele.png",
+     "x": 360,
+     "y": 1110,
+     "w": 540,
+     "h": 542.73,
+     "keys": [
+      {
+       "t": 0,
+       "x": 160
+      },
+      {
+       "t": 0.5,
+       "x": 360
+      }
+     ],
+     "motion": {
+      "role": "prop",
+      "reason": "La tele entra al centro del diagrama para recibir las fuentes del ruido"
+     }
+    },
+    {
+     "type": "image",
+     "id": "s3-est0",
+     "path": "arte/final/estatica-0.png",
+     "x": 360,
+     "y": 1110,
+     "w": 540,
+     "h": 542.73,
+     "keys": [
+      {
+       "t": 0,
+       "alpha": 1,
+       "y": 1110
+      },
+      {
+       "t": 0.2,
+       "alpha": 0.3,
+       "y": 1110
+      },
+      {
+       "t": 0.4,
+       "alpha": 0.3,
+       "y": 1110
+      },
+      {
+       "t": 0.6,
+       "alpha": 1,
+       "y": 1110
+      },
+      {
+       "t": 0.8,
+       "alpha": 0.3,
+       "y": 1110
+      },
+      {
+       "t": 1.0,
+       "alpha": 0.3,
+       "y": 1110
+      },
+      {
+       "t": 1.2,
+       "alpha": 1,
+       "y": 1110
+      },
+      {
+       "t": 1.4,
+       "alpha": 0.3,
+       "y": 1110
+      },
+      {
+       "t": 1.6,
+       "alpha": 0.3,
+       "y": 1110
+      },
+      {
+       "t": 1.8,
+       "alpha": 1,
+       "y": 1110
+      },
+      {
+       "t": 2.0,
+       "alpha": 0.3,
+       "y": 1110
+      },
+      {
+       "t": 2.2,
+       "alpha": 0.3,
+       "y": 1110
+      },
+      {
+       "t": 2.4,
+       "alpha": 1,
+       "y": 1110
+      },
+      {
+       "t": 2.6,
+       "alpha": 0.3,
+       "y": 1110
+      },
+      {
+       "t": 2.8,
+       "alpha": 0.3,
+       "y": 1110
+      },
+      {
+       "t": 3.0,
+       "alpha": 1,
+       "y": 1110
+      },
+      {
+       "t": 3.2,
+       "alpha": 0.3,
+       "y": 1110
+      },
+      {
+       "t": 3.4,
+       "alpha": 0.3,
+       "y": 1110
+      },
+      {
+       "t": 3.6,
+       "alpha": 1,
+       "y": 1110
+      },
+      {
+       "t": 3.8,
+       "alpha": 0.3,
+       "y": 1110
+      },
+      {
+       "t": 4.0,
+       "alpha": 0.3,
+       "y": 1110
+      },
+      {
+       "t": 4.2,
+       "alpha": 1,
+       "y": 1110
+      },
+      {
+       "t": 4.4,
+       "alpha": 0.3,
+       "y": 1110
+      },
+      {
+       "t": 4.6,
+       "alpha": 0.3,
+       "y": 1110
+      }
+     ],
+     "from": 0.5
+    },
+    {
+     "type": "image",
+     "id": "s3-est1",
+     "path": "arte/final/estatica-1.png",
+     "x": 360,
+     "y": 1110,
+     "w": 540,
+     "h": 542.73,
+     "keys": [
+      {
+       "t": 0,
+       "alpha": 0.3,
+       "y": 1110
+      },
+      {
+       "t": 0.2,
+       "alpha": 1,
+       "y": 1110
+      },
+      {
+       "t": 0.4,
+       "alpha": 0.3,
+       "y": 1110
+      },
+      {
+       "t": 0.6,
+       "alpha": 0.3,
+       "y": 1110
+      },
+      {
+       "t": 0.8,
+       "alpha": 1,
+       "y": 1110
+      },
+      {
+       "t": 1.0,
+       "alpha": 0.3,
+       "y": 1110
+      },
+      {
+       "t": 1.2,
+       "alpha": 0.3,
+       "y": 1110
+      },
+      {
+       "t": 1.4,
+       "alpha": 1,
+       "y": 1110
+      },
+      {
+       "t": 1.6,
+       "alpha": 0.3,
+       "y": 1110
+      },
+      {
+       "t": 1.8,
+       "alpha": 0.3,
+       "y": 1110
+      },
+      {
+       "t": 2.0,
+       "alpha": 1,
+       "y": 1110
+      },
+      {
+       "t": 2.2,
+       "alpha": 0.3,
+       "y": 1110
+      },
+      {
+       "t": 2.4,
+       "alpha": 0.3,
+       "y": 1110
+      },
+      {
+       "t": 2.6,
+       "alpha": 1,
+       "y": 1110
+      },
+      {
+       "t": 2.8,
+       "alpha": 0.3,
+       "y": 1110
+      },
+      {
+       "t": 3.0,
+       "alpha": 0.3,
+       "y": 1110
+      },
+      {
+       "t": 3.2,
+       "alpha": 1,
+       "y": 1110
+      },
+      {
+       "t": 3.4,
+       "alpha": 0.3,
+       "y": 1110
+      },
+      {
+       "t": 3.6,
+       "alpha": 0.3,
+       "y": 1110
+      },
+      {
+       "t": 3.8,
+       "alpha": 1,
+       "y": 1110
+      },
+      {
+       "t": 4.0,
+       "alpha": 0.3,
+       "y": 1110
+      },
+      {
+       "t": 4.2,
+       "alpha": 0.3,
+       "y": 1110
+      },
+      {
+       "t": 4.4,
+       "alpha": 1,
+       "y": 1110
+      },
+      {
+       "t": 4.6,
+       "alpha": 0.3,
+       "y": 1110
+      }
+     ],
+     "from": 0.5
+    },
+    {
+     "type": "image",
+     "id": "s3-est2",
+     "path": "arte/final/estatica-2.png",
+     "x": 360,
+     "y": 1110,
+     "w": 540,
+     "h": 542.73,
+     "keys": [
+      {
+       "t": 0,
+       "alpha": 0.3,
+       "y": 1110
+      },
+      {
+       "t": 0.2,
+       "alpha": 0.3,
+       "y": 1110
+      },
+      {
+       "t": 0.4,
+       "alpha": 1,
+       "y": 1110
+      },
+      {
+       "t": 0.6,
+       "alpha": 0.3,
+       "y": 1110
+      },
+      {
+       "t": 0.8,
+       "alpha": 0.3,
+       "y": 1110
+      },
+      {
+       "t": 1.0,
+       "alpha": 1,
+       "y": 1110
+      },
+      {
+       "t": 1.2,
+       "alpha": 0.3,
+       "y": 1110
+      },
+      {
+       "t": 1.4,
+       "alpha": 0.3,
+       "y": 1110
+      },
+      {
+       "t": 1.6,
+       "alpha": 1,
+       "y": 1110
+      },
+      {
+       "t": 1.8,
+       "alpha": 0.3,
+       "y": 1110
+      },
+      {
+       "t": 2.0,
+       "alpha": 0.3,
+       "y": 1110
+      },
+      {
+       "t": 2.2,
+       "alpha": 1,
+       "y": 1110
+      },
+      {
+       "t": 2.4,
+       "alpha": 0.3,
+       "y": 1110
+      },
+      {
+       "t": 2.6,
+       "alpha": 0.3,
+       "y": 1110
+      },
+      {
+       "t": 2.8,
+       "alpha": 1,
+       "y": 1110
+      },
+      {
+       "t": 3.0,
+       "alpha": 0.3,
+       "y": 1110
+      },
+      {
+       "t": 3.2,
+       "alpha": 0.3,
+       "y": 1110
+      },
+      {
+       "t": 3.4,
+       "alpha": 1,
+       "y": 1110
+      },
+      {
+       "t": 3.6,
+       "alpha": 0.3,
+       "y": 1110
+      },
+      {
+       "t": 3.8,
+       "alpha": 0.3,
+       "y": 1110
+      },
+      {
+       "t": 4.0,
+       "alpha": 1,
+       "y": 1110
+      },
+      {
+       "t": 4.2,
+       "alpha": 0.3,
+       "y": 1110
+      },
+      {
+       "t": 4.4,
+       "alpha": 0.3,
+       "y": 1110
+      },
+      {
+       "t": 4.6,
+       "alpha": 1,
+       "y": 1110
+      }
+     ],
+     "from": 0.5
+    },
+    {
+     "type": "image",
+     "id": "s3-enchufe",
+     "path": "arte/final/enchufe.png",
+     "x": 110,
+     "y": 470,
+     "w": 230,
+     "h": 325.53,
+     "keys": [
+      {
+       "t": 0,
+       "y": 410,
+       "alpha": 0
+      },
+      {
+       "t": 1.21,
+       "y": 410,
+       "alpha": 0
+      },
+      {
+       "t": 1.22,
+       "y": 410,
+       "alpha": 1
+      },
+      {
+       "t": 1.57,
+       "y": 470,
+       "alpha": 1
+      }
+     ],
+     "motion": {
+      "role": "information",
+      "reason": "Aparece la fuente \"aparatos\" justo cuando se nombra"
+     }
+    },
+    {
+     "type": "text",
+     "id": "s3-enchufe-lbl",
+     "text": "aparatos",
+     "x": 100,
+     "y": 830,
+     "size": 58,
+     "color": "#6f7378",
+     "bold": true,
+     "w": 1000,
+     "from": 1.42
+    },
+    {
+     "type": "arrow",
+     "id": "s3-enchufe-fl",
+     "x": 225.0,
+     "y": 910,
+     "w": 427.87,
+     "angle": 0.9184,
+     "lineWidth": 4,
+     "color": "#191916",
+     "keys": [
+      {
+       "t": 0,
+       "progress": 0
+      },
+      {
+       "t": 1.57,
+       "progress": 0
+      },
+      {
+       "t": 2.07,
+       "progress": 1
+      }
+     ],
+     "motion": {
+      "role": "information",
+      "reason": "Une \"aparatos\" con la tele"
+     }
+    },
+    {
+     "type": "image",
+     "id": "s3-nube",
+     "path": "arte/final/nube.png",
+     "x": 480,
+     "y": 420,
+     "w": 300,
+     "h": 310.8,
+     "keys": [
+      {
+       "t": 0,
+       "y": 360,
+       "alpha": 0
+      },
+      {
+       "t": 2.75,
+       "y": 360,
+       "alpha": 0
+      },
+      {
+       "t": 2.76,
+       "y": 360,
+       "alpha": 1
+      },
+      {
+       "t": 3.11,
+       "y": 420,
+       "alpha": 1
+      }
+     ],
+     "motion": {
+      "role": "information",
+      "reason": "Aparece la fuente \"atmósfera\" justo cuando se nombra"
+     }
+    },
+    {
+     "type": "text",
+     "id": "s3-nube-lbl",
+     "text": "atmósfera",
+     "x": 470,
+     "y": 760,
+     "size": 58,
+     "color": "#6f7378",
+     "bold": true,
+     "w": 1000,
+     "from": 2.96
+    },
+    {
+     "type": "arrow",
+     "id": "s3-nube-fl",
+     "x": 630.0,
+     "y": 840,
+     "w": 410.01,
+     "angle": 1.5793,
+     "lineWidth": 4,
+     "color": "#191916",
+     "keys": [
+      {
+       "t": 0,
+       "progress": 0
+      },
+      {
+       "t": 3.11,
+       "progress": 0
+      },
+      {
+       "t": 3.61,
+       "progress": 1
+      }
+     ],
+     "motion": {
+      "role": "information",
+      "reason": "Une \"atmósfera\" con la tele"
+     }
+    },
+    {
+     "type": "image",
+     "id": "s3-tele",
+     "path": "arte/final/tele.png",
+     "x": 890,
+     "y": 540,
+     "w": 200,
+     "h": 201.01,
+     "keys": [
+      {
+       "t": 0,
+       "y": 480,
+       "alpha": 0
+      },
+      {
+       "t": 3.75,
+       "y": 480,
+       "alpha": 0
+      },
+      {
+       "t": 3.76,
+       "y": 480,
+       "alpha": 1
+      },
+      {
+       "t": 4.11,
+       "y": 540,
+       "alpha": 1
+      }
+     ],
+     "motion": {
+      "role": "information",
+      "reason": "Aparece la fuente \"la tele\" justo cuando se nombra"
+     }
+    },
+    {
+     "type": "text",
+     "id": "s3-tele-lbl",
+     "text": "la tele",
+     "x": 890,
+     "y": 760,
+     "size": 58,
+     "color": "#6f7378",
+     "bold": true,
+     "w": 1000,
+     "from": 3.96
+    },
+    {
+     "type": "arrow",
+     "id": "s3-tele-fl",
+     "x": 990.0,
+     "y": 840,
+     "w": 473.82,
+     "angle": 2.0958,
+     "lineWidth": 4,
+     "color": "#191916",
+     "keys": [
+      {
+       "t": 0,
+       "progress": 0
+      },
+      {
+       "t": 4.11,
+       "progress": 0
+      },
+      {
+       "t": 4.61,
+       "progress": 1
+      }
+     ],
+     "motion": {
+      "role": "information",
+      "reason": "Une \"la tele\" con la tele"
+     }
+    }
+   ],
+   "portrait": {
+    "intent": "Diagrama vertical: tres fuentes arriba aparecen en el orden en que se nombran y bajan con flechas a una sola tele abajo.",
+    "background_ids": [],
+    "regions": [
+     {
+      "id": "s3-titulo",
+      "role": "information",
+      "layer_ids": [
+       "s3-h1"
+      ],
+      "region": {
+       "x": 90,
+       "y": 200,
+       "w": 800,
+       "h": 150
+      },
+      "intent": "Pregunta escrita a mano que abre el diagrama de las fuentes del ruido."
+     },
+     {
+      "id": "s3-tele",
+      "role": "prop",
+      "layer_ids": [
+       "s3-tv",
+       "s3-est0",
+       "s3-est1",
+       "s3-est2"
+      ],
+      "region": {
+       "x": 130,
+       "y": 1090,
+       "w": 800,
+       "h": 588
+      },
+      "intent": "Tele de destino con su nieve."
+     },
+     {
+      "id": "s3-r-enchufe",
+      "role": "information",
+      "layer_ids": [
+       "s3-enchufe",
+       "s3-enchufe-lbl",
+       "s3-enchufe-fl"
+      ],
+      "region": {
+       "x": 78,
+       "y": 380,
+       "w": 464.75,
+       "h": 910
+      },
+      "intent": "Fuente \"aparatos\", su rótulo y su flecha hasta la tele."
+     },
+     {
+      "id": "s3-r-nube",
+      "role": "information",
+      "layer_ids": [
+       "s3-nube",
+       "s3-nube-lbl",
+       "s3-nube-fl"
+      ],
+      "region": {
+       "x": 430,
+       "y": 330,
+       "w": 390,
+       "h": 960
+      },
+      "intent": "Fuente \"atmósfera\", su rótulo y su flecha hasta la tele."
+     },
+     {
+      "id": "s3-r-tele",
+      "role": "information",
+      "layer_ids": [
+       "s3-tele",
+       "s3-tele-lbl",
+       "s3-tele-fl"
+      ],
+      "region": {
+       "x": 712.5,
+       "y": 450,
+       "w": 412.5,
+       "h": 840
+      },
+      "intent": "Fuente \"la tele\", su rótulo y su flecha hasta la tele."
+     }
+    ]
+   }
+  },
+  {
+   "start": 13.9,
+   "end": 18.25,
+   "layers": [
+    {
+     "type": "text",
+     "id": "s4-h1",
+     "text": "Mucho más lejos",
+     "x": 100,
+     "y": 220,
+     "size": 96,
+     "color": "#191916",
+     "bold": true,
+     "w": 1000
+    },
+    {
+     "type": "underline",
+     "id": "s4-sub",
+     "x": 105,
+     "y": 345,
+     "w": 520,
+     "lineWidth": 7,
+     "color": "#d94b3d",
+     "keys": [
+      {
+       "t": 0,
+       "progress": 0
+      },
+      {
+       "t": 2.38,
+       "progress": 0
+      },
+      {
+       "t": 3.0,
+       "progress": 1
+      }
+     ],
+     "motion": {
+      "role": "information",
+      "reason": "Subraya \"mucho más lejos\" mientras se dice"
+     }
+    },
+    {
+     "type": "image",
+     "id": "s4-tv",
+     "path": "arte/final/tele.png",
+     "x": 130,
+     "y": 1290,
+     "w": 360,
+     "h": 361.82
+    },
+    {
+     "type": "image",
+     "id": "s4-est0",
+     "path": "arte/final/estatica-0.png",
+     "x": 130,
+     "y": 1290,
+     "w": 360,
+     "h": 361.82,
+     "keys": [
+      {
+       "t": 0,
+       "alpha": 1
+      },
+      {
+       "t": 0.2,
+       "alpha": 0.3
+      },
+      {
+       "t": 0.4,
+       "alpha": 0.3
+      },
+      {
+       "t": 0.6,
+       "alpha": 1
+      },
+      {
+       "t": 0.8,
+       "alpha": 0.3
+      },
+      {
+       "t": 1.0,
+       "alpha": 0.3
+      },
+      {
+       "t": 1.2,
+       "alpha": 1
+      },
+      {
+       "t": 1.4,
+       "alpha": 0.3
+      },
+      {
+       "t": 1.6,
+       "alpha": 0.3
+      },
+      {
+       "t": 1.8,
+       "alpha": 1
+      },
+      {
+       "t": 2.0,
+       "alpha": 0.3
+      },
+      {
+       "t": 2.2,
+       "alpha": 0.3
+      },
+      {
+       "t": 2.4,
+       "alpha": 1
+      },
+      {
+       "t": 2.6,
+       "alpha": 0.3
+      },
+      {
+       "t": 2.8,
+       "alpha": 0.3
+      },
+      {
+       "t": 3.0,
+       "alpha": 1
+      },
+      {
+       "t": 3.2,
+       "alpha": 0.3
+      },
+      {
+       "t": 3.4,
+       "alpha": 0.3
+      },
+      {
+       "t": 3.6,
+       "alpha": 1
+      },
+      {
+       "t": 3.8,
+       "alpha": 0.3
+      },
+      {
+       "t": 4.0,
+       "alpha": 0.3
+      },
+      {
+       "t": 4.2,
+       "alpha": 1
+      }
+     ],
+     "from": 0
+    },
+    {
+     "type": "image",
+     "id": "s4-est1",
+     "path": "arte/final/estatica-1.png",
+     "x": 130,
+     "y": 1290,
+     "w": 360,
+     "h": 361.82,
+     "keys": [
+      {
+       "t": 0,
+       "alpha": 0.3
+      },
+      {
+       "t": 0.2,
+       "alpha": 1
+      },
+      {
+       "t": 0.4,
+       "alpha": 0.3
+      },
+      {
+       "t": 0.6,
+       "alpha": 0.3
+      },
+      {
+       "t": 0.8,
+       "alpha": 1
+      },
+      {
+       "t": 1.0,
+       "alpha": 0.3
+      },
+      {
+       "t": 1.2,
+       "alpha": 0.3
+      },
+      {
+       "t": 1.4,
+       "alpha": 1
+      },
+      {
+       "t": 1.6,
+       "alpha": 0.3
+      },
+      {
+       "t": 1.8,
+       "alpha": 0.3
+      },
+      {
+       "t": 2.0,
+       "alpha": 1
+      },
+      {
+       "t": 2.2,
+       "alpha": 0.3
+      },
+      {
+       "t": 2.4,
+       "alpha": 0.3
+      },
+      {
+       "t": 2.6,
+       "alpha": 1
+      },
+      {
+       "t": 2.8,
+       "alpha": 0.3
+      },
+      {
+       "t": 3.0,
+       "alpha": 0.3
+      },
+      {
+       "t": 3.2,
+       "alpha": 1
+      },
+      {
+       "t": 3.4,
+       "alpha": 0.3
+      },
+      {
+       "t": 3.6,
+       "alpha": 0.3
+      },
+      {
+       "t": 3.8,
+       "alpha": 1
+      },
+      {
+       "t": 4.0,
+       "alpha": 0.3
+      },
+      {
+       "t": 4.2,
+       "alpha": 0.3
+      }
+     ],
+     "from": 0
+    },
+    {
+     "type": "image",
+     "id": "s4-est2",
+     "path": "arte/final/estatica-2.png",
+     "x": 130,
+     "y": 1290,
+     "w": 360,
+     "h": 361.82,
+     "keys": [
+      {
+       "t": 0,
+       "alpha": 0.3
+      },
+      {
+       "t": 0.2,
+       "alpha": 0.3
+      },
+      {
+       "t": 0.4,
+       "alpha": 1
+      },
+      {
+       "t": 0.6,
+       "alpha": 0.3
+      },
+      {
+       "t": 0.8,
+       "alpha": 0.3
+      },
+      {
+       "t": 1.0,
+       "alpha": 1
+      },
+      {
+       "t": 1.2,
+       "alpha": 0.3
+      },
+      {
+       "t": 1.4,
+       "alpha": 0.3
+      },
+      {
+       "t": 1.6,
+       "alpha": 1
+      },
+      {
+       "t": 1.8,
+       "alpha": 0.3
+      },
+      {
+       "t": 2.0,
+       "alpha": 0.3
+      },
+      {
+       "t": 2.2,
+       "alpha": 1
+      },
+      {
+       "t": 2.4,
+       "alpha": 0.3
+      },
+      {
+       "t": 2.6,
+       "alpha": 0.3
+      },
+      {
+       "t": 2.8,
+       "alpha": 1
+      },
+      {
+       "t": 3.0,
+       "alpha": 0.3
+      },
+      {
+       "t": 3.2,
+       "alpha": 0.3
+      },
+      {
+       "t": 3.4,
+       "alpha": 1
+      },
+      {
+       "t": 3.6,
+       "alpha": 0.3
+      },
+      {
+       "t": 3.8,
+       "alpha": 0.3
+      },
+      {
+       "t": 4.0,
+       "alpha": 1
+      },
+      {
+       "t": 4.2,
+       "alpha": 0.3
+      }
+     ],
+     "from": 0
+    },
+    {
+     "type": "image",
+     "id": "s4-bang",
+     "path": "arte/final/bigbang.png",
+     "x": 0,
+     "y": 0,
+     "w": 100,
+     "keys": [
+      {
+       "t": 0,
+       "x": 205.0,
+       "y": 518.57,
+       "w": 90,
+       "alpha": 0
+      },
+      {
+       "t": 0.31,
+       "x": 205.0,
+       "y": 518.57,
+       "w": 90,
+       "alpha": 0
+      },
+      {
+       "t": 0.32,
+       "x": 205.0,
+       "y": 518.57,
+       "w": 90,
+       "alpha": 1
+      },
+      {
+       "t": 0.62,
+       "x": 205.0,
+       "y": 518.57,
+       "w": 90,
+       "alpha": 1
+      },
+      {
+       "t": 1.36,
+       "x": 165.0,
+       "y": 481.74,
+       "w": 170,
+       "alpha": 1
+      }
+     ],
+     "motion": {
+      "role": "prop",
+      "reason": "Muy lejos aparece el origen de esa pequeña parte"
+     }
+    },
+    {
+     "type": "line",
+     "id": "s4-camino",
+     "points": [
+      [
+       260,
+       650
+      ],
+      [
+       290,
+       900
+      ],
+      [
+       310.0,
+       1350
+      ]
+     ],
+     "lineWidth": 4,
+     "color": "#d94b3d",
+     "keys": [
+      {
+       "t": 0,
+       "progress": 0
+      },
+      {
+       "t": 1.68,
+       "progress": 0
+      },
+      {
+       "t": 2.58,
+       "progress": 1
+      }
+     ],
+     "motion": {
+      "role": "information",
+      "reason": "El largo camino desde lo lejano hasta la tele"
+     }
+    },
+    {
+     "type": "image",
+     "id": "s4-arriba",
+     "path": "arte/final/char-arriba.png",
+     "x": 700,
+     "y": 780,
+     "w": 380,
+     "h": 860.53,
+     "keys": [
+      {
+       "t": 0,
+       "y": 800
+      },
+      {
+       "t": 0.4,
+       "y": 800
+      },
+      {
+       "t": 0.65,
+       "y": 760
+      },
+      {
+       "t": 1.68,
+       "y": 780
+      },
+      {
+       "t": 2.76,
+       "y": 750
+      }
+     ],
+     "motion": {
+      "role": "actor",
+      "reason": "Se para en puntas de pie señalando hacia lo lejos"
+     }
+    }
+   ],
+   "portrait": {
+    "intent": "El origen lejano arriba a la izquierda y la tele chica abajo, unidos por un camino rojo; el personaje a la derecha señala hacia lo lejos.",
+    "background_ids": [],
+    "regions": [
+     {
+      "id": "s4-titulo",
+      "role": "information",
+      "layer_ids": [
+       "s4-h1",
+       "s4-sub"
+      ],
+      "region": {
+       "x": 90,
+       "y": 200,
+       "w": 640,
+       "h": 180
+      },
+      "intent": "Título \"Mucho más lejos\" y su subrayado rojo completos."
+     },
+     {
+      "id": "s4-tele",
+      "role": "prop",
+      "layer_ids": [
+       "s4-tv",
+       "s4-est0",
+       "s4-est1",
+       "s4-est2"
+      ],
+      "region": {
+       "x": 110,
+       "y": 1270,
+       "w": 400,
+       "h": 400
+      },
+      "intent": "Tele chica con nieve: el destino de la luz que llega de lejos."
+     },
+     {
+      "id": "s4-lejos",
+      "role": "information",
+      "layer_ids": [
+       "s4-bang",
+       "s4-camino"
+      ],
+      "region": {
+       "x": 120,
+       "y": 420,
+       "w": 420,
+       "h": 960
+      },
+      "intent": "Origen lejano y camino completo hasta la tele."
+     },
+     {
+      "id": "s4-actor",
+      "role": "actor",
+      "layer_ids": [
+       "s4-arriba"
+      ],
+      "region": {
+       "x": 640,
+       "y": 700,
+       "w": 485,
+       "h": 975
+      },
+      "intent": "Personaje entero, también en puntas de pie."
+     }
+    ]
+   }
+  }
+ ],
+ "sfx": [
+  {
+   "kind": "file",
+   "path": "sfx/estatica-tv-sintetizada.wav",
+   "time": 0.74,
+   "gain": 0.04,
+   "duration": 3.96,
+   "fadeOut": 0.3
+  },
+  {
+   "kind": "file",
+   "path": "sfx/audio/artisticdude-swishes/swish-1.wav",
+   "time": 3.58,
+   "gain": 0.18
+  },
+  {
+   "kind": "file",
+   "path": "sfx/audio/kenney-interface/click_002.ogg",
+   "time": 5.16,
+   "gain": 0.45
+  },
+  {
+   "kind": "file",
+   "path": "sfx/audio/kenney-interface/click_002.ogg",
+   "time": 5.56,
+   "gain": 0.45
+  },
+  {
+   "kind": "file",
+   "path": "sfx/audio/kenney-interface/click_002.ogg",
+   "time": 6.38,
+   "gain": 0.45
+  },
+  {
+   "kind": "file",
+   "path": "sfx/estatica-tv-sintetizada.wav",
+   "time": 6.56,
+   "gain": 0.05,
+   "duration": 2.56,
+   "fadeIn": 0.1,
+   "fadeOut": 0.3
+  },
+  {
+   "kind": "file",
+   "path": "sfx/audio/kenney-rpg/bookFlip1.ogg",
+   "time": 10.34,
+   "gain": 0.35
+  },
+  {
+   "kind": "file",
+   "path": "sfx/audio/kenney-rpg/bookFlip2.ogg",
+   "time": 11.88,
+   "gain": 0.35
+  },
+  {
+   "kind": "file",
+   "path": "sfx/audio/kenney-rpg/bookFlip1.ogg",
+   "time": 12.88,
+   "gain": 0.35
+  },
+  {
+   "kind": "file",
+   "path": "sfx/audio/kenney-interface/tick_002.ogg",
+   "time": 14.52,
+   "gain": 0.35
+  },
+  {
+   "kind": "file",
+   "path": "sfx/audio/artisticdude-swishes/swish-1.wav",
+   "time": 15.58,
+   "gain": 0.15
+  }
+ ],
+ "ambience": [
+  {
+   "path": "sfx/tono-ambiente-sintetizado.wav",
+   "start": 0,
+   "end": 18.25,
+   "gain": 0.02,
+   "fadeIn": 1,
+   "fadeOut": 1
+  }
+ ],
+ "music": {
+  "path": "sfx/audio/music/bgm-cipher.mp3",
+  "gain": 0.018
+ },
+ "reference_review": {
+  "author_id": "fabrica-director-claude",
+  "capability": {
+   "mode": "sample_target",
+   "environment": "Contenedor Linux en la nube: Node 22, FFmpeg 6.1, @napi-rs/canvas, runtime B1-B4 de la skill (commit f7604b4); arte con Cloudflare Workers AI FLUX.2 klein 9B (gratis) con las referencias oficiales de B1",
+   "limitations": [
+    "Las referencias de B1 se envían achicadas a menos de 512 px (límite de Cloudflare)",
+    "Fuente Caveat incluida en lugar de Chalkboard (no se redistribuye)",
+    "Poses como imágenes enteras: el gesto se logra cambiando de pose y con giros/saltos de la imagen, no con brazos articulados"
+   ]
+  }
+ },
+ "portrait": {
+  "safe_area": {
+   "left": 0.06,
+   "right": 0.12,
+   "top": 0.08,
+   "bottom": 0.18
+  }
+ }
+}
