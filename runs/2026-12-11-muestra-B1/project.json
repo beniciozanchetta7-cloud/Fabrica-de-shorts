@@ -87,7 +87,7 @@
      "text": "La nieve de la tele",
      "x": 100,
      "y": 220,
-     "size": 96,
+     "size": 128,
      "color": "#191916",
      "bold": true,
      "w": 1000
@@ -97,8 +97,8 @@
      "id": "s1-h2",
      "text": "…y el Big Bang",
      "x": 100,
-     "y": 330,
-     "size": 96,
+     "y": 360,
+     "size": 128,
      "color": "#d94b3d",
      "bold": true,
      "w": 1000,
@@ -544,7 +544,7 @@
        "x": 90,
        "y": 200,
        "w": 1030,
-       "h": 260
+       "h": 340
       },
       "intent": "Título a mano y su remate rojo \"…y el Big Bang\" completos."
      },
@@ -608,7 +608,7 @@
      "text": "Sin señal",
      "x": 100,
      "y": 220,
-     "size": 96,
+     "size": 128,
      "color": "#191916",
      "bold": true,
      "w": 1000
@@ -954,8 +954,8 @@
       "region": {
        "x": 90,
        "y": 200,
-       "w": 600,
-       "h": 150
+       "w": 700,
+       "h": 190
       },
       "intent": "Título escrito a mano \"Sin señal\" que anuncia el problema de la escena."
      },
@@ -1006,7 +1006,7 @@
      "text": "¿De dónde venía?",
      "x": 100,
      "y": 220,
-     "size": 96,
+     "size": 128,
      "color": "#191916",
      "bold": true,
      "w": 1000
@@ -1471,8 +1471,8 @@
      "text": "aparatos",
      "x": 100,
      "y": 830,
-     "size": 58,
-     "color": "#6f7378",
+     "size": 62,
+     "color": "#3d4046",
      "bold": true,
      "w": 1000,
      "from": 1.42
@@ -1481,9 +1481,9 @@
      "type": "arrow",
      "id": "s3-enchufe-fl",
      "x": 225.0,
-     "y": 910,
-     "w": 427.87,
-     "angle": 0.9184,
+     "y": 915,
+     "w": 452.13,
+     "angle": 0.9981,
      "lineWidth": 4,
      "color": "#191916",
      "keys": [
@@ -1492,11 +1492,11 @@
        "progress": 0
       },
       {
-       "t": 1.57,
+       "t": 1.52,
        "progress": 0
       },
       {
-       "t": 2.07,
+       "t": 1.87,
        "progress": 1
       }
      ],
@@ -1546,8 +1546,8 @@
      "text": "atmósfera",
      "x": 470,
      "y": 760,
-     "size": 58,
-     "color": "#6f7378",
+     "size": 62,
+     "color": "#3d4046",
      "bold": true,
      "w": 1000,
      "from": 2.96
@@ -1556,9 +1556,9 @@
      "type": "arrow",
      "id": "s3-nube-fl",
      "x": 630.0,
-     "y": 840,
-     "w": 410.01,
-     "angle": 1.5793,
+     "y": 845,
+     "w": 437.38,
+     "angle": 1.3869,
      "lineWidth": 4,
      "color": "#191916",
      "keys": [
@@ -1567,11 +1567,11 @@
        "progress": 0
       },
       {
-       "t": 3.11,
+       "t": 3.06,
        "progress": 0
       },
       {
-       "t": 3.61,
+       "t": 3.41,
        "progress": 1
       }
      ],
@@ -1584,7 +1584,7 @@
      "type": "image",
      "id": "s3-tele",
      "path": "arte/final/tele.png",
-     "x": 890,
+     "x": 860,
      "y": 540,
      "w": 200,
      "h": 201.01,
@@ -1612,17 +1612,17 @@
      ],
      "motion": {
       "role": "information",
-      "reason": "Aparece la fuente \"la tele\" justo cuando se nombra"
+      "reason": "Aparece la fuente \"la propia tele\" justo cuando se nombra"
      }
     },
     {
      "type": "text",
      "id": "s3-tele-lbl",
-     "text": "la tele",
-     "x": 890,
+     "text": "la propia tele",
+     "x": 830,
      "y": 760,
-     "size": 58,
-     "color": "#6f7378",
+     "size": 62,
+     "color": "#3d4046",
      "bold": true,
      "w": 1000,
      "from": 3.96
@@ -1630,10 +1630,10 @@
     {
      "type": "arrow",
      "id": "s3-tele-fl",
-     "x": 990.0,
-     "y": 840,
-     "w": 473.82,
-     "angle": 2.0958,
+     "x": 960.0,
+     "y": 845,
+     "w": 484.66,
+     "angle": 1.9513,
      "lineWidth": 4,
      "color": "#191916",
      "keys": [
@@ -1642,17 +1642,17 @@
        "progress": 0
       },
       {
-       "t": 4.11,
+       "t": 4.06,
        "progress": 0
       },
       {
-       "t": 4.61,
+       "t": 4.41,
        "progress": 1
       }
      ],
      "motion": {
       "role": "information",
-      "reason": "Une \"la tele\" con la tele"
+      "reason": "Une \"la propia tele\" con la tele"
      }
     }
    ],
@@ -1669,8 +1669,8 @@
       "region": {
        "x": 90,
        "y": 200,
-       "w": 800,
-       "h": 150
+       "w": 1030,
+       "h": 190
       },
       "intent": "Pregunta escrita a mano que abre el diagrama de las fuentes del ruido."
      },
@@ -1702,8 +1702,8 @@
       "region": {
        "x": 78,
        "y": 380,
-       "w": 464.75,
-       "h": 910
+       "w": 450,
+       "h": 955
       },
       "intent": "Fuente \"aparatos\", su rótulo y su flecha hasta la tele."
      },
@@ -1719,7 +1719,7 @@
        "x": 430,
        "y": 330,
        "w": 390,
-       "h": 960
+       "h": 985
       },
       "intent": "Fuente \"atmósfera\", su rótulo y su flecha hasta la tele."
      },
@@ -1732,12 +1732,12 @@
        "s3-tele-fl"
       ],
       "region": {
-       "x": 712.5,
+       "x": 740,
        "y": 450,
-       "w": 412.5,
-       "h": 840
+       "w": 385,
+       "h": 885
       },
-      "intent": "Fuente \"la tele\", su rótulo y su flecha hasta la tele."
+      "intent": "Fuente \"la propia tele\", su rótulo y su flecha hasta la tele."
      }
     ]
    }
@@ -1752,17 +1752,18 @@
      "text": "Mucho más lejos",
      "x": 100,
      "y": 220,
-     "size": 96,
+     "size": 128,
      "color": "#191916",
      "bold": true,
-     "w": 1000
+     "w": 1000,
+     "from": 2.38
     },
     {
      "type": "underline",
      "id": "s4-sub",
      "x": 105,
-     "y": 345,
-     "w": 520,
+     "y": 375,
+     "w": 700,
      "lineWidth": 7,
      "color": "#d94b3d",
      "keys": [
@@ -2230,8 +2231,8 @@
       "region": {
        "x": 90,
        "y": 200,
-       "w": 640,
-       "h": 180
+       "w": 900,
+       "h": 220
       },
       "intent": "Título \"Mucho más lejos\" y su subrayado rojo completos."
      },
@@ -2290,7 +2291,7 @@
    "kind": "file",
    "path": "sfx/estatica-tv-sintetizada.wav",
    "time": 0.74,
-   "gain": 0.04,
+   "gain": 0.13,
    "duration": 3.96,
    "fadeOut": 0.3
   },
@@ -2322,7 +2323,7 @@
    "kind": "file",
    "path": "sfx/estatica-tv-sintetizada.wav",
    "time": 6.56,
-   "gain": 0.05,
+   "gain": 0.15,
    "duration": 2.56,
    "fadeIn": 0.1,
    "fadeOut": 0.3

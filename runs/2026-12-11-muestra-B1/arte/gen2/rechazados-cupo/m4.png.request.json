@@ -1,0 +1,18 @@
+{
+  "provider": "cloudflare-workers-ai",
+  "model": "@cf/black-forest-labs/flux-2-klein-9b",
+  "width": 768,
+  "height": 1024,
+  "cutout": true,
+  "references": [
+    "runs/2026-12-11-muestra-B1/arte/final/char-mira.png",
+    "vendor/skill/assets/b1/character-acting-reference.png",
+    "vendor/skill/assets/b1/approved-2026-10-23-motion-sheet.png"
+  ],
+  "prompt_sha256": "9bb71626c51a1009266c7b6f11ca40c925f155b911f9baa289c66b2133d10dda",
+  "requested_at": "2026-12-11T04:55:34.579Z",
+  "request_id": "a0042274-f5da-41b3-9505-d4c53b411209",
+  "status": "failed",
+  "warning": "Un solo envío; revisar este recibo antes de reintentar",
+  "error": "Cloudflare respondió 429: [{\"message\":\"AiError: AiError: you have used up your daily free allocation of 10,000 neurons, please upgrade to Cloudflare's Workers Paid plan if you would like to continue usage. (b0bea4c0-d6bf-4e93-8bdc-30e71e4bba45)\",\"code\":4006}]"
+}
