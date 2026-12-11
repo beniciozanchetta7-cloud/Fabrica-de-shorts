@@ -1,0 +1,10 @@
+{
+  "status": "pass",
+  "stroke_count": 322,
+  "scene_count": 8,
+  "peak_simultaneous_writing": 1,
+  "overlap_seconds_per_scene_summed": 0,
+  "overlap_intervals": [],
+  "scope": "Declared real-path writing intervals only; no rendered-video, drag or perceptual-rhythm approval.",
+  "input": "/home/user/fabrica-de-shorts/runs/2026-12-11-muestra-B9/qa/strokes.json"
+}

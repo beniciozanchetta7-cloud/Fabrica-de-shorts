@@ -1,0 +1,683 @@
+{
+  "schema": 1,
+  "style": "B7",
+  "evidence_sha256": "4f40fe7800b71f1b3d149f8e24405c692144f7bc03f638aa79cd7cbf4f5fb8f6",
+  "reviewer": {
+    "id": "fabrica-revisor-independiente",
+    "method": "Revisor independiente (agente), no produjo el video. Re-revisión completa de b7-v2.mp4 (51.0 s): 204 cuadros a 4 fps en hojas de 4 s (qa/revisor-v2/sheet_*.png); tiras a 24 fps o casi en los contactos y en todo lo que se corrigió (tvon, dial, dial_zoom, far_arrive, walk, walk2, surprise, receiver, pigeons, jump, medal, return_walk, return_close, question, ending en qa/revisor-v2/); comparación con las referencias V3/V11 ya extraídas (qa/revisor/ref/); medición de los límites reales de los 52 subtítulos en el MP4; audio medido (ebur128, RMS por stem, parámetros de EndingPlan y del mix). No hubo reproducción a 1x ni escucha.",
+    "independent": true,
+    "limitations": "No puedo reproducir a 1x en tiempo real ni escuchar. full_playback, full_listening, la sincronía oída de subtítulos, sound_mix_rights y la parte musical del final quedan pending. El movimiento se juzga por tiras de cuadros consecutivos. Los derechos salen de CREDITS.md/audio-selection.json y de lo declarado por el proyecto."
+  },
+  "full_playback": {
+    "status": "pending",
+    "speed": 1,
+    "ranges": [],
+    "observations": [
+      {
+        "time": 0.0,
+        "detail": "Pending: solo cuadros (4 fps en todo el film y 24 fps en contactos); sin reproducción continua a 1x. Ver qa/revisor-v2/sheet_00.00s.png .. sheet_48.00s.png",
+        "evidence_ids": [
+          "final-video"
+        ]
+      }
+    ]
+  },
+  "full_listening": {
+    "status": "pending",
+    "speed": 1,
+    "ranges": [],
+    "observations": [
+      {
+        "time": 0.0,
+        "detail": "Pending: el revisor no puede escuchar. Medido: voz 0.2-46.0 s, I=-15.4 LUFS, true peak -4.4 dBFS, LRA 3.7 LU.",
+        "evidence_ids": [
+          "final-video",
+          "narrator"
+        ]
+      }
+    ]
+  },
+  "checks": {
+    "reference_match": {
+      "status": "pass",
+      "observations": [
+        {
+          "time": 0.6,
+          "detail": "Identidad white-C (línea fina, cabeza redonda, gorro turquesa anclado), grilla 6x nítida, paleta coherente con V3; chico en x lógico 92 junto a la tele (qa/revisor-v2/tvon.png).",
+          "evidence_ids": [
+            "tv-on"
+          ]
+        },
+        {
+          "time": 5.7,
+          "detail": "Primer plano de la perilla recompuesto: el chico entra entero en cuadro (cabeza a ~1020 px de 1080) (qa/revisor-v2/dial.png).",
+          "evidence_ids": [
+            "dial"
+          ]
+        },
+        {
+          "time": 10.0,
+          "detail": "Fuentes nativas en vertical, igual que v1 (qa/revisor-v2/sheet_08.00s.png).",
+          "evidence_ids": [
+            "sources"
+          ]
+        },
+        {
+          "time": 16.0,
+          "detail": "Punto en forma de cruz de varios px, legible; la casa ahora tiene suelo (qa/revisor-v2/far_arrive.png).",
+          "evidence_ids": [
+            "far"
+          ]
+        },
+        {
+          "time": 19.5,
+          "detail": "Estallido/anillo/óvalo cósmico en pixel art limpio (qa/revisor-v2/sheet_16.00s.png, sheet_20.00s.png).",
+          "evidence_ids": [
+            "cmb"
+          ]
+        },
+        {
+          "time": 24.2,
+          "detail": "Piernas de perfil con rodilla adelantada y pixel de punta; anteojos y moño anclados; el cartel 1964 queda arriba, fuera del recorrido (qa/revisor-v2/walk.png, walk2.png).",
+          "evidence_ids": [
+            "scientists"
+          ]
+        },
+        {
+          "time": 28.4,
+          "detail": "Receptor apilado, aguja y osciloscopio legibles (qa/revisor-v2/sheet_28.00s.png).",
+          "evidence_ids": [
+            "receiver"
+          ]
+        },
+        {
+          "time": 31.25,
+          "detail": "Primer plano de escoba y palomas consistente (qa/revisor-v2/pigeons.png).",
+          "evidence_ids": [
+            "pigeons"
+          ]
+        },
+        {
+          "time": 33.4,
+          "detail": "Vuelta al receptor coherente (qa/revisor-v2/sheet_32.00s.png).",
+          "evidence_ids": [
+            "still-noise"
+          ]
+        },
+        {
+          "time": 37.75,
+          "detail": "Medalla de radio 5 con cinta, legible a tamaño teléfono (qa/revisor-v2/medal.png).",
+          "evidence_ids": [
+            "nobel"
+          ]
+        },
+        {
+          "time": 42.5,
+          "detail": "Primer plano del regreso con el chico entero en cuadro (qa/revisor-v2/return_close.png).",
+          "evidence_ids": [
+            "return"
+          ]
+        },
+        {
+          "time": 45.0,
+          "detail": "Palma abierta, identidad intacta (qa/revisor-v2/question.png).",
+          "evidence_ids": [
+            "question"
+          ]
+        },
+        {
+          "time": 48.3,
+          "detail": "Tipeo bitmap con caja navy y origen fijo, en la línea de V11 (qa/revisor-v2/ending.png).",
+          "evidence_ids": [
+            "ending"
+          ]
+        }
+      ]
+    },
+    "principal_motion": {
+      "status": "pass",
+      "observations": [
+        {
+          "time": 0.55,
+          "detail": "Alcanza y presiona la tecla, la tele se enciende y luego señala la chispa (qa/revisor-v2/tvon.png).",
+          "evidence_ids": [
+            "tv-on"
+          ]
+        },
+        {
+          "time": 5.2,
+          "detail": "La perilla gira en 3 posiciones con CH 02/03/04 y cambia la expresión (qa/revisor-v2/dial.png).",
+          "evidence_ids": [
+            "dial"
+          ]
+        },
+        {
+          "time": 10.0,
+          "detail": "Señala licuadora, nube y tele en cada fuente nombrada (qa/revisor-v2/sheet_08.00s.png, sheet_12.00s.png).",
+          "evidence_ids": [
+            "sources"
+          ]
+        },
+        {
+          "time": 15.3,
+          "detail": "El tilt ya no figura como acción principal; el punto sale ~15.2 s y viaja hasta la antena en 16.9 s (qa/revisor-v2/far_arrive.png).",
+          "evidence_ids": [
+            "far"
+          ]
+        },
+        {
+          "time": 18.5,
+          "detail": "Estallido, crecimiento, formación del óvalo y ondas: desarrollo continuo (qa/revisor-v2/sheet_16.00s.png).",
+          "evidence_ids": [
+            "cmb"
+          ]
+        },
+        {
+          "time": 26.6,
+          "detail": "Llegan caminando, se detienen; señal de ruido junto al cuerno y gesto de rascarse 26.6-27.1 s. La sorpresa sigue siendo sutil (menor) (qa/revisor-v2/surprise.png).",
+          "evidence_ids": [
+            "scientists"
+          ]
+        },
+        {
+          "time": 29.8,
+          "detail": "Ella gira la perilla; él inclina la cabeza y el cuerpo con cara preocupada 29.65-30.3 s (qa/revisor-v2/receiver.png).",
+          "evidence_ids": [
+            "receiver"
+          ]
+        },
+        {
+          "time": 30.9,
+          "detail": "La escoba avanza y las palomas salen 31.25/31.5 s (qa/revisor-v2/pigeons.png).",
+          "evidence_ids": [
+            "pigeons"
+          ]
+        },
+        {
+          "time": 33.4,
+          "detail": "Encogimiento de hombros de él y cara triste de ella (qa/revisor-v2/sheet_32.00s.png).",
+          "evidence_ids": [
+            "still-noise"
+          ]
+        },
+        {
+          "time": 36.15,
+          "detail": "Agachada 35.98 s, salto 36.15 s y aterrizaje agachado 36.65 s; medalla recibida 37.7 s y aplauso con las dos manos frente al pecho (qa/revisor-v2/jump.png, medal.png).",
+          "evidence_ids": [
+            "nobel"
+          ]
+        },
+        {
+          "time": 42.5,
+          "detail": "Camina de perfil hasta la tele, se detiene 39.25 s; en el primer plano la pantalla hace el mini estallido y el chico pasa a sonreír 42.5 s (qa/revisor-v2/return_walk.png, return_close.png).",
+          "evidence_ids": [
+            "return"
+          ]
+        },
+        {
+          "time": 44.8,
+          "detail": "Levanta la palma abierta hacia el espectador (qa/revisor-v2/question.png).",
+          "evidence_ids": [
+            "question"
+          ]
+        },
+        {
+          "time": 48.3,
+          "detail": "Durante el tipeo lleva la mano a la tele y la baja 49.05 s. Nota: el plan declara el fundido 50.3-51.0 como acción principal; un fundido no es acción, aunque la brecha real (49.5-51.0) queda bajo 2.5 s (qa/revisor-v2/ending.png).",
+          "evidence_ids": [
+            "ending"
+          ]
+        }
+      ]
+    },
+    "geometry_contact": {
+      "status": "pass",
+      "observations": [
+        {
+          "time": 0.55,
+          "detail": "Mano en la tecla y pies plantados; la pierna cercana se superpone al borde del mueble, con profundidad coherente (qa/revisor-v2/tvon.png).",
+          "evidence_ids": [
+            "tv-on"
+          ]
+        },
+        {
+          "time": 5.7,
+          "detail": "Corrijo lo que dije en v1: al ampliar se ve que el brazo lejano (gris) parte del hombro y sube por detrás de la cabeza hasta la perilla. Está conectado, pero a tamaño teléfono sigue pareciendo que sale de la mandíbula. Menor, no bloquea (qa/revisor-v2/dial_zoom.png).",
+          "evidence_ids": [
+            "dial"
+          ]
+        },
+        {
+          "time": 10.1,
+          "detail": "El brazo que señala nace del hombro, pies fijos (qa/revisor-v2/sheet_08.00s.png).",
+          "evidence_ids": [
+            "sources"
+          ]
+        },
+        {
+          "time": 16.9,
+          "detail": "El punto llega exactamente a la antena (qa/revisor-v2/far_arrive.png).",
+          "evidence_ids": [
+            "far"
+          ]
+        },
+        {
+          "time": 20.1,
+          "detail": "Ondas conectadas del óvalo a la Tierra (qa/revisor-v2/sheet_20.00s.png).",
+          "evidence_ids": [
+            "cmb"
+          ]
+        },
+        {
+          "time": 24.3,
+          "detail": "Zancada de perfil con pie de apoyo y pie en vuelo alternados; los caminantes ya no tapan el cartel y se detienen separados del cuerno (qa/revisor-v2/walk2.png).",
+          "evidence_ids": [
+            "scientists"
+          ]
+        },
+        {
+          "time": 27.9,
+          "detail": "Mano de ella en contacto con la perilla (qa/revisor-v2/sheet_28.00s.png).",
+          "evidence_ids": [
+            "receiver"
+          ]
+        },
+        {
+          "time": 30.75,
+          "detail": "Mano lejana sobre el mango; la escoba avanza unos 12 px (qa/revisor-v2/pigeons.png).",
+          "evidence_ids": [
+            "pigeons"
+          ]
+        },
+        {
+          "time": 33.4,
+          "detail": "Brazos de largo constante, pies plantados (qa/revisor-v2/sheet_32.00s.png).",
+          "evidence_ids": [
+            "still-noise"
+          ]
+        },
+        {
+          "time": 37.75,
+          "detail": "La medalla cuelga de la cinta en la mano levantada hacia adelante. Mismo detalle menor que en dial: el brazo pasa por detrás de la cabeza (qa/revisor-v2/medal.png).",
+          "evidence_ids": [
+            "nobel"
+          ]
+        },
+        {
+          "time": 39.25,
+          "detail": "Pasos alternados hasta el mismo lugar que en el primer plano; sin teletransporte en el corte de 39.86 s (qa/revisor-v2/return_walk.png).",
+          "evidence_ids": [
+            "return"
+          ]
+        },
+        {
+          "time": 45.0,
+          "detail": "Palma de largo constante, pies fijos (qa/revisor-v2/question.png).",
+          "evidence_ids": [
+            "question"
+          ]
+        },
+        {
+          "time": 48.3,
+          "detail": "La mano toca el costado de la tele y baja, sin deformarse (qa/revisor-v2/ending.png).",
+          "evidence_ids": [
+            "ending"
+          ]
+        }
+      ]
+    },
+    "continuity_story": {
+      "status": "pass",
+      "observations": [
+        {
+          "time": 0.6,
+          "detail": "Tecla -> nieve -> chispa del Big Bang.",
+          "evidence_ids": [
+            "tv-on",
+            "c01",
+            "c04"
+          ]
+        },
+        {
+          "time": 5.2,
+          "detail": "Perilla -> canales sin señal -> lluvia gris.",
+          "evidence_ids": [
+            "dial",
+            "c06",
+            "c09"
+          ]
+        },
+        {
+          "time": 10.0,
+          "detail": "Cada fuente manda puntos a la tele en su palabra.",
+          "evidence_ids": [
+            "sources",
+            "c11",
+            "c13",
+            "c15"
+          ]
+        },
+        {
+          "time": 16.9,
+          "detail": "El punto llega a la antena en 'mucho más lejos'.",
+          "evidence_ids": [
+            "far",
+            "c19"
+          ]
+        },
+        {
+          "time": 21.5,
+          "detail": "Ondas del fondo cósmico hacia la Tierra.",
+          "evidence_ids": [
+            "cmb",
+            "c23",
+            "c25"
+          ]
+        },
+        {
+          "time": 25.7,
+          "detail": "La antena capta la señal en 'la encontraron'.",
+          "evidence_ids": [
+            "scientists",
+            "c29"
+          ]
+        },
+        {
+          "time": 31.3,
+          "detail": "Palomas fuera y 'el ruido seguía ahí' con la aguja igual.",
+          "evidence_ids": [
+            "pigeons",
+            "still-noise",
+            "c36",
+            "c38"
+          ]
+        },
+        {
+          "time": 37.75,
+          "detail": "El Nobel termina como medalla en la mano: estado 'after' cumplido.",
+          "evidence_ids": [
+            "nobel",
+            "c42"
+          ]
+        },
+        {
+          "time": 42.5,
+          "detail": "Mini estallido en 'del comienzo' y el chico contento a la vista.",
+          "evidence_ids": [
+            "return",
+            "c47",
+            "c48"
+          ]
+        },
+        {
+          "time": 45.0,
+          "detail": "Pregunta al espectador en la misma sala del inicio.",
+          "evidence_ids": [
+            "question",
+            "c50",
+            "c52"
+          ]
+        }
+      ]
+    },
+    "captions_semantics_sync": {
+      "status": "pending",
+      "observations": [
+        {
+          "time": 0.5,
+          "detail": "Medí los 52 cues en v2: una línea, coinciden con los bounds declarados (±6 px), ancho máximo 624 px (57.8%), márgenes ≥228 px, centrado ≤3 px; glifos con tildes, Ñ y ¿ correctos.",
+          "evidence_ids": [
+            "c01",
+            "c31",
+            "c45",
+            "c47"
+          ]
+        },
+        {
+          "time": 10.77,
+          "detail": "Los cortes coinciden con pausas medidas en el stem de voz (mismo ledger que v1).",
+          "evidence_ids": [
+            "c11",
+            "c12",
+            "c20",
+            "c21"
+          ]
+        },
+        {
+          "time": 23.17,
+          "detail": "c26 aparece ~0.37 s antes que la voz; tarjetas de ~0.45 s en c08/c21/c32/c51 (menor).",
+          "evidence_ids": [
+            "c26",
+            "c08",
+            "c21",
+            "c32",
+            "c51"
+          ]
+        },
+        {
+          "time": 0.0,
+          "detail": "Pending: la sincronía no se escuchó.",
+          "evidence_ids": [
+            "final-video"
+          ]
+        }
+      ]
+    },
+    "sound_mix_rights": {
+      "status": "pending",
+      "observations": [
+        {
+          "time": 5.0,
+          "detail": "Pending por falta de escucha. La música subió unos 8 dB: entre 18 y 38 s queda en -23/-29 dB RMS. En 0-18 s sigue en -35/-56 dB (picos de voz -10/-15), así que la apertura sigue mucho más baja que el cuerpo; puede seguir casi inaudible en teléfono. Hay que confirmarlo escuchando.",
+          "evidence_ids": [
+            "bgm",
+            "narrator"
+          ]
+        },
+        {
+          "time": 0.6,
+          "detail": "Los onsets de SFX siguen en los tiempos del ledger (mismo patrón que v1).",
+          "evidence_ids": [
+            "tv-on",
+            "dial",
+            "sources",
+            "scientists",
+            "pigeons",
+            "nobel",
+            "return"
+          ]
+        },
+        {
+          "time": 47.0,
+          "detail": "Después de la voz la música sube a -22/-27 dB y baja con fundido (1.4 s); el último 0.1 s queda en -44.7 dB.",
+          "evidence_ids": [
+            "ending",
+            "bgm"
+          ]
+        },
+        {
+          "time": 0.0,
+          "detail": "Derechos cleared con fuentes documentadas; Bit Quest (CC BY 4.0) requiere el crédito en la publicación.",
+          "evidence_ids": [
+            "bgm",
+            "narrator",
+            "tv-static"
+          ]
+        }
+      ]
+    },
+    "ending": {
+      "status": "pending",
+      "observations": [
+        {
+          "time": 46.0,
+          "detail": "El tipeo empieza a 46.0 s, después de la última palabra (45.9 s); 2 cuadros por glifo, origen fijo, ticks solo en los 26 glifos no-espacio según EndingPlan (qa/revisor-v2/ending.png).",
+          "evidence_ids": [
+            "ending",
+            "ending-keys"
+          ]
+        },
+        {
+          "time": 48.33,
+          "detail": "Texto completo a ~48.3 s y lectura completa hasta 50.3 s (~2.0 s), pulso suave visible; la imagen se funde a negro de 50.3 a 51.0 s (qa/revisor-v2/sheet_48.00s.png).",
+          "evidence_ids": [
+            "ending"
+          ]
+        },
+        {
+          "time": 49.05,
+          "detail": "El chico baja la mano después de tocar la tele; huesos fijos, pies anclados.",
+          "evidence_ids": [
+            "ending"
+          ]
+        },
+        {
+          "time": 0.0,
+          "detail": "Pending solo por la parte sonora (música que acompaña el final, ticks oídos y fundido); lo visual del final pasa.",
+          "evidence_ids": [
+            "ending",
+            "bgm",
+            "ending-keys"
+          ]
+        }
+      ]
+    }
+  },
+  "audio_rights": [
+    {
+      "id": "narrator",
+      "status": "cleared",
+      "source": "Narración TTS Gemini (voz Zubenelgenubi) generada por el propio proyecto; archivo audio/narration.wav reutilizado sin cambios",
+      "license_or_permission": "Salida generada por el proyecto mediante la API de Gemini; uso según los términos de Google para contenido generado. El revisor no verificó los términos de la cuenta.",
+      "attribution": "No requerida: generada por el proyecto",
+      "reason": "Declarado por el proyecto como TTS propio; sin material de terceros"
+    },
+    {
+      "id": "bgm",
+      "status": "cleared",
+      "source": "\"Bit Quest\" — Kevin MacLeod, https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1500073; copia de biblioteca audio/music/bgm-bit-quest.mp3 (sha256 6467ae09…)",
+      "license_or_permission": "CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), uso comercial y redistribución permitidos, verificado 2026-11-14",
+      "attribution": "\"Bit Quest\" Kevin MacLeod (incompetech.com) Licensed under Creative Commons: By Attribution 4.0 License http://creativecommons.org/licenses/by/4.0/ — editado/sincronizado para este video",
+      "reason": "Debe acompañar la publicación con este crédito (descripción); evidencia en sfx/biblioteca/evidence/bgm-bit-quest/"
+    },
+    {
+      "id": "tv-static",
+      "status": "cleared",
+      "source": "Estática sintetizada por el proyecto (sfx/estatica-tv-sintetizada.wav)",
+      "license_or_permission": "Autogenerada por el proyecto",
+      "attribution": "Not required: self-authored",
+      "reason": "Sin material de terceros"
+    },
+    {
+      "id": "ending-keys",
+      "status": "cleared",
+      "source": "Tecleo determinístico de b7_reflective_ending.key_samples (código de la skill copiado al proyecto)",
+      "license_or_permission": "Autogenerado por código del proyecto/skill",
+      "attribution": "Not required: self-authored",
+      "reason": "Síntesis procedural, sin grabaciones de terceros"
+    },
+    {
+      "id": "foley-swish-2",
+      "status": "cleared",
+      "source": "Swish 2 — artisticdude, https://opengameart.org/content/swishes-sound-pack; archivo artisticdude-swishes/swish-2.wav de la biblioteca de la skill (sfx/biblioteca/audio-selection.json)",
+      "license_or_permission": "CC0-1.0 (https://creativecommons.org/publicdomain/zero/1.0/), uso comercial y plataformas permitidos; licencia en sfx/biblioteca/licenses/",
+      "attribution": "No requerida (CC0)",
+      "reason": "Registro y evidencia de licencia en sfx/biblioteca/CREDITS.md y evidence/"
+    },
+    {
+      "id": "foley-swish-3",
+      "status": "cleared",
+      "source": "Swish 3 — artisticdude, https://opengameart.org/content/swishes-sound-pack; archivo artisticdude-swishes/swish-3.wav de la biblioteca de la skill (sfx/biblioteca/audio-selection.json)",
+      "license_or_permission": "CC0-1.0 (https://creativecommons.org/publicdomain/zero/1.0/), uso comercial y plataformas permitidos; licencia en sfx/biblioteca/licenses/",
+      "attribution": "No requerida (CC0)",
+      "reason": "Registro y evidencia de licencia en sfx/biblioteca/CREDITS.md y evidence/"
+    },
+    {
+      "id": "foley-footstep_concrete_000",
+      "status": "cleared",
+      "source": "Footstep Concrete 000 — Kenney, https://kenney.nl/assets/impact-sounds; archivo kenney-impact/footstep_concrete_000.ogg de la biblioteca de la skill (sfx/biblioteca/audio-selection.json)",
+      "license_or_permission": "CC0-1.0 (https://creativecommons.org/publicdomain/zero/1.0/), uso comercial y plataformas permitidos; licencia en sfx/biblioteca/licenses/",
+      "attribution": "No requerida (CC0)",
+      "reason": "Registro y evidencia de licencia en sfx/biblioteca/CREDITS.md y evidence/"
+    },
+    {
+      "id": "foley-footstep_concrete_001",
+      "status": "cleared",
+      "source": "Footstep Concrete 001 — Kenney, https://kenney.nl/assets/impact-sounds; archivo kenney-impact/footstep_concrete_001.ogg de la biblioteca de la skill (sfx/biblioteca/audio-selection.json)",
+      "license_or_permission": "CC0-1.0 (https://creativecommons.org/publicdomain/zero/1.0/), uso comercial y plataformas permitidos; licencia en sfx/biblioteca/licenses/",
+      "attribution": "No requerida (CC0)",
+      "reason": "Registro y evidencia de licencia en sfx/biblioteca/CREDITS.md y evidence/"
+    },
+    {
+      "id": "foley-click_001",
+      "status": "cleared",
+      "source": "Click 001 — Kenney, https://kenney.nl/assets/interface-sounds; archivo kenney-interface/click_001.ogg de la biblioteca de la skill (sfx/biblioteca/audio-selection.json)",
+      "license_or_permission": "CC0-1.0 (https://creativecommons.org/publicdomain/zero/1.0/), uso comercial y plataformas permitidos; licencia en sfx/biblioteca/licenses/",
+      "attribution": "No requerida (CC0)",
+      "reason": "Registro y evidencia de licencia en sfx/biblioteca/CREDITS.md y evidence/"
+    },
+    {
+      "id": "foley-glass_002",
+      "status": "cleared",
+      "source": "Glass 002 — Kenney, https://kenney.nl/assets/interface-sounds; archivo kenney-interface/glass_002.ogg de la biblioteca de la skill (sfx/biblioteca/audio-selection.json)",
+      "license_or_permission": "CC0-1.0 (https://creativecommons.org/publicdomain/zero/1.0/), uso comercial y plataformas permitidos; licencia en sfx/biblioteca/licenses/",
+      "attribution": "No requerida (CC0)",
+      "reason": "Registro y evidencia de licencia en sfx/biblioteca/CREDITS.md y evidence/"
+    },
+    {
+      "id": "foley-glass_004",
+      "status": "cleared",
+      "source": "Glass 004 — Kenney, https://kenney.nl/assets/interface-sounds; archivo kenney-interface/glass_004.ogg de la biblioteca de la skill (sfx/biblioteca/audio-selection.json)",
+      "license_or_permission": "CC0-1.0 (https://creativecommons.org/publicdomain/zero/1.0/), uso comercial y plataformas permitidos; licencia en sfx/biblioteca/licenses/",
+      "attribution": "No requerida (CC0)",
+      "reason": "Registro y evidencia de licencia en sfx/biblioteca/CREDITS.md y evidence/"
+    },
+    {
+      "id": "foley-glitch_002",
+      "status": "cleared",
+      "source": "Glitch 002 — Kenney, https://kenney.nl/assets/interface-sounds; archivo kenney-interface/glitch_002.ogg de la biblioteca de la skill (sfx/biblioteca/audio-selection.json)",
+      "license_or_permission": "CC0-1.0 (https://creativecommons.org/publicdomain/zero/1.0/), uso comercial y plataformas permitidos; licencia en sfx/biblioteca/licenses/",
+      "attribution": "No requerida (CC0)",
+      "reason": "Registro y evidencia de licencia en sfx/biblioteca/CREDITS.md y evidence/"
+    },
+    {
+      "id": "foley-maximize_006",
+      "status": "cleared",
+      "source": "Maximize 006 — Kenney, https://kenney.nl/assets/interface-sounds; archivo kenney-interface/maximize_006.ogg de la biblioteca de la skill (sfx/biblioteca/audio-selection.json)",
+      "license_or_permission": "CC0-1.0 (https://creativecommons.org/publicdomain/zero/1.0/), uso comercial y plataformas permitidos; licencia en sfx/biblioteca/licenses/",
+      "attribution": "No requerida (CC0)",
+      "reason": "Registro y evidencia de licencia en sfx/biblioteca/CREDITS.md y evidence/"
+    },
+    {
+      "id": "foley-scratch_004",
+      "status": "cleared",
+      "source": "Scratch 004 — Kenney, https://kenney.nl/assets/interface-sounds; archivo kenney-interface/scratch_004.ogg de la biblioteca de la skill (sfx/biblioteca/audio-selection.json)",
+      "license_or_permission": "CC0-1.0 (https://creativecommons.org/publicdomain/zero/1.0/), uso comercial y plataformas permitidos; licencia en sfx/biblioteca/licenses/",
+      "attribution": "No requerida (CC0)",
+      "reason": "Registro y evidencia de licencia en sfx/biblioteca/CREDITS.md y evidence/"
+    },
+    {
+      "id": "foley-switch_001",
+      "status": "cleared",
+      "source": "Switch 001 — Kenney, https://kenney.nl/assets/interface-sounds; archivo kenney-interface/switch_001.ogg de la biblioteca de la skill (sfx/biblioteca/audio-selection.json)",
+      "license_or_permission": "CC0-1.0 (https://creativecommons.org/publicdomain/zero/1.0/), uso comercial y plataformas permitidos; licencia en sfx/biblioteca/licenses/",
+      "attribution": "No requerida (CC0)",
+      "reason": "Registro y evidencia de licencia en sfx/biblioteca/CREDITS.md y evidence/"
+    },
+    {
+      "id": "foley-jingles_NES03",
+      "status": "cleared",
+      "source": "Jingles NES03 — Kenney, https://kenney.nl/assets/music-jingles; archivo kenney-jingles/jingles_NES03.ogg de la biblioteca de la skill (sfx/biblioteca/audio-selection.json)",
+      "license_or_permission": "CC0-1.0 (https://creativecommons.org/publicdomain/zero/1.0/), uso comercial y plataformas permitidos; licencia en sfx/biblioteca/licenses/",
+      "attribution": "No requerida (CC0)",
+      "reason": "Registro y evidencia de licencia en sfx/biblioteca/CREDITS.md y evidence/"
+    }
+  ],
+  "user_acceptance": {
+    "status": "not_requested",
+    "required": false,
+    "by": "",
+    "evidence": "",
+    "media_sha256": "f47462d5322a5e0e214049c7c4484adf19b3feba7d321c769ae3b78e84e42f21"
+  }
+}

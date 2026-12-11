@@ -10,3 +10,4 @@ __pycache__/
 pruebas-imagen/
 runs/*/output/
 runs/*/qa/revisor*/all/
+runs/*/audio/mezcla.wav

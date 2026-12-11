@@ -64,7 +64,7 @@ BEATS = {
                  (44.4, 45.6), 45.8, [[44.0, 45.0], [45.2, 45.6]], []),
     'ending': ('Reflexión final tipeada después de la última frase', 'Texto pixel, chico, tele',
                'Pregunta hecha', 'Reflexión completa pulsando; chico mira la tele y baja la mano', (46.0, 46.04), 46.04,
-               (46.04, 48.4), 50.3, [[46.04, 48.4], [47.9, 48.2], [49.0, 49.5], [50.3, 51.0]], []),
+               (46.04, 48.4), 50.3, [[46.04, 48.4], [47.9, 48.2], [49.0, 49.5]], []),
 }
 
 
