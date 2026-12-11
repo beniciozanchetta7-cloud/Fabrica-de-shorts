@@ -32,3 +32,13 @@
   - Para la noche: un video de imágenes con 10-15 imágenes entra justo, sin margen para muchas repeticiones.
   - El adaptador ahora frena por neuronas estimadas (9.400 de 10.000).
   - Si hace falta más, probar klein-4b (≈130) para objetos y dejar 9B para el personaje.
+
+## 2026-12-11 (más tarde)
+- El usuario SACA de la fábrica los estilos que requieren imágenes generadas: "elimina de la fabrica los estilos que requieren imagenes generadas. Deja solo los estilos con codigo".
+  - B1, B2, B4, B5, B6 y B8 quedan deshabilitados. El adaptador de Cloudflare queda en tools/ pero no se usa.
+  - La muestra B1 (runs/2026-12-11-muestra-B1) queda archivada sin aprobar.
+- FÁBRICA: 2 videos por noche, solo B3, B7 y B9, rotando sin repetir un estilo más de 2 noches seguidas (B3+B7, B9+B3, B7+B9, ...).
+- B7 y B9: el usuario DELEGA la aprobación de la muestra: "no me pidas aprobacion de b7 y b9, agregalos directamente a la fabrica sin mi validacion, confio en los agentes que los revisan".
+  - Igual se hace la muestra y la revisión independiente que exige la skill.
+  - Con revisión aprobada, el `approve` se registra citando esta delegación como aprobación del usuario. Con fallas, se corrigen antes de habilitar.
+  - La publicación de cada video sigue requiriendo que el usuario toque "Publicar" en el portal.
