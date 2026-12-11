@@ -34,13 +34,26 @@
     },
     "B7": {
       "tipo": "codigo",
-      "estado": "muestra_pendiente",
-      "aprobacion": "delegada_al_revisor_independiente"
+      "estado": "habilitado",
+      "aprobacion": "delegada_al_revisor_independiente",
+      "muestra": "runs/2026-12-11-muestra-B7",
+      "maestro": "runs/2026-12-11-muestra-B7/output/b7-v3.mp4",
+      "revision": "runs/2026-12-11-muestra-B7/qa/b7-final-v3/review-revisor.json",
+      "veredicto_revisor": "imagen SI (v2/v3); audio verificado por niveles",
+      "pendiente_humano": "escucha y visionado a velocidad 1x: lo hace el usuario en el portal antes de tocar Publicar",
+      "musica": {
+        "titulo": "Bit Quest",
+        "autor": "Kevin MacLeod (incompetech.com)",
+        "licencia": "CC BY 4.0",
+        "credito_obligatorio": "Music: \"Bit Quest\" Kevin MacLeod (incompetech.com) Licensed under Creative Commons: By Attribution 4.0"
+      }
     },
     "B9": {
       "tipo": "codigo",
-      "estado": "muestra_pendiente",
-      "aprobacion": "delegada_al_revisor_independiente"
+      "estado": "muestra_en_revision",
+      "aprobacion": "delegada_al_revisor_independiente",
+      "muestra": "runs/2026-12-11-muestra-B9",
+      "musica": "pendiente de decision del usuario (Tiptoes no es comercial)"
     },
     "B2": {
       "tipo": "imagenes",
@@ -63,5 +76,5 @@
       "estado": "deshabilitado_por_usuario"
     }
   },
-  "nota": "Solo se usan en la fábrica los estilos con estado 'habilitado' (muestra aprobada por el usuario y registrada con approve)."
+  "nota": "Solo se usan en la fábrica los estilos con estado 'habilitado'. B7/B9: aprobación delegada al revisor independiente por decisión del usuario; cada video igual requiere 'Publicar' del usuario."
 }
