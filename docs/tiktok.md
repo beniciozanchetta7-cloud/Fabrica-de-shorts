@@ -21,5 +21,6 @@ En claude.ai → la sesión → menú del entorno (barra de título) → **Edit*
 3. Una sesión nueva canjea el código y te devuelve un archivo con `TIKTOK_REFRESH_TOKEN=...`. Lo copiás a las variables del entorno igual que en el paso 2, y borrás el archivo.
 
 ## Límites de TikTok
+- Ícono de la app: docs/tiktok/icono-app.png. En Sandbox, Términos y Privacidad apuntan a example.com.
 - Hasta 5 subidas pendientes cada 24 h (la fábrica hace 2 por noche).
 - El modo borradores no acepta texto ni hashtags: los copiás del portal con el botón «Copiar».
