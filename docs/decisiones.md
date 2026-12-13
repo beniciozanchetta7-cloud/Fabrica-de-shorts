@@ -62,3 +62,5 @@
   - `.claude/settings.json` permite SOLO `node tools/tiktok.mjs subir|estado`, que sube a borradores y no publica.
   - El subidor horario solo sube los videos que el usuario marcó en el portal.
 - TikTok conectado en Sandbox a la cuenta xmasIA. El refresh token dura 180 días (vence alrededor del 2027-06-11). Hay que volver a autorizar antes de esa fecha.
+- 2026-12-13: B3 también queda delegado: "termina la validacion de b3 sin mi permiso, confio en que va a salir bien".
+  - Con la validación oficial, el preview y el revisor independiente en SÍ, se habilita sin preguntar.
