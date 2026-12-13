@@ -57,8 +57,8 @@ async function accessToken() {
     refresh_token: env('TIKTOK_REFRESH_TOKEN'),
   });
   if (t.refresh_token && t.refresh_token !== process.env.TIKTOK_REFRESH_TOKEN) {
-    console.log('AVISO: TikTok rotó el refresh token. Hay que volver a autorizar y actualizar TIKTOK_REFRESH_TOKEN (días restantes del viejo: ' +
-      Math.round((t.refresh_expires_in || 0) / 86400) + ').');
+    // Probado 2026-12-13: TikTok devuelve otro refresh token, pero el original sigue sirviendo hasta que vence (180 días).
+    // No hace falta actualizar la variable de entorno; solo volver a autorizar antes del vencimiento.
   }
   return t.access_token;
 }

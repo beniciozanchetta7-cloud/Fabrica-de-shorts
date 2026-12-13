@@ -15,7 +15,7 @@ En claude.ai → la sesión → menú del entorno (barra de título) → **Edit*
 - `TIKTOK_CLIENT_KEY` = el Client key de la app (Sandbox)
 - `TIKTOK_CLIENT_SECRET` = el Client secret de la app (Sandbox)
 
-## 3. Autorizar tu cuenta (una vez por año)
+## 3. Autorizar tu cuenta (una vez cada 180 días)
 1. Claude te pasa un enlace de autorización (no es secreto). Lo abrís, aceptás.
 2. TikTok te manda a `https://example.com/tiktok?code=...`. Esa página no hace nada: copiás la dirección completa y la pegás en el portal, en «Conectar TikTok».
 3. Una sesión nueva canjea el código y te devuelve un archivo con `TIKTOK_REFRESH_TOKEN=...`. Lo copiás a las variables del entorno igual que en el paso 2, y borrás el archivo.
