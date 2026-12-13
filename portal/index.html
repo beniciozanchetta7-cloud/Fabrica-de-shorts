@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Fábrica de shorts</title>
+<meta name="claude:search" content="Portal de aprobación de una fábrica de videos cortos verticales con dibujos de palitos. Cada video se ve dentro de un marco de teléfono junto a su guion, texto, hashtags, tema, estilo e informe del revisor, con botones para subirlo a borradores o descartarlo. Incluye historial por estado y una caja de comentarios para orientar los próximos videos.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#f4f1ea,#14130f);--card:light-dark(#fffdf8,#1e1d18);--ink:light-dark(#1b1a16,#efece4);--mute:light-dark(#6b675d,#a39f93);--line:light-dark(#dcd6c8,#34322a);--acc:#ff5a36;--ok:light-dark(#1f7a4a,#5fd39a);--warn:light-dark(#a15c00,#f2b25c);--bad:light-dark(#b3261e,#ff8a80)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Archivo,system-ui,sans-serif;overflow-x:clip}
+header{padding:20px 16px 8px;max-width:1240px;margin:auto;display:flex;flex-wrap:wrap;gap:8px 16px;align-items:end;justify-content:space-between}
+h1{font-size:clamp(30px,6vw,46px);line-height:1.05;margin:0;font-weight:800}
+.sub{color:var(--mute);margin:4px 0 0}
+nav{display:flex;gap:6px;overflow-x:auto;max-width:100%;padding-bottom:4px}nav button{flex:none;white-space:nowrap}
+nav button,.btn{font:600 16px Archivo,sans-serif;min-height:44px;padding:0 16px;border-radius:999px;border:1px solid var(--line);background:var(--card);color:var(--ink);cursor:pointer}
+nav button[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+button:focus-visible,textarea:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
+main{max-width:1240px;margin:auto;padding:8px 16px 40px}
+.empty{padding:48px 16px;text-align:center;color:var(--mute)}
+article{display:grid;grid-template-columns:minmax(0,300px) minmax(0,1fr);gap:24px;background:var(--card);border:1px solid var(--line);border-radius:20px;padding:20px;margin:16px 0}
+@media(max-width:720px){article{grid-template-columns:minmax(0,1fr);padding:14px}}
+.phone{width:100%;max-width:300px;margin:auto;aspect-ratio:9/19.5;background:#0b0b0a;border-radius:38px;padding:12px;box-shadow:0 0 0 2px #3a3830,0 18px 40px rgb(0 0 0/.25);display:flex;align-items:center}
+.phone video,.phone .novid{width:100%;aspect-ratio:9/16;border-radius:22px;background:#000;display:block}
+.novid{display:grid!important;place-items:center;color:#aaa;font-size:14px;text-align:center;padding:12px}
+.top{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.pill{font-size:13px;font-weight:600;padding:3px 10px;border-radius:999px;border:1px solid currentColor}
+.e-pendiente{color:var(--acc)}.e-aprobado{color:var(--warn)}.e-subido{color:var(--ok)}.e-descartado{color:var(--mute)}.e-error{color:var(--bad)}
+h2{font-size:clamp(22px,3.4vw,30px);line-height:1.1;margin:8px 0 4px}
+.meta{color:var(--mute);font-size:14px}
+dl{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:12px 20px;margin:16px 0}
+@media(max-width:900px){dl{grid-template-columns:minmax(0,1fr)}}
+dt{font-size:13px;font-weight:600;color:var(--mute)}
+dd{margin:2px 0 0;white-space:pre-wrap}
+.wide{grid-column:1/-1}
+details{border-top:1px solid var(--line);padding-top:10px;margin-top:6px}
+summary{cursor:pointer;font-weight:600;min-height:32px}
+.tags{color:var(--acc);font-weight:600}
+.rev{border-left:4px solid var(--mute);padding:4px 0 4px 12px}
+.rev.si{border-color:var(--ok)}.rev.no{border-color:var(--bad)}
+.actions{display:flex;flex-wrap:wrap;gap:10px;margin-top:16px}
+.primary{background:var(--acc);color:#fff;border-color:var(--acc)}
+.copy{min-height:36px;font-size:14px;padding:0 12px;margin-top:6px}
+.note{font-size:14px;color:var(--mute);margin-top:8px}
+section.box{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:20px;margin:16px 0}
+textarea{width:100%;min-height:96px;font:16px/1.5 Archivo,sans-serif;padding:12px;border-radius:12px;border:1px solid var(--line);background:var(--bg);color:var(--ink)}
+.cm{border-top:1px solid var(--line);padding:10px 0;font-size:15px}
+.cm small{color:var(--mute);display:block}
+.status{font-size:14px;color:var(--mute);min-height:20px}
+</style>
+</head>
+<body>
+<header>
+  <div><h1>Fábrica de shorts</h1><p class="sub">Los videos de cada noche, esperando tu decisión. Nada sale sin que toques «Subir a borradores».</p></div>
+  <nav id="tabs">
+    <button data-v="pendiente" aria-pressed="true">Para revisar</button>
+    <button data-v="aprobado">En cola</button>
+    <button data-v="subido">En borradores</button>
+    <button data-v="descartado">Descartados</button>
+    <button data-v="error">Con error</button>
+  </nav>
+</header>
+<main>
+  <p class="status" id="status">Cargando videos…</p>
+  <div id="list"></div>
+  <section class="box">
+    <h2>Comentarios para la fábrica</h2>
+    <p class="meta">Lo que escribas acá lo lee el agente de tendencias antes de elegir los temas de la próxima noche: qué te gustó, qué no, temas que querés o que no querés.</p>
+    <textarea id="cmt" placeholder="Ej.: más historias de inventos, menos espacio"></textarea>
+    <div class="actions"><button class="btn primary" id="send">Guardar comentario</button></div>
+    <p class="status" id="cstatus"></p>
+    <div id="cms"></div>
+  </section>
+</main>
+<script>
+{
+const $=s=>document.querySelector(s);
+const esc=v=>String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const LAB={pendiente:'Para revisar',aprobado:'En cola para subir',subido:'En tus borradores de TikTok',descartado:'Descartado',error:'Con error'};
+let db=null,videos=[],view='pendiente',comments=[];
+const st=$('#status');
+const fmtDate=s=>{if(!s)return'';const d=new Date(s);return isNaN(d)?esc(s):d.toLocaleString('es-AR',{dateStyle:'medium',timeStyle:'short'})};
+
+function card(v){
+  const r=v.revisor||{};const ver=(r.veredicto||'').toUpperCase();
+  const vid=v.video_asset?`<video controls playsinline preload="metadata" src="/_blob/${esc(v.video_asset)}"></video>`:`<div class="novid">Sin video${v.estado==='error'?' (falló la producción)':''}</div>`;
+  const tags=(v.hashtags||[]).join(' ');
+  const acts=v.estado==='pendiente'||v.estado==='error'&&v.video_asset
+    ?`<button class="btn primary" data-a="aprobado">Subir a borradores</button><button class="btn" data-a="descartado">Descartar</button>`
+    :v.estado==='aprobado'?`<button class="btn" data-a="pendiente">Cancelar la subida</button>`
+    :v.estado==='descartado'?`<button class="btn" data-a="pendiente">Volver a revisar</button>`:'';
+  return `<article data-id="${esc(v.id)}">
+  <div class="phone">${vid}</div>
+  <div>
+    <div class="top"><span class="pill e-${esc(v.estado)}">${esc(LAB[v.estado]||v.estado)}</span><span class="meta">${esc(v.fecha)} · estilo ${esc(v.estilo)} · ${esc(v.duracion_s?Math.round(v.duracion_s)+' s':'')}</span></div>
+    <h2>${esc(v.titulo)}</h2>
+    ${v.estado_detalle?`<p class="meta">${esc(v.estado_detalle)}</p>`:''}
+    <dl>
+      <div class="wide"><dt>Texto para la publicación</dt><dd>${esc(v.caption)}\n<span class="tags">${esc(tags)}</span>${(v.creditos||[]).length?'\n'+esc(v.creditos.join('\n')):''}</dd>
+        <button class="btn copy" data-copy="1">Copiar texto y hashtags</button></div>
+      <div><dt>Tema y por qué</dt><dd>${esc(v.tema)}${v.tema_por_que?'\n'+esc(v.tema_por_que):''}</dd></div>
+      <div><dt>Estilo y por qué</dt><dd>${esc(v.estilo_por_que)}</dd></div>
+      <div class="wide"><dt>Informe del revisor</dt><dd class="rev ${ver==='SI'||ver==='SÍ'?'si':ver==='NO'?'no':''}"><b>${esc(ver||'sin informe')}</b> ${esc(r.resumen)}${(r.bloqueantes||[]).length?'\nBloqueantes: '+esc(r.bloqueantes.join(' · ')):''}${(r.menores||[]).length?'\nMenores: '+esc(r.menores.join(' · ')):''}${(r.no_verificado||[]).length?'\nNo pudo verificar: '+esc(r.no_verificado.join(' · ')):''}</dd></div>
+    </dl>
+    <details><summary>Guion completo</summary><p>${esc(v.guion)}</p>${(v.fuentes||[]).length?`<p class="meta">Fuentes: ${v.fuentes.filter(u=>/^https:\/\//.test(u)).map(u=>`<a href="${esc(u)}">${esc(new URL(u).hostname)}</a>`).join(' · ')}</p>`:''}</details>
+    <div class="actions">${acts}</div>
+    ${v.estado==='aprobado'?'<p class="note">Se sube en la próxima vuelta (cada hora, de 8 a 23). Te llega una notificación en TikTok: ahí le ponés música, pegás el texto y publicás.</p>':''}
+    ${v.estado==='subido'?`<p class="note">Subido ${fmtDate(v.subido_en)}. Abrí la notificación en TikTok para terminarlo.</p>`:''}
+    <p class="status" data-s></p>
+  </div></article>`;
+}
+
+function render(){
+  for(const b of document.querySelectorAll('#tabs button')){const n=videos.filter(v=>v.estado===b.dataset.v).length;b.setAttribute('aria-pressed',b.dataset.v===view);b.textContent=b.textContent.replace(/ \(\d+\)$/,'')+(n?` (${n})`:'')}
+  const rows=videos.filter(v=>v.estado===view).sort((a,b)=>String(b.fecha+b.id).localeCompare(a.fecha+a.id));
+  $('#list').innerHTML=rows.length?rows.map(card).join(''):`<p class="empty">Nada en «${esc(LAB[view])}».</p>`;
+}
+
+function renderCms(){
+  $('#cms').innerHTML=comments.slice().sort((a,b)=>String(b.fecha).localeCompare(a.fecha)).slice(0,20)
+    .map(c=>`<div class="cm">${esc(c.texto)}<small>${fmtDate(c.fecha)}${c.leido?' · ya lo leyó la fábrica':''}</small></div>`).join('');
+}
+
+$('#tabs').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;view=b.dataset.v;render()});
+
+$('#list').addEventListener('click',async e=>{
+  const art=e.target.closest('article');if(!art)return;const v=videos.find(x=>x.id===art.dataset.id);const s=art.querySelector('[data-s]');
+  if(e.target.dataset.copy){
+    const t=`${v.caption||''}\n\n${(v.hashtags||[]).join(' ')}${(v.creditos||[]).length?'\n'+v.creditos.join('\n'):''}`;
+    try{await navigator.clipboard.writeText(t);s.textContent='Copiado.'}catch{s.textContent='No se pudo copiar: seleccioná el texto a mano.'}
+    return;
+  }
+  const a=e.target.dataset.a;if(!a||!db)return;
+  e.target.disabled=true;s.textContent='Guardando…';
+  try{
+    await db.doc('videos/'+v.id).update({estado:a,actualizado:new Date().toISOString(),decidido_en:new Date().toISOString()});
+    s.textContent='';
+  }catch(err){s.textContent='No se pudo guardar: '+(err&&err.message||err);e.target.disabled=false}
+});
+
+$('#send').addEventListener('click',async()=>{
+  const t=$('#cmt').value.trim();const cs=$('#cstatus');if(!t)return;if(!db){cs.textContent='Sin conexión con la base.';return}
+  $('#send').disabled=true;cs.textContent='Guardando…';
+  try{const id='c'+Date.now();await db.doc('comentarios/'+id).set({id,texto:t,fecha:new Date().toISOString(),leido:false});$('#cmt').value='';cs.textContent='Guardado. Lo va a leer la fábrica esta noche.'}
+  catch(err){cs.textContent='No se pudo guardar: '+(err&&err.message||err)}
+  $('#send').disabled=false;
+});
+
+const timer=setTimeout(()=>{if(!videos.length)st.textContent='La base tarda en responder. Si sigue así, recargá la página.'},10000);
+(async()=>{
+  db=await claude.use('db');
+  if(!db){clearTimeout(timer);st.textContent='No se pudo abrir la base de datos (¿sesión iniciada en claude.ai?).';return}
+  db.collection('videos').onSnapshot(q=>{clearTimeout(timer);videos=q.docs.map(d=>({id:d.id,...d.data()}));st.textContent=videos.length?'':'Todavía no hay videos: la fábrica deja los nuevos cada noche a las 3.';render()},err=>{clearTimeout(timer);st.textContent='Error al leer: '+(err&&err.message||err)});
+  db.collection('comentarios').onSnapshot(q=>{comments=q.docs.map(d=>d.data());renderCms()},()=>{});
+})();
+}
+</script>
+</body>
+</html>

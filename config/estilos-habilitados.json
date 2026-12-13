@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-11",
+  "actualizado": "2026-12-13",
   "regla_noche": {
     "videos_por_noche": 2,
     "de_codigo": 2,
@@ -30,30 +30,32 @@
     "B3": {
       "tipo": "codigo",
       "estado": "muestra_en_validacion",
-      "muestra": "runs/2026-12-09-muestra-B3"
+      "muestra": "runs/2026-12-09-muestra-B3",
+      "plantilla": "plantillas/B3-build_project.py"
     },
     "B7": {
       "tipo": "codigo",
       "estado": "habilitado",
       "aprobacion": "delegada_al_revisor_independiente",
       "muestra": "runs/2026-12-11-muestra-B7",
-      "maestro": "runs/2026-12-11-muestra-B7/output/b7-v3.mp4",
+      "maestro": "runs/2026-12-11-muestra-B7/output/b7-v4-sin-musica.mp4",
       "revision": "runs/2026-12-11-muestra-B7/qa/b7-final-v3/review-revisor.json",
       "veredicto_revisor": "imagen SI (v2/v3); audio verificado por niveles",
       "pendiente_humano": "escucha y visionado a velocidad 1x: lo hace el usuario en el portal antes de tocar Publicar",
-      "musica": {
-        "titulo": "Bit Quest",
-        "autor": "Kevin MacLeod (incompetech.com)",
-        "licencia": "CC BY 4.0",
-        "credito_obligatorio": "Music: \"Bit Quest\" Kevin MacLeod (incompetech.com) Licensed under Creative Commons: By Attribution 4.0"
-      }
+      "musica": "ninguna (la agrega el usuario en TikTok)",
+      "plantilla": "plantillas/B7/"
     },
     "B9": {
       "tipo": "codigo",
-      "estado": "muestra_en_revision",
+      "estado": "habilitado",
       "aprobacion": "delegada_al_revisor_independiente",
       "muestra": "runs/2026-12-11-muestra-B9",
-      "musica": "pendiente de decision del usuario (Tiptoes no es comercial)"
+      "musica": "ninguna (la agrega el usuario en TikTok)",
+      "maestro": "runs/2026-12-11-muestra-B9/output/b9-v2-sin-musica.mp4",
+      "revision": "runs/2026-12-11-muestra-B9/qa/review-revisor-v2.json",
+      "veredicto_revisor": "imagen SI (v2)",
+      "pendiente_humano": "escucha y ritmo a 1x: lo hace el usuario en el portal",
+      "plantilla": "plantillas/B9/"
     },
     "B2": {
       "tipo": "imagenes",

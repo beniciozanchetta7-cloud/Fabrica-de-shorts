@@ -1,0 +1,71 @@
+#!/usr/bin/env python3
+"""Mezcla B9: voz + toques suaves en eventos con significado (+ música cuando el usuario la elija).
+Uso: python3 mix_b9.py picture.mp4 final.mp4 [musica.mp3]
+"""
+import subprocess
+import sys
+from pathlib import Path
+
+import numpy as np
+
+HERE = Path(__file__).resolve().parent
+sys.path.insert(0, str(HERE))
+import render_b9 as R  # noqa: E402
+
+SR = 48000
+N = int(R.DUR * SR)
+LIB = R.RUN / 'sfx/biblioteca/audio/kenney-interface'
+
+
+def load(p):
+    raw = subprocess.run(['ffmpeg', '-loglevel', 'error', '-i', str(p), '-f', 'f32le', '-ac', '1', '-ar', str(SR), '-'],
+                         check=True, capture_output=True).stdout
+    return np.frombuffer(raw, np.float32).copy()
+
+
+def place(buf, clip, t, db):
+    i = int(t * SR)
+    n = min(len(clip), len(buf) - i)
+    buf[i:i + n] += clip[:n] * 10 ** (db / 20)
+
+
+def sfx_events():
+    ev = []
+    for sc in R.SCENES:
+        for d in sc.drags:
+            ev += [('grab-' + d['gid'], d['t0'], 'click_002.ogg', -14), ('drop-' + d['gid'], d['t1'], 'drop_002.ogg', -13)]
+        first = {}
+        for it in sc.items:
+            first.setdefault(it['gid'], it['t0'])
+        for gid, f, db in (('spark', 'glass_002.ogg', -18), ('turn', 'click_002.ogg', -16), ('star', 'glass_002.ogg', -17),
+                           ('bang', 'pluck_001.ogg', -15), ('needle', 'click_002.ogg', -17), ('rx-turn', 'click_002.ogg', -16),
+                           ('echo', 'glass_002.ogg', -16), ('medal', 'confirmation_001.ogg', -17), ('dot8', 'glass_002.ogg', -18)):
+            if gid in first:
+                ev.append((gid, first[gid], f, db))
+    return ev
+
+
+def main(picture, out, music=None):
+    voice = np.zeros(N, np.float32)
+    place(voice, load(R.RUN / 'audio/narration.wav'), 0, -1)
+    fx = np.zeros(N, np.float32)
+    for _, t, f, db in sfx_events():
+        place(fx, load(LIB / f), t, db)
+    mix = voice + fx
+    if music:
+        m = load(music)[:N]
+        m = np.pad(m, (0, N - len(m)))
+        t = np.arange(N) / SR
+        m *= 10 ** ((-20 + 8 * (t > 46.2)) / 20) * np.clip(t / 0.8, 0, 1) * np.clip((R.DUR - t) / 1.5, 0, 1)
+        mix += m
+    wav = R.RUN / 'audio/mezcla.wav'
+    subprocess.run(['ffmpeg', '-loglevel', 'error', '-y', '-f', 'f32le', '-ar', str(SR), '-ac', '1', '-i', '-', str(wav)],
+                   input=mix.astype(np.float32).tobytes(), check=True)
+    subprocess.run(['ffmpeg', '-loglevel', 'error', '-y', '-i', str(picture), '-i', str(wav), '-c:v', 'copy',
+                    '-af', 'loudnorm=I=-14:TP=-1.5:LRA=11', '-c:a', 'aac', '-b:a', '192k', '-ar', '48000', '-ac', '2',
+                    '-shortest', '-movflags', '+faststart', str(out)], check=True)
+    print(out)
+
+
+if __name__ == '__main__':
+    main(*sys.argv[1:4])

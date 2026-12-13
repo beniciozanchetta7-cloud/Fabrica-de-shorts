@@ -10,5 +10,5 @@ if [ ! -f vendor/skill/SKILL.md ]; then
   mv vendor/_src/skills/directing-stickman-videos vendor/skill && rm -rf vendor/_src
 fi
 (cd vendor/skill && npm ci --silent)
-python3 -m pip install --quiet numpy pillow opencv-python-headless scipy
+python3 -m pip install --quiet numpy pillow opencv-python-headless scipy pycairo openai-whisper
 node vendor/skill/scripts/autopilot.mjs doctor

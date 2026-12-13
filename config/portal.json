@@ -1,0 +1,15 @@
+{
+  "slug": "5e9ae8ee-7efe-425f-8646-11eb2cc8907a",
+  "url": "https://claude.ai/artifact/Cga4pmSCWHJKrCEekWmzEu",
+  "colecciones": {
+    "videos": "videos/<id>: id, fecha, estilo, titulo, tema, tema_por_que, estilo_por_que, guion, caption, hashtags[], fuentes[], creditos[], duracion_s, video_asset, revisor{veredicto,resumen,bloqueantes[],menores[],no_verificado[]}, estado, estado_detalle, actualizado, decidido_en, subido_en, publish_id",
+    "comentarios": "comentarios/<id>: id, texto, fecha, leido"
+  },
+  "estados": {
+    "pendiente": "esperando decisión del usuario",
+    "aprobado": "el usuario tocó 'Subir a borradores'; lo sube el subidor horario",
+    "subido": "ya está en la bandeja de borradores de TikTok del usuario",
+    "descartado": "el usuario lo descartó",
+    "error": "la producción o la subida fallaron; estado_detalle dice por qué"
+  }
+}
