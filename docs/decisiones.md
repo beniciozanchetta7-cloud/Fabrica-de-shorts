@@ -53,3 +53,8 @@
   - Límite de TikTok: hasta 5 subidas pendientes en 24 h (alcanza para 2 por noche).
   - El modo Upload no recibe texto ni hashtags: el portal los muestra con un botón Copiar.
 - Objetivo del usuario: terminar todo hoy.
+- Tareas programadas creadas (2026-12-13):
+  - Producción nocturna, 3:00 Buenos Aires: trig_01JKDkqrg5n3a3RPWPYCw4HJ (https://claude.ai/code/routines/trig_01JKDkqrg5n3a3RPWPYCw4HJ).
+  - Subidor a borradores, cada hora de 8:07 a 23:07: trig_01K96d51NG3WH1pHQug728f1 (https://claude.ai/code/routines/trig_01K96d51NG3WH1pHQug728f1).
+  - Desde acá no se pueden agregar conectores. El usuario tiene que habilitar el de artifacts en cada tarea para que lean y escriban el portal.
+- Portal: https://claude.ai/artifact/Cga4pmSCWHJKrCEekWmzEu (slug en config/portal.json).

@@ -74,6 +74,13 @@ textarea{width:100%;min-height:96px;font:16px/1.5 Archivo,sans-serif;padding:12p
     <p class="status" id="cstatus"></p>
     <div id="cms"></div>
   </section>
+  <section class="box">
+    <h2>Conectar TikTok</h2>
+    <p class="meta">Solo una vez (y después una vez por año). Cuando TikTok te mande a example.com, copiá la dirección completa de esa página y pegala acá.</p>
+    <textarea id="tk" placeholder="https://example.com/tiktok?code=..."></textarea>
+    <div class="actions"><button class="btn" id="tksend">Guardar dirección</button></div>
+    <p class="status" id="tkstatus"></p>
+  </section>
 </main>
 <script>
 {
@@ -149,6 +156,13 @@ $('#send').addEventListener('click',async()=>{
   $('#send').disabled=false;
 });
 
+$('#tksend').addEventListener('click',async()=>{
+  const t=$('#tk').value.trim();const ts=$('#tkstatus');
+  if(!/^https:\/\/example\.com\/tiktok\?.*code=/.test(t)){ts.textContent='Esa dirección no tiene el código de TikTok.';return}
+  if(!db){ts.textContent='Sin conexión con la base.';return}
+  try{await db.doc('ajustes/tiktok').set({url:t,fecha:new Date().toISOString(),canjeado:false});$('#tk').value='';ts.textContent='Guardada. Avisale a Claude para que la canjee (vence en pocos minutos).'}
+  catch(err){ts.textContent='No se pudo guardar: '+(err&&err.message||err)}
+});
 const timer=setTimeout(()=>{if(!videos.length)st.textContent='La base tarda en responder. Si sigue así, recargá la página.'},10000);
 (async()=>{
   db=await claude.use('db');
