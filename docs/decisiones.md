@@ -42,3 +42,14 @@
   - Igual se hace la muestra y la revisión independiente que exige la skill.
   - Con revisión aprobada, el `approve` se registra citando esta delegación como aprobación del usuario. Con fallas, se corrigen antes de habilitar.
   - La publicación de cada video sigue requiriendo que el usuario toque "Publicar" en el portal.
+
+## 2026-12-13
+- SIN MÚSICA en todos los videos de la fábrica: "no le agregues musica, despues la pongo yo por separado". El video lleva solo voz y efectos; la música la agrega el usuario en TikTok.
+  - B7: `mix_b7.py` ya no mete música salvo `CON_MUSICA=1`. Maestro nuevo: `runs/2026-12-11-muestra-B7/output/b7-v4-sin-musica.mp4`.
+  - B9: queda sin música (la revisión v2 dio SÍ en imagen).
+- PORTAL: el botón ya no es "Publicar" sino "SUBIR A BORRADORES". Nada se publica solo.
+  - TikTok Content Posting API, modo Upload (no Direct Post): `POST /v2/post/publish/inbox/video/init/`, permiso `video.upload`, `source: FILE_UPLOAD`.
+  - El video llega a la bandeja de TikTok del usuario. Ahí él agrega la música, pega el texto y publica.
+  - Límite de TikTok: hasta 5 subidas pendientes en 24 h (alcanza para 2 por noche).
+  - El modo Upload no recibe texto ni hashtags: el portal los muestra con un botón Copiar.
+- Objetivo del usuario: terminar todo hoy.

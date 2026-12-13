@@ -1,3 +1,4 @@
+import os
 #!/usr/bin/env python3
 """Mezcla de la muestra B7: voz + música (con ducking) + SFX de la lista EVENTS + tecleo del final.
 Uso: python3 mix_b7.py picture.mp4 final.mp4
@@ -64,6 +65,8 @@ def main(picture, out):
     gain_db = np.where(t > 46.0, -5 + 4 * np.clip((t - 46.0) / 0.8, 0, 1), gain_db)        # sube tras la última frase
     m = music * db(gain_db)
     m *= np.clip(t / 0.6, 0, 1) * np.clip((R.DUR - t) / 1.4, 0, 1)
+    if os.environ.get('CON_MUSICA') != '1':   # decisión 2026-12-13: la música la agrega el usuario en TikTok
+        m = np.zeros_like(m)
 
     sfx = np.zeros(N, np.float32)
     static = load(RUN / 'sfx/estatica-tv-sintetizada.wav')
