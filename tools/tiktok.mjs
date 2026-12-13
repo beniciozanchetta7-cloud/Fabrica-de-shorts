@@ -20,6 +20,7 @@ import path from 'node:path';
 import crypto from 'node:crypto';
 
 const API = 'https://open.tiktokapis.com';
+// En la nube, correr con NODE_USE_ENV_PROXY=1 para que fetch use el proxy.
 const env = (k) => {
   const v = process.env[k];
   if (!v) throw new Error(`Falta la variable de entorno ${k}. La carga el usuario en la configuración del entorno.`);
