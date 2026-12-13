@@ -1,0 +1,13 @@
+{
+  "env": {
+    "NODE_USE_ENV_PROXY": "1"
+  },
+  "permissions": {
+    "allow": [
+      "Bash(node tools/tiktok.mjs subir:*)",
+      "Bash(NODE_USE_ENV_PROXY=1 node tools/tiktok.mjs subir:*)",
+      "Bash(node tools/tiktok.mjs estado:*)",
+      "Bash(NODE_USE_ENV_PROXY=1 node tools/tiktok.mjs estado:*)"
+    ]
+  }
+}

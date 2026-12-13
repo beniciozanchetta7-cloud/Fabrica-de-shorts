@@ -58,3 +58,7 @@
   - Subidor a borradores, cada hora de 8:07 a 23:07: trig_01K96d51NG3WH1pHQug728f1 (https://claude.ai/code/routines/trig_01K96d51NG3WH1pHQug728f1).
   - Desde acá no se pueden agregar conectores. El usuario tiene que habilitar el de artifacts en cada tarea para que lean y escriban el portal.
 - Portal: https://claude.ai/artifact/Cga4pmSCWHJKrCEekWmzEu (slug en config/portal.json).
+- 2026-12-13: el usuario autoriza la subida automática: "yo quiero que cuando toque subir a borradores se suba".
+  - `.claude/settings.json` permite SOLO `node tools/tiktok.mjs subir|estado`, que sube a borradores y no publica.
+  - El subidor horario solo sube los videos que el usuario marcó en el portal.
+- TikTok conectado en Sandbox a la cuenta xmasIA. El refresh token dura 180 días (vence alrededor del 2027-06-11). Hay que volver a autorizar antes de esa fecha.
