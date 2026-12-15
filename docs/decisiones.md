@@ -64,3 +64,9 @@
 - TikTok conectado en Sandbox a la cuenta xmasIA. El refresh token dura 180 días (vence alrededor del 2027-06-11). Hay que volver a autorizar antes de esa fecha.
 - 2026-12-13: B3 también queda delegado: "termina la validacion de b3 sin mi permiso, confio en que va a salir bien".
   - Con la validación oficial, el preview y el revisor independiente en SÍ, se habilita sin preguntar.
+
+## 2026-12-15 — Tareas en la sesión Motor y llave de TikTok rotativa
+- Las tareas programadas nuevas corren dentro de la sesión fija "Motor de la fábrica de shorts" (session_013gaM7bappdgMWCGxQETU4h), que tiene el repo con permiso de push. El usuario autorizó ahí commit/push y subidas a borradores.
+  - Producción nocturna: trig_01SuVg57kE3rKrrSetGN1VvX (3:00). Subidor: trig_01KRPCXqHARmhHqnm2LiuXrY (minuto 7, de 8 a 23). Se borraron trig_01JKDkqrg5n3a3RPWPYCw4HJ y trig_01K96d51NG3WH1pHQug728f1.
+- TikTok rota el refresh token en cada uso y el viejo deja de servir. Con autorización del usuario, el token vigente vive en el casillero `secretos/tiktok` del portal (regla de lectura y escritura solo para la cuenta dueña, comprobada con asLevel view/admin). tiktok.mjs guarda el token nuevo en TIKTOK_TOKEN_FILE (fuera del repo) y el subidor lo vuelve a guardar en el casillero.
+- 2026-12-15: reconexión de TikTok y subida a borradores de 2026-12-13-B7 y 2026-12-13-B9.
