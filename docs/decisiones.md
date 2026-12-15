@@ -70,3 +70,4 @@
   - Producción nocturna: trig_01SuVg57kE3rKrrSetGN1VvX (3:00). Subidor: trig_01KRPCXqHARmhHqnm2LiuXrY (minuto 7, de 8 a 23). Se borraron trig_01JKDkqrg5n3a3RPWPYCw4HJ y trig_01K96d51NG3WH1pHQug728f1.
 - TikTok rota el refresh token en cada uso y el viejo deja de servir. Con autorización del usuario, el token vigente vive en el casillero `secretos/tiktok` del portal (regla de lectura y escritura solo para la cuenta dueña, comprobada con asLevel view/admin). tiktok.mjs guarda el token nuevo en TIKTOK_TOKEN_FILE (fuera del repo) y el subidor lo vuelve a guardar en el casillero.
 - 2026-12-15: reconexión de TikTok y subida a borradores de 2026-12-13-B7 y 2026-12-13-B9.
+- 2026-12-15: B3 habilitado sin aprobación del usuario ("agrega b3 de igual manera, salteate mi aprovacion"). Validación oficial y preview OK. La plantilla B3 ya no pone música (solo con CON_MUSICA=1); la omisión se registra como user_waived con docs/evidencia/usuario-sin-musica.md.

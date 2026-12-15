@@ -22,3 +22,6 @@ Convertir `guion.json` en un video terminado en el estilo que le toca esta noche
 
 ## Salida
 `runs/<fecha>/<video>/director/` con el código de la escena y `director.json`. Después sigue el agente de render.
+
+## Música: ninguna
+El usuario pidió videos sin música (la agrega en TikTok). En el informe de completitud de la skill, la música va como `user_waived` con la evidencia `docs/evidencia/usuario-sin-musica.md` (ver ese archivo). Subtítulos, efectos y ambiente siguen siendo obligatorios.

@@ -1,3 +1,4 @@
+import os
 import re
 #!/usr/bin/env python3
 """Proyecto B3 (TV retro), 9:16 nativo: "La nieve de la tele vieja tenía un pedacito del Big Bang".
@@ -561,7 +562,6 @@ project = {
     'voice': {'path': 'audio/narration.wav', 'lead': LEAD, 'tail': TAIL},
     'captions': captions, 'shots': shots, 'sfx': sfx,
     'ambience': [{'path': 'sfx/tono-ambiente-sintetizado.wav', 'start': 0, 'end': DUR, 'gain': 0.03, 'fadeIn': 1, 'fadeOut': 1.5}],
-    'music': {'path': 'sfx/biblioteca/audio/music/bgm-cipher.mp3', 'gain': 0.055},
     'reference_review': {'author_id': 'fabrica-director-claude', 'capability': {
         'mode': 'sample_target',
         'environment': 'Contenedor Linux en la nube: Node 22, FFmpeg 6.1, @napi-rs/canvas, runtime B1-B4 de la skill (commit f7604b4), Whisper small local, voz Gemini TTS',
@@ -569,5 +569,8 @@ project = {
     'television': {'enabled': not TV_CLEAN, 'intensity': 0.45},
     'portrait': {'safe_area': {'left': 0.06, 'right': 0.12, 'top': 0.08, 'bottom': 0.18}},
 }
+# Sin música por pedido explícito del usuario (docs/evidencia/usuario-sin-musica.md); CON_MUSICA=1 la vuelve a poner.
+if os.environ.get('CON_MUSICA') == '1':
+    project['music'] = {'path': 'sfx/biblioteca/audio/music/bgm-cipher.mp3', 'gain': 0.055}
 json.dump(project, open(OUT, 'w'), ensure_ascii=False, indent=1)
 print(OUT, 'duración', DUR, 'tomas', len(shots), 'subtítulos', len(captions))

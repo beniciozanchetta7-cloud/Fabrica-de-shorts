@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-13",
+  "actualizado": "2026-12-15",
   "regla_noche": {
     "videos_por_noche": 2,
     "de_codigo": 2,
@@ -29,9 +29,13 @@
     },
     "B3": {
       "tipo": "codigo",
-      "estado": "muestra_en_validacion",
+      "estado": "habilitado",
       "muestra": "runs/2026-12-09-muestra-B3",
-      "plantilla": "plantillas/B3-build_project.py"
+      "plantilla": "plantillas/B3-build_project.py",
+      "aprobacion": "delegada_al_revisor_independiente (usuario: 'agrega b3 de igual manera, salteate mi aprovacion', 2026-12-15)",
+      "maestro": "runs/2026-12-09-muestra-B3/output/preview.mp4",
+      "validacion": "autopilot validate OK (technical_only) + preview 47.8 s",
+      "musica": "ninguna (la agrega el usuario en TikTok); la plantilla solo la pone con CON_MUSICA=1"
     },
     "B7": {
       "tipo": "codigo",
@@ -78,5 +82,5 @@
       "estado": "deshabilitado_por_usuario"
     }
   },
-  "nota": "Solo se usan en la fábrica los estilos con estado 'habilitado'. B7/B9: aprobación delegada al revisor independiente por decisión del usuario; cada video igual requiere 'Publicar' del usuario."
+  "nota": "Solo se usan en la fábrica los estilos con estado 'habilitado'. B3/B7/B9: aprobación del estilo delegada al revisor independiente por decisión del usuario; cada video igual pasa por el portal ('Subir a borradores')."
 }
