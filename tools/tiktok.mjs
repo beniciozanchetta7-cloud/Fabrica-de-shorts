@@ -57,8 +57,11 @@ async function accessToken() {
     refresh_token: env('TIKTOK_REFRESH_TOKEN'),
   });
   if (t.refresh_token && t.refresh_token !== process.env.TIKTOK_REFRESH_TOKEN) {
-    // Probado 2026-12-13: TikTok devuelve otro refresh token, pero el original sigue sirviendo hasta que vence (180 días).
-    // No hace falta actualizar la variable de entorno; solo volver a autorizar antes del vencimiento.
+    // TikTok rota el refresh token: el viejo dejó de servir (invalid_grant, 2026-12-15).
+    // Si TIKTOK_TOKEN_FILE apunta a un archivo FUERA del repo, se guarda ahí el nuevo (modo 600).
+    const f = process.env.TIKTOK_TOKEN_FILE;
+    if (f) fs.writeFileSync(f, `TIKTOK_REFRESH_TOKEN=${t.refresh_token}\n`, { mode: 0o600 });
+    else console.error('Aviso: TikTok entregó un refresh token nuevo y no hay TIKTOK_TOKEN_FILE para guardarlo.');
   }
   return t.access_token;
 }
