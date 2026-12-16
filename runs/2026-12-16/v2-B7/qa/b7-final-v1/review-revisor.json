@@ -1,0 +1,332 @@
+{
+  "schema": 1,
+  "style": "B7",
+  "evidence_sha256": "e6fb865f09f3b1eede6332f441a66a3f2ddf01dfa619a924985fc60566ea5090",
+  "reviewer": {
+    "id": "fabrica-revisor-independiente",
+    "method": "Hojas de cuadros cada 0,5 s de todo el MP4 final (qa/revisor/sheet_*.png), tiras a 6 y 24 fps en el primer plano del dúo y en el corte 27,3 s, cuadros sueltos de momentos dudosos; ebur128/astats/silencedetect sobre el MP4 y los stems; captions de b7-plan.json contra audio/words.json; datos contra las fuentes de guion.json (WebSearch). Sin reproducción a 1x ni escucha.",
+    "independent": true,
+    "limitations": "No puedo reproducir a 1x en tiempo real ni escuchar. full_playback, full_listening, sound_mix_rights y ending quedan pending; el movimiento se juzga por cuadros. Derechos de audio no re-verificados (quedan pending)."
+  },
+  "full_playback": {
+    "status": "pending",
+    "observations": [
+      {
+        "time": 0.0,
+        "detail": "Pending: solo cuadros cada 0,5 s y tiras a 24 fps; sin reproducción continua a 1x. Ver qa/revisor/sheet_00s.png .. sheet_48s.png",
+        "evidence_ids": [
+          "final-video"
+        ]
+      }
+    ],
+    "speed": 1,
+    "ranges": []
+  },
+  "full_listening": {
+    "status": "pending",
+    "observations": [
+      {
+        "time": 0.0,
+        "detail": "Pending: el revisor no puede escuchar. Medido: I=-14.2 LUFS, true peak -1.7 dBFS, LRA 4.2 LU, flat factor 0 (sin saturación); silencios solo entre frases y tras el tipeo final.",
+        "evidence_ids": [
+          "final-video",
+          "narrator"
+        ]
+      }
+    ],
+    "speed": 1,
+    "ranges": []
+  },
+  "checks": {
+    "reference_match": {
+      "status": "pass",
+      "observations": [
+        {
+          "time": 1.0,
+          "detail": "Stickman white-C de línea fina con guitarra, grilla 6x nítida, paleta nocturna coherente con la muestra 2026-12-11 (qa/revisor/sheet_00s.png)",
+          "evidence_ids": [
+            "hook"
+          ]
+        },
+        {
+          "time": 8.0,
+          "detail": "Pueblo nevado con iglesia y campanario, cartel 24 DIC 1818 y OBERNDORF legibles (sheet_08s.png)",
+          "evidence_ids": [
+            "village"
+          ]
+        },
+        {
+          "time": 14.5,
+          "detail": "Interior con escritorio y cajón; papel 1816 legible (sheet_08s.png, sheet_16s.png)",
+          "evidence_ids": [
+            "letter"
+          ]
+        },
+        {
+          "time": 19.0,
+          "detail": "Órgano con tubos y teclado; Gruber con pañuelo rojo distinguible de Mohr (sheet_16s.png)",
+          "evidence_ids": [
+            "handoff"
+          ]
+        },
+        {
+          "time": 26.5,
+          "detail": "Primer plano 2x con escalado nearest, sin borrosidad (strip_closeup_25.6-29.2.png)",
+          "evidence_ids": [
+            "duet"
+          ]
+        },
+        {
+          "time": 31.5,
+          "detail": "Título NOCHE DE PAZ tipeado en caja sobre el pueblo (sheet_24s.png)",
+          "evidence_ids": [
+            "title"
+          ]
+        },
+        {
+          "time": 34.5,
+          "detail": "Órgano con grieta dibujada; narrador con gorro (sheet_32s.png)",
+          "evidence_ids": [
+            "myth"
+          ]
+        },
+        {
+          "time": 37.0,
+          "detail": "Sello SIN PRUEBAS rojo legible (sheet_32s.png)",
+          "evidence_ids": [
+            "no-proof"
+          ]
+        },
+        {
+          "time": 40.5,
+          "detail": "Vuelta a la iglesia, plano general y primer plano (sheet_40s.png)",
+          "evidence_ids": [
+            "truth"
+          ]
+        },
+        {
+          "time": 43.0,
+          "detail": "Primer plano del dúo, identidades estables (f_43.0full.png)",
+          "evidence_ids": [
+            "question"
+          ]
+        },
+        {
+          "time": 45.5,
+          "detail": "Tipeo bitmap en caja navy con escena atenuada, como el final de la muestra (sheet_40s.png)",
+          "evidence_ids": [
+            "ending"
+          ]
+        }
+      ]
+    },
+    "principal_motion": {
+      "status": "pending",
+      "observations": []
+    },
+    "geometry_contact": {
+      "status": "pending",
+      "observations": []
+    },
+    "continuity_story": {
+      "status": "pending",
+      "observations": []
+    },
+    "captions_semantics_sync": {
+      "status": "pass",
+      "observations": [
+        {
+          "time": 0.0,
+          "detail": "48 subtítulos de una línea; bounds medidos 258-840 px como máximo (600/1080 = 55,6%, márgenes >=22%); inicio de cada cue coincide con words.json (diferencia 0 salvo c10 +0,15 s y c29 adelantado por pausa). Cues cortos <0,5 s: c08, c19, c29, c31, c35, c37, c47 (0,32-0,46 s).",
+          "evidence_ids": [
+            "c01"
+          ]
+        },
+        {
+          "time": 42.74,
+          "detail": "¿Conocías dura 0,44 s: lectura justa a 1x (pendiente de confirmar viendo).",
+          "evidence_ids": [
+            "c47"
+          ]
+        }
+      ]
+    },
+    "sound_mix_rights": {
+      "status": "pending",
+      "observations": []
+    },
+    "ending": {
+      "status": "pending",
+      "observations": []
+    }
+  },
+  "audio_rights": [
+    {
+      "id": "narrator",
+      "status": "pending",
+      "source": "",
+      "license_or_permission": "",
+      "attribution": "",
+      "reason": ""
+    },
+    {
+      "id": "ending-keys",
+      "status": "pending",
+      "source": "",
+      "license_or_permission": "",
+      "attribution": "",
+      "reason": ""
+    },
+    {
+      "id": "foley-squeaktoy-squeak1",
+      "status": "pending",
+      "source": "",
+      "license_or_permission": "",
+      "attribution": "",
+      "reason": ""
+    },
+    {
+      "id": "foley-squeaktoy-squeak2",
+      "status": "pending",
+      "source": "",
+      "license_or_permission": "",
+      "attribution": "",
+      "reason": ""
+    },
+    {
+      "id": "foley-footstep-snow-000",
+      "status": "pending",
+      "source": "",
+      "license_or_permission": "",
+      "attribution": "",
+      "reason": ""
+    },
+    {
+      "id": "foley-footstep-snow-001",
+      "status": "pending",
+      "source": "",
+      "license_or_permission": "",
+      "attribution": "",
+      "reason": ""
+    },
+    {
+      "id": "foley-footstep-snow-002",
+      "status": "pending",
+      "source": "",
+      "license_or_permission": "",
+      "attribution": "",
+      "reason": ""
+    },
+    {
+      "id": "foley-footstep-snow-003",
+      "status": "pending",
+      "source": "",
+      "license_or_permission": "",
+      "attribution": "",
+      "reason": ""
+    },
+    {
+      "id": "foley-footstep-wood-000",
+      "status": "pending",
+      "source": "",
+      "license_or_permission": "",
+      "attribution": "",
+      "reason": ""
+    },
+    {
+      "id": "foley-footstep-wood-001",
+      "status": "pending",
+      "source": "",
+      "license_or_permission": "",
+      "attribution": "",
+      "reason": ""
+    },
+    {
+      "id": "foley-impactbell-heavy-000",
+      "status": "pending",
+      "source": "",
+      "license_or_permission": "",
+      "attribution": "",
+      "reason": ""
+    },
+    {
+      "id": "foley-impactwood-heavy-000",
+      "status": "pending",
+      "source": "",
+      "license_or_permission": "",
+      "attribution": "",
+      "reason": ""
+    },
+    {
+      "id": "foley-confirmation-001",
+      "status": "pending",
+      "source": "",
+      "license_or_permission": "",
+      "attribution": "",
+      "reason": ""
+    },
+    {
+      "id": "foley-glass-002",
+      "status": "pending",
+      "source": "",
+      "license_or_permission": "",
+      "attribution": "",
+      "reason": ""
+    },
+    {
+      "id": "foley-pluck-001",
+      "status": "pending",
+      "source": "",
+      "license_or_permission": "",
+      "attribution": "",
+      "reason": ""
+    },
+    {
+      "id": "foley-pluck-002",
+      "status": "pending",
+      "source": "",
+      "license_or_permission": "",
+      "attribution": "",
+      "reason": ""
+    },
+    {
+      "id": "foley-bookflip1",
+      "status": "pending",
+      "source": "",
+      "license_or_permission": "",
+      "attribution": "",
+      "reason": ""
+    },
+    {
+      "id": "foley-cloth1",
+      "status": "pending",
+      "source": "",
+      "license_or_permission": "",
+      "attribution": "",
+      "reason": ""
+    },
+    {
+      "id": "foley-creak1",
+      "status": "pending",
+      "source": "",
+      "license_or_permission": "",
+      "attribution": "",
+      "reason": ""
+    },
+    {
+      "id": "foley-creak2",
+      "status": "pending",
+      "source": "",
+      "license_or_permission": "",
+      "attribution": "",
+      "reason": ""
+    }
+  ],
+  "user_acceptance": {
+    "status": "pending",
+    "required": false,
+    "by": "",
+    "evidence": "",
+    "media_sha256": "85398160ce56fd8002dfce5982b6f509edebbe6b742531e68688094ad3b2627f"
+  }
+}

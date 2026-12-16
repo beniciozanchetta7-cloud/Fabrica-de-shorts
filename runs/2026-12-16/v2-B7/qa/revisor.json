@@ -1,0 +1,19 @@
+{
+  "veredicto": "SI",
+  "bloqueantes": [],
+  "menores": [
+    "27,3 s: salto de encuadre dentro del primer plano del dúo (zoom2 de x=104 a x=140, corte seco a mitad de 'con la guitarra'); en el nuevo encuadre la guitarra/brazo de Mohr queda cortado por el borde izquierdo hasta 28,9 s (qa/revisor/frames_653-656.png, pan_27.1-27.7_24fps.png).",
+    "34-36 s: los 'ratones mordiendo los fuelles' son dos manchitas grises sobre el cajón; a tamaño teléfono no se leen como ratones (qa/revisor/mice_35.0.png). La grieta del órgano sí se lee.",
+    "Varios subtítulos duran menos de 0,5 s (c31 'Gruber' 0,32 s, c37 'el órgano' 0,38 s, c08, c19, c29, c35, c47 '¿Conocías' 0,44 s): siguen a la voz, pero la lectura es justa; confirmar a 1x.",
+    "Efectos muy bajos: crujido de puerta a 11,95 s (pico -19 dBFS en el stem, bajo la voz) y hojeo de papel a 15,7 s; probablemente casi inaudibles.",
+    "7,0 s: Mohr aparece medio cortado por el borde izquierdo en el primer cuadro del pueblo (entrada caminando, igual que en la muestra; aceptable).",
+    "No existe el maestro runs/2026-12-11-muestra-B7/output/b7-v4-sin-musica.mp4; comparé contra las hojas de cuadros de la muestra (qa/revisor-v2/). El nivel de dibujo es equivalente."
+  ],
+  "no_verificado": [
+    "Escucha a 1x: inteligibilidad de la voz Puck, naturalidad, que los efectos se oigan donde corresponde (solo medí niveles: -14,2 LUFS, true peak -1,7 dBFS, sin saturación, silencios solo entre frases y al final).",
+    "Visionado a 1x: fluidez real del movimiento, ritmo de cortes y tiempo de lectura de los subtítulos cortos.",
+    "Derechos de audio (quedan pending en qa/b7-final-v1/review-revisor.json; se declaran CC0 de la biblioteca de la skill y voz TTS propia, no los re-verifiqué).",
+    "b7-review check sigue fallando con 'full-speed whole-film playback remains pending' porque requiere visionado y escucha humana a 1x; delivery_ready=false. Completé solo reviewer, reference_match y captions_semantics_sync en qa/b7-final-v1/review-revisor.json (review.json original sin tocar)."
+  ],
+  "resumen_para_el_usuario": "El video está bien: los datos sobre Noche de Paz coinciden con las fuentes (1818, Oberndorf, letra de 1816, Mohr con guitarra y Gruber con voz grave, y lo del órgano roto sin pruebas) y el dibujo está al nivel de la muestra. Hay detalles menores, como un salto de cámara a los 27 s que deja la guitarra cortada en el borde y unos ratones que casi no se ven. Falta que lo mires y escuches a velocidad normal en el portal antes de publicar."
+}
