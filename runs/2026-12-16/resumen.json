@@ -1,0 +1,33 @@
+{
+ "fecha": "2026-12-16",
+ "inicio_utc": "2026-12-16T06:06Z",
+ "fin_utc": "2026-12-16T11:10Z",
+ "estilos": [
+  "B3",
+  "B7"
+ ],
+ "videos": [
+  {
+   "id": "2026-12-16-B7",
+   "titulo": "Noche de Paz se estrenó con una guitarra",
+   "estado": "pendiente",
+   "voz": "Puck",
+   "duracion_s": 49.58,
+   "revisor": "SI (sin bloqueantes; menores: salto de cámara a 27 s, ratones poco visibles, subtítulos cortos)"
+  },
+  {
+   "id": "2026-12-16-B3",
+   "titulo": "Por qué todos los copos de nieve tienen 6 puntas",
+   "estado": "error",
+   "voz": "Will",
+   "motivo": "El subagente director se cortó por límite de uso de la API (se libera 9:50 UTC) a mitad de las escenas; pasó la hora de corte 7:30 BA. Quedan guion, voz y build_project.py parcial."
+  }
+ ],
+ "errores": [
+  "v1-B3: director interrumpido por límite de uso; video no renderizado"
+ ],
+ "notas": [
+  "setup.sh tardó ~1 h en descargar la skill (clon con --filter=blob:none)",
+  "b7-review check exige visionado a 1x humano: delivery_ready=false, como en la muestra aprobada"
+ ]
+}
