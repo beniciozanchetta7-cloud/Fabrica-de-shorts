@@ -6,5 +6,9 @@
   {
     "voz": "Will",
     "salida": "runs/2026-12-16/v1-B3/audio"
+  },
+  {
+    "voz": "Puck",
+    "salida": "runs/2026-12-16/v2-B7/audio"
   }
 ]

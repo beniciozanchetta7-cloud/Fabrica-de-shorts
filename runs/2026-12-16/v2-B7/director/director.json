@@ -1,0 +1,471 @@
+{
+  "video": "v2",
+  "fecha": "2026-12-16",
+  "estilo": "B7",
+  "estado": "listo_para_render",
+  "titulo": "Noche de Paz se estrenó con una guitarra",
+  "por_que_estilo": "Asignado por el orquestador (contexto.json: v2 → B7). Encaja: es una historia breve con personajes y acciones físicas claras (caminar en la nieve, abrir un cajón, entregar un papel, rasguear, cantar) que el teatro pixel B7 cuenta con actores y causa-efecto; el mito del órgano roto se resuelve con un giro visual (grieta y ratones en sepia → sello SIN PRUEBAS).",
+  "formato": {
+    "ratio": "9:16",
+    "lienzo_logico": [
+      180,
+      320
+    ],
+    "escala": 6,
+    "salida": [
+      1080,
+      1920
+    ],
+    "fps": 24,
+    "duracion_s": 49.6,
+    "fin_voz_s": 43.68,
+    "inicio_final_tipeado_s": 44.2,
+    "actores": "capa 90x160 ampliada 2x (sin cambios de la plantilla)",
+    "gramatica_visual": "sin cambios: alfabeto B7 aprobado + mapa de tildes del proyecto, banda de subtítulo y=220-242, margen 32 (máx. 116/180)"
+  },
+  "reparto": {
+    "Mohr": "cura ayudante: cuello clerical + crucecita dorada; lleva la guitarra colgada (cuerpo y mástil anclados al torso, manos en cuerdas y mástil)",
+    "Gruber": "organista: bufanda roja + pelo oscuro",
+    "Narrador": "chico del gorro turquesa (identidad B7 aprobada de la plantilla), solo en el relato del órgano"
+  },
+  "escenas": [
+    {
+      "id": "hook",
+      "inicio": 0.0,
+      "fin": 7.0,
+      "voz": "La canción de Navidad más famosa del mundo se estrenó con una guitarra, y quizás no por lo que te contaron.",
+      "accion": "Mohr rasguea la guitarra en la iglesia; un signo de pregunta aparece sobre el órgano del coro y él se encoge de hombros",
+      "actor_objeto": "Mohr (cuello clerical, crucecita), guitarra colgada, órgano del coro, signo de pregunta",
+      "disparo": [
+        1.0,
+        6.4
+      ],
+      "eventos_sfx": [
+        "strum-h1",
+        "strum-h2",
+        "strum-h3",
+        "strum-h4",
+        "strum-h5",
+        "strum-h6",
+        "strum-h7",
+        "q-pop"
+      ]
+    },
+    {
+      "id": "village",
+      "inicio": 7.0,
+      "fin": 12.6,
+      "voz": "te contaron. Nochebuena de mil ochocientos dieciocho, en Oberndorf, un pueblito de Austria.",
+      "accion": "Nochebuena de 1818 en Oberndorf: suena la campana, Mohr camina sobre la nieve hasta la iglesia y abre la puerta",
+      "actor_objeto": "Campana, cartel 24 DIC 1818 / OBERNDORF, Mohr, huellas, puerta",
+      "disparo": [
+        7.5,
+        12.3
+      ],
+      "eventos_sfx": [
+        "bell-1",
+        "snow-step1",
+        "snow-step2",
+        "snow-step3",
+        "snow-step4",
+        "snow-step5",
+        "snow-step6",
+        "snow-step7",
+        "snow-step8",
+        "sign-drop",
+        "door-open"
+      ]
+    },
+    {
+      "id": "letter",
+      "inicio": 12.6,
+      "fin": 17.9,
+      "voz": "de Austria. Joseph Mohr, un cura ayudante, tiene una letra escrita dos años antes.",
+      "accion": "Mohr abre el cajón del escritorio y saca la letra; aparece 1816 en el papel",
+      "actor_objeto": "Mano de Mohr, perilla del cajón, papel con la letra",
+      "disparo": [
+        14.6,
+        16.9
+      ],
+      "eventos_sfx": [
+        "drawer-open",
+        "paper-grab",
+        "year-1816"
+      ]
+    },
+    {
+      "id": "handoff",
+      "inicio": 17.9,
+      "fin": 22.4,
+      "voz": "dos años antes. Se la lleva al organista, Franz Gruber, y le pide una melodía.",
+      "accion": "Mohr camina hasta el organista Gruber, le entrega la letra y a Gruber se le prende la lamparita",
+      "actor_objeto": "Mohr, papel, Gruber (bufanda roja), teclado del órgano, lamparita",
+      "disparo": [
+        20.6,
+        22.0
+      ],
+      "eventos_sfx": [
+        "wood-step1",
+        "wood-step2",
+        "wood-step3",
+        "wood-step4",
+        "paper-handoff",
+        "bulb"
+      ]
+    },
+    {
+      "id": "duet",
+      "inicio": 22.4,
+      "fin": 29.1,
+      "voz": "una melodía. Esa misma noche la cantan los dos en la iglesia: Mohr con la guitarra, Gruber con su voz grave.",
+      "accion": "Esa noche cantan los dos en la iglesia: Mohr rasguea la guitarra, Gruber canta grave con la mano en el pecho; la gente se mece",
+      "actor_objeto": "Mohr y guitarra, Gruber, notas, gente en los bancos",
+      "disparo": [
+        23.8,
+        28.9
+      ],
+      "eventos_sfx": [
+        "strum-d1",
+        "strum-d2",
+        "strum-d3",
+        "strum-d4",
+        "strum-d5",
+        "strum-d6",
+        "strum-d7",
+        "strum-d8",
+        "strum-d9",
+        "strum-d10",
+        "strum-d11",
+        "strum-mohr"
+      ]
+    },
+    {
+      "id": "title",
+      "inicio": 29.1,
+      "fin": 31.9,
+      "voz": "con su voz grave. Esa canción es Noche de Paz.",
+      "accion": "Esa canción es Noche de Paz: se iluminan las ventanas, salen notas, suena la campana y aparece el título palabra por palabra",
+      "actor_objeto": "Ventanas de la iglesia, notas, campana, título",
+      "disparo": [
+        29.3,
+        31.56
+      ],
+      "eventos_sfx": [
+        "window-glow",
+        "bell-2"
+      ]
+    },
+    {
+      "id": "myth",
+      "inicio": 31.9,
+      "fin": 36.3,
+      "voz": "es Noche de Paz. Por años se contó que el órgano estaba roto y por eso usaron la guitarra.",
+      "accion": "Relato (en sepia): el narrador señala el órgano, aparece una grieta y ratones muerden los fuelles; después señala la guitarra",
+      "actor_objeto": "Narrador de gorro turquesa, órgano, grieta, ratones, fuelles, guitarra apoyada",
+      "disparo": [
+        34.1,
+        35.7
+      ],
+      "eventos_sfx": [
+        "organ-crack",
+        "mouse-1",
+        "mouse-2"
+      ]
+    },
+    {
+      "id": "no-proof",
+      "inicio": 36.3,
+      "fin": 38.1,
+      "voz": "la guitarra. Pero no hay pruebas de eso.",
+      "accion": "Pero no hay pruebas: los ratones se van, la grieta se borra, cae el sello SIN PRUEBAS y el narrador se encoge de hombros",
+      "actor_objeto": "Ratones, grieta, sello, narrador",
+      "disparo": [
+        37.04,
+        37.85
+      ],
+      "eventos_sfx": [
+        "stamp"
+      ]
+    },
+    {
+      "id": "truth",
+      "inicio": 38.1,
+      "fin": 42.4,
+      "voz": "pruebas de eso. Lo que sí sabemos es que nació con una guitarra y dos voces.",
+      "accion": "Lo que sí sabemos: guitarra y dos voces, el órgano callado al fondo; en \"dos voces\" cantan los dos a la vez",
+      "actor_objeto": "Mohr y guitarra, Gruber, notas, órgano del coro",
+      "disparo": [
+        38.4,
+        42.2
+      ],
+      "eventos_sfx": [
+        "strum-t1",
+        "strum-t2",
+        "strum-t3",
+        "strum-t4",
+        "strum-t5",
+        "strum-t6",
+        "strum-t7",
+        "strum-t8",
+        "strum-t9",
+        "strum-guitarra"
+      ]
+    },
+    {
+      "id": "question",
+      "inicio": 42.4,
+      "fin": 44.2,
+      "voz": "y dos voces. ¿Conocías esta historia?",
+      "accion": "Pregunta al espectador: Mohr deja de tocar, se da vuelta y se encoge de hombros; Gruber lo mira",
+      "actor_objeto": "Mohr, Gruber",
+      "disparo": [
+        42.9,
+        43.4
+      ],
+      "eventos_sfx": []
+    },
+    {
+      "id": "ending",
+      "inicio": 44.2,
+      "fin": 49.6,
+      "voz": "(sin voz: reflexión final tipeada)",
+      "accion": "Reflexión final tipeada después de la última frase; Mohr vuelve a la guitarra y da un último rasgueo, Gruber asiente",
+      "actor_objeto": "Texto pixel, Mohr y guitarra, Gruber",
+      "disparo": [
+        44.25,
+        46.6
+      ],
+      "eventos_sfx": [
+        "last-strum"
+      ]
+    }
+  ],
+  "subtitulos": {
+    "cantidad": 48,
+    "una_linea": true,
+    "ancho_max_logico": 100,
+    "ancho_max_pct": 55.6,
+    "margen_min_lado_pct": 22.2,
+    "alineados_a": "audio/words.json (palabras exactas de la voz)"
+  },
+  "final": {
+    "reflexion": [
+      "A VECES ALCANZA",
+      "CON DOS VOCES."
+    ],
+    "tipeo": "2 cuadros por letra, completo a los 46.54 s, pulso hasta el fundido"
+  },
+  "voz": {
+    "nombre": "Puck",
+    "proveedor": "gemini",
+    "modelo": "gemini-3.1-flash-tts-preview",
+    "duracion_s": 44.16,
+    "archivo": "audio/narration.wav",
+    "alineacion": "whisper small (local) alineado al texto exacto",
+    "distinta_a_v1": "v1-B3 usó Will (ElevenLabs)",
+    "credito": "Narración: voz \"Puck\" de Google Gemini TTS (gemini-3.1-flash-tts-preview), generada para este video; sin atribución obligatoria"
+  },
+  "musica": {
+    "estado": "user_waived",
+    "evidencia": "docs/evidencia/usuario-sin-musica.md",
+    "nota": "mix_b7.py deja la música en cero salvo CON_MUSICA=1; no hay archivo de música en el proyecto"
+  },
+  "efectos": {
+    "origen": "Biblioteca de la skill (vendor/skill/assets/b-audio-library), exportados con audio-library.mjs export a sfx/biblioteca/ (CREDITS.md, audio-selection.json, evidencia y licencias)",
+    "licencia": "CC0-1.0 todos (atribución no requerida)",
+    "lista": [
+      {
+        "id": "kenney-impact-footstep-snow-000",
+        "titulo": "Footstep Snow 000",
+        "autor": "Kenney",
+        "licencia": "CC0-1.0",
+        "fuente": "https://kenney.nl/assets/impact-sounds",
+        "archivo": "sfx/biblioteca/audio/kenney-impact/footstep_snow_000.ogg",
+        "usado": true
+      },
+      {
+        "id": "kenney-impact-footstep-snow-001",
+        "titulo": "Footstep Snow 001",
+        "autor": "Kenney",
+        "licencia": "CC0-1.0",
+        "fuente": "https://kenney.nl/assets/impact-sounds",
+        "archivo": "sfx/biblioteca/audio/kenney-impact/footstep_snow_001.ogg",
+        "usado": true
+      },
+      {
+        "id": "kenney-impact-footstep-snow-002",
+        "titulo": "Footstep Snow 002",
+        "autor": "Kenney",
+        "licencia": "CC0-1.0",
+        "fuente": "https://kenney.nl/assets/impact-sounds",
+        "archivo": "sfx/biblioteca/audio/kenney-impact/footstep_snow_002.ogg",
+        "usado": true
+      },
+      {
+        "id": "kenney-impact-footstep-snow-003",
+        "titulo": "Footstep Snow 003",
+        "autor": "Kenney",
+        "licencia": "CC0-1.0",
+        "fuente": "https://kenney.nl/assets/impact-sounds",
+        "archivo": "sfx/biblioteca/audio/kenney-impact/footstep_snow_003.ogg",
+        "usado": true
+      },
+      {
+        "id": "kenney-impact-footstep-wood-000",
+        "titulo": "Footstep Wood 000",
+        "autor": "Kenney",
+        "licencia": "CC0-1.0",
+        "fuente": "https://kenney.nl/assets/impact-sounds",
+        "archivo": "sfx/biblioteca/audio/kenney-impact/footstep_wood_000.ogg",
+        "usado": true
+      },
+      {
+        "id": "kenney-impact-footstep-wood-001",
+        "titulo": "Footstep Wood 001",
+        "autor": "Kenney",
+        "licencia": "CC0-1.0",
+        "fuente": "https://kenney.nl/assets/impact-sounds",
+        "archivo": "sfx/biblioteca/audio/kenney-impact/footstep_wood_001.ogg",
+        "usado": true
+      },
+      {
+        "id": "kenney-impact-impact-bell-heavy-000",
+        "titulo": "Impact Bell Heavy 000",
+        "autor": "Kenney",
+        "licencia": "CC0-1.0",
+        "fuente": "https://kenney.nl/assets/impact-sounds",
+        "archivo": "sfx/biblioteca/audio/kenney-impact/impactBell_heavy_000.ogg",
+        "usado": true
+      },
+      {
+        "id": "kenney-interface-pluck-001",
+        "titulo": "Pluck 001",
+        "autor": "Kenney",
+        "licencia": "CC0-1.0",
+        "fuente": "https://kenney.nl/assets/interface-sounds",
+        "archivo": "sfx/biblioteca/audio/kenney-interface/pluck_001.ogg",
+        "usado": true
+      },
+      {
+        "id": "kenney-interface-pluck-002",
+        "titulo": "Pluck 002",
+        "autor": "Kenney",
+        "licencia": "CC0-1.0",
+        "fuente": "https://kenney.nl/assets/interface-sounds",
+        "archivo": "sfx/biblioteca/audio/kenney-interface/pluck_002.ogg",
+        "usado": true
+      },
+      {
+        "id": "kenney-rpg-creak1",
+        "titulo": "Creak1",
+        "autor": "Kenney",
+        "licencia": "CC0-1.0",
+        "fuente": "https://kenney.nl/assets/rpg-audio",
+        "archivo": "sfx/biblioteca/audio/kenney-rpg/creak1.ogg",
+        "usado": true
+      },
+      {
+        "id": "kenney-rpg-creak2",
+        "titulo": "Creak2",
+        "autor": "Kenney",
+        "licencia": "CC0-1.0",
+        "fuente": "https://kenney.nl/assets/rpg-audio",
+        "archivo": "sfx/biblioteca/audio/kenney-rpg/creak2.ogg",
+        "usado": true
+      },
+      {
+        "id": "kenney-rpg-book-flip1",
+        "titulo": "Book Flip1",
+        "autor": "Kenney",
+        "licencia": "CC0-1.0",
+        "fuente": "https://kenney.nl/assets/rpg-audio",
+        "archivo": "sfx/biblioteca/audio/kenney-rpg/bookFlip1.ogg",
+        "usado": true
+      },
+      {
+        "id": "kenney-rpg-cloth1",
+        "titulo": "Cloth1",
+        "autor": "Kenney",
+        "licencia": "CC0-1.0",
+        "fuente": "https://kenney.nl/assets/rpg-audio",
+        "archivo": "sfx/biblioteca/audio/kenney-rpg/cloth1.ogg",
+        "usado": true
+      },
+      {
+        "id": "kenney-interface-confirmation-001",
+        "titulo": "Confirmation 001",
+        "autor": "Kenney",
+        "licencia": "CC0-1.0",
+        "fuente": "https://kenney.nl/assets/interface-sounds",
+        "archivo": "sfx/biblioteca/audio/kenney-interface/confirmation_001.ogg",
+        "usado": true
+      },
+      {
+        "id": "kenney-impact-impact-wood-heavy-000",
+        "titulo": "Impact Wood Heavy 000",
+        "autor": "Kenney",
+        "licencia": "CC0-1.0",
+        "fuente": "https://kenney.nl/assets/impact-sounds",
+        "archivo": "sfx/biblioteca/audio/kenney-impact/impactWood_heavy_000.ogg",
+        "usado": true
+      },
+      {
+        "id": "bart-squeak-toys-squeak-toy-squeak-toy-squeak1",
+        "titulo": "squeak toy   squeak1",
+        "autor": "bart",
+        "licencia": "CC0-1.0",
+        "fuente": "https://opengameart.org/content/squeak-toy-sounds",
+        "archivo": "sfx/biblioteca/audio/bart-squeak-toys/squeak toy/squeak toy - squeak1.wav",
+        "usado": true
+      },
+      {
+        "id": "bart-squeak-toys-squeak-toy-squeak-toy-squeak2",
+        "titulo": "squeak toy   squeak2",
+        "autor": "bart",
+        "licencia": "CC0-1.0",
+        "fuente": "https://opengameart.org/content/squeak-toy-sounds",
+        "archivo": "sfx/biblioteca/audio/bart-squeak-toys/squeak toy/squeak toy - squeak2.wav",
+        "usado": true
+      },
+      {
+        "id": "kenney-interface-glass-002",
+        "titulo": "Glass 002",
+        "autor": "Kenney",
+        "licencia": "CC0-1.0",
+        "fuente": "https://kenney.nl/assets/interface-sounds",
+        "archivo": "sfx/biblioteca/audio/kenney-interface/glass_002.ogg",
+        "usado": true
+      }
+    ],
+    "tecleo_final": "key_samples de b7_reflective_ending (generado por código, propio)",
+    "nota_guitarra": "La biblioteca no tiene rasgueos de guitarra: se usan los pluck 001/002 de Kenney Interface como rasgueo estilizado pixel, sincronizado a cada golpe de la mano"
+  },
+  "creditos_texto": "Voz: Puck (Google Gemini TTS). Efectos: Kenney (kenney.nl) y bart (opengameart.org), CC0.",
+  "fuentes_guion": [
+    "https://historyhit.com/1818-first-performance-silent-night",
+    "https://www.smithsonianmag.com:443/smart-news/silent-night-celebrates-its-bicentennial-180971044/",
+    "https://www.historytoday.com/archive/months-past/first-performance-silent-night"
+  ],
+  "codigo": {
+    "carpeta": "director/",
+    "copiado_de": "plantillas/B7/",
+    "cambios": [
+      "render_b7.py: escenas, textos, tiempos, eventos y subtítulos nuevos; accesorios collar/scarf y guitarra anclada; helper measure_captions",
+      "plan_b7.py: beats, regiones de acción y lista de recursos de este video (sin música ni estática); mide subtítulos si falta qa/caption-bounds-logical.json",
+      "mix_b7.py: solo carga música si CON_MUSICA=1 y la estática solo si un evento la usa (este video no tiene ninguna de las dos)"
+    ],
+    "lib": "b7_pixel_primitives, b7_pure_pixel_kit, b7_reflective_ending copiadas sin cambios"
+  },
+  "para_render": [
+    "cd runs/2026-12-16/v2-B7/director",
+    "python3 render_b7.py video ../final.mp4   # deja ../final.picture.mp4 y qa/caption-bounds-logical.json",
+    "python3 mix_b7.py ../final.picture.mp4 ../final.mp4",
+    "python3 plan_b7.py   # escribe ../b7-plan.json",
+    "luego b7-review.mjs init/check y b-delivery-completeness con --ratio 9:16"
+  ],
+  "qa_director": "Se renderizaron los 1190 cuadros sin errores de contacto (reach) ni de subtítulo; hojas de contacto revisadas a mano. No se hizo el render final ni la revisión a 1x (le toca al agente de render).",
+  "pendiente": [
+    "Revisión a velocidad real con sonido del MP4 final",
+    "Gate b7-review y completitud (creativa queda pendiente hasta ver el MP4)"
+  ]
+}

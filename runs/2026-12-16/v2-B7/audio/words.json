@@ -1,0 +1,713 @@
+{
+  "words": [
+    {
+      "word": "La",
+      "start": 0.0,
+      "end": 0.4,
+      "matched": true
+    },
+    {
+      "word": "canción",
+      "start": 0.4,
+      "end": 0.76,
+      "matched": true
+    },
+    {
+      "word": "de",
+      "start": 0.76,
+      "end": 0.98,
+      "matched": true
+    },
+    {
+      "word": "Navidad",
+      "start": 0.98,
+      "end": 1.38,
+      "matched": true
+    },
+    {
+      "word": "más",
+      "start": 1.38,
+      "end": 1.78,
+      "matched": true
+    },
+    {
+      "word": "famosa",
+      "start": 1.78,
+      "end": 2.32,
+      "matched": true
+    },
+    {
+      "word": "del",
+      "start": 2.32,
+      "end": 2.52,
+      "matched": true
+    },
+    {
+      "word": "mundo",
+      "start": 2.52,
+      "end": 2.84,
+      "matched": true
+    },
+    {
+      "word": "se",
+      "start": 2.84,
+      "end": 3.22,
+      "matched": true
+    },
+    {
+      "word": "estrenó",
+      "start": 3.22,
+      "end": 3.66,
+      "matched": true
+    },
+    {
+      "word": "con",
+      "start": 3.66,
+      "end": 3.86,
+      "matched": true
+    },
+    {
+      "word": "una",
+      "start": 3.86,
+      "end": 4.06,
+      "matched": true
+    },
+    {
+      "word": "guitarra,",
+      "start": 4.06,
+      "end": 4.64,
+      "matched": true
+    },
+    {
+      "word": "y",
+      "start": 4.8,
+      "end": 5.08,
+      "matched": true
+    },
+    {
+      "word": "quizás",
+      "start": 5.08,
+      "end": 5.46,
+      "matched": true
+    },
+    {
+      "word": "no",
+      "start": 5.46,
+      "end": 5.64,
+      "matched": true
+    },
+    {
+      "word": "por",
+      "start": 5.64,
+      "end": 5.84,
+      "matched": true
+    },
+    {
+      "word": "lo",
+      "start": 5.84,
+      "end": 5.96,
+      "matched": true
+    },
+    {
+      "word": "que",
+      "start": 5.96,
+      "end": 6.06,
+      "matched": true
+    },
+    {
+      "word": "te",
+      "start": 6.06,
+      "end": 6.2,
+      "matched": true
+    },
+    {
+      "word": "contaron.",
+      "start": 6.2,
+      "end": 6.6,
+      "matched": true
+    },
+    {
+      "word": "Nochebuena",
+      "start": 7.5,
+      "end": 8.1,
+      "matched": true
+    },
+    {
+      "word": "de",
+      "start": 8.1,
+      "end": 8.26,
+      "matched": true
+    },
+    {
+      "word": "mil",
+      "start": 8.26,
+      "end": 8.5,
+      "matched": true
+    },
+    {
+      "word": "ochocientos",
+      "start": 8.5,
+      "end": 9.2,
+      "matched": true
+    },
+    {
+      "word": "dieciocho,",
+      "start": 9.2,
+      "end": 9.76,
+      "matched": true
+    },
+    {
+      "word": "en",
+      "start": 10.02,
+      "end": 10.22,
+      "matched": true
+    },
+    {
+      "word": "Oberndorf,",
+      "start": 10.22,
+      "end": 10.84,
+      "matched": true
+    },
+    {
+      "word": "un",
+      "start": 11.1,
+      "end": 11.28,
+      "matched": true
+    },
+    {
+      "word": "pueblito",
+      "start": 11.28,
+      "end": 11.74,
+      "matched": true
+    },
+    {
+      "word": "de",
+      "start": 11.74,
+      "end": 11.9,
+      "matched": true
+    },
+    {
+      "word": "Austria.",
+      "start": 11.9,
+      "end": 12.2,
+      "matched": true
+    },
+    {
+      "word": "Joseph",
+      "start": 13.04,
+      "end": 13.34,
+      "matched": true
+    },
+    {
+      "word": "Mohr,",
+      "start": 13.34,
+      "end": 13.82,
+      "matched": true
+    },
+    {
+      "word": "un",
+      "start": 14.02,
+      "end": 14.16,
+      "matched": true
+    },
+    {
+      "word": "cura",
+      "start": 14.16,
+      "end": 14.54,
+      "matched": true
+    },
+    {
+      "word": "ayudante,",
+      "start": 14.54,
+      "end": 15.04,
+      "matched": true
+    },
+    {
+      "word": "tiene",
+      "start": 15.44,
+      "end": 15.66,
+      "matched": true
+    },
+    {
+      "word": "una",
+      "start": 15.66,
+      "end": 15.88,
+      "matched": true
+    },
+    {
+      "word": "letra",
+      "start": 15.88,
+      "end": 16.2,
+      "matched": true
+    },
+    {
+      "word": "escrita",
+      "start": 16.2,
+      "end": 16.64,
+      "matched": true
+    },
+    {
+      "word": "dos",
+      "start": 16.64,
+      "end": 16.92,
+      "matched": true
+    },
+    {
+      "word": "años",
+      "start": 16.92,
+      "end": 17.22,
+      "matched": true
+    },
+    {
+      "word": "antes.",
+      "start": 17.22,
+      "end": 17.58,
+      "matched": true
+    },
+    {
+      "word": "Se",
+      "start": 18.12,
+      "end": 18.32,
+      "matched": true
+    },
+    {
+      "word": "la",
+      "start": 18.32,
+      "end": 18.44,
+      "matched": true
+    },
+    {
+      "word": "lleva",
+      "start": 18.44,
+      "end": 18.64,
+      "matched": true
+    },
+    {
+      "word": "al",
+      "start": 18.64,
+      "end": 18.84,
+      "matched": true
+    },
+    {
+      "word": "organista,",
+      "start": 18.84,
+      "end": 19.34,
+      "matched": true
+    },
+    {
+      "word": "Franz",
+      "start": 19.7,
+      "end": 19.92,
+      "matched": true
+    },
+    {
+      "word": "Gruber,",
+      "start": 19.92,
+      "end": 20.26,
+      "matched": true
+    },
+    {
+      "word": "y",
+      "start": 20.64,
+      "end": 20.78,
+      "matched": true
+    },
+    {
+      "word": "le",
+      "start": 20.78,
+      "end": 20.9,
+      "matched": true
+    },
+    {
+      "word": "pide",
+      "start": 20.9,
+      "end": 21.14,
+      "matched": true
+    },
+    {
+      "word": "una",
+      "start": 21.14,
+      "end": 21.36,
+      "matched": true
+    },
+    {
+      "word": "melodía.",
+      "start": 21.36,
+      "end": 21.84,
+      "matched": true
+    },
+    {
+      "word": "Esa",
+      "start": 22.6,
+      "end": 22.9,
+      "matched": true
+    },
+    {
+      "word": "misma",
+      "start": 22.9,
+      "end": 23.08,
+      "matched": true
+    },
+    {
+      "word": "noche",
+      "start": 23.08,
+      "end": 23.44,
+      "matched": true
+    },
+    {
+      "word": "la",
+      "start": 23.44,
+      "end": 23.78,
+      "matched": true
+    },
+    {
+      "word": "cantan",
+      "start": 23.78,
+      "end": 24.22,
+      "matched": true
+    },
+    {
+      "word": "los",
+      "start": 24.22,
+      "end": 24.38,
+      "matched": true
+    },
+    {
+      "word": "dos",
+      "start": 24.38,
+      "end": 24.66,
+      "matched": true
+    },
+    {
+      "word": "en",
+      "start": 24.66,
+      "end": 24.82,
+      "matched": true
+    },
+    {
+      "word": "la",
+      "start": 24.82,
+      "end": 24.92,
+      "matched": true
+    },
+    {
+      "word": "iglesia:",
+      "start": 24.92,
+      "end": 25.26,
+      "matched": true
+    },
+    {
+      "word": "Mohr",
+      "start": 25.26,
+      "end": 26.22,
+      "matched": true
+    },
+    {
+      "word": "con",
+      "start": 26.22,
+      "end": 26.36,
+      "matched": true
+    },
+    {
+      "word": "la",
+      "start": 26.36,
+      "end": 26.5,
+      "matched": true
+    },
+    {
+      "word": "guitarra,",
+      "start": 26.5,
+      "end": 26.94,
+      "matched": true
+    },
+    {
+      "word": "Gruber",
+      "start": 27.4,
+      "end": 27.72,
+      "matched": true
+    },
+    {
+      "word": "con",
+      "start": 27.72,
+      "end": 27.94,
+      "matched": true
+    },
+    {
+      "word": "su",
+      "start": 27.94,
+      "end": 28.1,
+      "matched": true
+    },
+    {
+      "word": "voz",
+      "start": 28.1,
+      "end": 28.3,
+      "matched": true
+    },
+    {
+      "word": "grave.",
+      "start": 28.3,
+      "end": 28.58,
+      "matched": true
+    },
+    {
+      "word": "Esa",
+      "start": 29.3,
+      "end": 29.64,
+      "matched": true
+    },
+    {
+      "word": "canción",
+      "start": 29.64,
+      "end": 29.94,
+      "matched": true
+    },
+    {
+      "word": "es",
+      "start": 29.94,
+      "end": 30.5,
+      "matched": true
+    },
+    {
+      "word": "Noche",
+      "start": 30.5,
+      "end": 31.12,
+      "matched": true
+    },
+    {
+      "word": "de",
+      "start": 31.12,
+      "end": 31.26,
+      "matched": true
+    },
+    {
+      "word": "Paz.",
+      "start": 31.26,
+      "end": 31.56,
+      "matched": true
+    },
+    {
+      "word": "Por",
+      "start": 32.24,
+      "end": 32.5,
+      "matched": true
+    },
+    {
+      "word": "años",
+      "start": 32.5,
+      "end": 32.7,
+      "matched": true
+    },
+    {
+      "word": "se",
+      "start": 32.7,
+      "end": 32.9,
+      "matched": true
+    },
+    {
+      "word": "contó",
+      "start": 32.9,
+      "end": 33.24,
+      "matched": true
+    },
+    {
+      "word": "que",
+      "start": 33.24,
+      "end": 33.38,
+      "matched": true
+    },
+    {
+      "word": "el",
+      "start": 33.38,
+      "end": 33.52,
+      "matched": true
+    },
+    {
+      "word": "órgano",
+      "start": 33.52,
+      "end": 33.76,
+      "matched": true
+    },
+    {
+      "word": "estaba",
+      "start": 33.76,
+      "end": 34.1,
+      "matched": true
+    },
+    {
+      "word": "roto",
+      "start": 34.1,
+      "end": 34.68,
+      "matched": true
+    },
+    {
+      "word": "y",
+      "start": 34.68,
+      "end": 34.86,
+      "matched": true
+    },
+    {
+      "word": "por",
+      "start": 34.86,
+      "end": 35.1,
+      "matched": true
+    },
+    {
+      "word": "eso",
+      "start": 35.1,
+      "end": 35.26,
+      "matched": true
+    },
+    {
+      "word": "usaron",
+      "start": 35.26,
+      "end": 35.62,
+      "matched": true
+    },
+    {
+      "word": "la",
+      "start": 35.62,
+      "end": 35.76,
+      "matched": true
+    },
+    {
+      "word": "guitarra.",
+      "start": 35.76,
+      "end": 36.2,
+      "matched": true
+    },
+    {
+      "word": "Pero",
+      "start": 36.46,
+      "end": 36.72,
+      "matched": true
+    },
+    {
+      "word": "no",
+      "start": 36.72,
+      "end": 36.92,
+      "matched": true
+    },
+    {
+      "word": "hay",
+      "start": 36.92,
+      "end": 37.04,
+      "matched": true
+    },
+    {
+      "word": "pruebas",
+      "start": 37.04,
+      "end": 37.4,
+      "matched": true
+    },
+    {
+      "word": "de",
+      "start": 37.4,
+      "end": 37.54,
+      "matched": true
+    },
+    {
+      "word": "eso.",
+      "start": 37.54,
+      "end": 37.74,
+      "matched": true
+    },
+    {
+      "word": "Lo",
+      "start": 38.32,
+      "end": 38.46,
+      "matched": true
+    },
+    {
+      "word": "que",
+      "start": 38.46,
+      "end": 38.58,
+      "matched": true
+    },
+    {
+      "word": "sí",
+      "start": 38.58,
+      "end": 38.78,
+      "matched": true
+    },
+    {
+      "word": "sabemos",
+      "start": 38.78,
+      "end": 39.18,
+      "matched": true
+    },
+    {
+      "word": "es",
+      "start": 39.18,
+      "end": 39.56,
+      "matched": true
+    },
+    {
+      "word": "que",
+      "start": 39.56,
+      "end": 39.68,
+      "matched": true
+    },
+    {
+      "word": "nació",
+      "start": 39.68,
+      "end": 40.08,
+      "matched": true
+    },
+    {
+      "word": "con",
+      "start": 40.08,
+      "end": 40.38,
+      "matched": true
+    },
+    {
+      "word": "una",
+      "start": 40.38,
+      "end": 40.6,
+      "matched": true
+    },
+    {
+      "word": "guitarra",
+      "start": 40.6,
+      "end": 41.3,
+      "matched": true
+    },
+    {
+      "word": "y",
+      "start": 41.3,
+      "end": 41.44,
+      "matched": true
+    },
+    {
+      "word": "dos",
+      "start": 41.44,
+      "end": 41.7,
+      "matched": true
+    },
+    {
+      "word": "voces.",
+      "start": 41.7,
+      "end": 42.12,
+      "matched": true
+    },
+    {
+      "word": "¿Conocías",
+      "start": 42.74,
+      "end": 43.18,
+      "matched": true
+    },
+    {
+      "word": "esta",
+      "start": 43.18,
+      "end": 43.44,
+      "matched": true
+    },
+    {
+      "word": "historia?",
+      "start": 43.44,
+      "end": 43.68,
+      "matched": true
+    }
+  ],
+  "method": "whisper small (local) alineado al texto exacto"
+}
