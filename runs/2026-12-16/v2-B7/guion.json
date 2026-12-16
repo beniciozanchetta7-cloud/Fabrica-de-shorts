@@ -2,83 +2,77 @@
   "idea_elegida": "idea-2",
   "por_que": "Es una historia breve con giro, el formato que el usuario aprobó, y está en plena semana previa a Nochebuena. Tiene personajes y acciones claras para B7 (stickman en escenas). La idea-1 queda reservada para el otro video; la idea-3 y la idea-4 rinden mejor como diagrama.",
   "titulo": "Noche de Paz se estrenó con una guitarra",
-  "narracion": "La canción de Navidad más famosa del mundo se estrenó con una guitarra, y quizás no por la razón que te contaron. Es la Nochebuena de mil ochocientos dieciocho, en un pueblito de Austria llamado Oberndorf. Joseph Mohr, un cura ayudante, tiene una letra que escribió dos años antes. Se la lleva al organista, Franz Gruber, y le pide una melodía. Esa misma noche la cantan los dos frente a la gente de la iglesia. Mohr toca la guitarra y Gruber pone la voz grave. Esa canción es Noche de Paz. Por años se contó que el órgano estaba roto y que por eso usaron la guitarra. Pero no hay pruebas de eso. Lo que sí sabemos es que hoy se canta en todo el mundo, y que la primera vez sonó con una guitarra y dos voces. ¿Sabías que no empezó con un órgano?",
+  "narracion": "La canción de Navidad más famosa del mundo se estrenó con una guitarra, y quizás no por lo que te contaron. Nochebuena de mil ochocientos dieciocho, en Oberndorf, un pueblito de Austria. Joseph Mohr, un cura ayudante, tiene una letra escrita dos años antes. Se la lleva al organista, Franz Gruber, y le pide una melodía. Esa misma noche la cantan los dos en la iglesia: Mohr con la guitarra, Gruber con su voz grave. Esa canción es Noche de Paz. Por años se contó que el órgano estaba roto y por eso usaron la guitarra. Pero no hay pruebas de eso. Lo que sí sabemos es que nació con una guitarra y dos voces. ¿Conocías esta historia?",
   "beats": [
     {
       "id": "b1",
       "parte": "gancho",
-      "texto": "La canción de Navidad más famosa del mundo se estrenó con una guitarra, y quizás no por la razón que te contaron.",
+      "texto": "La canción de Navidad más famosa del mundo se estrenó con una guitarra, y quizás no por lo que te contaron.",
       "idea_visual": "Stickman con guitarra frente a una iglesita de pueblo nevada; un órgano enorme al costado con un signo de pregunta."
     },
     {
       "id": "b2",
       "parte": "desarrollo",
-      "texto": "Es la Nochebuena de mil ochocientos dieciocho, en un pueblito de Austria llamado Oberndorf.",
-      "idea_visual": "Cartel '24 de diciembre de 1818' y el pueblo nevado con la iglesia de San Nicolás junto al río."
+      "texto": "Nochebuena de mil ochocientos dieciocho, en Oberndorf, un pueblito de Austria.",
+      "idea_visual": "Cartel '24 de diciembre de 1818' y el pueblo nevado con la iglesia de San Nicolás."
     },
     {
       "id": "b3",
       "parte": "desarrollo",
-      "texto": "Joseph Mohr, un cura ayudante, tiene una letra que escribió dos años antes.",
+      "texto": "Joseph Mohr, un cura ayudante, tiene una letra escrita dos años antes.",
       "idea_visual": "Stickman cura sacando de un cajón un papel con la letra; aparece '1816' sobre el papel."
     },
     {
       "id": "b4",
       "parte": "desarrollo",
       "texto": "Se la lleva al organista, Franz Gruber, y le pide una melodía.",
-      "idea_visual": "El cura camina hasta la casa del organista y le entrega el papel; a Gruber se le prende una lamparita."
+      "idea_visual": "El cura camina hasta el organista y le entrega el papel; a Gruber se le prende una lamparita."
     },
     {
       "id": "b5",
       "parte": "desarrollo",
-      "texto": "Esa misma noche la cantan los dos frente a la gente de la iglesia.",
-      "idea_visual": "Los dos stickman adelante del altar, la gente sentada en los bancos escuchando."
+      "texto": "Esa misma noche la cantan los dos en la iglesia: Mohr con la guitarra, Gruber con su voz grave.",
+      "idea_visual": "Los dos stickman adelante del altar; uno rasguea la guitarra, el otro canta con notas graves; la gente escucha desde los bancos."
     },
     {
       "id": "b6",
-      "parte": "desarrollo",
-      "texto": "Mohr toca la guitarra y Gruber pone la voz grave.",
-      "idea_visual": "Primer plano: uno rasguea la guitarra, el otro canta con notas graves saliendo de su boca."
-    },
-    {
-      "id": "b7",
       "parte": "desarrollo",
       "texto": "Esa canción es Noche de Paz.",
       "idea_visual": "Título 'Noche de Paz' aparece sobre la iglesia mientras cae nieve."
     },
     {
-      "id": "b8",
+      "id": "b7",
       "parte": "desarrollo",
-      "texto": "Por años se contó que el órgano estaba roto y que por eso usaron la guitarra.",
-      "idea_visual": "Un narrador stickman señala el órgano con una grieta dibujada y ratones mordiendo los fuelles."
+      "texto": "Por años se contó que el órgano estaba roto y por eso usaron la guitarra.",
+      "idea_visual": "Un stickman narrador señala el órgano con una grieta dibujada y ratones mordiendo los fuelles."
     },
     {
-      "id": "b9",
+      "id": "b8",
       "parte": "desarrollo",
       "texto": "Pero no hay pruebas de eso.",
       "idea_visual": "La grieta y los ratones se desvanecen; un sello 'SIN PRUEBAS' sobre la escena."
     },
     {
-      "id": "b10",
+      "id": "b9",
       "parte": "cierre",
-      "texto": "Lo que sí sabemos es que hoy se canta en todo el mundo, y que la primera vez sonó con una guitarra y dos voces.",
-      "idea_visual": "Zoom out de la iglesita al globo terráqueo lleno de casitas cantando; vuelta a la guitarra y los dos stickman."
+      "texto": "Lo que sí sabemos es que nació con una guitarra y dos voces.",
+      "idea_visual": "Vuelta a la escena: la guitarra y los dos stickman cantando, el órgano callado al fondo."
     },
     {
-      "id": "b11",
+      "id": "b10",
       "parte": "cierre",
-      "texto": "¿Sabías que no empezó con un órgano?",
-      "idea_visual": "El stickman de la guitarra mira a cámara y levanta los hombros junto al órgano callado."
+      "texto": "¿Conocías esta historia?",
+      "idea_visual": "El stickman de la guitarra mira a cámara y levanta los hombros."
     }
   ],
-  "palabras": 145,
-  "duracion_estimada_s": 58,
+  "palabras": 118,
+  "duracion_estimada_s": 47,
   "fuentes": [
     "https://historyhit.com/1818-first-performance-silent-night",
     "https://www.smithsonianmag.com:443/smart-news/silent-night-celebrates-its-bicentennial-180971044/",
     "https://www.historytoday.com/archive/months-past/first-performance-silent-night"
   ],
-  "caption": "La canción navideña más famosa se estrenó con una guitarra. ¿Y el órgano roto? No hay pruebas. ¿Lo sabías?",
+  "caption": "La canción navideña más famosa se estrenó con una guitarra. ¿Y el órgano roto? No hay pruebas. ¿Conocías esta historia?",
   "hashtags": [
     "#sabiasque",
     "#historia",
@@ -87,5 +81,5 @@
     "#curiosidades"
   ],
   "creditos": [],
-  "verificacion": "1) Estreno el 24 de diciembre de 1818 en la iglesia de San Nicolás de Oberndorf, Austria: historyhit.com. 2) Joseph Mohr, cura ayudante, autor de la letra escrita en 1816 ('dos años antes'): smithsonianmag.com (letra de 1816) y historyhit.com. 3) Mohr le pidió la melodía al organista Franz Gruber: historyhit.com. 4) Esa noche la cantaron los dos, Mohr con guitarra y Gruber con la voz de bajo ('voz grave'): historyhit.com. 5) El mito del órgano roto: no hay pruebas (historytoday.com, solo por resumen de búsqueda; por eso se formula como 'no hay pruebas', no como 'es falso'). 6) 'Hoy se canta en todo el mundo': hecho de conocimiento general sobre la canción, contexto del bicentenario en smithsonianmag.com. No se menciona la tregua de 1914 ni a la congregación de trabajadores del río (sin fuente directa confirmada)."
+  "verificacion": "1) Estreno en Nochebuena (24 de diciembre) de 1818 en la iglesia de San Nicolás de Oberndorf, Austria: historyhit.com. 2) Joseph Mohr, cura ayudante, autor de la letra escrita en 1816 ('dos años antes'): smithsonianmag.com (letra de 1816) e historyhit.com. 3) Mohr le pidió la melodía al organista Franz Gruber: historyhit.com. 4) Esa noche la cantaron los dos, Mohr como tenor y con la guitarra, Gruber como bajo ('voz grave'): historyhit.com. 5) Mito del órgano roto: no hay pruebas (historytoday.com, respaldado solo por el resumen de búsqueda; por eso se dice 'no hay pruebas' y 'quizás', no 'es falso'). No se menciona la tregua de 1914 ni datos sin fuente directa (como la congregación de trabajadores del río)."
 }
