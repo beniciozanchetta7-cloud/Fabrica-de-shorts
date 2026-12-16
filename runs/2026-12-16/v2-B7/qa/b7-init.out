@@ -1,0 +1,8 @@
+(node:17695) [UNDICI-EHPA] Warning: EnvHttpProxyAgent is experimental, expect them to change at any time.
+(Use `node --trace-warnings ...` to show where the warning was created)
+{
+  "evidence_file": "/home/user/Fabrica-de-shorts/runs/2026-12-16/v2-B7/qa/b7-final-v1/evidence.json",
+  "review_file": "/home/user/Fabrica-de-shorts/runs/2026-12-16/v2-B7/qa/b7-final-v1/review.json",
+  "technical_status": "pass",
+  "delivery_ready": false
+}

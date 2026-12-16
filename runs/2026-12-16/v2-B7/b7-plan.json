@@ -1,0 +1,2113 @@
+{
+ "schema": 1,
+ "style": "B7",
+ "author_id": "fabrica-director-claude",
+ "duration": 49.6,
+ "require_user_acceptance": false,
+ "narration": "La canción de Navidad más famosa del mundo se estrenó con una guitarra, y quizás no por lo que te contaron. Nochebuena de mil ochocientos dieciocho, en Oberndorf, un pueblito de Austria. Joseph Mohr, un cura ayudante, tiene una letra escrita dos años antes. Se la lleva al organista, Franz Gruber, y le pide una melodía. Esa misma noche la cantan los dos en la iglesia: Mohr con la guitarra, Gruber con su voz grave. Esa canción es Noche de Paz. Por años se contó que el órgano estaba roto y por eso usaron la guitarra. Pero no hay pruebas de eso. Lo que sí sabemos es que nació con una guitarra y dos voces. ¿Conocías esta historia?",
+ "beats": [
+  {
+   "id": "hook",
+   "start": 0.0,
+   "end": 7.0,
+   "intent": "Mohr rasguea la guitarra en la iglesia; un signo de pregunta aparece sobre el órgano del coro y él se encoge de hombros",
+   "actor_object": "Mohr (cuello clerical, crucecita), guitarra colgada, órgano del coro, signo de pregunta",
+   "before": "Mohr quieto con la guitarra colgada",
+   "after": "Rasgueó, miró el órgano con el \"?\" y se encogió de hombros",
+   "cue": {
+    "text": "La canción de Navidad más famosa del mundo se estrenó con una guitarra, y quizás no por lo que te contaron.",
+    "start": 0.0,
+    "end": 7.0
+   },
+   "anticipation": [
+    0.15,
+    0.8
+   ],
+   "trigger": 1.0,
+   "response": [
+    1.0,
+    6.4
+   ],
+   "settle": 6.9,
+   "principal_action": [
+    [
+     0.15,
+     4.6
+    ],
+    [
+     4.6,
+     5.6
+    ],
+    [
+     5.2,
+     6.9
+    ]
+   ],
+   "sfx": [
+    {
+     "id": "sfx-strum-h1",
+     "event_id": "hook",
+     "resource_id": "foley-pluck-001",
+     "offset": 0.0,
+     "time": 1.0,
+     "purpose": "Sonido causal del evento strum-h1"
+    },
+    {
+     "id": "sfx-strum-h2",
+     "event_id": "hook",
+     "resource_id": "foley-pluck-002",
+     "offset": 0.5,
+     "time": 1.5,
+     "purpose": "Sonido causal del evento strum-h2"
+    },
+    {
+     "id": "sfx-strum-h3",
+     "event_id": "hook",
+     "resource_id": "foley-pluck-001",
+     "offset": 1.0,
+     "time": 2.0,
+     "purpose": "Sonido causal del evento strum-h3"
+    },
+    {
+     "id": "sfx-strum-h4",
+     "event_id": "hook",
+     "resource_id": "foley-pluck-002",
+     "offset": 1.5,
+     "time": 2.5,
+     "purpose": "Sonido causal del evento strum-h4"
+    },
+    {
+     "id": "sfx-strum-h5",
+     "event_id": "hook",
+     "resource_id": "foley-pluck-001",
+     "offset": 2.0,
+     "time": 3.0,
+     "purpose": "Sonido causal del evento strum-h5"
+    },
+    {
+     "id": "sfx-strum-h6",
+     "event_id": "hook",
+     "resource_id": "foley-pluck-002",
+     "offset": 2.5,
+     "time": 3.5,
+     "purpose": "Sonido causal del evento strum-h6"
+    },
+    {
+     "id": "sfx-strum-h7",
+     "event_id": "hook",
+     "resource_id": "foley-pluck-001",
+     "offset": 3.06,
+     "time": 4.06,
+     "purpose": "Sonido causal del evento strum-h7"
+    },
+    {
+     "id": "sfx-q-pop",
+     "event_id": "hook",
+     "resource_id": "foley-glass-002",
+     "offset": 4.2,
+     "time": 5.2,
+     "purpose": "Sonido causal del evento q-pop"
+    }
+   ]
+  },
+  {
+   "id": "village",
+   "start": 7.0,
+   "end": 12.6,
+   "intent": "Nochebuena de 1818 en Oberndorf: suena la campana, Mohr camina sobre la nieve hasta la iglesia y abre la puerta",
+   "actor_object": "Campana, cartel 24 DIC 1818 / OBERNDORF, Mohr, huellas, puerta",
+   "before": "Pueblo nevado, campana quieta, Mohr a la izquierda",
+   "after": "Mohr en la puerta abierta con luz cálida, huellas detrás",
+   "cue": {
+    "text": "te contaron. Nochebuena de mil ochocientos dieciocho, en Oberndorf, un pueblito de Austria.",
+    "start": 7.0,
+    "end": 12.6
+   },
+   "anticipation": [
+    7.0,
+    7.5
+   ],
+   "trigger": 7.5,
+   "response": [
+    7.5,
+    12.3
+   ],
+   "settle": 12.5,
+   "principal_action": [
+    [
+     7.5,
+     9.0
+    ],
+    [
+     7.7,
+     11.3
+    ],
+    [
+     10.05,
+     10.4
+    ],
+    [
+     11.35,
+     12.5
+    ]
+   ],
+   "sfx": [
+    {
+     "id": "sfx-bell-1",
+     "event_id": "village",
+     "resource_id": "foley-impactbell-heavy-000",
+     "offset": 0.0,
+     "time": 7.5,
+     "purpose": "Sonido causal del evento bell-1"
+    },
+    {
+     "id": "sfx-snow-step1",
+     "event_id": "village",
+     "resource_id": "foley-footstep-snow-001",
+     "offset": 0.65,
+     "time": 8.15,
+     "purpose": "Sonido causal del evento snow-step1"
+    },
+    {
+     "id": "sfx-snow-step2",
+     "event_id": "village",
+     "resource_id": "foley-footstep-snow-002",
+     "offset": 1.1,
+     "time": 8.6,
+     "purpose": "Sonido causal del evento snow-step2"
+    },
+    {
+     "id": "sfx-snow-step3",
+     "event_id": "village",
+     "resource_id": "foley-footstep-snow-003",
+     "offset": 1.55,
+     "time": 9.05,
+     "purpose": "Sonido causal del evento snow-step3"
+    },
+    {
+     "id": "sfx-snow-step4",
+     "event_id": "village",
+     "resource_id": "foley-footstep-snow-000",
+     "offset": 2.0,
+     "time": 9.5,
+     "purpose": "Sonido causal del evento snow-step4"
+    },
+    {
+     "id": "sfx-snow-step5",
+     "event_id": "village",
+     "resource_id": "foley-footstep-snow-001",
+     "offset": 2.45,
+     "time": 9.95,
+     "purpose": "Sonido causal del evento snow-step5"
+    },
+    {
+     "id": "sfx-snow-step6",
+     "event_id": "village",
+     "resource_id": "foley-footstep-snow-002",
+     "offset": 2.9,
+     "time": 10.4,
+     "purpose": "Sonido causal del evento snow-step6"
+    },
+    {
+     "id": "sfx-snow-step7",
+     "event_id": "village",
+     "resource_id": "foley-footstep-snow-003",
+     "offset": 3.35,
+     "time": 10.85,
+     "purpose": "Sonido causal del evento snow-step7"
+    },
+    {
+     "id": "sfx-snow-step8",
+     "event_id": "village",
+     "resource_id": "foley-footstep-snow-000",
+     "offset": 3.8,
+     "time": 11.3,
+     "purpose": "Sonido causal del evento snow-step8"
+    },
+    {
+     "id": "sfx-sign-drop",
+     "event_id": "village",
+     "resource_id": "foley-impactwood-heavy-000",
+     "offset": 2.8,
+     "time": 10.3,
+     "purpose": "Sonido causal del evento sign-drop"
+    },
+    {
+     "id": "sfx-door-open",
+     "event_id": "village",
+     "resource_id": "foley-creak1",
+     "offset": 4.45,
+     "time": 11.95,
+     "purpose": "Sonido causal del evento door-open"
+    }
+   ]
+  },
+  {
+   "id": "letter",
+   "start": 12.6,
+   "end": 17.9,
+   "intent": "Mohr abre el cajón del escritorio y saca la letra; aparece 1816 en el papel",
+   "actor_object": "Mano de Mohr, perilla del cajón, papel con la letra",
+   "before": "Mohr mirando la ventana, cajón cerrado",
+   "after": "Papel abierto entre las dos manos con 1816, Mohr contento",
+   "cue": {
+    "text": "de Austria. Joseph Mohr, un cura ayudante, tiene una letra escrita dos años antes.",
+    "start": 12.6,
+    "end": 17.9
+   },
+   "anticipation": [
+    12.9,
+    14.5
+   ],
+   "trigger": 14.6,
+   "response": [
+    14.6,
+    16.9
+   ],
+   "settle": 17.6,
+   "principal_action": [
+    [
+     12.9,
+     13.3
+    ],
+    [
+     13.9,
+     15.1
+    ],
+    [
+     15.1,
+     16.3
+    ],
+    [
+     16.64,
+     17.6
+    ]
+   ],
+   "sfx": [
+    {
+     "id": "sfx-drawer-open",
+     "event_id": "letter",
+     "resource_id": "foley-creak2",
+     "offset": 0.0,
+     "time": 14.6,
+     "purpose": "Sonido causal del evento drawer-open"
+    },
+    {
+     "id": "sfx-paper-grab",
+     "event_id": "letter",
+     "resource_id": "foley-bookflip1",
+     "offset": 1.1,
+     "time": 15.7,
+     "purpose": "Sonido causal del evento paper-grab"
+    },
+    {
+     "id": "sfx-year-1816",
+     "event_id": "letter",
+     "resource_id": "foley-glass-002",
+     "offset": 2.04,
+     "time": 16.64,
+     "purpose": "Sonido causal del evento year-1816"
+    }
+   ]
+  },
+  {
+   "id": "handoff",
+   "start": 17.9,
+   "end": 22.4,
+   "intent": "Mohr camina hasta el organista Gruber, le entrega la letra y a Gruber se le prende la lamparita",
+   "actor_object": "Mohr, papel, Gruber (bufanda roja), teclado del órgano, lamparita",
+   "before": "Gruber de espaldas tocando el teclado",
+   "after": "Gruber con el papel y la lamparita prendida, ambos contentos",
+   "cue": {
+    "text": "dos años antes. Se la lleva al organista, Franz Gruber, y le pide una melodía.",
+    "start": 17.9,
+    "end": 22.4
+   },
+   "anticipation": [
+    20.05,
+    20.5
+   ],
+   "trigger": 20.6,
+   "response": [
+    20.6,
+    22.0
+   ],
+   "settle": 22.3,
+   "principal_action": [
+    [
+     18.1,
+     19.62
+    ],
+    [
+     19.4,
+     20.05
+    ],
+    [
+     20.05,
+     21.1
+    ],
+    [
+     21.5,
+     22.3
+    ]
+   ],
+   "sfx": [
+    {
+     "id": "sfx-wood-step1",
+     "event_id": "handoff",
+     "resource_id": "foley-footstep-wood-001",
+     "offset": -2.12,
+     "time": 18.48,
+     "purpose": "Sonido causal del evento wood-step1"
+    },
+    {
+     "id": "sfx-wood-step2",
+     "event_id": "handoff",
+     "resource_id": "foley-footstep-wood-000",
+     "offset": -1.74,
+     "time": 18.86,
+     "purpose": "Sonido causal del evento wood-step2"
+    },
+    {
+     "id": "sfx-wood-step3",
+     "event_id": "handoff",
+     "resource_id": "foley-footstep-wood-001",
+     "offset": -1.36,
+     "time": 19.24,
+     "purpose": "Sonido causal del evento wood-step3"
+    },
+    {
+     "id": "sfx-wood-step4",
+     "event_id": "handoff",
+     "resource_id": "foley-footstep-wood-000",
+     "offset": -0.98,
+     "time": 19.62,
+     "purpose": "Sonido causal del evento wood-step4"
+    },
+    {
+     "id": "sfx-paper-handoff",
+     "event_id": "handoff",
+     "resource_id": "foley-cloth1",
+     "offset": 0.0,
+     "time": 20.6,
+     "purpose": "Sonido causal del evento paper-handoff"
+    },
+    {
+     "id": "sfx-bulb",
+     "event_id": "handoff",
+     "resource_id": "foley-confirmation-001",
+     "offset": 0.9,
+     "time": 21.5,
+     "purpose": "Sonido causal del evento bulb"
+    }
+   ]
+  },
+  {
+   "id": "duet",
+   "start": 22.4,
+   "end": 29.1,
+   "intent": "Esa noche cantan los dos en la iglesia: Mohr rasguea la guitarra, Gruber canta grave con la mano en el pecho; la gente se mece",
+   "actor_object": "Mohr y guitarra, Gruber, notas, gente en los bancos",
+   "before": "Mohr baja la guitarra, Gruber a su lado",
+   "after": "Dueto en marcha, planos cerrados de Mohr y luego de Gruber",
+   "cue": {
+    "text": "una melodía. Esa misma noche la cantan los dos en la iglesia: Mohr con la guitarra, Gruber con su voz grave.",
+    "start": 22.4,
+    "end": 29.1
+   },
+   "anticipation": [
+    22.6,
+    23.4
+   ],
+   "trigger": 23.8,
+   "response": [
+    23.8,
+    28.9
+   ],
+   "settle": 29.0,
+   "principal_action": [
+    [
+     22.6,
+     23.8
+    ],
+    [
+     23.8,
+     26.1
+    ],
+    [
+     26.1,
+     27.3
+    ],
+    [
+     27.3,
+     29.1
+    ]
+   ],
+   "sfx": [
+    {
+     "id": "sfx-strum-d1",
+     "event_id": "duet",
+     "resource_id": "foley-pluck-001",
+     "offset": 0.0,
+     "time": 23.8,
+     "purpose": "Sonido causal del evento strum-d1"
+    },
+    {
+     "id": "sfx-strum-d2",
+     "event_id": "duet",
+     "resource_id": "foley-pluck-002",
+     "offset": 0.48,
+     "time": 24.28,
+     "purpose": "Sonido causal del evento strum-d2"
+    },
+    {
+     "id": "sfx-strum-d3",
+     "event_id": "duet",
+     "resource_id": "foley-pluck-001",
+     "offset": 0.96,
+     "time": 24.76,
+     "purpose": "Sonido causal del evento strum-d3"
+    },
+    {
+     "id": "sfx-strum-d4",
+     "event_id": "duet",
+     "resource_id": "foley-pluck-002",
+     "offset": 1.44,
+     "time": 25.24,
+     "purpose": "Sonido causal del evento strum-d4"
+    },
+    {
+     "id": "sfx-strum-d5",
+     "event_id": "duet",
+     "resource_id": "foley-pluck-001",
+     "offset": 1.92,
+     "time": 25.72,
+     "purpose": "Sonido causal del evento strum-d5"
+    },
+    {
+     "id": "sfx-strum-d6",
+     "event_id": "duet",
+     "resource_id": "foley-pluck-002",
+     "offset": 2.4,
+     "time": 26.2,
+     "purpose": "Sonido causal del evento strum-d6"
+    },
+    {
+     "id": "sfx-strum-d7",
+     "event_id": "duet",
+     "resource_id": "foley-pluck-001",
+     "offset": 2.88,
+     "time": 26.68,
+     "purpose": "Sonido causal del evento strum-d7"
+    },
+    {
+     "id": "sfx-strum-d8",
+     "event_id": "duet",
+     "resource_id": "foley-pluck-002",
+     "offset": 3.36,
+     "time": 27.16,
+     "purpose": "Sonido causal del evento strum-d8"
+    },
+    {
+     "id": "sfx-strum-d9",
+     "event_id": "duet",
+     "resource_id": "foley-pluck-001",
+     "offset": 3.84,
+     "time": 27.64,
+     "purpose": "Sonido causal del evento strum-d9"
+    },
+    {
+     "id": "sfx-strum-d10",
+     "event_id": "duet",
+     "resource_id": "foley-pluck-002",
+     "offset": 4.32,
+     "time": 28.12,
+     "purpose": "Sonido causal del evento strum-d10"
+    },
+    {
+     "id": "sfx-strum-d11",
+     "event_id": "duet",
+     "resource_id": "foley-pluck-001",
+     "offset": 4.8,
+     "time": 28.6,
+     "purpose": "Sonido causal del evento strum-d11"
+    },
+    {
+     "id": "sfx-strum-mohr",
+     "event_id": "duet",
+     "resource_id": "foley-pluck-001",
+     "offset": 2.4,
+     "time": 26.2,
+     "purpose": "Sonido causal del evento strum-mohr"
+    }
+   ]
+  },
+  {
+   "id": "title",
+   "start": 29.1,
+   "end": 31.9,
+   "intent": "Esa canción es Noche de Paz: se iluminan las ventanas, salen notas, suena la campana y aparece el título palabra por palabra",
+   "actor_object": "Ventanas de la iglesia, notas, campana, título",
+   "before": "Iglesia de noche con ventanas apagadas",
+   "after": "Título NOCHE DE PAZ completo sobre la iglesia, campana meciéndose",
+   "cue": {
+    "text": "con su voz grave. Esa canción es Noche de Paz.",
+    "start": 29.1,
+    "end": 31.9
+   },
+   "anticipation": [
+    29.1,
+    29.3
+   ],
+   "trigger": 29.3,
+   "response": [
+    29.3,
+    31.56
+   ],
+   "settle": 31.7,
+   "principal_action": [
+    [
+     29.3,
+     30.5
+    ],
+    [
+     30.5,
+     31.9
+    ]
+   ],
+   "sfx": [
+    {
+     "id": "sfx-window-glow",
+     "event_id": "title",
+     "resource_id": "foley-glass-002",
+     "offset": 0.0,
+     "time": 29.3,
+     "purpose": "Sonido causal del evento window-glow"
+    },
+    {
+     "id": "sfx-bell-2",
+     "event_id": "title",
+     "resource_id": "foley-impactbell-heavy-000",
+     "offset": 1.2,
+     "time": 30.5,
+     "purpose": "Sonido causal del evento bell-2"
+    }
+   ]
+  },
+  {
+   "id": "myth",
+   "start": 31.9,
+   "end": 36.3,
+   "intent": "Relato (en sepia): el narrador señala el órgano, aparece una grieta y ratones muerden los fuelles; después señala la guitarra",
+   "actor_object": "Narrador de gorro turquesa, órgano, grieta, ratones, fuelles, guitarra apoyada",
+   "before": "Coro alto con el órgano entero",
+   "after": "Órgano agrietado, ratones en los fuelles, narrador señalando la guitarra",
+   "cue": {
+    "text": "es Noche de Paz. Por años se contó que el órgano estaba roto y por eso usaron la guitarra.",
+    "start": 31.9,
+    "end": 36.3
+   },
+   "anticipation": [
+    32.25,
+    32.7
+   ],
+   "trigger": 34.1,
+   "response": [
+    34.1,
+    35.7
+   ],
+   "settle": 36.2,
+   "principal_action": [
+    [
+     32.25,
+     32.7
+    ],
+    [
+     34.0,
+     35.3
+    ],
+    [
+     35.3,
+     36.2
+    ]
+   ],
+   "sfx": [
+    {
+     "id": "sfx-organ-crack",
+     "event_id": "myth",
+     "resource_id": "foley-creak2",
+     "offset": 0.0,
+     "time": 34.1,
+     "purpose": "Sonido causal del evento organ-crack"
+    },
+    {
+     "id": "sfx-mouse-1",
+     "event_id": "myth",
+     "resource_id": "foley-squeaktoy-squeak1",
+     "offset": 0.35,
+     "time": 34.45,
+     "purpose": "Sonido causal del evento mouse-1"
+    },
+    {
+     "id": "sfx-mouse-2",
+     "event_id": "myth",
+     "resource_id": "foley-squeaktoy-squeak2",
+     "offset": 0.85,
+     "time": 34.95,
+     "purpose": "Sonido causal del evento mouse-2"
+    }
+   ]
+  },
+  {
+   "id": "no-proof",
+   "start": 36.3,
+   "end": 38.1,
+   "intent": "Pero no hay pruebas: los ratones se van, la grieta se borra, cae el sello SIN PRUEBAS y el narrador se encoge de hombros",
+   "actor_object": "Ratones, grieta, sello, narrador",
+   "before": "Órgano agrietado en sepia",
+   "after": "Órgano sano en color, sello SIN PRUEBAS, narrador con las palmas arriba",
+   "cue": {
+    "text": "la guitarra. Pero no hay pruebas de eso.",
+    "start": 36.3,
+    "end": 38.1
+   },
+   "anticipation": [
+    36.3,
+    37.0
+   ],
+   "trigger": 37.04,
+   "response": [
+    37.04,
+    37.85
+   ],
+   "settle": 38.0,
+   "principal_action": [
+    [
+     36.3,
+     37.0
+    ],
+    [
+     37.04,
+     37.6
+    ],
+    [
+     37.45,
+     38.1
+    ]
+   ],
+   "sfx": [
+    {
+     "id": "sfx-stamp",
+     "event_id": "no-proof",
+     "resource_id": "foley-impactwood-heavy-000",
+     "offset": 0.0,
+     "time": 37.04,
+     "purpose": "Sonido causal del evento stamp"
+    }
+   ]
+  },
+  {
+   "id": "truth",
+   "start": 38.1,
+   "end": 42.4,
+   "intent": "Lo que sí sabemos: guitarra y dos voces, el órgano callado al fondo; en \"dos voces\" cantan los dos a la vez",
+   "actor_object": "Mohr y guitarra, Gruber, notas, órgano del coro",
+   "before": "Mohr con la guitarra lista",
+   "after": "Los dos cantando juntos en plano cerrado",
+   "cue": {
+    "text": "pruebas de eso. Lo que sí sabemos es que nació con una guitarra y dos voces.",
+    "start": 38.1,
+    "end": 42.4
+   },
+   "anticipation": [
+    38.15,
+    38.4
+   ],
+   "trigger": 38.4,
+   "response": [
+    38.4,
+    42.2
+   ],
+   "settle": 42.3,
+   "principal_action": [
+    [
+     38.15,
+     40.4
+    ],
+    [
+     40.4,
+     41.44
+    ],
+    [
+     41.44,
+     42.4
+    ]
+   ],
+   "sfx": [
+    {
+     "id": "sfx-strum-t1",
+     "event_id": "truth",
+     "resource_id": "foley-pluck-001",
+     "offset": 0.0,
+     "time": 38.4,
+     "purpose": "Sonido causal del evento strum-t1"
+    },
+    {
+     "id": "sfx-strum-t2",
+     "event_id": "truth",
+     "resource_id": "foley-pluck-002",
+     "offset": 0.48,
+     "time": 38.88,
+     "purpose": "Sonido causal del evento strum-t2"
+    },
+    {
+     "id": "sfx-strum-t3",
+     "event_id": "truth",
+     "resource_id": "foley-pluck-001",
+     "offset": 0.96,
+     "time": 39.36,
+     "purpose": "Sonido causal del evento strum-t3"
+    },
+    {
+     "id": "sfx-strum-t4",
+     "event_id": "truth",
+     "resource_id": "foley-pluck-002",
+     "offset": 1.44,
+     "time": 39.84,
+     "purpose": "Sonido causal del evento strum-t4"
+    },
+    {
+     "id": "sfx-strum-t5",
+     "event_id": "truth",
+     "resource_id": "foley-pluck-001",
+     "offset": 1.92,
+     "time": 40.32,
+     "purpose": "Sonido causal del evento strum-t5"
+    },
+    {
+     "id": "sfx-strum-t6",
+     "event_id": "truth",
+     "resource_id": "foley-pluck-002",
+     "offset": 2.4,
+     "time": 40.8,
+     "purpose": "Sonido causal del evento strum-t6"
+    },
+    {
+     "id": "sfx-strum-t7",
+     "event_id": "truth",
+     "resource_id": "foley-pluck-001",
+     "offset": 2.88,
+     "time": 41.28,
+     "purpose": "Sonido causal del evento strum-t7"
+    },
+    {
+     "id": "sfx-strum-t8",
+     "event_id": "truth",
+     "resource_id": "foley-pluck-002",
+     "offset": 3.36,
+     "time": 41.76,
+     "purpose": "Sonido causal del evento strum-t8"
+    },
+    {
+     "id": "sfx-strum-t9",
+     "event_id": "truth",
+     "resource_id": "foley-pluck-001",
+     "offset": 3.84,
+     "time": 42.24,
+     "purpose": "Sonido causal del evento strum-t9"
+    },
+    {
+     "id": "sfx-strum-guitarra",
+     "event_id": "truth",
+     "resource_id": "foley-pluck-001",
+     "offset": 2.2,
+     "time": 40.6,
+     "purpose": "Sonido causal del evento strum-guitarra"
+    }
+   ]
+  },
+  {
+   "id": "question",
+   "start": 42.4,
+   "end": 44.2,
+   "intent": "Pregunta al espectador: Mohr deja de tocar, se da vuelta y se encoge de hombros; Gruber lo mira",
+   "actor_object": "Mohr, Gruber",
+   "before": "Mohr tocando de perfil",
+   "after": "Mohr de frente al otro lado con las palmas arriba",
+   "cue": {
+    "text": "y dos voces. ¿Conocías esta historia?",
+    "start": 42.4,
+    "end": 44.2
+   },
+   "anticipation": [
+    42.45,
+    42.75
+   ],
+   "trigger": 42.75,
+   "response": [
+    42.9,
+    43.4
+   ],
+   "settle": 43.6,
+   "principal_action": [
+    [
+     42.45,
+     43.35
+    ],
+    [
+     43.1,
+     44.2
+    ]
+   ],
+   "sfx": [],
+   "no_sfx_reason": "Gesto de encogerse de hombros sin contacto material; la voz lleva la pregunta"
+  },
+  {
+   "id": "ending",
+   "start": 44.2,
+   "end": 49.6,
+   "intent": "Reflexión final tipeada después de la última frase; Mohr vuelve a la guitarra y da un último rasgueo, Gruber asiente",
+   "actor_object": "Texto pixel, Mohr y guitarra, Gruber",
+   "before": "Pregunta hecha",
+   "after": "Reflexión completa pulsando; último rasgueo y asentimiento",
+   "cue": {
+    "text": "(sin voz: reflexión final tipeada)",
+    "start": 44.2,
+    "end": 49.6
+   },
+   "anticipation": [
+    44.2,
+    44.25
+   ],
+   "trigger": 44.25,
+   "response": [
+    44.25,
+    46.6
+   ],
+   "settle": 48.0,
+   "principal_action": [
+    [
+     44.25,
+     45.7
+    ],
+    [
+     45.2,
+     46.6
+    ],
+    [
+     47.4,
+     47.9
+    ]
+   ],
+   "sfx": [
+    {
+     "id": "sfx-last-strum",
+     "event_id": "ending",
+     "resource_id": "foley-pluck-002",
+     "offset": 3.15,
+     "time": 47.4,
+     "purpose": "Sonido causal del evento last-strum"
+    }
+   ]
+  }
+ ],
+ "captions": [
+  {
+   "id": "c01",
+   "start": 0.0,
+   "end": 0.76,
+   "text": "La canción",
+   "line_count": 1,
+   "drawn_width": 336,
+   "safe_width": 696,
+   "bounds": {
+    "left": 372,
+    "top": 1356,
+    "right": 708,
+    "bottom": 1416
+   },
+   "left_margin": 372,
+   "right_margin": 372
+  },
+  {
+   "id": "c02",
+   "start": 0.76,
+   "end": 1.38,
+   "text": "de Navidad",
+   "line_count": 1,
+   "drawn_width": 336,
+   "safe_width": 696,
+   "bounds": {
+    "left": 372,
+    "top": 1356,
+    "right": 708,
+    "bottom": 1416
+   },
+   "left_margin": 372,
+   "right_margin": 372
+  },
+  {
+   "id": "c03",
+   "start": 1.38,
+   "end": 2.32,
+   "text": "más famosa",
+   "line_count": 1,
+   "drawn_width": 348,
+   "safe_width": 696,
+   "bounds": {
+    "left": 366,
+    "top": 1356,
+    "right": 714,
+    "bottom": 1416
+   },
+   "left_margin": 366,
+   "right_margin": 366
+  },
+  {
+   "id": "c04",
+   "start": 2.32,
+   "end": 2.84,
+   "text": "del mundo",
+   "line_count": 1,
+   "drawn_width": 312,
+   "safe_width": 696,
+   "bounds": {
+    "left": 384,
+    "top": 1356,
+    "right": 696,
+    "bottom": 1416
+   },
+   "left_margin": 384,
+   "right_margin": 384
+  },
+  {
+   "id": "c05",
+   "start": 2.84,
+   "end": 3.66,
+   "text": "se estrenó",
+   "line_count": 1,
+   "drawn_width": 348,
+   "safe_width": 696,
+   "bounds": {
+    "left": 366,
+    "top": 1356,
+    "right": 714,
+    "bottom": 1416
+   },
+   "left_margin": 366,
+   "right_margin": 366
+  },
+  {
+   "id": "c06",
+   "start": 3.66,
+   "end": 4.8,
+   "text": "con una guitarra,",
+   "line_count": 1,
+   "drawn_width": 558,
+   "safe_width": 696,
+   "bounds": {
+    "left": 258,
+    "top": 1356,
+    "right": 816,
+    "bottom": 1416
+   },
+   "left_margin": 258,
+   "right_margin": 264
+  },
+  {
+   "id": "c07",
+   "start": 4.8,
+   "end": 5.64,
+   "text": "y quizás no",
+   "line_count": 1,
+   "drawn_width": 360,
+   "safe_width": 696,
+   "bounds": {
+    "left": 360,
+    "top": 1356,
+    "right": 720,
+    "bottom": 1416
+   },
+   "left_margin": 360,
+   "right_margin": 360
+  },
+  {
+   "id": "c08",
+   "start": 5.64,
+   "end": 6.06,
+   "text": "por lo que",
+   "line_count": 1,
+   "drawn_width": 336,
+   "safe_width": 696,
+   "bounds": {
+    "left": 372,
+    "top": 1356,
+    "right": 708,
+    "bottom": 1416
+   },
+   "left_margin": 372,
+   "right_margin": 372
+  },
+  {
+   "id": "c09",
+   "start": 6.06,
+   "end": 7.65,
+   "text": "te contaron.",
+   "line_count": 1,
+   "drawn_width": 396,
+   "safe_width": 696,
+   "bounds": {
+    "left": 342,
+    "top": 1356,
+    "right": 738,
+    "bottom": 1416
+   },
+   "left_margin": 342,
+   "right_margin": 342
+  },
+  {
+   "id": "c10",
+   "start": 7.65,
+   "end": 8.1,
+   "text": "Nochebuena",
+   "line_count": 1,
+   "drawn_width": 360,
+   "safe_width": 696,
+   "bounds": {
+    "left": 360,
+    "top": 1356,
+    "right": 720,
+    "bottom": 1416
+   },
+   "left_margin": 360,
+   "right_margin": 360
+  },
+  {
+   "id": "c11",
+   "start": 8.1,
+   "end": 9.31,
+   "text": "de mil ochocientos",
+   "line_count": 1,
+   "drawn_width": 600,
+   "safe_width": 696,
+   "bounds": {
+    "left": 240,
+    "top": 1356,
+    "right": 840,
+    "bottom": 1416
+   },
+   "left_margin": 240,
+   "right_margin": 240
+  },
+  {
+   "id": "c12",
+   "start": 9.31,
+   "end": 10.02,
+   "text": "dieciocho,",
+   "line_count": 1,
+   "drawn_width": 318,
+   "safe_width": 696,
+   "bounds": {
+    "left": 378,
+    "top": 1356,
+    "right": 696,
+    "bottom": 1416
+   },
+   "left_margin": 378,
+   "right_margin": 384
+  },
+  {
+   "id": "c13",
+   "start": 10.02,
+   "end": 11.1,
+   "text": "en Oberndorf,",
+   "line_count": 1,
+   "drawn_width": 438,
+   "safe_width": 696,
+   "bounds": {
+    "left": 318,
+    "top": 1356,
+    "right": 756,
+    "bottom": 1416
+   },
+   "left_margin": 318,
+   "right_margin": 324
+  },
+  {
+   "id": "c14",
+   "start": 11.1,
+   "end": 11.74,
+   "text": "un pueblito",
+   "line_count": 1,
+   "drawn_width": 372,
+   "safe_width": 696,
+   "bounds": {
+    "left": 354,
+    "top": 1356,
+    "right": 726,
+    "bottom": 1416
+   },
+   "left_margin": 354,
+   "right_margin": 354
+  },
+  {
+   "id": "c15",
+   "start": 11.74,
+   "end": 13.04,
+   "text": "de Austria.",
+   "line_count": 1,
+   "drawn_width": 348,
+   "safe_width": 696,
+   "bounds": {
+    "left": 366,
+    "top": 1356,
+    "right": 714,
+    "bottom": 1416
+   },
+   "left_margin": 366,
+   "right_margin": 366
+  },
+  {
+   "id": "c16",
+   "start": 13.04,
+   "end": 14.02,
+   "text": "Joseph Mohr,",
+   "line_count": 1,
+   "drawn_width": 402,
+   "safe_width": 696,
+   "bounds": {
+    "left": 336,
+    "top": 1356,
+    "right": 738,
+    "bottom": 1416
+   },
+   "left_margin": 336,
+   "right_margin": 342
+  },
+  {
+   "id": "c17",
+   "start": 14.02,
+   "end": 15.44,
+   "text": "un cura ayudante,",
+   "line_count": 1,
+   "drawn_width": 570,
+   "safe_width": 696,
+   "bounds": {
+    "left": 252,
+    "top": 1356,
+    "right": 822,
+    "bottom": 1416
+   },
+   "left_margin": 252,
+   "right_margin": 258
+  },
+  {
+   "id": "c18",
+   "start": 15.44,
+   "end": 16.2,
+   "text": "tiene una letra",
+   "line_count": 1,
+   "drawn_width": 504,
+   "safe_width": 696,
+   "bounds": {
+    "left": 288,
+    "top": 1356,
+    "right": 792,
+    "bottom": 1416
+   },
+   "left_margin": 288,
+   "right_margin": 288
+  },
+  {
+   "id": "c19",
+   "start": 16.2,
+   "end": 16.64,
+   "text": "escrita",
+   "line_count": 1,
+   "drawn_width": 240,
+   "safe_width": 696,
+   "bounds": {
+    "left": 420,
+    "top": 1356,
+    "right": 660,
+    "bottom": 1416
+   },
+   "left_margin": 420,
+   "right_margin": 420
+  },
+  {
+   "id": "c20",
+   "start": 16.64,
+   "end": 18.12,
+   "text": "dos años antes.",
+   "line_count": 1,
+   "drawn_width": 492,
+   "safe_width": 696,
+   "bounds": {
+    "left": 294,
+    "top": 1356,
+    "right": 786,
+    "bottom": 1416
+   },
+   "left_margin": 294,
+   "right_margin": 294
+  },
+  {
+   "id": "c21",
+   "start": 18.12,
+   "end": 18.64,
+   "text": "Se la lleva",
+   "line_count": 1,
+   "drawn_width": 372,
+   "safe_width": 696,
+   "bounds": {
+    "left": 354,
+    "top": 1356,
+    "right": 726,
+    "bottom": 1416
+   },
+   "left_margin": 354,
+   "right_margin": 354
+  },
+  {
+   "id": "c22",
+   "start": 18.64,
+   "end": 19.7,
+   "text": "al organista,",
+   "line_count": 1,
+   "drawn_width": 426,
+   "safe_width": 696,
+   "bounds": {
+    "left": 324,
+    "top": 1356,
+    "right": 750,
+    "bottom": 1416
+   },
+   "left_margin": 324,
+   "right_margin": 330
+  },
+  {
+   "id": "c23",
+   "start": 19.7,
+   "end": 20.64,
+   "text": "Franz Gruber,",
+   "line_count": 1,
+   "drawn_width": 438,
+   "safe_width": 696,
+   "bounds": {
+    "left": 318,
+    "top": 1356,
+    "right": 756,
+    "bottom": 1416
+   },
+   "left_margin": 318,
+   "right_margin": 324
+  },
+  {
+   "id": "c24",
+   "start": 20.64,
+   "end": 21.14,
+   "text": "y le pide",
+   "line_count": 1,
+   "drawn_width": 288,
+   "safe_width": 696,
+   "bounds": {
+    "left": 396,
+    "top": 1356,
+    "right": 684,
+    "bottom": 1416
+   },
+   "left_margin": 396,
+   "right_margin": 396
+  },
+  {
+   "id": "c25",
+   "start": 21.14,
+   "end": 22.6,
+   "text": "una melodía.",
+   "line_count": 1,
+   "drawn_width": 384,
+   "safe_width": 696,
+   "bounds": {
+    "left": 348,
+    "top": 1356,
+    "right": 732,
+    "bottom": 1416
+   },
+   "left_margin": 348,
+   "right_margin": 348
+  },
+  {
+   "id": "c26",
+   "start": 22.6,
+   "end": 23.44,
+   "text": "Esa misma noche",
+   "line_count": 1,
+   "drawn_width": 504,
+   "safe_width": 696,
+   "bounds": {
+    "left": 288,
+    "top": 1356,
+    "right": 792,
+    "bottom": 1416
+   },
+   "left_margin": 288,
+   "right_margin": 288
+  },
+  {
+   "id": "c27",
+   "start": 23.44,
+   "end": 24.66,
+   "text": "la cantan los dos",
+   "line_count": 1,
+   "drawn_width": 576,
+   "safe_width": 696,
+   "bounds": {
+    "left": 252,
+    "top": 1356,
+    "right": 828,
+    "bottom": 1416
+   },
+   "left_margin": 252,
+   "right_margin": 252
+  },
+  {
+   "id": "c28",
+   "start": 24.66,
+   "end": 25.77,
+   "text": "en la iglesia:",
+   "line_count": 1,
+   "drawn_width": 432,
+   "safe_width": 696,
+   "bounds": {
+    "left": 324,
+    "top": 1356,
+    "right": 756,
+    "bottom": 1416
+   },
+   "left_margin": 324,
+   "right_margin": 324
+  },
+  {
+   "id": "c29",
+   "start": 25.77,
+   "end": 26.22,
+   "text": "Mohr",
+   "line_count": 1,
+   "drawn_width": 144,
+   "safe_width": 696,
+   "bounds": {
+    "left": 468,
+    "top": 1356,
+    "right": 612,
+    "bottom": 1416
+   },
+   "left_margin": 468,
+   "right_margin": 468
+  },
+  {
+   "id": "c30",
+   "start": 26.22,
+   "end": 27.4,
+   "text": "con la guitarra,",
+   "line_count": 1,
+   "drawn_width": 522,
+   "safe_width": 696,
+   "bounds": {
+    "left": 276,
+    "top": 1356,
+    "right": 798,
+    "bottom": 1416
+   },
+   "left_margin": 276,
+   "right_margin": 282
+  },
+  {
+   "id": "c31",
+   "start": 27.4,
+   "end": 27.72,
+   "text": "Gruber",
+   "line_count": 1,
+   "drawn_width": 216,
+   "safe_width": 696,
+   "bounds": {
+    "left": 432,
+    "top": 1356,
+    "right": 648,
+    "bottom": 1416
+   },
+   "left_margin": 432,
+   "right_margin": 432
+  },
+  {
+   "id": "c32",
+   "start": 27.72,
+   "end": 29.3,
+   "text": "con su voz grave.",
+   "line_count": 1,
+   "drawn_width": 552,
+   "safe_width": 696,
+   "bounds": {
+    "left": 264,
+    "top": 1356,
+    "right": 816,
+    "bottom": 1416
+   },
+   "left_margin": 264,
+   "right_margin": 264
+  },
+  {
+   "id": "c33",
+   "start": 29.3,
+   "end": 30.05,
+   "text": "Esa canción",
+   "line_count": 1,
+   "drawn_width": 372,
+   "safe_width": 696,
+   "bounds": {
+    "left": 354,
+    "top": 1356,
+    "right": 726,
+    "bottom": 1416
+   },
+   "left_margin": 354,
+   "right_margin": 354
+  },
+  {
+   "id": "c34",
+   "start": 30.05,
+   "end": 32.24,
+   "text": "es Noche de Paz.",
+   "line_count": 1,
+   "drawn_width": 516,
+   "safe_width": 696,
+   "bounds": {
+    "left": 282,
+    "top": 1356,
+    "right": 798,
+    "bottom": 1416
+   },
+   "left_margin": 282,
+   "right_margin": 282
+  },
+  {
+   "id": "c35",
+   "start": 32.24,
+   "end": 32.7,
+   "text": "Por años",
+   "line_count": 1,
+   "drawn_width": 276,
+   "safe_width": 696,
+   "bounds": {
+    "left": 402,
+    "top": 1356,
+    "right": 678,
+    "bottom": 1416
+   },
+   "left_margin": 402,
+   "right_margin": 402
+  },
+  {
+   "id": "c36",
+   "start": 32.7,
+   "end": 33.38,
+   "text": "se contó que",
+   "line_count": 1,
+   "drawn_width": 408,
+   "safe_width": 696,
+   "bounds": {
+    "left": 336,
+    "top": 1356,
+    "right": 744,
+    "bottom": 1416
+   },
+   "left_margin": 336,
+   "right_margin": 336
+  },
+  {
+   "id": "c37",
+   "start": 33.38,
+   "end": 33.76,
+   "text": "el órgano",
+   "line_count": 1,
+   "drawn_width": 312,
+   "safe_width": 696,
+   "bounds": {
+    "left": 384,
+    "top": 1356,
+    "right": 696,
+    "bottom": 1416
+   },
+   "left_margin": 384,
+   "right_margin": 384
+  },
+  {
+   "id": "c38",
+   "start": 33.76,
+   "end": 34.68,
+   "text": "estaba roto",
+   "line_count": 1,
+   "drawn_width": 384,
+   "safe_width": 696,
+   "bounds": {
+    "left": 348,
+    "top": 1356,
+    "right": 732,
+    "bottom": 1416
+   },
+   "left_margin": 348,
+   "right_margin": 348
+  },
+  {
+   "id": "c39",
+   "start": 34.68,
+   "end": 35.62,
+   "text": "y por eso usaron",
+   "line_count": 1,
+   "drawn_width": 540,
+   "safe_width": 696,
+   "bounds": {
+    "left": 270,
+    "top": 1356,
+    "right": 810,
+    "bottom": 1416
+   },
+   "left_margin": 270,
+   "right_margin": 270
+  },
+  {
+   "id": "c40",
+   "start": 35.62,
+   "end": 36.46,
+   "text": "la guitarra.",
+   "line_count": 1,
+   "drawn_width": 384,
+   "safe_width": 696,
+   "bounds": {
+    "left": 348,
+    "top": 1356,
+    "right": 732,
+    "bottom": 1416
+   },
+   "left_margin": 348,
+   "right_margin": 348
+  },
+  {
+   "id": "c41",
+   "start": 36.46,
+   "end": 37.04,
+   "text": "Pero no hay",
+   "line_count": 1,
+   "drawn_width": 372,
+   "safe_width": 696,
+   "bounds": {
+    "left": 354,
+    "top": 1356,
+    "right": 726,
+    "bottom": 1416
+   },
+   "left_margin": 354,
+   "right_margin": 354
+  },
+  {
+   "id": "c42",
+   "start": 37.04,
+   "end": 38.32,
+   "text": "pruebas de eso.",
+   "line_count": 1,
+   "drawn_width": 492,
+   "safe_width": 696,
+   "bounds": {
+    "left": 294,
+    "top": 1356,
+    "right": 786,
+    "bottom": 1416
+   },
+   "left_margin": 294,
+   "right_margin": 294
+  },
+  {
+   "id": "c43",
+   "start": 38.32,
+   "end": 39.18,
+   "text": "Lo que sí sabemos",
+   "line_count": 1,
+   "drawn_width": 564,
+   "safe_width": 696,
+   "bounds": {
+    "left": 258,
+    "top": 1356,
+    "right": 822,
+    "bottom": 1416
+   },
+   "left_margin": 258,
+   "right_margin": 258
+  },
+  {
+   "id": "c44",
+   "start": 39.18,
+   "end": 40.08,
+   "text": "es que nació",
+   "line_count": 1,
+   "drawn_width": 396,
+   "safe_width": 696,
+   "bounds": {
+    "left": 342,
+    "top": 1356,
+    "right": 738,
+    "bottom": 1416
+   },
+   "left_margin": 342,
+   "right_margin": 342
+  },
+  {
+   "id": "c45",
+   "start": 40.08,
+   "end": 41.3,
+   "text": "con una guitarra",
+   "line_count": 1,
+   "drawn_width": 540,
+   "safe_width": 696,
+   "bounds": {
+    "left": 270,
+    "top": 1356,
+    "right": 810,
+    "bottom": 1416
+   },
+   "left_margin": 270,
+   "right_margin": 270
+  },
+  {
+   "id": "c46",
+   "start": 41.3,
+   "end": 42.74,
+   "text": "y dos voces.",
+   "line_count": 1,
+   "drawn_width": 384,
+   "safe_width": 696,
+   "bounds": {
+    "left": 348,
+    "top": 1356,
+    "right": 732,
+    "bottom": 1416
+   },
+   "left_margin": 348,
+   "right_margin": 348
+  },
+  {
+   "id": "c47",
+   "start": 42.74,
+   "end": 43.18,
+   "text": "¿Conocías",
+   "line_count": 1,
+   "drawn_width": 312,
+   "safe_width": 696,
+   "bounds": {
+    "left": 384,
+    "top": 1356,
+    "right": 696,
+    "bottom": 1416
+   },
+   "left_margin": 384,
+   "right_margin": 384
+  },
+  {
+   "id": "c48",
+   "start": 43.18,
+   "end": 44.2,
+   "text": "esta historia?",
+   "line_count": 1,
+   "drawn_width": 468,
+   "safe_width": 696,
+   "bounds": {
+    "left": 306,
+    "top": 1356,
+    "right": 774,
+    "bottom": 1416
+   },
+   "left_margin": 306,
+   "right_margin": 306
+  }
+ ],
+ "assets": [
+  {
+   "id": "asset-render-b7-src",
+   "path": "director/render_b7.py",
+   "role": "renderer/source"
+  },
+  {
+   "id": "asset-mix-b7-src",
+   "path": "director/mix_b7.py",
+   "role": "renderer/source"
+  },
+  {
+   "id": "asset-plan-b7-src",
+   "path": "director/plan_b7.py",
+   "role": "renderer/source"
+  },
+  {
+   "id": "asset-b7-pixel-primitives-src",
+   "path": "director/lib/b7_pixel_primitives.py",
+   "role": "renderer/source"
+  },
+  {
+   "id": "asset-b7-pure-pixel-kit-src",
+   "path": "director/lib/b7_pure_pixel_kit.py",
+   "role": "renderer/source"
+  },
+  {
+   "id": "asset-b7-reflective-ending-src",
+   "path": "director/lib/b7_reflective_ending.py",
+   "role": "renderer/source"
+  },
+  {
+   "id": "asset-narration",
+   "path": "audio/narration.wav",
+   "role": "production input"
+  },
+  {
+   "id": "asset-words",
+   "path": "audio/words.json",
+   "role": "production input"
+  },
+  {
+   "id": "asset-caption-bounds-logical",
+   "path": "qa/caption-bounds-logical.json",
+   "role": "production input"
+  },
+  {
+   "id": "asset-squeaktoy-squeak1",
+   "path": "sfx/biblioteca/audio/bart-squeak-toys/squeak toy/squeak toy - squeak1.wav",
+   "role": "production input"
+  },
+  {
+   "id": "asset-squeaktoy-squeak2",
+   "path": "sfx/biblioteca/audio/bart-squeak-toys/squeak toy/squeak toy - squeak2.wav",
+   "role": "production input"
+  },
+  {
+   "id": "asset-footstep-snow-000",
+   "path": "sfx/biblioteca/audio/kenney-impact/footstep_snow_000.ogg",
+   "role": "production input"
+  },
+  {
+   "id": "asset-footstep-snow-001",
+   "path": "sfx/biblioteca/audio/kenney-impact/footstep_snow_001.ogg",
+   "role": "production input"
+  },
+  {
+   "id": "asset-footstep-snow-002",
+   "path": "sfx/biblioteca/audio/kenney-impact/footstep_snow_002.ogg",
+   "role": "production input"
+  },
+  {
+   "id": "asset-footstep-snow-003",
+   "path": "sfx/biblioteca/audio/kenney-impact/footstep_snow_003.ogg",
+   "role": "production input"
+  },
+  {
+   "id": "asset-footstep-wood-000",
+   "path": "sfx/biblioteca/audio/kenney-impact/footstep_wood_000.ogg",
+   "role": "production input"
+  },
+  {
+   "id": "asset-footstep-wood-001",
+   "path": "sfx/biblioteca/audio/kenney-impact/footstep_wood_001.ogg",
+   "role": "production input"
+  },
+  {
+   "id": "asset-impactbell-heavy-000",
+   "path": "sfx/biblioteca/audio/kenney-impact/impactBell_heavy_000.ogg",
+   "role": "production input"
+  },
+  {
+   "id": "asset-impactwood-heavy-000",
+   "path": "sfx/biblioteca/audio/kenney-impact/impactWood_heavy_000.ogg",
+   "role": "production input"
+  },
+  {
+   "id": "asset-confirmation-001",
+   "path": "sfx/biblioteca/audio/kenney-interface/confirmation_001.ogg",
+   "role": "production input"
+  },
+  {
+   "id": "asset-glass-002",
+   "path": "sfx/biblioteca/audio/kenney-interface/glass_002.ogg",
+   "role": "production input"
+  },
+  {
+   "id": "asset-pluck-001",
+   "path": "sfx/biblioteca/audio/kenney-interface/pluck_001.ogg",
+   "role": "production input"
+  },
+  {
+   "id": "asset-pluck-002",
+   "path": "sfx/biblioteca/audio/kenney-interface/pluck_002.ogg",
+   "role": "production input"
+  },
+  {
+   "id": "asset-bookflip1",
+   "path": "sfx/biblioteca/audio/kenney-rpg/bookFlip1.ogg",
+   "role": "production input"
+  },
+  {
+   "id": "asset-cloth1",
+   "path": "sfx/biblioteca/audio/kenney-rpg/cloth1.ogg",
+   "role": "production input"
+  },
+  {
+   "id": "asset-creak1",
+   "path": "sfx/biblioteca/audio/kenney-rpg/creak1.ogg",
+   "role": "production input"
+  },
+  {
+   "id": "asset-creak2",
+   "path": "sfx/biblioteca/audio/kenney-rpg/creak2.ogg",
+   "role": "production input"
+  }
+ ],
+ "audio_resources": [
+  {
+   "id": "narrator",
+   "kind": "speech",
+   "provenance": "Gemini TTS (gemini-3.1-flash-tts-preview), voz aprobada Puck, generada con tools/voz.py para este video",
+   "asset_id": "asset-narration"
+  },
+  {
+   "id": "ending-keys",
+   "kind": "sfx",
+   "provenance": "Tecleo determinístico de b7_reflective_ending.key_samples",
+   "asset_id": "asset-b7-reflective-ending-src"
+  },
+  {
+   "id": "foley-squeaktoy-squeak1",
+   "kind": "sfx",
+   "provenance": "Biblioteca de la skill (CC0): bart-squeak-toys/squeak toy/squeak toy - squeak1.wav",
+   "asset_id": "asset-squeaktoy-squeak1"
+  },
+  {
+   "id": "foley-squeaktoy-squeak2",
+   "kind": "sfx",
+   "provenance": "Biblioteca de la skill (CC0): bart-squeak-toys/squeak toy/squeak toy - squeak2.wav",
+   "asset_id": "asset-squeaktoy-squeak2"
+  },
+  {
+   "id": "foley-footstep-snow-000",
+   "kind": "sfx",
+   "provenance": "Biblioteca de la skill (CC0): kenney-impact/footstep_snow_000.ogg",
+   "asset_id": "asset-footstep-snow-000"
+  },
+  {
+   "id": "foley-footstep-snow-001",
+   "kind": "sfx",
+   "provenance": "Biblioteca de la skill (CC0): kenney-impact/footstep_snow_001.ogg",
+   "asset_id": "asset-footstep-snow-001"
+  },
+  {
+   "id": "foley-footstep-snow-002",
+   "kind": "sfx",
+   "provenance": "Biblioteca de la skill (CC0): kenney-impact/footstep_snow_002.ogg",
+   "asset_id": "asset-footstep-snow-002"
+  },
+  {
+   "id": "foley-footstep-snow-003",
+   "kind": "sfx",
+   "provenance": "Biblioteca de la skill (CC0): kenney-impact/footstep_snow_003.ogg",
+   "asset_id": "asset-footstep-snow-003"
+  },
+  {
+   "id": "foley-footstep-wood-000",
+   "kind": "sfx",
+   "provenance": "Biblioteca de la skill (CC0): kenney-impact/footstep_wood_000.ogg",
+   "asset_id": "asset-footstep-wood-000"
+  },
+  {
+   "id": "foley-footstep-wood-001",
+   "kind": "sfx",
+   "provenance": "Biblioteca de la skill (CC0): kenney-impact/footstep_wood_001.ogg",
+   "asset_id": "asset-footstep-wood-001"
+  },
+  {
+   "id": "foley-impactbell-heavy-000",
+   "kind": "sfx",
+   "provenance": "Biblioteca de la skill (CC0): kenney-impact/impactBell_heavy_000.ogg",
+   "asset_id": "asset-impactbell-heavy-000"
+  },
+  {
+   "id": "foley-impactwood-heavy-000",
+   "kind": "sfx",
+   "provenance": "Biblioteca de la skill (CC0): kenney-impact/impactWood_heavy_000.ogg",
+   "asset_id": "asset-impactwood-heavy-000"
+  },
+  {
+   "id": "foley-confirmation-001",
+   "kind": "sfx",
+   "provenance": "Biblioteca de la skill (CC0): kenney-interface/confirmation_001.ogg",
+   "asset_id": "asset-confirmation-001"
+  },
+  {
+   "id": "foley-glass-002",
+   "kind": "sfx",
+   "provenance": "Biblioteca de la skill (CC0): kenney-interface/glass_002.ogg",
+   "asset_id": "asset-glass-002"
+  },
+  {
+   "id": "foley-pluck-001",
+   "kind": "sfx",
+   "provenance": "Biblioteca de la skill (CC0): kenney-interface/pluck_001.ogg",
+   "asset_id": "asset-pluck-001"
+  },
+  {
+   "id": "foley-pluck-002",
+   "kind": "sfx",
+   "provenance": "Biblioteca de la skill (CC0): kenney-interface/pluck_002.ogg",
+   "asset_id": "asset-pluck-002"
+  },
+  {
+   "id": "foley-bookflip1",
+   "kind": "sfx",
+   "provenance": "Biblioteca de la skill (CC0): kenney-rpg/bookFlip1.ogg",
+   "asset_id": "asset-bookflip1"
+  },
+  {
+   "id": "foley-cloth1",
+   "kind": "sfx",
+   "provenance": "Biblioteca de la skill (CC0): kenney-rpg/cloth1.ogg",
+   "asset_id": "asset-cloth1"
+  },
+  {
+   "id": "foley-creak1",
+   "kind": "sfx",
+   "provenance": "Biblioteca de la skill (CC0): kenney-rpg/creak1.ogg",
+   "asset_id": "asset-creak1"
+  },
+  {
+   "id": "foley-creak2",
+   "kind": "sfx",
+   "provenance": "Biblioteca de la skill (CC0): kenney-rpg/creak2.ogg",
+   "asset_id": "asset-creak2"
+  }
+ ],
+ "portrait_layout": {
+  "native_recomposition": true,
+  "recomposition_evidence": "director/render_b7.py: escenas compuestas de forma nativa en 180x320 (coro alto con órgano arriba a la izquierda y bancos debajo, campanario vertical, órgano de tubos alto en el coro, escritorio con cajón); actores en capa 2x como la referencia vertical V3",
+  "logical_canvas": {
+   "width": 180,
+   "height": 320
+  },
+  "integer_scale": 6,
+  "resampling": "nearest-neighbor",
+  "caption_safe_area": {
+   "left": 192,
+   "top": 1320,
+   "right": 888,
+   "bottom": 1458
+  },
+  "caption_measurement": {
+   "font": "Alfabeto B7 aprobado (7 filas) a escala 1 + mapa explícito del proyecto con 2 filas de tildes (Á É Í Ó Ú Ñ Ü ¿ ¡)",
+   "method": "Límites reales devueltos por draw_caption de las primitivas (glifo + sombra), por cue, en el render",
+   "includes_shadow": true
+  },
+  "required_action_regions": [
+   {
+    "beat_id": "hook",
+    "bounds": {
+     "left": 0,
+     "top": 156,
+     "right": 786,
+     "bottom": 1242
+    }
+   },
+   {
+    "beat_id": "village",
+    "bounds": {
+     "left": 0,
+     "top": 156,
+     "right": 1080,
+     "bottom": 1266
+    }
+   },
+   {
+    "beat_id": "letter",
+    "bounds": {
+     "left": 360,
+     "top": 720,
+     "right": 1038,
+     "bottom": 1242
+    }
+   },
+   {
+    "beat_id": "handoff",
+    "bounds": {
+     "left": 0,
+     "top": 576,
+     "right": 1080,
+     "bottom": 1242
+    }
+   },
+   {
+    "beat_id": "duet",
+    "bounds": {
+     "left": 0,
+     "top": 0,
+     "right": 1080,
+     "bottom": 1302
+    }
+   },
+   {
+    "beat_id": "title",
+    "bounds": {
+     "left": 120,
+     "top": 180,
+     "right": 1080,
+     "bottom": 1242
+    }
+   },
+   {
+    "beat_id": "myth",
+    "bounds": {
+     "left": 0,
+     "top": 180,
+     "right": 1080,
+     "bottom": 1242
+    }
+   },
+   {
+    "beat_id": "no-proof",
+    "bounds": {
+     "left": 0,
+     "top": 180,
+     "right": 1080,
+     "bottom": 1242
+    }
+   },
+   {
+    "beat_id": "truth",
+    "bounds": {
+     "left": 0,
+     "top": 0,
+     "right": 1080,
+     "bottom": 1302
+    }
+   },
+   {
+    "beat_id": "question",
+    "bounds": {
+     "left": 0,
+     "top": 0,
+     "right": 1080,
+     "bottom": 1302
+    }
+   },
+   {
+    "beat_id": "ending",
+    "bounds": {
+     "left": 120,
+     "top": 180,
+     "right": 1080,
+     "bottom": 1242
+    }
+   }
+  ]
+ }
+}

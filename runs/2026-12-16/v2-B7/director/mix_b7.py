@@ -90,8 +90,24 @@ def main(picture, out):
         (stems / f'{name}.f32').write_bytes(data.astype(np.float32).tobytes())
     subprocess.run(['ffmpeg', '-loglevel', 'error', '-y', '-f', 'f32le', '-ar', str(SR), '-ac', '1',
                     '-i', str(stems / 'mezcla.f32'), str(stems / 'mezcla.wav')], check=True)
+    # Sonoridad -14 LUFS: ganancia + limitador (loudnorm de una pasada quedaba en ~-15.8 LUFS
+    # porque el pico no le dejaba subir). Se mide en estéreo, igual que el archivo final.
+    def lufs(chain):
+        err = subprocess.run(['ffmpeg', '-hide_banner', '-nostats', '-i', str(stems / 'mezcla.wav'),
+                              '-af', chain + ',ebur128=peak=true', '-f', 'null', '-'],
+                             check=True, capture_output=True, text=True).stderr
+        tail = err[err.rindex('Summary:'):]
+        return float(tail.split('I:')[1].split('LUFS')[0])
+    base = 'aformat=channel_layouts=stereo,aresample=48000'
+    gain = -14.0 - lufs(base)
+    for _ in range(4):
+        ln = f'{base},volume={gain:.2f}dB,alimiter=limit=0.79:attack=2:release=60:level=false'
+        got = lufs(ln)
+        if abs(got + 14.0) <= 0.2:
+            break
+        gain += -14.0 - got
     subprocess.run(['ffmpeg', '-loglevel', 'error', '-y', '-i', str(picture), '-i', str(stems / 'mezcla.wav'),
-                    '-c:v', 'copy', '-af', 'loudnorm=I=-14:TP=-1.5:LRA=11', '-c:a', 'aac', '-b:a', '192k', '-ar', '48000', '-ac', '2', '-shortest',
+                    '-c:v', 'copy', '-af', ln, '-c:a', 'aac', '-b:a', '192k', '-ar', '48000', '-ac', '2', '-shortest',
                     '-movflags', '+faststart', str(out)], check=True)
     for name in ('voz', 'musica', 'sfx', 'mezcla'):
         if name != 'mezcla':

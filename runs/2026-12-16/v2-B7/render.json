@@ -1,0 +1,35 @@
+{
+  "video": "v2-B7",
+  "fecha": "2026-12-16",
+  "estilo": "B7",
+  "estado": "renderizado_pendiente_revision",
+  "salida": "output/final.mp4",
+  "sha256": "85398160ce56fd8002dfce5982b6f509edebbe6b742531e68688094ad3b2627f",
+  "duracion_s": 49.583,
+  "tamano_bytes": 2878848,
+  "video_stream": {"codec": "h264", "ancho": 1080, "alto": 1920, "fps": 24, "cuadros": 1190},
+  "audio_stream": {"codec": "aac", "sample_rate": 48000, "canales": 2, "bitrate": "192k"},
+  "sonoridad": {"integrada_lufs": -14.2, "true_peak_dbfs": -1.7, "lra_lu": 4.2},
+  "musica": "user_waived (docs/evidencia/usuario-sin-musica.md)",
+  "pasos": [
+    "python3 director/render_b7.py video output/final.mp4  -> output/final.picture.mp4 + qa/caption-bounds-logical.json",
+    "python3 director/mix_b7.py output/final.picture.mp4 output/final.mp4",
+    "python3 director/plan_b7.py -> b7-plan.json",
+    "node vendor/skill/scripts/b7-review.mjs init --out qa/b7-final-v1",
+    "node vendor/skill/scripts/b7-review.mjs check",
+    "node vendor/skill/scripts/b-delivery-completeness.mjs init --style B7 --ratio 9:16"
+  ],
+  "vueltas_correccion": 1,
+  "correcciones": [
+    {"vuelta": 1, "problema": "loudnorm de una pasada dejaba -15.8 LUFS (pico de la mezcla no le permitía subir)", "arreglo": "director/mix_b7.py: ganancia medida en estéreo + alimiter (techo 0.79), iterando hasta -14 ±0.2 LUFS", "resultado": "-14.2 LUFS, TP -1.7 dBFS"}
+  ],
+  "chequeos": [
+    {"nombre": "ffprobe formato (1080x1920, 24 fps, H.264+AAC, <60 s)", "resultado": "pass"},
+    {"nombre": "ebur128 sonoridad ~-14 LUFS", "resultado": "pass", "detalle": "-14.2 LUFS integrada, true peak -1.7 dBFS"},
+    {"nombre": "render_b7 (reach/subtítulos medidos, 1190 cuadros)", "resultado": "pass"},
+    {"nombre": "b7-review init (técnico: decode completo, cronología, cobertura, layout 9:16 nativo, subtítulos, integridad)", "resultado": "pass", "evidencia": "qa/b7-final-v1/evidence.json", "technical_status": "pass"},
+    {"nombre": "b7-review check", "resultado": "pendiente_revisor", "salida": "B7 review: actual reviewer identity/method/independence declaration is missing", "nota": "Requiere revisión creativa a 1x con sonido (qa/b7-final-v1/review.json); no se completó desde render para no fabricar observaciones. delivery_ready=false hasta que el revisor la llene."},
+    {"nombre": "b-delivery-completeness init --style B7 --ratio 9:16", "resultado": "plantilla_creada", "archivo": "qa/delivery-completeness.json", "nota": "check pendiente: hay que declarar alcance y llenar componentes (música = user_waived) en la revisión"}
+  ],
+  "qa_visual": "qa/frames/sheet.png (15 cuadros del MP4 final revisados: escenas, subtítulos en una línea dentro de la banda, final tipeado)"
+}
