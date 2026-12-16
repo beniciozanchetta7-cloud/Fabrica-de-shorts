@@ -1,0 +1,16 @@
+{
+  "fecha": "2026-12-16",
+  "proposito": "Turno nocturno: 2 shorts stickman verticales en español",
+  "estilos_noche": ["B3", "B7"],
+  "estilos_habilitados": ["B3", "B7", "B9"],
+  "asignacion": {"v1": "B3", "v2": "B7"},
+  "temas_recientes": [
+    {"id": "2026-12-13-B9", "estado": "subido", "tema": "Las estaciones dependen de la inclinación del eje terrestre, no de la distancia al Sol (perihelio en enero)"},
+    {"id": "2026-12-13-B7", "estado": "subido", "tema": "Tregua de Navidad de 1914 en el frente occidental"},
+    {"id": "muestra-b7", "estado": "subido", "tema": "La estática de la tele vieja tenía parte del fondo cósmico de microondas"},
+    {"id": "muestra-b9", "estado": "descartado", "tema": "La estática de la tele vieja tenía parte del fondo cósmico de microondas (versión B9; el mismo tema ya se subió en B7)"}
+  ],
+  "comentarios_usuario": [],
+  "senales_estado": "El usuario aprobó y subió a borradores los videos de ciencia cotidiana (estaciones, estática de la tele) y de historia (tregua de 1914). Descartó solo una versión repetida del mismo tema. Sin comentarios escritos nuevos.",
+  "reglas": "Sin música (la pone el usuario en TikTok). Sin imágenes generadas. Nada se publica: los videos quedan en el portal en estado pendiente."
+}

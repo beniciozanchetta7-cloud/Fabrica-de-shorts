@@ -1,0 +1,72 @@
+{
+  "idea_elegida": "idea-1",
+  "por_que": "Es la idea con mejor puntaje y la más fácil de mostrar como diagrama que se construye, ideal para B3 (molécula, hexágono, ramas). Sigue la línea de ciencia cotidiana que el usuario aprobó sin repetir temas recientes, y la idea-2 está reservada para el otro video.",
+  "titulo": "Por qué todos los copos de nieve tienen 6 puntas",
+  "narracion": "Si tu adorno de Navidad tiene un copo de nieve de ocho puntas, está mal dibujado. Los copos de nieve reales casi siempre tienen seis puntas. Y el responsable es el agua. Cuando el agua se congela, sus moléculas se enganchan con unos enlaces llamados puentes de hidrógeno. Esos enlaces las ordenan en hexágonos, como un panal de abejas. Ese hexágono diminuto es la semilla del copo. Mientras crece en la nube, le salen ramas desde sus seis esquinas. Cada copo termina con un dibujo distinto, pero casi todos repiten el mismo número: seis. Así que ese adorno de ocho puntas es más arte que ciencia. ¿Y el tuyo cuántas puntas tiene?",
+  "beats": [
+    {
+      "id": "b1",
+      "parte": "gancho",
+      "texto": "Si tu adorno de Navidad tiene un copo de nieve de ocho puntas, está mal dibujado.",
+      "idea_visual": "Un adorno navideño con un copo de ocho puntas en blanco sobre fondo oscuro de TV retro; aparece una cruz gris encima."
+    },
+    {
+      "id": "b2",
+      "parte": "desarrollo",
+      "texto": "Los copos de nieve reales casi siempre tienen seis puntas. Y el responsable es el agua.",
+      "idea_visual": "El copo de ocho puntas se borra y se dibuja uno de seis; luego una gota de agua en silueta blanca."
+    },
+    {
+      "id": "b3",
+      "parte": "desarrollo",
+      "texto": "Cuando el agua se congela, sus moléculas se enganchan con unos enlaces llamados puentes de hidrógeno.",
+      "idea_visual": "Zoom dentro de la gota: moléculas de agua en gris unidas por líneas punteadas blancas que se van dibujando."
+    },
+    {
+      "id": "b4",
+      "parte": "desarrollo",
+      "texto": "Esos enlaces las ordenan en hexágonos, como un panal de abejas.",
+      "idea_visual": "Las moléculas se acomodan y se traza un anillo hexagonal; alrededor se repiten más hexágonos formando un panal."
+    },
+    {
+      "id": "b5",
+      "parte": "desarrollo",
+      "texto": "Ese hexágono diminuto es la semilla del copo.",
+      "idea_visual": "Se aísla un solo hexágono brillante en el centro, con un rótulo simple: semilla."
+    },
+    {
+      "id": "b6",
+      "parte": "desarrollo",
+      "texto": "Mientras crece en la nube, le salen ramas desde sus seis esquinas.",
+      "idea_visual": "Desde cada una de las seis esquinas del hexágono crecen ramas blancas, una por una, con ramitas laterales."
+    },
+    {
+      "id": "b7",
+      "parte": "desarrollo",
+      "texto": "Cada copo termina con un dibujo distinto, pero casi todos repiten el mismo número: seis.",
+      "idea_visual": "Una fila de copos diferentes se dibuja en pantalla; sobre cada uno aparece un número seis."
+    },
+    {
+      "id": "b8",
+      "parte": "cierre",
+      "texto": "Así que ese adorno de ocho puntas es más arte que ciencia. ¿Y el tuyo cuántas puntas tiene?",
+      "idea_visual": "Vuelve el adorno de ocho puntas; se cuentan sus puntas con marcas y queda un signo de pregunta parpadeando."
+    }
+  ],
+  "palabras": 112,
+  "duracion_estimada_s": 45,
+  "fuentes": [
+    "https://www.smithsonianmag.com/smart-news/snowflakes-may-have-different-designs-but-they-always-have-six-sides-172052136/",
+    "https://www.pbs.org/newshour/science/the-science-of-snowflakes"
+  ],
+  "caption": "Si tu copo de nieve navideño tiene ocho puntas, está mal dibujado. ¿Por qué siempre son seis? ¿El tuyo cuántas tiene?",
+  "hashtags": [
+    "#sabiasque",
+    "#ciencia",
+    "#copodenieve",
+    "#navidad",
+    "#curiosidades"
+  ],
+  "creditos": [],
+  "verificacion": "1) Los copos casi siempre tienen seis puntas/lados: Smithsonian ('always have six sides', formulado como 'casi siempre' por formas raras) y PBS (Libbrecht, simetría de 6). 2) Al congelarse, los puentes de hidrógeno entre moléculas de agua forman una red hexagonal: Smithsonian; PBS (Libbrecht: las moléculas de agua tienden a formar una red hexagonal). 3) El hexágono es la semilla y las ramas crecen desde sus seis esquinas: resumen de la idea-1 basado en PBS/Smithsonian (crecimiento del cristal a partir de la red hexagonal). 4) Cada copo tiene un diseño distinto: Smithsonian ('may have different designs'). 'Como un panal de abejas' es solo una comparación visual. 'Mientras crece en la nube' describe la formación del cristal en la nube, sin cifras. Sin cifras inventadas; el ocho del adorno es parte del gancho, no un dato."
+}
