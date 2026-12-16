@@ -2,5 +2,9 @@
   {
     "voz": "Zubenelgenubi",
     "salida": "runs/2026-12-09-muestra-B3/audio"
+  },
+  {
+    "voz": "Will",
+    "salida": "runs/2026-12-16/v1-B3/audio"
   }
 ]
