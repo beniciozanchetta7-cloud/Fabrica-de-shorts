@@ -152,7 +152,8 @@
   "musica": {
     "estado": "user_waived",
     "evidencia": "docs/evidencia/usuario-sin-musica.md",
-    "nota": "project.json sin campo music; no usar CON_MUSICA=1"
+    "nota": "project.json sin campo music; no usar CON_MUSICA=1",
+    "sha256": "6d89135333294aa97e21c9dfb1ba2c2e541a5c072036ac53d276c6eeb9bea3a6"
   },
   "ambiente": {
     "archivo": "sfx/tono-ambiente-sintetizado.wav",
@@ -200,8 +201,9 @@
     "node ../../../vendor/skill/scripts/autopilot.mjs validate $PWD/project.json",
     "node ../../../vendor/skill/scripts/autopilot.mjs preview $PWD/project.json --seconds 46.082"
   ],
-  "qa_director": "PENDIENTE",
+  "qa_director": "build_project.py corre sin errores (assert de subtítulos = palabras de la voz OK); 8 tomas alineadas a los beats; los 44 efectos y el ambiente existen en disco. Prechequeo de pintura: NO concluyente — sobre la última toma (38.39–46.08 s) no terminó en 15 min (timeout, sin error reportado); las corridas sobre más tomas tampoco terminaron en 5 min. No se validó ninguna toma con la herramienta; no hubo render ni escucha.",
   "pendiente": [
+    "Prechequeo/validate de pintura de las 8 tomas (agente de render): ninguna fue verificada por el director",
     "validate oficial y render (agente de render)",
     "Revisión a velocidad real con sonido; revisor B3"
   ]
