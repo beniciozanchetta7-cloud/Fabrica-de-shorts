@@ -1,0 +1,33 @@
+{
+  "veredicto": "SI",
+  "video": "runs/2026-12-18/v1-B9/output/final.mp4",
+  "sha256": "0e6278f0ff2713a76633a70b56eb5b76da40cbe359eef77364da72ebd70df38c",
+  "bloqueantes": [],
+  "menores": [
+    "Cierre atrasado respecto de la voz: la hoja roja 'viernes 15' se dibuja 47.81–49.75 s y el '?' 49.78–49.93 s, mientras la voz dice 'diez' a los 47.91 s y 'después?' a los 48.42 s (unos 1,4 s tarde). Terminan después de que se calla la voz y quedan ~1,07 s quietos hasta el final (51.0 s).",
+    "Mapa (35.6–40.2 s): Península Ibérica, Italia y la isla son polígonos que no se reconocen, y los tres puntos rojos no tienen rótulos (el espectador no sabe que son España, Italia y Portugal). El rótulo 'Gran Bretaña' se escribe 38.14–39.50 s, unos 2,5 s después de que se nombra (35.64 s).",
+    "Datos: todo coincide con las fuentes. Pero 'en esos países' viene justo después de la frase sobre Gran Bretaña, y podría entenderse que la incluye. En Gran Bretaña se saltaron 11 días (del 3 al 13 de septiembre de 1752), no del 5 al 14 de octubre. Además, en 1582 'Italia' era la mayor parte de los estados italianos, no un país unificado. Ninguna de las dos cosas es falsa.",
+    "Arrastres (30.0–31.9 s): la selección de 'strip' sigue visible 30.78–31.08 s mientras ya aparece la de 'd15', así que hay dos cajas de selección a la vez. La caja aparece completa de golpe (igual que en la muestra maestra).",
+    "Tijera decorativa: aparece (29.56–29.90 s) después de que ya están dibujadas las líneas rojas de corte, y no hace ninguna acción de cortar.",
+    "Choques leves: la flecha roja de '10 días' se monta sobre la línea del horizonte (17.4–19.3 s). 'XIII' toca el borde izquierdo del pergamino (21.4–26.3 s).",
+    "Composición más austera que la muestra maestra: figuras chicas (solo el papa y el durmiente), mucho espacio en blanco y el ~25 % inferior vacío. El grosor de la lapicera es el mismo, porque usa el mismo renderer.",
+    "El subtítulo más ancho llega a x=986 de 1080 px (y≈1392–1448), cerca de los botones laterales de TikTok."
+  ],
+  "no_verificado": [
+    "Escucha a 1x: inteligibilidad de la voz, causalidad y volumen de los efectos (clic/drop en los arrastres, pluck/glass), sin clics ni cortes audibles. Solo se midieron niveles: -14.6 LUFS integrados, true peak -4.4 dBFS, LRA 1.6 LU, sin NaN. El silencio final de 2.09 s es la cola después de la voz.",
+    "Visionado a 1x: ritmo perceptual de la lapicera y legibilidad de los 3 arrastres (tip 11.6–12.4, strip 30.23–30.78, d15 31.03–31.58). Se revisaron todos los cuadros a 24 fps, no en movimiento.",
+    "Control de completitud de la skill (b-delivery-completeness.mjs): corrió el init (qa/revisor/completeness-review.json) y el check devolvió 'Declare local_preview or final_delivery scope'. Sigue en not_checked: exige visionado y escucha a 1x y el informe B9 de seis compuertas con sha256. No se completó para no inventar observaciones.",
+    "El MP4 maestro (runs/2026-12-11-muestra-B9/output/b9-v2-sin-musica.mp4) no existe. Se comparó con las hojas de qa/revisor/v2 y con review-revisor-v2.json.",
+    "Música: no hay, a pedido del usuario (docs/evidencia/usuario-sin-musica.md). No se evaluó."
+  ],
+  "chequeos_hechos": {
+    "formato": "1080x1920 9:16, 24 fps, 1224 cuadros, 51.000 s, H.264 + AAC 48 kHz estéreo; decodifica sin errores; sha256 coincide con render.json",
+    "cuadros": "Hojas cada 0,5 s (0–50.5 s), cuadro a cuadro ±0,25 s en los 5 cortes (7.0, 19.3, 26.3, 35.6, 40.2) y todos los cuadros de los arrastres (11.30–12.80 y 29.90–31.95). Sin cuadros negros ni vacíos, sin congelamientos de más de 2 s, cortes limpios. Tiempo de lectura antes de cada corte: 0.53 / 0.66 / 0.65 / 0.76 / 0.70 s.",
+    "una_lapicera": "strokes.json: 376 trazos, pico 1, sin solapamientos. En los cuadros se ve una sola punta y la escritura se detiene durante los arrastres (huecos 11.32–12.79 y 29.9–31.93, ambos ocupados por el arrastre).",
+    "arrastres": "3 arrastres con sentido: la punta roja 'diferencia' baja a la base de la torre de siglos; la tira 5–14 se recorta y cae; el 15 se desliza hasta quedar pegado al 4. Cada uno tiene selección, cursor, movimiento continuo, aterrizaje y suelta, y el resultado queda en el lienzo.",
+    "subtitulos": "27 cues de una línea en gris, palabra por palabra iguales a words.json (el renderer lo verifica), en orden y sin omisiones. Arrancan al inicio de su primera palabra (o 0,45 s antes de su fin). Márgenes de 93/94 px.",
+    "datos": "Verificados en la web: jueves 4 → viernes 15 de octubre de 1582, bula Inter gravissimas de Gregorio XIII, adopción inmediata en España, Portugal y la mayor parte de Italia, Gran Bretaña en 1752 (Calendar Act 1750) y Santa Teresa muerta la noche del 4, con el día siguiente ya 15."
+  },
+  "evidencia": "runs/2026-12-18/v1-B9/qa/revisor/ (sheet_q05_*.png, cut24_*.png, drag_tip_24fps.png, drag_strip_d15_24fps.png, detalle_dudosos.png, comparacion_maestra_38.9_vs_34.95.png, f*_full.png, frames/)",
+  "resumen_para_el_usuario": "El video está bien: los datos son correctos, la lapicera dibuja de a un trazo, los tres arrastres se entienden y los subtítulos coinciden con la voz. Hay detalles menores: el '15' del final llega un poco tarde y el mapa de los países no tiene nombres. Antes de subirlo, miralo una vez con sonido a velocidad normal."
+}

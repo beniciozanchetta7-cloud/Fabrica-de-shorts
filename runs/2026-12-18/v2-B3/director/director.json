@@ -1,0 +1,208 @@
+{
+  "video": "v2",
+  "fecha": "2026-12-18",
+  "estilo": "B3",
+  "estado": "listo_para_render",
+  "titulo": "Por qué todos los copos de nieve tienen 6 puntas",
+  "por_que_estilo": "Asignado por el orquestador (contexto.json: v2 → B3). Encaja: la explicación es un diagrama que se construye paso a paso (molécula → puentes → hexágono → panal → semilla → ramas), justo lo que hace B3 con formas planas en blanco y grises sobre la pantalla oscura de TV retro; el adorno de 8 puntas abre y cierra el video.",
+  "formato": {
+    "ratio": "9:16",
+    "salida": [
+      1080,
+      1920
+    ],
+    "plano_diseno": [
+      1280,
+      2275.56
+    ],
+    "fps_proyecto": 30,
+    "duracion_s": 46.082,
+    "fin_voz_s": 44.882,
+    "lead": 0.3,
+    "tail": 1.2,
+    "gramatica_visual": "sin cambios respecto de plantillas/B3-build_project.py y la muestra aprobada runs/2026-12-09-muestra-B3: misma paleta, tipografía, zona segura (x 77-1126, y 182-1680), subtítulos de una línea, acabado TV intensidad 0.45, safe_area, tidy/snap_alpha, mismo ambiente"
+  },
+  "escenas": [
+    {
+      "id": "gancho-adorno",
+      "beat": "b1",
+      "inicio": 0,
+      "fin": 5.776,
+      "voz": "Si tu adorno de Navidad tiene un copo de nieve de ocho puntas, está mal dibujado.",
+      "accion": "Adorno navideño colgado que se balancea; dentro de la bola se dibuja un copo de 8 brazos, rótulos '8 PUNTAS' y 'MAL DIBUJADO'; una cruz gris lo tacha.",
+      "eventos_b3": [
+        "s1-hang",
+        "s1-draw8",
+        "s1-cross"
+      ]
+    },
+    {
+      "id": "seis-y-agua",
+      "beat": "b2",
+      "inicio": 5.776,
+      "fin": 12.533,
+      "voz": "Los copos de nieve reales casi siempre tienen seis puntas. Y el responsable es el agua.",
+      "accion": "Un borrador pasa y borra el copo de 8; se dibuja uno de 6 brazos con una marca por punta ('6 PUNTAS'); cae una gota blanca ('AGUA') y una flecha sube de la gota al copo.",
+      "eventos_b3": [
+        "s2-erase",
+        "s2-draw6",
+        "s2-count",
+        "s2-drop-in",
+        "s2-cause"
+      ]
+    },
+    {
+      "id": "dentro-de-la-gota",
+      "beat": "b3",
+      "inicio": 12.533,
+      "fin": 19.406,
+      "voz": "Cuando el agua se congela, sus moléculas se enganchan con unos enlaces llamados puentes de hidrógeno.",
+      "accion": "Zoom dentro de la gota: 6 moléculas de agua (O gris, 2 H) se mueven sueltas; 'SE CONGELA' y la gota se escarcha; las moléculas se enganchan y se dibujan 6 puentes de hidrógeno (rótulo).",
+      "eventos_b3": [
+        "s3-zoom",
+        "s3-liquid",
+        "s3-freeze-ev",
+        "s3-hook",
+        "s3-bonds"
+      ]
+    },
+    {
+      "id": "hexagono-panal",
+      "beat": "b4",
+      "inicio": 19.406,
+      "fin": 23.656,
+      "voz": "Esos enlaces las ordenan en hexágonos, como un panal de abejas.",
+      "accion": "Se traza el hexágono que forman las 6 moléculas ('HEXÁGONO'), se achica y aparecen 6 celdas alrededor ('COMO UN PANAL').",
+      "eventos_b3": [
+        "s4-trace",
+        "s4-shrink",
+        "s4-comb"
+      ]
+    },
+    {
+      "id": "semilla",
+      "beat": "b5",
+      "inicio": 23.656,
+      "fin": 27.046,
+      "voz": "Ese hexágono diminuto es la semilla del copo.",
+      "accion": "Las celdas vecinas se van; el hexágono se encoge hasta una semilla blanca ('DIMINUTO') y un rótulo con línea la nombra 'SEMILLA'.",
+      "eventos_b3": [
+        "s5-isolate",
+        "s5-shrink",
+        "s5-name"
+      ]
+    },
+    {
+      "id": "ramas-en-la-nube",
+      "beat": "b6",
+      "inicio": 27.046,
+      "fin": 31.597,
+      "voz": "Mientras crece en la nube, le salen ramas desde sus seis esquinas.",
+      "accion": "La semilla crece; entra una nube gris ('EN LA NUBE'); de cada esquina sale una rama con ramitas, una por una ('6 ESQUINAS').",
+      "eventos_b3": [
+        "s6-grow",
+        "s6-cloud",
+        "s6-branches"
+      ]
+    },
+    {
+      "id": "todos-distintos",
+      "beat": "b7",
+      "inicio": 31.597,
+      "fin": 38.388,
+      "voz": "Cada copo termina con un dibujo distinto, pero casi todos repiten el mismo número: seis.",
+      "accion": "Grilla 2x2 de cuatro copos distintos (placa, helecho, estrella, estelar), 'TODOS DISTINTOS'; sobre cada uno aparece un '6' que late al decir 'seis'.",
+      "eventos_b3": [
+        "s7-variety",
+        "s7-six"
+      ]
+    },
+    {
+      "id": "cierre-pregunta",
+      "beat": "b8",
+      "inicio": 38.388,
+      "fin": 46.082,
+      "voz": "Así que ese adorno de ocho puntas es más arte que ciencia. ¿Y el tuyo cuántas puntas tiene?",
+      "accion": "Vuelve el adorno de 8: se numeran sus puntas 1-8; rótulos 'ARTE: 8 PUNTAS' / 'CIENCIA: 6 PUNTAS'; el copo deja lugar a un signo de pregunta que parpadea y 'TU ADORNO: ? PUNTAS'.",
+      "eventos_b3": [
+        "s8-back",
+        "s8-count",
+        "s8-verdict-ev",
+        "s8-ask"
+      ]
+    }
+  ],
+  "subtitulos": {
+    "cantidad": 37,
+    "una_linea": true,
+    "alineados_a": "audio/words.json (assert de igualdad con las palabras de la voz)",
+    "fin_ultimo_s": 45.882
+  },
+  "voz": {
+    "nombre": "Will",
+    "proveedor": "elevenlabs",
+    "modelo": "eleven_multilingual_v2",
+    "voice_id": "bIHbv24MWmeRgasZH58o",
+    "duracion_s": 44.582,
+    "archivo": "audio/narration.wav",
+    "alineacion": "elevenlabs with-timestamps (alineación por caracteres)",
+    "nota": "Reutilizada del intento anterior (generada 2026-12-16); no se volvió a llamar a voz.py.",
+    "credito": "Narración: voz \"Will\" de ElevenLabs (eleven_multilingual_v2)"
+  },
+  "musica": {
+    "estado": "user_waived",
+    "evidencia": "docs/evidencia/usuario-sin-musica.md",
+    "nota": "project.json sin campo music; no usar CON_MUSICA=1"
+  },
+  "ambiente": {
+    "archivo": "sfx/tono-ambiente-sintetizado.wav",
+    "origen": "director/sintetizar_ambiente.py (sintetizado por el proyecto, sin licencia de terceros), igual que la plantilla",
+    "gain": 0.03
+  },
+  "efectos": {
+    "origen": "Biblioteca offline de la skill (vendor/skill/assets/b-audio-library) exportada con audio-library.mjs export a sfx/biblioteca/ (audio-selection.json, CREDITS.md, evidencia, licencias)",
+    "ids": [
+      "kenney-interface-click-002",
+      "kenney-interface-drop-002",
+      "kenney-interface-error-004",
+      "kenney-interface-glass-002",
+      "kenney-interface-tick-002",
+      "kenney-interface-tick-004",
+      "artisticdude-swishes-swish-1",
+      "fupi-erase-erase-0"
+    ],
+    "licencia": "CC0-1.0 (Kenney Interface Sounds, artisticdude swishes, fupi erase; atribución no requerida)",
+    "cantidad_eventos": 44
+  },
+  "creditos_texto": "Voz: Will (ElevenLabs). Efectos: Kenney (kenney.nl), artisticdude, Fupi — CC0.",
+  "imagenes_generadas": "ninguna",
+  "fuentes_guion": [
+    "https://www.smithsonianmag.com/smart-news/snowflakes-may-have-different-designs-but-they-always-have-six-sides-172052136/",
+    "https://www.pbs.org/newshour/science/the-science-of-snowflakes"
+  ],
+  "codigo": {
+    "carpeta": "director/",
+    "copiado_de": "plantillas/B3-build_project.py",
+    "archivos": [
+      "director/build_project.py",
+      "director/sintetizar_ambiente.py"
+    ],
+    "cambios": [
+      "Escenas, textos y tiempos nuevos (8 tomas, una por beat); dibujos del tema (copo, adorno, gota, molécula, hexágono) hechos con las mismas primitivas rect/ellipse/path/line/arrow/group",
+      "Créditos de voz en reference_review.environment tomados de audio/voz.json",
+      "Sin la corrección manual de palabra de la plantilla (la alineación ElevenLabs no la necesita)"
+    ]
+  },
+  "para_render": [
+    "cd /home/user/Fabrica-de-shorts/runs/2026-12-18/v2-B3",
+    "python3 director/sintetizar_ambiente.py && python3 director/build_project.py   # ya corrido; regenera sfx/tono-ambiente-sintetizado.wav y project.json",
+    "node ../../../tools/prechequeo-pintura.mjs $PWD/project.json <segundo>",
+    "node ../../../vendor/skill/scripts/autopilot.mjs validate $PWD/project.json",
+    "node ../../../vendor/skill/scripts/autopilot.mjs preview $PWD/project.json --seconds 46.082"
+  ],
+  "qa_director": "PENDIENTE",
+  "pendiente": [
+    "validate oficial y render (agente de render)",
+    "Revisión a velocidad real con sonido; revisor B3"
+  ]
+}
