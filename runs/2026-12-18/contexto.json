@@ -1,0 +1,47 @@
+{
+ "fecha": "2026-12-18",
+ "proposito": "Turno nocturno: 2 shorts",
+ "estilos_noche": [
+  "B9",
+  "B3"
+ ],
+ "estilos_habilitados": [
+  "B3",
+  "B7",
+  "B9"
+ ],
+ "asignacion": {
+  "v1": "B9",
+  "v2": "B3"
+ },
+ "temas_recientes": [
+  {
+   "id": "2026-12-16-B7",
+   "estado": "subido",
+   "tema": "Noche de Paz se estrenó con una guitarra (1818)"
+  },
+  {
+   "id": "2026-12-16-B3",
+   "estado": "error",
+   "tema": "Por qué los copos de nieve tienen 6 puntas (no terminado; se rehace hoy en v2-B3)"
+  },
+  {
+   "id": "2026-12-13-B9",
+   "estado": "subido",
+   "tema": "Estaciones por la inclinación del eje, no la distancia al Sol"
+  },
+  {
+   "id": "2026-12-13-B7",
+   "estado": "subido",
+   "tema": "Tregua de Navidad de 1914"
+  },
+  {
+   "id": "muestra-b7",
+   "estado": "subido",
+   "tema": "Estática de la tele y fondo cósmico de microondas"
+  }
+ ],
+ "comentarios_usuario": [],
+ "senales_estado": "El usuario aprobó y subió a borradores todo lo de ciencia cotidiana e historia breve con giro, incluido Noche de Paz. Sin comentarios escritos nuevos.",
+ "reglas": "Sin música. Sin imágenes generadas. Nada se publica: quedan en el portal en estado pendiente."
+}

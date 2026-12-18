@@ -1,0 +1,217 @@
+{
+ "fecha": "2026-12-18",
+ "fuentes_consultadas": [
+  {
+   "url": "https://ads.tiktok.com/business/creativecenter/inspiration/popular/hashtag/pc/es",
+   "consultado": "2026-12-16",
+   "hallazgo": "TikTok Creative Center NO cargó datos (solo menú de navegación, sin hashtags ni cifras). No se usó como fuente de métricas."
+  },
+  {
+   "url": "https://www.que.es/2026/12/01/trends-tiktok-diciembre-2026/",
+   "consultado": "2026-12-16",
+   "hallazgo": "Trends de diciembre 2026 (medio de España): brr basket (#burrbasket 39.500 videos), baile Jingle Bell Rock Brazil (sonido con 753.400 videos), 'lunch in my city'. Dice que el contenido ligado a Adviento y Navidad dura 2-3 semanas activo, el doble que una tendencia de audio."
+  },
+  {
+   "url": "https://www.cronista.com/infotechnology/internet/tiktok-2026-cuales-son-las-tendencias-que-la-plataforma-anticipa-para-este-ano",
+   "consultado": "2026-12-16",
+   "hallazgo": "Informe TikTok Next 2026: pilar 'Descubrimiento fuera de la ruta', 'la curiosidad es la nueva moneda'; 1 de cada 4 usuarios busca algo en los primeros 30 s de abrir la app (cifras de la propia TikTok)."
+  },
+  {
+   "url": "https://www.iprofesional.com/actualidad/470817-tiktok-y-las-compras-de-navidad-3-de-cada-5-usuarios-deciden-en-la-app",
+   "consultado": "2026-12-16",
+   "hallazgo": "Argentina: según TikTok, el 77% de sus usuarios argentinos hará compras navideñas; la Navidad es el tema dominante del mes en AR (dato de la compañía, no verificado de forma independiente). Se menciona solo como contexto, no para ideas con marcas."
+  },
+  {
+   "url": "https://historyhit.com/1818-first-performance-silent-night",
+   "consultado": "2026-12-16",
+   "hallazgo": "Noche de Paz: estreno el 24/12/1818 en San Nicolás de Oberndorf, Mohr (tenor y guitarra) y Gruber (bajo)."
+  },
+  {
+   "url": "https://www.smithsonianmag.com:443/smart-news/silent-night-celebrates-its-bicentennial-180971044/",
+   "consultado": "2026-12-16",
+   "hallazgo": "Historia breve de Noche de Paz por su bicentenario; la letra es de 1816."
+  },
+  {
+   "url": "https://www.historytoday.com/archive/months-past/first-performance-silent-night",
+   "consultado": "2026-12-16",
+   "hallazgo": "Según el resultado de búsqueda: no hay evidencia del mito del órgano roto. La página devolvió 403 al abrirla; el dato queda respaldado solo por el resumen de búsqueda y conviene que el guionista lo formule con cautela."
+  },
+  {
+   "url": "https://wpr.org/culture/christmas-1818-2",
+   "consultado": "2026-12-16",
+   "hallazgo": "Relato del estreno de 1818 en Oberndorf (resultado de búsqueda)."
+  },
+  {
+   "url": "https://atlasobscura.com/articles/when-the-pope-made-10-days-disappear",
+   "consultado": "2026-12-16",
+   "hallazgo": "1582: al jueves 4 de octubre le siguió el viernes 15 (bula Inter gravissimas). Ojo: la nota tiene una inconsistencia menor en el primer párrafo."
+  },
+  {
+   "url": "https://www.ebsco.com/research-starters/history/gregory-xiii-reforms-calendar",
+   "consultado": "2026-12-16",
+   "hallazgo": "Reforma de Gregorio XIII: se quitaron 10 días para corregir el desfase del calendario juliano; adopción escalonada (España, Portugal, Italia en 1582; Gran Bretaña en 1752)."
+  },
+  {
+   "url": "https://www.religionenlibertad.com/blog/611734940/Por-que-Santa-Teresa-hoy-si-murio-el-4-de-octubre.html",
+   "consultado": "2026-12-16",
+   "hallazgo": "Santa Teresa de Jesús murió la noche del 4 de octubre de 1582; el día siguiente en el calendario fue el 15 de octubre (por eso su fiesta es el 15). La fecha exacta del entierro NO quedó verificada."
+  },
+  {
+   "url": "https://www.smithsonianmag.com/smart-news/snowflakes-may-have-different-designs-but-they-always-have-six-sides-172052136/",
+   "consultado": "2026-12-16",
+   "hallazgo": "Los copos casi siempre tienen 6 lados porque los puentes de hidrógeno entre moléculas de agua forman una red hexagonal al congelarse."
+  },
+  {
+   "url": "https://www.pbs.org/newshour/science/the-science-of-snowflakes",
+   "consultado": "2026-12-16",
+   "hallazgo": "Kenneth Libbrecht (Caltech): las moléculas de agua tienden a formar una red hexagonal; de ahí la simetría de 6."
+  },
+  {
+   "url": "https://van.physics.illinois.edu/ask/listing/1341",
+   "consultado": "2026-12-16",
+   "hallazgo": "Pájaros en cables: en un solo cable no cierran circuito ni hay diferencia de voltaje entre sus patas; se electrocutan si tocan dos fases o un cable y el poste o la tierra."
+  },
+  {
+   "url": "https://www.sciencefocus.com/science/why-dont-birds-get-electrocuted-while-perching-on-power-lines/",
+   "consultado": "2026-12-16",
+   "hallazgo": "Lo que importa es la diferencia de voltaje, no el voltaje."
+  }
+ ],
+ "señales_del_usuario": "Sin comentarios escritos nuevos. Por estado: aprobó y subió ciencia cotidiana (estaciones, estática de la tele) e historia breve (tregua de Navidad de 1914). Descartó solo una versión repetida del mismo tema, así que nada de repetir temas recientes. Conviene seguir con ciencia cotidiana e historias breves con giro, y evitar otra vez estaciones/eje terrestre, la estática de la tele y la tregua de 1914.",
+ "ideas": [
+  {
+   "id": "idea-1",
+   "titulo": "Por qué todos los copos de nieve tienen 6 puntas",
+   "tipo": "explicacion",
+   "gancho": "Si tu adorno de Navidad tiene un copo de nieve de 8 puntas, está mal dibujado.",
+   "resumen": "Los copos de nieve son casi siempre hexagonales. La razón está en el agua: al congelarse, los puentes de hidrógeno ordenan las moléculas en anillos de 6. Ese hexágono microscópico es la semilla, y las ramas crecen desde sus 6 esquinas. Cada copo es distinto, pero todos repiten el 6.",
+   "por_que_ahora": "Temporada navideña: según que.es (01/12/2026), el contenido ligado a Navidad se mantiene activo 2-3 semanas. Los copos aparecen en adornos y decoración del mes. Popularidad específica del tema: sin dato.",
+   "fuentes_del_dato": [
+    "https://www.smithsonianmag.com/smart-news/snowflakes-may-have-different-designs-but-they-always-have-six-sides-172052136/",
+    "https://www.pbs.org/newshour/science/the-science-of-snowflakes"
+   ],
+   "hashtags_sugeridos": [
+    "#sabiasque",
+    "#ciencia",
+    "#copodenieve",
+    "#navidad",
+    "#curiosidades"
+   ],
+   "estilos_que_le_quedan": [
+    {
+     "estilo": "B3",
+     "motivo": "Es ideal para un diagrama que se construye: una molécula de agua en gris, después el anillo hexagonal y después las ramas que crecen desde las 6 esquinas, en blanco sobre fondo oscuro de TV retro."
+    },
+    {
+     "estilo": "B7",
+     "motivo": "Funciona en pixel art con un stickman que corrige un adorno de 8 puntas, aunque la parte molecular se luce menos."
+    }
+   ],
+   "riesgos": "Precisión: decir 'casi siempre' (hay formas raras, como copos de 12 puntas o columnas). En Argentina es verano: plantearlo desde los adornos navideños, no desde el clima. No usar marcas ni personajes de películas.",
+   "puntaje": {
+    "gancho": 8,
+    "tendencia": 8,
+    "afinidad_usuario": 9,
+    "facilidad_visual": 9,
+    "total": 8.5
+   }
+  },
+  {
+   "id": "idea-3",
+   "titulo": "Los 10 días que nunca existieron (octubre de 1582)",
+   "tipo": "historia",
+   "gancho": "En 1582 la gente se fue a dormir un jueves 4 de octubre… y se despertó el viernes 15.",
+   "resumen": "El calendario juliano se atrasaba un poco cada año y, para el siglo XVI, la fecha del equinoccio ya estaba unos 10 días corrida. El papa Gregorio XIII lo corrigió con la bula Inter gravissimas: en España, Italia y Portugal al jueves 4 de octubre le siguió el viernes 15. Giro: Santa Teresa de Jesús murió esa misma noche del 4, y el día siguiente ya fue 15.",
+   "por_que_ahora": "Fin de año: es un buen momento para curiosidades sobre el calendario. Encaja en el pilar 'la curiosidad como moneda' del informe TikTok Next 2026 (El Cronista). Popularidad específica: sin dato.",
+   "fuentes_del_dato": [
+    "https://www.ebsco.com/research-starters/history/gregory-xiii-reforms-calendar",
+    "https://atlasobscura.com/articles/when-the-pope-made-10-days-disappear"
+   ],
+   "hashtags_sugeridos": [
+    "#sabiasque",
+    "#historia",
+    "#calendario",
+    "#curiosidades",
+    "#datoscuriosos"
+   ],
+   "estilos_que_le_quedan": [
+    {
+     "estilo": "B7",
+     "motivo": "Tiene una escena muy clara para pixel art: un stickman se acuesta, el calendario de pared salta del 4 al 15 y él se despierta desconcertado."
+    },
+    {
+     "estilo": "B3",
+     "motivo": "También sirve como diagrama: el desfase del equinoccio que se acumula siglo a siglo y la tijera que corta 10 casillas del calendario."
+    }
+   ],
+   "riesgos": "Precisión: el salto del 4 al 15 fue en España, Italia, Portugal y Polonia en 1582; las colonias americanas y otros países lo adoptaron más tarde (Gran Bretaña en 1752), así que no decir 'todo el mundo'. Lo de Santa Teresa: decir 'murió la noche del 4 y el día siguiente fue 15'. La fecha del entierro no está verificada.",
+   "puntaje": {
+    "gancho": 9,
+    "tendencia": 6,
+    "afinidad_usuario": 9,
+    "facilidad_visual": 8,
+    "total": 8.0
+   }
+  },
+  {
+   "id": "idea-4",
+   "titulo": "Por qué los pájaros no se electrocutan en los cables",
+   "tipo": "explicacion",
+   "gancho": "Ese cable tiene miles de voltios y la paloma ni se entera. ¿Por qué?",
+   "resumen": "A la electricidad no le importa cuánto voltaje hay, sino si hay una diferencia de voltaje y un camino para circular. Las dos patas de la paloma están sobre el mismo cable, al mismo voltaje, así que la corriente sigue por el cable y no pasa por ella. Giro: si un pájaro grande toca dos cables a la vez, o un cable y el poste, cierra el circuito y ahí sí se electrocuta.",
+   "por_que_ahora": "Es un tema atemporal de 'por qué pasa X', del mismo tipo de ciencia cotidiana que el usuario aprobó (estaciones, estática). Encaja en el pilar curiosidad de TikTok Next 2026 (El Cronista). Tendencia específica del tema: sin dato.",
+   "fuentes_del_dato": [
+    "https://van.physics.illinois.edu/ask/listing/1341",
+    "https://www.sciencefocus.com/science/why-dont-birds-get-electrocuted-while-perching-on-power-lines/"
+   ],
+   "hashtags_sugeridos": [
+    "#porque",
+    "#ciencia",
+    "#electricidad",
+    "#sabiasque",
+    "#curiosidades"
+   ],
+   "estilos_que_le_quedan": [
+    {
+     "estilo": "B3",
+     "motivo": "Es perfecto para diagramas que se construyen: el cable, la silueta blanca del pájaro, flechas de corriente que lo esquivan y después el circuito que se cierra entre dos cables y se ilumina. Muy legible sobre fondo oscuro."
+    },
+    {
+     "estilo": "B7",
+     "motivo": "Puede contarse con humor en pixel art (palomas tranquilas, un pájaro grande que abre las alas y toca dos cables), aunque la explicación del circuito pide algo de diagrama."
+    }
+   ],
+   "riesgos": "Seguridad: cerrar con una advertencia clara de que para una persona tocar un cable es mortal y que nunca se debe intentar (es una advertencia, no un consejo médico). No mostrar animales sufriendo de forma gráfica: el caso del pájaro grande, contarlo con un chispazo simbólico.",
+   "puntaje": {
+    "gancho": 8,
+    "tendencia": 5,
+    "afinidad_usuario": 9,
+    "facilidad_visual": 10,
+    "total": 8.0
+   }
+  }
+ ],
+ "descartadas": [
+  {
+   "tema": "Solsticio de verano/invierno del 21 de diciembre",
+   "motivo": "Es casi el mismo tema que el video reciente de las estaciones y el eje terrestre."
+  },
+  {
+   "tema": "El 'año de la confusión' (46 a. C., 445 días) de Julio César",
+   "motivo": "Se superpone con la idea-3 (calendario); queda como alternativa si se usa otra."
+  },
+  {
+   "tema": "Trends de diciembre (brr basket, Jingle Bell Rock, lunch in my city)",
+   "motivo": "No son curiosidades/explicaciones, dependen de audio o productos y marcas; fuera de la línea editorial."
+  },
+  {
+   "tema": "Datos de compras navideñas en TikTok Argentina",
+   "motivo": "Es tema de consumo y marcas, no de curiosidad; se acerca a finanzas y publicidad."
+  },
+  {
+   "tema": "Otra historia de la Primera Guerra en Navidad",
+   "motivo": "Se repetiría con la tregua de 1914, subida el 13/12."
+  }
+ ],
+ "nota": "Reutiliza la investigación del 2026-12-16 (dos días). idea-2 (Noche de Paz) ya se hizo y subió; idea-1 (copos) quedó en error el 16 por un corte y se rehace hoy en B3 con el mismo guion y voz."
+}
