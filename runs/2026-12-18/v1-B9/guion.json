@@ -1,0 +1,79 @@
+{
+  "idea_elegida": "idea-3",
+  "por_que": "Es una historia breve con giro, del tipo que el usuario aprueba, con un gancho muy concreto (dormirse el 4 y despertarse el 15). Se dibuja bien a mano con una sola lapicera: almanaque, tijera que corta casillas, pergamino. La idea-1 es del otro video y la idea-4 queda como reserva; no hubo problemas de precisión con la idea-3.",
+  "titulo": "Los 10 días que nunca existieron",
+  "narracion": "En mil quinientos ochenta y dos, mucha gente se durmió un jueves cuatro de octubre y se despertó el viernes quince. El calendario juliano era un poquito más largo que el año real. Esa diferencia se fue sumando siglo tras siglo. Y el equinoccio ya caía unos diez días antes de su fecha. Entonces el papa Gregorio trece firmó la bula Inter gravissimas y quitó esos diez días. En España, Italia y Portugal, al jueves cuatro le siguió el viernes quince. Santa Teresa de Jesús murió esa noche del cuatro. El día siguiente ya fue quince. Gran Bretaña recién lo hizo en mil setecientos cincuenta y dos. Así que, en esos países, los días del cinco al catorce de octubre nunca existieron. ¿Te imaginás despertarte diez días después?",
+  "beats": [
+    {
+      "id": "b1",
+      "parte": "gancho",
+      "texto": "En mil quinientos ochenta y dos, mucha gente se durmió un jueves cuatro de octubre y se despertó el viernes quince.",
+      "idea_visual": "La lapicera dibuja una cama con alguien durmiendo y, arriba, una hoja de almanaque con el número cuatro y la palabra jueves."
+    },
+    {
+      "id": "b2",
+      "parte": "desarrollo",
+      "texto": "El calendario juliano era un poquito más largo que el año real.",
+      "idea_visual": "Dos barras horizontales: una dice 'calendario', la otra 'año real'; la del calendario sobresale apenas por la punta."
+    },
+    {
+      "id": "b3",
+      "parte": "desarrollo",
+      "texto": "Esa diferencia se fue sumando siglo tras siglo.",
+      "idea_visual": "Pequeños bloques que se apilan uno sobre otro formando una torre que crece."
+    },
+    {
+      "id": "b4",
+      "parte": "desarrollo",
+      "texto": "Y el equinoccio ya caía unos diez días antes de su fecha.",
+      "idea_visual": "Un sol sobre una línea de horizonte y una flecha que lo separa diez casillas de una marca en el calendario."
+    },
+    {
+      "id": "b5",
+      "parte": "desarrollo",
+      "texto": "Entonces el papa Gregorio trece firmó la bula Inter gravissimas y quitó esos diez días.",
+      "idea_visual": "Un pergamino enrollado con un sello; la lapicera firma abajo con un garabato."
+    },
+    {
+      "id": "b6",
+      "parte": "desarrollo",
+      "texto": "En España, Italia y Portugal, al jueves cuatro le siguió el viernes quince.",
+      "idea_visual": "Fila de casillas del calendario del cuatro al quince; una tijera dibujada corta las casillas del cinco al catorce."
+    },
+    {
+      "id": "b7",
+      "parte": "desarrollo",
+      "texto": "Santa Teresa de Jesús murió esa noche del cuatro. El día siguiente ya fue quince.",
+      "idea_visual": "Una vela encendida junto a la hoja del cuatro; al lado, la hoja del quince."
+    },
+    {
+      "id": "b8",
+      "parte": "desarrollo",
+      "texto": "Gran Bretaña recién lo hizo en mil setecientos cincuenta y dos.",
+      "idea_visual": "Un mapa muy simple con tres puntos marcados y una flecha larga hacia una isla con el año escrito aparte."
+    },
+    {
+      "id": "b9",
+      "parte": "cierre",
+      "texto": "Así que, en esos países, los días del cinco al catorce de octubre nunca existieron. ¿Te imaginás despertarte diez días después?",
+      "idea_visual": "Vuelve la cama del gancho: la persona se despierta con un signo de pregunta, y el almanaque ahora dice viernes quince."
+    }
+  ],
+  "palabras": 128,
+  "duracion_estimada_s": 51,
+  "fuentes": [
+    "https://www.ebsco.com/research-starters/history/gregory-xiii-reforms-calendar",
+    "https://atlasobscura.com/articles/when-the-pope-made-10-days-disappear",
+    "https://www.religionenlibertad.com/blog/611734940/Por-que-Santa-Teresa-hoy-si-murio-el-4-de-octubre.html"
+  ],
+  "caption": "En 1582 mucha gente se durmió un jueves 4 de octubre y se despertó el viernes 15. ¿Te imaginás perderte diez días?",
+  "hashtags": [
+    "#sabiasque",
+    "#historia",
+    "#calendario",
+    "#curiosidades",
+    "#datoscuriosos"
+  ],
+  "creditos": [],
+  "verificacion": "1) Jueves 4 de octubre de 1582 seguido del viernes 15: Atlas Obscura y EBSCO (bula Inter gravissimas). 2) El calendario juliano era algo más largo que el año solar y el desfase se acumuló hasta unos 10 días respecto del equinoccio: EBSCO (ideas.json resumen). 3) Gregorio XIII y la bula Inter gravissimas quitaron 10 días: EBSCO y Atlas Obscura. 4) España, Italia y Portugal adoptaron el cambio en 1582: EBSCO. Se evita decir 'todo el mundo'; el gancho dice 'mucha gente'. 5) Santa Teresa de Jesús murió la noche del 4 de octubre de 1582 y el día siguiente fue 15: religionenlibertad.com. No se menciona el entierro (no verificado). 6) Gran Bretaña adoptó el calendario en 1752: EBSCO. No se usan cifras de minutos de desfase por no estar en las fuentes."
+}
