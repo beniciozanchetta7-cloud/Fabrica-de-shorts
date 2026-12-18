@@ -337,7 +337,7 @@ cells5 = group('s5-cells', 0, 0, [group(f's5-cell{k}', RC[0] + math.sqrt(3) * ce
                                         [hexpath(f's5-cell{k}-hex', cell_r, stroke=MID, lw=6)]) for k in range(6)],
                pivotX=RC[0], pivotY=RC[1],
                keys=[{'t': 0, 'alpha': 1, 'scaleX': 1, 'scaleY': 1}, {'t': R(W(59)), 'alpha': 1, 'scaleX': 1, 'scaleY': 1},
-                     {'t': R(W(59) + 0.35), 'alpha': 1, 'scaleX': 1.5, 'scaleY': 1.5}, {'t': R(W(59) + 0.36), 'alpha': 0, 'scaleX': 1.5, 'scaleY': 1.5}],
+                     {'t': R(W(59) + 0.35), 'alpha': 1, 'scaleX': 1.2, 'scaleY': 1.2}, {'t': R(W(59) + 0.36), 'alpha': 0, 'scaleX': 1.2, 'scaleY': 1.2}],
                motion=motion('information', 'Las celdas vecinas se abren hacia afuera y se van: queda un solo hexágono'))
 seed = group('s5-seed', RC[0], RC[1], [ell('s5-seed-glow', -110, -110, 220, 220, fill=DARK), hexpath('s5-seed-hex', SEED_R, fill=WHITE, stroke=LIGHT, lw=6)],
              keys=show_at(R(W(61) + 0.2)))
@@ -371,7 +371,7 @@ seed6 = group('s6-seed', RC[0], RC[1], [hexpath('s6-seed-hex', SEED_R, fill=WHIT
 puffs_l = [ell('s6-cl-a', 130, 980, 300, 220, fill='#33363b'), ell('s6-cl-b', 260, 880, 300, 260, fill='#33363b'), ell('s6-cl-c', 180, 1100, 360, 200, fill='#33363b')]
 puffs_r = [ell('s6-cr-a', 760, 960, 330, 230, fill='#33363b'), ell('s6-cr-b', 660, 860, 300, 260, fill='#33363b'), ell('s6-cr-c', 700, 1090, 380, 200, fill='#33363b')]
 puffs_t = [ell('s6-ct-a', 380, 560, 520, 260, fill='#2c2f34')]
-cloud_keys = lambda dx: [{'t': 0, 'x': dx, 'alpha': 0}, {'t': R(W(69)), 'x': dx, 'alpha': 0}, {'t': R(W(69)) + 0.01, 'x': dx, 'alpha': 1}, {'t': R(W(71) + 0.4), 'x': 0, 'alpha': 1}]
+cloud_keys = lambda s0: [{'t': 0, 'scaleX': s0, 'scaleY': s0, 'alpha': 0}, {'t': R(W(69)), 'scaleX': s0, 'scaleY': s0, 'alpha': 0}, {'t': R(W(69)) + 0.01, 'scaleX': s0, 'scaleY': s0, 'alpha': 1}, {'t': R(W(71) + 0.4), 'scaleX': 1, 'scaleY': 1, 'alpha': 1}]
 VR = SEED_R * GROW_S
 br0 = R(W(72))
 branches = [arm(f's6-br{k}', RC[0] + VR * math.cos(math.radians(-90 + 60 * k)), RC[1] + VR * math.sin(math.radians(-90 + 60 * k)), math.radians(-90 + 60 * k),
@@ -379,9 +379,9 @@ branches = [arm(f's6-br{k}', RC[0] + VR * math.cos(math.radians(-90 + 60 * k)), 
             for k in range(6)]
 sh = {'start': s5, 'end': e5, 'layers': [
     group('s6-scene', 0, 0, [
-        group('s6-cloud-l', 0, 0, puffs_l, keys=cloud_keys(-160), motion=motion('information', 'La nube aparece alrededor del cristal')),
-        group('s6-cloud-r', 0, 0, puffs_r, keys=cloud_keys(160), motion=motion('information', 'La nube aparece alrededor del cristal')),
-        group('s6-cloud-t', 0, 0, puffs_t, keys=cloud_keys(0)),
+        group('s6-cloud-l', 0, 0, puffs_l, pivotX=345, pivotY=1090, keys=cloud_keys(0.8), motion=motion('information', 'La nube aparece alrededor del cristal')),
+        group('s6-cloud-r', 0, 0, puffs_r, pivotX=875, pivotY=1075, keys=cloud_keys(0.8), motion=motion('information', 'La nube aparece alrededor del cristal')),
+        group('s6-cloud-t', 0, 0, puffs_t, pivotX=640, pivotY=690, keys=cloud_keys(0.8)),
         *branches, seed6,
         text('s6-cloudlbl', 'EN LA NUBE', 470, 230, size=48, color=LABEL, **{'from': R(W(70))}),
         text('s6-corners', '6 ESQUINAS', 450, 1440, size=52, color=WHITE, **{'from': R(W(77))})])],

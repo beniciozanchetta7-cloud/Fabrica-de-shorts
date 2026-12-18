@@ -6940,14 +6940,14 @@
         {
          "t": 0.47,
          "alpha": 1,
-         "scaleX": 1.5,
-         "scaleY": 1.5
+         "scaleX": 1.2,
+         "scaleY": 1.2
         },
         {
          "t": 0.48,
          "alpha": 0,
-         "scaleX": 1.5,
-         "scaleY": 1.5
+         "scaleX": 1.2,
+         "scaleY": 1.2
         }
        ],
        "motion": {
@@ -7725,25 +7725,31 @@
          "fill": "#33363b"
         }
        ],
+       "pivotX": 345,
+       "pivotY": 1090,
        "keys": [
         {
          "t": 0,
-         "x": -160,
+         "scaleX": 0.8,
+         "scaleY": 0.8,
          "alpha": 0
         },
         {
          "t": 0.839,
-         "x": -160,
+         "scaleX": 0.8,
+         "scaleY": 0.8,
          "alpha": 0
         },
         {
          "t": 0.849,
-         "x": -160,
+         "scaleX": 0.8,
+         "scaleY": 0.8,
          "alpha": 1
         },
         {
          "t": 1.46,
-         "x": 0,
+         "scaleX": 1,
+         "scaleY": 1,
          "alpha": 1
         }
        ],
@@ -7786,25 +7792,31 @@
          "fill": "#33363b"
         }
        ],
+       "pivotX": 875,
+       "pivotY": 1075,
        "keys": [
         {
          "t": 0,
-         "x": 160,
+         "scaleX": 0.8,
+         "scaleY": 0.8,
          "alpha": 0
         },
         {
          "t": 0.839,
-         "x": 160,
+         "scaleX": 0.8,
+         "scaleY": 0.8,
          "alpha": 0
         },
         {
          "t": 0.849,
-         "x": 160,
+         "scaleX": 0.8,
+         "scaleY": 0.8,
          "alpha": 1
         },
         {
          "t": 1.46,
-         "x": 0,
+         "scaleX": 1,
+         "scaleY": 1,
          "alpha": 1
         }
        ],
@@ -7829,25 +7841,31 @@
          "fill": "#2c2f34"
         }
        ],
+       "pivotX": 640,
+       "pivotY": 690,
        "keys": [
         {
          "t": 0,
-         "x": 0,
+         "scaleX": 0.8,
+         "scaleY": 0.8,
          "alpha": 0
         },
         {
          "t": 0.839,
-         "x": 0,
+         "scaleX": 0.8,
+         "scaleY": 0.8,
          "alpha": 0
         },
         {
          "t": 0.849,
-         "x": 0,
+         "scaleX": 0.8,
+         "scaleY": 0.8,
          "alpha": 1
         },
         {
          "t": 1.46,
-         "x": 0,
+         "scaleX": 1,
+         "scaleY": 1,
          "alpha": 1
         }
        ]

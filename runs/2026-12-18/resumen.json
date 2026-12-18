@@ -1,0 +1,28 @@
+{
+ "fecha": "2026-12-18",
+ "estilos": [
+  "B9",
+  "B3"
+ ],
+ "videos": [
+  {
+   "id": "2026-12-18-B9",
+   "titulo": "Los 10 días que nunca existieron",
+   "estado": "pendiente",
+   "voz": "Eric",
+   "duracion_s": 51.0,
+   "revisor": "SI (menores: '15' llega ~1,4 s tarde, mapa sin rótulos)"
+  },
+  {
+   "id": "2026-12-18-B3",
+   "titulo": "Por qué todos los copos de nieve tienen 6 puntas",
+   "estado": "error",
+   "voz": "Will (reutilizada del 16)",
+   "motivo": "autopilot validate: vuelta 1 falló (capa fuera de región, corregida); vuelta 2 cortada por reinicio de máquina; vuelta 3 sin terminar al tope de 10:15 UTC."
+  }
+ ],
+ "notas": [
+  "Ideas reutilizadas del 16/12 (sin nueva búsqueda de tendencias).",
+  "B3 es el cuello de botella: validate tarda >60 min por vuelta."
+ ]
+}

@@ -1,0 +1,47 @@
+{
+  "video": "v2-B3",
+  "estilo": "B3",
+  "estado": "error",
+  "motivo": "Tope duro 10:15 UTC alcanzado: el validate oficial (vuelta 3, arrancado 08:57) y el preview (en paralelo) seguían corriendo sin terminar a las 10:15 y se cortaron. No hay final.mp4.",
+  "duracion_proyecto_s": 46.082,
+  "final_mp4": null,
+  "tamano_bytes": null,
+  "chequeos": [
+    {
+      "chequeo": "autopilot validate (vuelta 1, 06:36–07:24)",
+      "resultado": "fallo",
+      "detalle": "B portrait paint: shot-4 capa s5-cell0-hex a 24.021 s sale de la región s5-r (las celdas escalaban a 1.5)",
+      "correccion": "build_project.py: escala de s5-cells 1.5 -> 1.2"
+    },
+    {
+      "chequeo": "prechequeo-pintura desde 24.021 s",
+      "resultado": "fallo",
+      "detalle": "B portrait paint: s6-cl-a a 27.895 s toca el borde del cuadro (nube entraba desplazada -160 px)",
+      "correccion": "build_project.py: nubes de la toma 6 entran escalando 0.8->1 desde su centro, sin desplazamiento"
+    },
+    {
+      "chequeo": "prechequeo-pintura (segunda pasada)",
+      "resultado": "sin_terminar",
+      "detalle": "se colgó en la última toma; cortado a los 15 min"
+    },
+    {
+      "chequeo": "autopilot validate (vuelta 2, 07:43)",
+      "resultado": "interrumpido",
+      "detalle": "la máquina se reinició ~08:57 tras 74 min corriendo sin resultado"
+    },
+    {
+      "chequeo": "autopilot validate (vuelta 3, 08:57–10:15)",
+      "resultado": "sin_terminar",
+      "detalle": "cortado por el tope de las 10:15 tras 77 min, sin salida"
+    },
+    {
+      "chequeo": "autopilot preview --seconds 46.082 (08:57–10:15)",
+      "resultado": "sin_terminar",
+      "detalle": "cortado por el tope; no dejó preview.mp4"
+    }
+  ],
+  "notas": [
+    "project.json tiene fps 30 (la skill lo genera así); el final debería convertirse a 24 fps.",
+    "Copia del project.json original en output/project.v1.json; logs en output/*.log."
+  ]
+}
