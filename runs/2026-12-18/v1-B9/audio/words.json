@@ -1,0 +1,645 @@
+{
+  "words": [
+    {
+      "word": "En",
+      "start": 0.0,
+      "end": 0.163
+    },
+    {
+      "word": "mil",
+      "start": 0.232,
+      "end": 0.418
+    },
+    {
+      "word": "quinientos",
+      "start": 0.499,
+      "end": 0.975
+    },
+    {
+      "word": "ochenta",
+      "start": 1.033,
+      "end": 1.382
+    },
+    {
+      "word": "y",
+      "start": 1.428,
+      "end": 1.451
+    },
+    {
+      "word": "dos,",
+      "start": 1.498,
+      "end": 1.95
+    },
+    {
+      "word": "mucha",
+      "start": 2.101,
+      "end": 2.357
+    },
+    {
+      "word": "gente",
+      "start": 2.392,
+      "end": 2.612
+    },
+    {
+      "word": "se",
+      "start": 2.659,
+      "end": 2.74
+    },
+    {
+      "word": "durmió",
+      "start": 2.786,
+      "end": 3.088
+    },
+    {
+      "word": "un",
+      "start": 3.17,
+      "end": 3.286
+    },
+    {
+      "word": "jueves",
+      "start": 3.309,
+      "end": 3.611
+    },
+    {
+      "word": "cuatro",
+      "start": 3.669,
+      "end": 3.947
+    },
+    {
+      "word": "de",
+      "start": 3.994,
+      "end": 4.04
+    },
+    {
+      "word": "octubre",
+      "start": 4.063,
+      "end": 4.54
+    },
+    {
+      "word": "y",
+      "start": 4.818,
+      "end": 4.934
+    },
+    {
+      "word": "se",
+      "start": 5.004,
+      "end": 5.097
+    },
+    {
+      "word": "despertó",
+      "start": 5.143,
+      "end": 5.596
+    },
+    {
+      "word": "el",
+      "start": 5.654,
+      "end": 5.7
+    },
+    {
+      "word": "viernes",
+      "start": 5.747,
+      "end": 6.072
+    },
+    {
+      "word": "quince.",
+      "start": 6.118,
+      "end": 6.664
+    },
+    {
+      "word": "El",
+      "start": 7.175,
+      "end": 7.303
+    },
+    {
+      "word": "calendario",
+      "start": 7.349,
+      "end": 7.79
+    },
+    {
+      "word": "juliano",
+      "start": 7.825,
+      "end": 8.266
+    },
+    {
+      "word": "era",
+      "start": 8.301,
+      "end": 8.406
+    },
+    {
+      "word": "un",
+      "start": 8.429,
+      "end": 8.475
+    },
+    {
+      "word": "poquito",
+      "start": 8.533,
+      "end": 8.882
+    },
+    {
+      "word": "más",
+      "start": 8.928,
+      "end": 9.067
+    },
+    {
+      "word": "largo",
+      "start": 9.137,
+      "end": 9.427
+    },
+    {
+      "word": "que",
+      "start": 9.474,
+      "end": 9.567
+    },
+    {
+      "word": "el",
+      "start": 9.601,
+      "end": 9.659
+    },
+    {
+      "word": "año",
+      "start": 9.706,
+      "end": 9.88
+    },
+    {
+      "word": "real.",
+      "start": 9.938,
+      "end": 10.391
+    },
+    {
+      "word": "Esa",
+      "start": 11.088,
+      "end": 11.331
+    },
+    {
+      "word": "diferencia",
+      "start": 11.366,
+      "end": 11.889
+    },
+    {
+      "word": "se",
+      "start": 11.923,
+      "end": 12.005
+    },
+    {
+      "word": "fue",
+      "start": 12.051,
+      "end": 12.19
+    },
+    {
+      "word": "sumando",
+      "start": 12.225,
+      "end": 12.713
+    },
+    {
+      "word": "siglo",
+      "start": 12.794,
+      "end": 13.154
+    },
+    {
+      "word": "tras",
+      "start": 13.201,
+      "end": 13.386
+    },
+    {
+      "word": "siglo.",
+      "start": 13.41,
+      "end": 13.944
+    },
+    {
+      "word": "Y",
+      "start": 14.756,
+      "end": 14.838
+    },
+    {
+      "word": "el",
+      "start": 14.907,
+      "end": 14.977
+    },
+    {
+      "word": "equinoccio",
+      "start": 15.023,
+      "end": 15.604
+    },
+    {
+      "word": "ya",
+      "start": 15.662,
+      "end": 15.79
+    },
+    {
+      "word": "caía",
+      "start": 15.848,
+      "end": 16.37
+    },
+    {
+      "word": "unos",
+      "start": 16.695,
+      "end": 16.974
+    },
+    {
+      "word": "diez",
+      "start": 17.032,
+      "end": 17.253
+    },
+    {
+      "word": "días",
+      "start": 17.322,
+      "end": 17.694
+    },
+    {
+      "word": "antes",
+      "start": 17.787,
+      "end": 18.17
+    },
+    {
+      "word": "de",
+      "start": 18.193,
+      "end": 18.239
+    },
+    {
+      "word": "su",
+      "start": 18.286,
+      "end": 18.39
+    },
+    {
+      "word": "fecha.",
+      "start": 18.46,
+      "end": 18.971
+    },
+    {
+      "word": "Entonces",
+      "start": 19.482,
+      "end": 20.167
+    },
+    {
+      "word": "el",
+      "start": 20.225,
+      "end": 20.306
+    },
+    {
+      "word": "papa",
+      "start": 20.364,
+      "end": 20.573
+    },
+    {
+      "word": "Gregorio",
+      "start": 20.608,
+      "end": 21.072
+    },
+    {
+      "word": "trece",
+      "start": 21.13,
+      "end": 21.56
+    },
+    {
+      "word": "firmó",
+      "start": 21.641,
+      "end": 21.943
+    },
+    {
+      "word": "la",
+      "start": 21.989,
+      "end": 22.059
+    },
+    {
+      "word": "bula",
+      "start": 22.106,
+      "end": 22.361
+    },
+    {
+      "word": "Inter",
+      "start": 22.442,
+      "end": 22.814
+    },
+    {
+      "word": "gravissimas",
+      "start": 23.092,
+      "end": 23.975
+    },
+    {
+      "word": "y",
+      "start": 24.3,
+      "end": 24.416
+    },
+    {
+      "word": "quitó",
+      "start": 24.532,
+      "end": 24.927
+    },
+    {
+      "word": "esos",
+      "start": 25.008,
+      "end": 25.275
+    },
+    {
+      "word": "diez",
+      "start": 25.321,
+      "end": 25.519
+    },
+    {
+      "word": "días.",
+      "start": 25.577,
+      "end": 26.123
+    },
+    {
+      "word": "En",
+      "start": 26.366,
+      "end": 26.529
+    },
+    {
+      "word": "España,",
+      "start": 26.587,
+      "end": 26.993
+    },
+    {
+      "word": "Italia",
+      "start": 27.017,
+      "end": 27.318
+    },
+    {
+      "word": "y",
+      "start": 27.353,
+      "end": 27.376
+    },
+    {
+      "word": "Portugal,",
+      "start": 27.434,
+      "end": 28.027
+    },
+    {
+      "word": "al",
+      "start": 28.061,
+      "end": 28.201
+    },
+    {
+      "word": "jueves",
+      "start": 28.259,
+      "end": 28.526
+    },
+    {
+      "word": "cuatro",
+      "start": 28.595,
+      "end": 28.955
+    },
+    {
+      "word": "le",
+      "start": 28.99,
+      "end": 29.06
+    },
+    {
+      "word": "siguió",
+      "start": 29.106,
+      "end": 29.373
+    },
+    {
+      "word": "el",
+      "start": 29.42,
+      "end": 29.466
+    },
+    {
+      "word": "viernes",
+      "start": 29.524,
+      "end": 29.873
+    },
+    {
+      "word": "quince.",
+      "start": 29.931,
+      "end": 30.476
+    },
+    {
+      "word": "Santa",
+      "start": 31.08,
+      "end": 31.381
+    },
+    {
+      "word": "Teresa",
+      "start": 31.428,
+      "end": 31.741
+    },
+    {
+      "word": "de",
+      "start": 31.788,
+      "end": 31.846
+    },
+    {
+      "word": "Jesús",
+      "start": 31.892,
+      "end": 32.206
+    },
+    {
+      "word": "murió",
+      "start": 32.252,
+      "end": 32.496
+    },
+    {
+      "word": "esa",
+      "start": 32.554,
+      "end": 32.705
+    },
+    {
+      "word": "noche",
+      "start": 32.751,
+      "end": 32.972
+    },
+    {
+      "word": "del",
+      "start": 33.018,
+      "end": 33.135
+    },
+    {
+      "word": "cuatro.",
+      "start": 33.193,
+      "end": 33.645
+    },
+    {
+      "word": "El",
+      "start": 33.796,
+      "end": 33.912
+    },
+    {
+      "word": "día",
+      "start": 33.959,
+      "end": 34.075
+    },
+    {
+      "word": "siguiente",
+      "start": 34.121,
+      "end": 34.505
+    },
+    {
+      "word": "ya",
+      "start": 34.551,
+      "end": 34.632
+    },
+    {
+      "word": "fue",
+      "start": 34.69,
+      "end": 34.806
+    },
+    {
+      "word": "quince.",
+      "start": 34.864,
+      "end": 35.433
+    },
+    {
+      "word": "Gran",
+      "start": 35.642,
+      "end": 35.84
+    },
+    {
+      "word": "Bretaña",
+      "start": 35.875,
+      "end": 36.374
+    },
+    {
+      "word": "recién",
+      "start": 36.432,
+      "end": 36.722
+    },
+    {
+      "word": "lo",
+      "start": 36.768,
+      "end": 36.861
+    },
+    {
+      "word": "hizo",
+      "start": 36.908,
+      "end": 37.175
+    },
+    {
+      "word": "en",
+      "start": 37.233,
+      "end": 37.291
+    },
+    {
+      "word": "mil",
+      "start": 37.349,
+      "end": 37.523
+    },
+    {
+      "word": "setecientos",
+      "start": 37.581,
+      "end": 38.452
+    },
+    {
+      "word": "cincuenta",
+      "start": 38.731,
+      "end": 39.346
+    },
+    {
+      "word": "y",
+      "start": 39.392,
+      "end": 39.416
+    },
+    {
+      "word": "dos.",
+      "start": 39.462,
+      "end": 39.903
+    },
+    {
+      "word": "Así",
+      "start": 40.286,
+      "end": 40.577
+    },
+    {
+      "word": "que,",
+      "start": 40.646,
+      "end": 40.89
+    },
+    {
+      "word": "en",
+      "start": 40.936,
+      "end": 41.053
+    },
+    {
+      "word": "esos",
+      "start": 41.122,
+      "end": 41.343
+    },
+    {
+      "word": "países,",
+      "start": 41.401,
+      "end": 42.132
+    },
+    {
+      "word": "los",
+      "start": 42.306,
+      "end": 42.457
+    },
+    {
+      "word": "días",
+      "start": 42.504,
+      "end": 42.701
+    },
+    {
+      "word": "del",
+      "start": 42.748,
+      "end": 42.91
+    },
+    {
+      "word": "cinco",
+      "start": 42.98,
+      "end": 43.409
+    },
+    {
+      "word": "al",
+      "start": 43.491,
+      "end": 43.584
+    },
+    {
+      "word": "catorce",
+      "start": 43.642,
+      "end": 44.06
+    },
+    {
+      "word": "de",
+      "start": 44.118,
+      "end": 44.176
+    },
+    {
+      "word": "octubre",
+      "start": 44.21,
+      "end": 44.745
+    },
+    {
+      "word": "nunca",
+      "start": 44.861,
+      "end": 45.174
+    },
+    {
+      "word": "existieron.",
+      "start": 45.197,
+      "end": 46.01
+    },
+    {
+      "word": "¿Te",
+      "start": 46.521,
+      "end": 46.753
+    },
+    {
+      "word": "imaginás",
+      "start": 46.776,
+      "end": 47.217
+    },
+    {
+      "word": "despertarte",
+      "start": 47.241,
+      "end": 47.856
+    },
+    {
+      "word": "diez",
+      "start": 47.914,
+      "end": 48.146
+    },
+    {
+      "word": "días",
+      "start": 48.181,
+      "end": 48.39
+    },
+    {
+      "word": "después?",
+      "start": 48.425,
+      "end": 49.18
+    }
+  ],
+  "method": "elevenlabs with-timestamps (alineación por caracteres)"
+}

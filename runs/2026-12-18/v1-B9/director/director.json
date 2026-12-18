@@ -1,0 +1,290 @@
+{
+  "video": "v1",
+  "fecha": "2026-12-18",
+  "estilo": "B9",
+  "estado": "listo_para_render",
+  "titulo": "Los 10 días que nunca existieron",
+  "por_que_estilo": "Asignado por el orquestador (contexto.json: v1 → B9). Encaja: es una historia de calendario que se explica con dibujos de una sola lapicera (hojas de almanaque, barras, una tira de casillas que se recorta con tijera, pergamino) y la edición en vivo de B9 cuenta el giro: la tira del 5 al 14 se arrastra fuera y el 15 se pega al 4.",
+  "formato": {
+    "ratio": "9:16",
+    "lienzo_logico": [
+      360,
+      640
+    ],
+    "escala": 3,
+    "salida": [
+      1080,
+      1920
+    ],
+    "fps": 24,
+    "duracion_s": 51.0,
+    "cuadros": 1224,
+    "fin_voz_s": 49.18,
+    "gramatica_visual": "sin cambios respecto de la muestra B9 aprobada: una sola lapicera global por lienzo, Hershey futural con tildes propias, tinta negra/rojo/gris, subtítulo gris y=478 cap 13, ancho máx 320, UI de arrastre de la plantilla"
+  },
+  "escenas": [
+    {
+      "id": "cama",
+      "inicio": 0.0,
+      "fin": 7.0,
+      "voz": "En mil quinientos ochenta y dos, mucha gente se durmió un jueves cuatro de octubre y se despertó el viernes quince.",
+      "accion": "Cama con alguien durmiendo (z z), \"1582\"; hoja de almanaque \"jue 4\"; flecha roja a una hoja roja \"vie 15\".",
+      "lapicera": [
+        -0.06,
+        6.47
+      ],
+      "ritmo": "x1.22",
+      "arrastres": []
+    },
+    {
+      "id": "desfase",
+      "inicio": 7.0,
+      "fin": 19.3,
+      "voz": "El calendario juliano era un poquito más largo que el año real. Esa diferencia se fue sumando siglo tras siglo. Y el equinoccio ya caía unos diez días antes de su fecha.",
+      "accion": "Barras \"calendario\" (con punta roja de sobra) y \"año real\"; ARRASTRE de la punta roja a la base de una torre que crece siglo tras siglo (\"siglos\"); horizonte con sol, fecha marcada \"21 mar\" y flecha roja \"10 días\" hacia el sol que llega antes.",
+      "lapicera": [
+        6.94,
+        18.64
+      ],
+      "ritmo": "x1.18",
+      "arrastres": [
+        {
+          "gid": "tip",
+          "t0": 11.616,
+          "t1": 12.416,
+          "dx": 0,
+          "dy": 174
+        }
+      ]
+    },
+    {
+      "id": "bula",
+      "inicio": 19.3,
+      "fin": 26.3,
+      "voz": "Entonces el papa Gregorio trece firmó la bula Inter gravissimas y quitó esos diez días.",
+      "accion": "Pergamino; papa con mitra \"XIII\" cuya mano toca la firma (garabato); título \"Inter gravissimas\", sello rojo y \"- 10 días\".",
+      "lapicera": [
+        19.24,
+        25.65
+      ],
+      "ritmo": "x1.18",
+      "arrastres": []
+    },
+    {
+      "id": "tijera",
+      "inicio": 26.3,
+      "fin": 35.6,
+      "voz": "En España, Italia y Portugal, al jueves cuatro le siguió el viernes quince. Santa Teresa de Jesús murió esa noche del cuatro. El día siguiente ya fue quince.",
+      "accion": "Fila de casillas 4…15; cortes rojos y tijera; ARRASTRE de la tira 5–14 fuera del calendario y ARRASTRE del 15 que se pega al 4; vela encendida \"Santa Teresa\" con flecha al 4; círculo rojo al 15.",
+      "lapicera": [
+        26.24,
+        34.84
+      ],
+      "ritmo": "x1.03",
+      "arrastres": [
+        {
+          "gid": "strip",
+          "t0": 30.231,
+          "t1": 30.781,
+          "dx": 0,
+          "dy": 300
+        },
+        {
+          "gid": "d15",
+          "t0": 31.031,
+          "t1": 31.581,
+          "dx": -260,
+          "dy": 0
+        }
+      ]
+    },
+    {
+      "id": "mapa",
+      "inicio": 35.6,
+      "fin": 40.2,
+      "voz": "Gran Bretaña recién lo hizo en mil setecientos cincuenta y dos.",
+      "accion": "Mapa muy simple: Península Ibérica e Italia con tres puntos rojos; flecha larga a la isla, \"1752\" en rojo y \"Gran Bretaña\".",
+      "lapicera": [
+        35.54,
+        39.5
+      ],
+      "ritmo": "x1.22",
+      "arrastres": []
+    },
+    {
+      "id": "despierta",
+      "inicio": 40.2,
+      "fin": 51.0,
+      "voz": "Así que, en esos países, los días del cinco al catorce de octubre nunca existieron. ¿Te imaginás despertarte diez días después?",
+      "accion": "Vuelve la cama recompuesta (otro encuadre): la persona sentada, despierta, con boca de sorpresa; \"del 5 al 14 de octubre\" tachado en rojo, \"nunca existieron\"; hoja roja \"viernes 15\" y \"?\".",
+      "lapicera": [
+        40.14,
+        49.93
+      ],
+      "ritmo": "x1.03",
+      "arrastres": []
+    }
+  ],
+  "arrastres_editor": "3 arrastres reales del mismo dueño con selección, cursor, movimiento continuo y soltado; la lapicera se detiene durante cada uno (tip 11.62–12.42, strip 30.23–30.78, d15 31.03–31.58).",
+  "subtitulos": {
+    "cantidad": 27,
+    "una_linea": true,
+    "ancho_max_logico": 297,
+    "limite": 320,
+    "alineados_a": "audio/words.json (palabras exactas de la voz; build_caps verifica igualdad)",
+    "fin_ultimo_s": 49.6
+  },
+  "voz": {
+    "nombre": "Eric",
+    "proveedor": "elevenlabs",
+    "modelo": "eleven_multilingual_v2",
+    "voice_id": "cjVigY5qzO86Huf0OWal",
+    "duracion_s": 49.18,
+    "archivo": "audio/narration.wav",
+    "alineacion": "elevenlabs with-timestamps (alineación por caracteres)",
+    "distinta_a_v2": "No es Will: voz.py eligió Eric (Will tenía más usos y no era candidata); historial actualizado en runs/historial-voces.json",
+    "credito": "Narración: voz \"Eric\" de ElevenLabs (eleven_multilingual_v2), generada para este video con el cupo gratis"
+  },
+  "musica": {
+    "estado": "user_waived",
+    "evidencia": "docs/evidencia/usuario-sin-musica.md",
+    "sha256": "6d89135333294aa97e21c9dfb1ba2c2e541a5c072036ac53d276c6eeb9bea3a6",
+    "nota": "mix_b9.py acepta un 3er argumento de música; NO pasarlo"
+  },
+  "efectos": {
+    "origen": "Biblioteca de la skill ya exportada en la muestra B9 (runs/2026-12-11-muestra-B9/sfx/biblioteca), copiada a sfx/biblioteca/ con CREDITS.md, audio-selection.json, evidencia y licencias",
+    "licencia": "CC0-1.0 (Kenney Interface Sounds; atribución no requerida)",
+    "eventos": [
+      {
+        "evento": "arrow415",
+        "t": 4.818,
+        "archivo": "glass_002.ogg",
+        "db": -18
+      },
+      {
+        "evento": "grab-tip",
+        "t": 11.616,
+        "archivo": "click_002.ogg",
+        "db": -14
+      },
+      {
+        "evento": "drop-tip",
+        "t": 12.416,
+        "archivo": "drop_002.ogg",
+        "db": -13
+      },
+      {
+        "evento": "block0",
+        "t": 12.794,
+        "archivo": "pluck_001.ogg",
+        "db": -17
+      },
+      {
+        "evento": "arrow10",
+        "t": 17.411,
+        "archivo": "click_002.ogg",
+        "db": -16
+      },
+      {
+        "evento": "signature",
+        "t": 21.758,
+        "archivo": "click_002.ogg",
+        "db": -17
+      },
+      {
+        "evento": "seal",
+        "t": 24.429,
+        "archivo": "pluck_001.ogg",
+        "db": -16
+      },
+      {
+        "evento": "grab-strip",
+        "t": 30.231,
+        "archivo": "click_002.ogg",
+        "db": -14
+      },
+      {
+        "evento": "drop-strip",
+        "t": 30.781,
+        "archivo": "drop_002.ogg",
+        "db": -13
+      },
+      {
+        "evento": "grab-d15",
+        "t": 31.031,
+        "archivo": "click_002.ogg",
+        "db": -14
+      },
+      {
+        "evento": "drop-d15",
+        "t": 31.581,
+        "archivo": "drop_002.ogg",
+        "db": -13
+      },
+      {
+        "evento": "scissors",
+        "t": 29.564,
+        "archivo": "click_002.ogg",
+        "db": -15
+      },
+      {
+        "evento": "flame",
+        "t": 32.415,
+        "archivo": "glass_002.ogg",
+        "db": -19
+      },
+      {
+        "evento": "ring15",
+        "t": 34.551,
+        "archivo": "glass_002.ogg",
+        "db": -17
+      },
+      {
+        "evento": "arrow-gb",
+        "t": 36.908,
+        "archivo": "click_002.ogg",
+        "db": -16
+      },
+      {
+        "evento": "strike",
+        "t": 45.268,
+        "archivo": "pluck_001.ogg",
+        "db": -16
+      },
+      {
+        "evento": "leaf15b",
+        "t": 47.811,
+        "archivo": "glass_002.ogg",
+        "db": -17
+      }
+    ]
+  },
+  "creditos_texto": "Voz: Eric (ElevenLabs). Efectos: Kenney (kenney.nl), CC0.",
+  "imagenes_generadas": "ninguna",
+  "fuentes_guion": [
+    "https://www.ebsco.com/research-starters/history/gregory-xiii-reforms-calendar",
+    "https://atlasobscura.com/articles/when-the-pope-made-10-days-disappear",
+    "https://www.religionenlibertad.com/blog/611734940/Por-que-Santa-Teresa-hoy-si-murio-el-4-de-octubre.html"
+  ],
+  "codigo": {
+    "carpeta": "director/",
+    "copiado_de": "plantillas/B9/",
+    "cambios": [
+      "render_b9.py: DUR 51.0, escenas/textos/tiempos y subtítulos nuevos; helpers locales leaf(), bed(), mini_box() hechos con las mismas primitivas (poly/line/ellipse); fin del último subtítulo 49.6",
+      "mix_b9.py: solo la lista de eventos de efectos (gids nuevos)"
+    ],
+    "lib": "HersheyFonts sin cambios"
+  },
+  "para_render": [
+    "cd /home/user/Fabrica-de-shorts/runs/2026-12-18/v1-B9 && mkdir -p output",
+    "python3 director/render_b9.py strokes qa/strokes.json && python3 ../../../vendor/skill/scripts/b9_check_stroke_schedule.py $PWD/qa/strokes.json --report $PWD/qa/stroke-schedule-review.json",
+    "python3 director/render_b9.py video output/v1-B9.picture.mp4",
+    "python3 director/mix_b9.py output/v1-B9.picture.mp4 output/v1-B9.mp4   # sin 3er argumento: sin música; deja audio/mezcla.wav"
+  ],
+  "qa_director": "Chequeo de una lapicera: pass (0 solapamientos, qa/stroke-schedule-review.json). Todas las escenas dejan ≥0.5 s de lectura antes del corte; aceleración máx x1.22. Hojas qa/sheet.png y qa/sheet-tijera.png revisadas a mano. No se hizo el render final ni la escucha a 1x.",
+  "pendiente": [
+    "Render final y mezcla (agente de render)",
+    "Revisión a velocidad real con sonido; revisor B9",
+    "Menores conocidos: mapa muy esquemático (Italia es solo una bota de línea, sin rótulos de países); la cama del cierre se redibuja (recompuesta, otro estado)"
+  ]
+}

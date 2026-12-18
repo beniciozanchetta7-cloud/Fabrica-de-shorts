@@ -1,0 +1,2662 @@
+{
+ "strokes": [
+  {
+   "scene": "cama",
+   "id": "cama-000",
+   "gid": "bed",
+   "start": -0.06,
+   "end": 0.0101
+  },
+  {
+   "scene": "cama",
+   "id": "cama-001",
+   "gid": "bed",
+   "start": 0.0593,
+   "end": 0.5519
+  },
+  {
+   "scene": "cama",
+   "id": "cama-002",
+   "gid": "bed",
+   "start": 0.6011,
+   "end": 0.6361
+  },
+  {
+   "scene": "cama",
+   "id": "cama-003",
+   "gid": "bed",
+   "start": 0.6853,
+   "end": 0.7203
+  },
+  {
+   "scene": "cama",
+   "id": "cama-004",
+   "gid": "pillow",
+   "start": 0.7695,
+   "end": 0.9275
+  },
+  {
+   "scene": "cama",
+   "id": "cama-005",
+   "gid": "lbl-1582",
+   "start": 0.948,
+   "end": 1.0129
+  },
+  {
+   "scene": "cama",
+   "id": "cama-006",
+   "gid": "lbl-1582",
+   "start": 1.0334,
+   "end": 1.1678
+  },
+  {
+   "scene": "cama",
+   "id": "cama-007",
+   "gid": "lbl-1582",
+   "start": 1.1883,
+   "end": 1.3679
+  },
+  {
+   "scene": "cama",
+   "id": "cama-008",
+   "gid": "lbl-1582",
+   "start": 1.3884,
+   "end": 1.5142
+  },
+  {
+   "scene": "cama",
+   "id": "cama-009",
+   "gid": "sleeper",
+   "start": 2.101,
+   "end": 2.2722
+  },
+  {
+   "scene": "cama",
+   "id": "cama-010",
+   "gid": "sleeper",
+   "start": 2.2927,
+   "end": 2.3277
+  },
+  {
+   "scene": "cama",
+   "id": "cama-011",
+   "gid": "sleeper",
+   "start": 2.3482,
+   "end": 2.3832
+  },
+  {
+   "scene": "cama",
+   "id": "cama-012",
+   "gid": "blanket",
+   "start": 2.786,
+   "end": 3.0917
+  },
+  {
+   "scene": "cama",
+   "id": "cama-013",
+   "gid": "zzz",
+   "start": 3.1122,
+   "end": 3.1472
+  },
+  {
+   "scene": "cama",
+   "id": "cama-014",
+   "gid": "zzz",
+   "start": 3.1677,
+   "end": 3.2027
+  },
+  {
+   "scene": "cama",
+   "id": "cama-015",
+   "gid": "zzz",
+   "start": 3.2232,
+   "end": 3.2582
+  },
+  {
+   "scene": "cama",
+   "id": "cama-016",
+   "gid": "zzz",
+   "start": 3.2787,
+   "end": 3.3137
+  },
+  {
+   "scene": "cama",
+   "id": "cama-017",
+   "gid": "zzz",
+   "start": 3.3342,
+   "end": 3.3692
+  },
+  {
+   "scene": "cama",
+   "id": "cama-018",
+   "gid": "zzz",
+   "start": 3.3897,
+   "end": 3.4247
+  },
+  {
+   "scene": "cama",
+   "id": "cama-019",
+   "gid": "leaf4",
+   "start": 3.4739,
+   "end": 3.7956
+  },
+  {
+   "scene": "cama",
+   "id": "cama-020",
+   "gid": "leaf4",
+   "start": 3.8448,
+   "end": 3.9216
+  },
+  {
+   "scene": "cama",
+   "id": "cama-021",
+   "gid": "leaf4",
+   "start": 3.9708,
+   "end": 4.0058
+  },
+  {
+   "scene": "cama",
+   "id": "cama-022",
+   "gid": "leaf4",
+   "start": 4.055,
+   "end": 4.09
+  },
+  {
+   "scene": "cama",
+   "id": "cama-023",
+   "gid": "lbl-jue",
+   "start": 4.1105,
+   "end": 4.1455
+  },
+  {
+   "scene": "cama",
+   "id": "cama-024",
+   "gid": "lbl-jue",
+   "start": 4.166,
+   "end": 4.201
+  },
+  {
+   "scene": "cama",
+   "id": "cama-025",
+   "gid": "lbl-jue",
+   "start": 4.2215,
+   "end": 4.2565
+  },
+  {
+   "scene": "cama",
+   "id": "cama-026",
+   "gid": "lbl-jue",
+   "start": 4.277,
+   "end": 4.312
+  },
+  {
+   "scene": "cama",
+   "id": "cama-027",
+   "gid": "lbl-jue",
+   "start": 4.3325,
+   "end": 4.3901
+  },
+  {
+   "scene": "cama",
+   "id": "cama-028",
+   "gid": "n4",
+   "start": 4.4106,
+   "end": 4.5327
+  },
+  {
+   "scene": "cama",
+   "id": "cama-029",
+   "gid": "n4",
+   "start": 4.5532,
+   "end": 4.6322
+  },
+  {
+   "scene": "cama",
+   "id": "cama-030",
+   "gid": "arrow415",
+   "start": 4.818,
+   "end": 5.041
+  },
+  {
+   "scene": "cama",
+   "id": "cama-031",
+   "gid": "arrow415",
+   "start": 5.0902,
+   "end": 5.147
+  },
+  {
+   "scene": "cama",
+   "id": "cama-032",
+   "gid": "leaf15",
+   "start": 5.1962,
+   "end": 5.5176
+  },
+  {
+   "scene": "cama",
+   "id": "cama-033",
+   "gid": "leaf15",
+   "start": 5.5668,
+   "end": 5.6425
+  },
+  {
+   "scene": "cama",
+   "id": "cama-034",
+   "gid": "leaf15",
+   "start": 5.6917,
+   "end": 5.7267
+  },
+  {
+   "scene": "cama",
+   "id": "cama-035",
+   "gid": "leaf15",
+   "start": 5.7759,
+   "end": 5.8109
+  },
+  {
+   "scene": "cama",
+   "id": "cama-036",
+   "gid": "lbl-vie",
+   "start": 5.8314,
+   "end": 5.8664
+  },
+  {
+   "scene": "cama",
+   "id": "cama-037",
+   "gid": "lbl-vie",
+   "start": 5.8869,
+   "end": 5.9219
+  },
+  {
+   "scene": "cama",
+   "id": "cama-038",
+   "gid": "lbl-vie",
+   "start": 5.9424,
+   "end": 5.9774
+  },
+  {
+   "scene": "cama",
+   "id": "cama-039",
+   "gid": "lbl-vie",
+   "start": 5.9979,
+   "end": 6.0329
+  },
+  {
+   "scene": "cama",
+   "id": "cama-040",
+   "gid": "lbl-vie",
+   "start": 6.0534,
+   "end": 6.1137
+  },
+  {
+   "scene": "cama",
+   "id": "cama-041",
+   "gid": "n15",
+   "start": 6.1342,
+   "end": 6.2383
+  },
+  {
+   "scene": "cama",
+   "id": "cama-042",
+   "gid": "n15",
+   "start": 6.2588,
+   "end": 6.4729
+  },
+  {
+   "scene": "desfase",
+   "id": "desfase-000",
+   "gid": "lbl-cal",
+   "start": 6.94,
+   "end": 6.9954
+  },
+  {
+   "scene": "desfase",
+   "id": "desfase-001",
+   "gid": "lbl-cal",
+   "start": 7.0166,
+   "end": 7.0516
+  },
+  {
+   "scene": "desfase",
+   "id": "desfase-002",
+   "gid": "lbl-cal",
+   "start": 7.0729,
+   "end": 7.1282
+  },
+  {
+   "scene": "desfase",
+   "id": "desfase-003",
+   "gid": "lbl-cal",
+   "start": 7.1495,
+   "end": 7.1845
+  },
+  {
+   "scene": "desfase",
+   "id": "desfase-004",
+   "gid": "lbl-cal",
+   "start": 7.2057,
+   "end": 7.2854
+  },
+  {
+   "scene": "desfase",
+   "id": "desfase-005",
+   "gid": "lbl-cal",
+   "start": 7.3067,
+   "end": 7.3417
+  },
+  {
+   "scene": "desfase",
+   "id": "desfase-006",
+   "gid": "lbl-cal",
+   "start": 7.3629,
+   "end": 7.4024
+  },
+  {
+   "scene": "desfase",
+   "id": "desfase-007",
+   "gid": "lbl-cal",
+   "start": 7.4236,
+   "end": 7.4586
+  },
+  {
+   "scene": "desfase",
+   "id": "desfase-008",
+   "gid": "lbl-cal",
+   "start": 7.4799,
+   "end": 7.5347
+  },
+  {
+   "scene": "desfase",
+   "id": "desfase-009",
+   "gid": "lbl-cal",
+   "start": 7.5559,
+   "end": 7.5909
+  },
+  {
+   "scene": "desfase",
+   "id": "desfase-010",
+   "gid": "lbl-cal",
+   "start": 7.6122,
+   "end": 7.6669
+  },
+  {
+   "scene": "desfase",
+   "id": "desfase-011",
+   "gid": "lbl-cal",
+   "start": 7.6882,
+   "end": 7.7232
+  },
+  {
+   "scene": "desfase",
+   "id": "desfase-012",
+   "gid": "lbl-cal",
+   "start": 7.7444,
+   "end": 7.7794
+  },
+  {
+   "scene": "desfase",
+   "id": "desfase-013",
+   "gid": "lbl-cal",
+   "start": 7.8007,
+   "end": 7.8357
+  },
+  {
+   "scene": "desfase",
+   "id": "desfase-014",
+   "gid": "lbl-cal",
+   "start": 7.8569,
+   "end": 7.8919
+  },
+  {
+   "scene": "desfase",
+   "id": "desfase-015",
+   "gid": "lbl-cal",
+   "start": 7.9132,
+   "end": 7.9823
+  },
+  {
+   "scene": "desfase",
+   "id": "desfase-016",
+   "gid": "bar-cal",
+   "start": 8.0333,
+   "end": 8.5894
+  },
+  {
+   "scene": "desfase",
+   "id": "desfase-017",
+   "gid": "tip",
+   "start": 8.6404,
+   "end": 8.9019
+  },
+  {
+   "scene": "desfase",
+   "id": "desfase-018",
+   "gid": "lbl-real",
+   "start": 9.556,
+   "end": 9.591
+  },
+  {
+   "scene": "desfase",
+   "id": "desfase-019",
+   "gid": "lbl-real",
+   "start": 9.6122,
+   "end": 9.6679
+  },
+  {
+   "scene": "desfase",
+   "id": "desfase-020",
+   "gid": "lbl-real",
+   "start": 9.6892,
+   "end": 9.7242
+  },
+  {
+   "scene": "desfase",
+   "id": "desfase-021",
+   "gid": "lbl-real",
+   "start": 9.7454,
+   "end": 9.7849
+  },
+  {
+   "scene": "desfase",
+   "id": "desfase-022",
+   "gid": "lbl-real",
+   "start": 9.8061,
+   "end": 9.8411
+  },
+  {
+   "scene": "desfase",
+   "id": "desfase-023",
+   "gid": "lbl-real",
+   "start": 9.8624,
+   "end": 9.9305
+  },
+  {
+   "scene": "desfase",
+   "id": "desfase-024",
+   "gid": "lbl-real",
+   "start": 9.9517,
+   "end": 9.9867
+  },
+  {
+   "scene": "desfase",
+   "id": "desfase-025",
+   "gid": "lbl-real",
+   "start": 10.008,
+   "end": 10.043
+  },
+  {
+   "scene": "desfase",
+   "id": "desfase-026",
+   "gid": "lbl-real",
+   "start": 10.0642,
+   "end": 10.1433
+  },
+  {
+   "scene": "desfase",
+   "id": "desfase-027",
+   "gid": "lbl-real",
+   "start": 10.1646,
+   "end": 10.1996
+  },
+  {
+   "scene": "desfase",
+   "id": "desfase-028",
+   "gid": "lbl-real",
+   "start": 10.2208,
+   "end": 10.2766
+  },
+  {
+   "scene": "desfase",
+   "id": "desfase-029",
+   "gid": "lbl-real",
+   "start": 10.2979,
+   "end": 10.3329
+  },
+  {
+   "scene": "desfase",
+   "id": "desfase-030",
+   "gid": "bar-real",
+   "start": 10.3839,
+   "end": 10.9399
+  },
+  {
+   "scene": "desfase",
+   "id": "desfase-031",
+   "gid": "real-end",
+   "start": 10.9909,
+   "end": 11.3171
+  },
+  {
+   "scene": "desfase",
+   "id": "desfase-032",
+   "gid": "block0",
+   "start": 12.794,
+   "end": 12.9551
+  },
+  {
+   "scene": "desfase",
+   "id": "desfase-033",
+   "gid": "block1",
+   "start": 13.174,
+   "end": 13.337
+  },
+  {
+   "scene": "desfase",
+   "id": "desfase-034",
+   "gid": "block2",
+   "start": 13.554,
+   "end": 13.7166
+  },
+  {
+   "scene": "desfase",
+   "id": "desfase-035",
+   "gid": "block3",
+   "start": 13.934,
+   "end": 14.0952
+  },
+  {
+   "scene": "desfase",
+   "id": "desfase-036",
+   "gid": "lbl-siglos",
+   "start": 14.1165,
+   "end": 14.1795
+  },
+  {
+   "scene": "desfase",
+   "id": "desfase-037",
+   "gid": "lbl-siglos",
+   "start": 14.2008,
+   "end": 14.2358
+  },
+  {
+   "scene": "desfase",
+   "id": "desfase-038",
+   "gid": "lbl-siglos",
+   "start": 14.257,
+   "end": 14.292
+  },
+  {
+   "scene": "desfase",
+   "id": "desfase-039",
+   "gid": "lbl-siglos",
+   "start": 14.3133,
+   "end": 14.3547
+  },
+  {
+   "scene": "desfase",
+   "id": "desfase-040",
+   "gid": "lbl-siglos",
+   "start": 14.3759,
+   "end": 14.4275
+  },
+  {
+   "scene": "desfase",
+   "id": "desfase-041",
+   "gid": "lbl-siglos",
+   "start": 14.4487,
+   "end": 14.4837
+  },
+  {
+   "scene": "desfase",
+   "id": "desfase-042",
+   "gid": "lbl-siglos",
+   "start": 14.505,
+   "end": 14.5675
+  },
+  {
+   "scene": "desfase",
+   "id": "desfase-043",
+   "gid": "lbl-siglos",
+   "start": 14.5887,
+   "end": 14.6524
+  },
+  {
+   "scene": "desfase",
+   "id": "desfase-044",
+   "gid": "mark21",
+   "start": 14.7034,
+   "end": 14.9651
+  },
+  {
+   "scene": "desfase",
+   "id": "desfase-045",
+   "gid": "lbl-21",
+   "start": 14.9864,
+   "end": 15.065
+  },
+  {
+   "scene": "desfase",
+   "id": "desfase-046",
+   "gid": "lbl-21",
+   "start": 15.0862,
+   "end": 15.1271
+  },
+  {
+   "scene": "desfase",
+   "id": "desfase-047",
+   "gid": "lbl-21",
+   "start": 15.1483,
+   "end": 15.1833
+  },
+  {
+   "scene": "desfase",
+   "id": "desfase-048",
+   "gid": "lbl-21",
+   "start": 15.2046,
+   "end": 15.2418
+  },
+  {
+   "scene": "desfase",
+   "id": "desfase-049",
+   "gid": "lbl-21",
+   "start": 15.263,
+   "end": 15.2996
+  },
+  {
+   "scene": "desfase",
+   "id": "desfase-050",
+   "gid": "lbl-21",
+   "start": 15.3209,
+   "end": 15.3559
+  },
+  {
+   "scene": "desfase",
+   "id": "desfase-051",
+   "gid": "lbl-21",
+   "start": 15.3771,
+   "end": 15.4279
+  },
+  {
+   "scene": "desfase",
+   "id": "desfase-052",
+   "gid": "lbl-21",
+   "start": 15.4491,
+   "end": 15.4841
+  },
+  {
+   "scene": "desfase",
+   "id": "desfase-053",
+   "gid": "lbl-21",
+   "start": 15.5054,
+   "end": 15.5404
+  },
+  {
+   "scene": "desfase",
+   "id": "desfase-054",
+   "gid": "horizon",
+   "start": 15.5914,
+   "end": 15.7995
+  },
+  {
+   "scene": "desfase",
+   "id": "desfase-055",
+   "gid": "sun",
+   "start": 15.8505,
+   "end": 15.9416
+  },
+  {
+   "scene": "desfase",
+   "id": "desfase-056",
+   "gid": "sun",
+   "start": 15.9926,
+   "end": 16.0276
+  },
+  {
+   "scene": "desfase",
+   "id": "desfase-057",
+   "gid": "sun",
+   "start": 16.0786,
+   "end": 16.1136
+  },
+  {
+   "scene": "desfase",
+   "id": "desfase-058",
+   "gid": "sun",
+   "start": 16.1646,
+   "end": 16.1996
+  },
+  {
+   "scene": "desfase",
+   "id": "desfase-059",
+   "gid": "sun",
+   "start": 16.2506,
+   "end": 16.2856
+  },
+  {
+   "scene": "desfase",
+   "id": "desfase-060",
+   "gid": "sun",
+   "start": 16.3366,
+   "end": 16.3716
+  },
+  {
+   "scene": "desfase",
+   "id": "desfase-061",
+   "gid": "lbl-equi",
+   "start": 16.3928,
+   "end": 16.4671
+  },
+  {
+   "scene": "desfase",
+   "id": "desfase-062",
+   "gid": "lbl-equi",
+   "start": 16.4883,
+   "end": 16.5233
+  },
+  {
+   "scene": "desfase",
+   "id": "desfase-063",
+   "gid": "lbl-equi",
+   "start": 16.5446,
+   "end": 16.5952
+  },
+  {
+   "scene": "desfase",
+   "id": "desfase-064",
+   "gid": "lbl-equi",
+   "start": 16.6164,
+   "end": 16.6531
+  },
+  {
+   "scene": "desfase",
+   "id": "desfase-065",
+   "gid": "lbl-equi",
+   "start": 16.6744,
+   "end": 16.7094
+  },
+  {
+   "scene": "desfase",
+   "id": "desfase-066",
+   "gid": "lbl-equi",
+   "start": 16.7306,
+   "end": 16.7656
+  },
+  {
+   "scene": "desfase",
+   "id": "desfase-067",
+   "gid": "lbl-equi",
+   "start": 16.7869,
+   "end": 16.8219
+  },
+  {
+   "scene": "desfase",
+   "id": "desfase-068",
+   "gid": "lbl-equi",
+   "start": 16.8431,
+   "end": 16.8781
+  },
+  {
+   "scene": "desfase",
+   "id": "desfase-069",
+   "gid": "lbl-equi",
+   "start": 16.8994,
+   "end": 16.936
+  },
+  {
+   "scene": "desfase",
+   "id": "desfase-070",
+   "gid": "lbl-equi",
+   "start": 16.9573,
+   "end": 17.0211
+  },
+  {
+   "scene": "desfase",
+   "id": "desfase-071",
+   "gid": "lbl-equi",
+   "start": 17.0423,
+   "end": 17.0935
+  },
+  {
+   "scene": "desfase",
+   "id": "desfase-072",
+   "gid": "lbl-equi",
+   "start": 17.1147,
+   "end": 17.1655
+  },
+  {
+   "scene": "desfase",
+   "id": "desfase-073",
+   "gid": "lbl-equi",
+   "start": 17.1867,
+   "end": 17.2217
+  },
+  {
+   "scene": "desfase",
+   "id": "desfase-074",
+   "gid": "lbl-equi",
+   "start": 17.243,
+   "end": 17.278
+  },
+  {
+   "scene": "desfase",
+   "id": "desfase-075",
+   "gid": "lbl-equi",
+   "start": 17.2992,
+   "end": 17.3628
+  },
+  {
+   "scene": "desfase",
+   "id": "desfase-076",
+   "gid": "arrow10",
+   "start": 17.4138,
+   "end": 17.8548
+  },
+  {
+   "scene": "desfase",
+   "id": "desfase-077",
+   "gid": "arrow10",
+   "start": 17.9058,
+   "end": 17.9646
+  },
+  {
+   "scene": "desfase",
+   "id": "desfase-078",
+   "gid": "lbl-10",
+   "start": 17.9859,
+   "end": 18.0266
+  },
+  {
+   "scene": "desfase",
+   "id": "desfase-079",
+   "gid": "lbl-10",
+   "start": 18.0479,
+   "end": 18.1322
+  },
+  {
+   "scene": "desfase",
+   "id": "desfase-080",
+   "gid": "lbl-10",
+   "start": 18.1535,
+   "end": 18.1885
+  },
+  {
+   "scene": "desfase",
+   "id": "desfase-081",
+   "gid": "lbl-10",
+   "start": 18.2097,
+   "end": 18.2606
+  },
+  {
+   "scene": "desfase",
+   "id": "desfase-082",
+   "gid": "lbl-10",
+   "start": 18.2818,
+   "end": 18.3168
+  },
+  {
+   "scene": "desfase",
+   "id": "desfase-083",
+   "gid": "lbl-10",
+   "start": 18.3381,
+   "end": 18.3731
+  },
+  {
+   "scene": "desfase",
+   "id": "desfase-084",
+   "gid": "lbl-10",
+   "start": 18.3943,
+   "end": 18.4293
+  },
+  {
+   "scene": "desfase",
+   "id": "desfase-085",
+   "gid": "lbl-10",
+   "start": 18.4506,
+   "end": 18.4856
+  },
+  {
+   "scene": "desfase",
+   "id": "desfase-086",
+   "gid": "lbl-10",
+   "start": 18.5068,
+   "end": 18.5582
+  },
+  {
+   "scene": "desfase",
+   "id": "desfase-087",
+   "gid": "lbl-10",
+   "start": 18.5794,
+   "end": 18.6416
+  },
+  {
+   "scene": "bula",
+   "id": "bula-000",
+   "gid": "scroll",
+   "start": 19.24,
+   "end": 19.5263
+  },
+  {
+   "scene": "bula",
+   "id": "bula-001",
+   "gid": "scroll",
+   "start": 19.5773,
+   "end": 19.7448
+  },
+  {
+   "scene": "bula",
+   "id": "bula-002",
+   "gid": "scroll",
+   "start": 19.7958,
+   "end": 19.9625
+  },
+  {
+   "scene": "bula",
+   "id": "bula-003",
+   "gid": "scroll",
+   "start": 20.0135,
+   "end": 20.2989
+  },
+  {
+   "scene": "bula",
+   "id": "bula-004",
+   "gid": "pope",
+   "start": 20.364,
+   "end": 20.4899
+  },
+  {
+   "scene": "bula",
+   "id": "bula-005",
+   "gid": "pope",
+   "start": 20.5111,
+   "end": 20.5461
+  },
+  {
+   "scene": "bula",
+   "id": "bula-006",
+   "gid": "pope",
+   "start": 20.5674,
+   "end": 20.6024
+  },
+  {
+   "scene": "bula",
+   "id": "bula-007",
+   "gid": "pope",
+   "start": 20.6534,
+   "end": 20.6884
+  },
+  {
+   "scene": "bula",
+   "id": "bula-008",
+   "gid": "pope",
+   "start": 20.7394,
+   "end": 20.7942
+  },
+  {
+   "scene": "bula",
+   "id": "bula-009",
+   "gid": "pope",
+   "start": 20.8452,
+   "end": 20.8992
+  },
+  {
+   "scene": "bula",
+   "id": "bula-010",
+   "gid": "pope",
+   "start": 20.9502,
+   "end": 21.015
+  },
+  {
+   "scene": "bula",
+   "id": "bula-011",
+   "gid": "pope",
+   "start": 21.066,
+   "end": 21.1254
+  },
+  {
+   "scene": "bula",
+   "id": "bula-012",
+   "gid": "pope",
+   "start": 21.1764,
+   "end": 21.2342
+  },
+  {
+   "scene": "bula",
+   "id": "bula-013",
+   "gid": "mitre",
+   "start": 21.2852,
+   "end": 21.4212
+  },
+  {
+   "scene": "bula",
+   "id": "bula-014",
+   "gid": "lbl-xiii",
+   "start": 21.4425,
+   "end": 21.4798
+  },
+  {
+   "scene": "bula",
+   "id": "bula-015",
+   "gid": "lbl-xiii",
+   "start": 21.501,
+   "end": 21.5378
+  },
+  {
+   "scene": "bula",
+   "id": "bula-016",
+   "gid": "lbl-xiii",
+   "start": 21.5591,
+   "end": 21.5941
+  },
+  {
+   "scene": "bula",
+   "id": "bula-017",
+   "gid": "lbl-xiii",
+   "start": 21.6153,
+   "end": 21.6503
+  },
+  {
+   "scene": "bula",
+   "id": "bula-018",
+   "gid": "lbl-xiii",
+   "start": 21.6716,
+   "end": 21.7066
+  },
+  {
+   "scene": "bula",
+   "id": "bula-019",
+   "gid": "signature",
+   "start": 21.7576,
+   "end": 22.1136
+  },
+  {
+   "scene": "bula",
+   "id": "bula-020",
+   "gid": "lbl-inter",
+   "start": 22.442,
+   "end": 22.477
+  },
+  {
+   "scene": "bula",
+   "id": "bula-021",
+   "gid": "lbl-inter",
+   "start": 22.4982,
+   "end": 22.5332
+  },
+  {
+   "scene": "bula",
+   "id": "bula-022",
+   "gid": "lbl-inter",
+   "start": 22.5545,
+   "end": 22.5947
+  },
+  {
+   "scene": "bula",
+   "id": "bula-023",
+   "gid": "lbl-inter",
+   "start": 22.616,
+   "end": 22.6553
+  },
+  {
+   "scene": "bula",
+   "id": "bula-024",
+   "gid": "lbl-inter",
+   "start": 22.6766,
+   "end": 22.7116
+  },
+  {
+   "scene": "bula",
+   "id": "bula-025",
+   "gid": "lbl-inter",
+   "start": 22.7328,
+   "end": 22.811
+  },
+  {
+   "scene": "bula",
+   "id": "bula-026",
+   "gid": "lbl-inter",
+   "start": 22.8323,
+   "end": 22.8673
+  },
+  {
+   "scene": "bula",
+   "id": "bula-027",
+   "gid": "lbl-inter",
+   "start": 22.8885,
+   "end": 22.9235
+  },
+  {
+   "scene": "bula",
+   "id": "bula-028",
+   "gid": "lbl-grav",
+   "start": 23.092,
+   "end": 23.1366
+  },
+  {
+   "scene": "bula",
+   "id": "bula-029",
+   "gid": "lbl-grav",
+   "start": 23.1578,
+   "end": 23.2124
+  },
+  {
+   "scene": "bula",
+   "id": "bula-030",
+   "gid": "lbl-grav",
+   "start": 23.2337,
+   "end": 23.2687
+  },
+  {
+   "scene": "bula",
+   "id": "bula-031",
+   "gid": "lbl-grav",
+   "start": 23.2899,
+   "end": 23.3249
+  },
+  {
+   "scene": "bula",
+   "id": "bula-032",
+   "gid": "lbl-grav",
+   "start": 23.3462,
+   "end": 23.3812
+  },
+  {
+   "scene": "bula",
+   "id": "bula-033",
+   "gid": "lbl-grav",
+   "start": 23.4024,
+   "end": 23.4574
+  },
+  {
+   "scene": "bula",
+   "id": "bula-034",
+   "gid": "lbl-grav",
+   "start": 23.4786,
+   "end": 23.5136
+  },
+  {
+   "scene": "bula",
+   "id": "bula-035",
+   "gid": "lbl-grav",
+   "start": 23.5349,
+   "end": 23.5699
+  },
+  {
+   "scene": "bula",
+   "id": "bula-036",
+   "gid": "lbl-grav",
+   "start": 23.5911,
+   "end": 23.6261
+  },
+  {
+   "scene": "bula",
+   "id": "bula-037",
+   "gid": "lbl-grav",
+   "start": 23.6474,
+   "end": 23.6824
+  },
+  {
+   "scene": "bula",
+   "id": "bula-038",
+   "gid": "lbl-grav",
+   "start": 23.7036,
+   "end": 23.7715
+  },
+  {
+   "scene": "bula",
+   "id": "bula-039",
+   "gid": "lbl-grav",
+   "start": 23.7927,
+   "end": 23.8612
+  },
+  {
+   "scene": "bula",
+   "id": "bula-040",
+   "gid": "lbl-grav",
+   "start": 23.8824,
+   "end": 23.9174
+  },
+  {
+   "scene": "bula",
+   "id": "bula-041",
+   "gid": "lbl-grav",
+   "start": 23.9387,
+   "end": 23.9737
+  },
+  {
+   "scene": "bula",
+   "id": "bula-042",
+   "gid": "lbl-grav",
+   "start": 23.9949,
+   "end": 24.0299
+  },
+  {
+   "scene": "bula",
+   "id": "bula-043",
+   "gid": "lbl-grav",
+   "start": 24.0512,
+   "end": 24.091
+  },
+  {
+   "scene": "bula",
+   "id": "bula-044",
+   "gid": "lbl-grav",
+   "start": 24.1123,
+   "end": 24.1523
+  },
+  {
+   "scene": "bula",
+   "id": "bula-045",
+   "gid": "lbl-grav",
+   "start": 24.1736,
+   "end": 24.2086
+  },
+  {
+   "scene": "bula",
+   "id": "bula-046",
+   "gid": "lbl-grav",
+   "start": 24.2298,
+   "end": 24.2852
+  },
+  {
+   "scene": "bula",
+   "id": "bula-047",
+   "gid": "lbl-grav",
+   "start": 24.3065,
+   "end": 24.375
+  },
+  {
+   "scene": "bula",
+   "id": "bula-048",
+   "gid": "seal",
+   "start": 24.426,
+   "end": 24.611
+  },
+  {
+   "scene": "bula",
+   "id": "bula-049",
+   "gid": "seal",
+   "start": 24.662,
+   "end": 24.7554
+  },
+  {
+   "scene": "bula",
+   "id": "bula-050",
+   "gid": "lbl-menos10",
+   "start": 24.7767,
+   "end": 24.8161
+  },
+  {
+   "scene": "bula",
+   "id": "bula-051",
+   "gid": "lbl-menos10",
+   "start": 24.8373,
+   "end": 24.899
+  },
+  {
+   "scene": "bula",
+   "id": "bula-052",
+   "gid": "lbl-menos10",
+   "start": 24.9202,
+   "end": 25.0483
+  },
+  {
+   "scene": "bula",
+   "id": "bula-053",
+   "gid": "lbl-menos10",
+   "start": 25.0695,
+   "end": 25.1158
+  },
+  {
+   "scene": "bula",
+   "id": "bula-054",
+   "gid": "lbl-menos10",
+   "start": 25.1371,
+   "end": 25.213
+  },
+  {
+   "scene": "bula",
+   "id": "bula-055",
+   "gid": "lbl-menos10",
+   "start": 25.2342,
+   "end": 25.2692
+  },
+  {
+   "scene": "bula",
+   "id": "bula-056",
+   "gid": "lbl-menos10",
+   "start": 25.2905,
+   "end": 25.3255
+  },
+  {
+   "scene": "bula",
+   "id": "bula-057",
+   "gid": "lbl-menos10",
+   "start": 25.3467,
+   "end": 25.3817
+  },
+  {
+   "scene": "bula",
+   "id": "bula-058",
+   "gid": "lbl-menos10",
+   "start": 25.403,
+   "end": 25.438
+  },
+  {
+   "scene": "bula",
+   "id": "bula-059",
+   "gid": "lbl-menos10",
+   "start": 25.4592,
+   "end": 25.5361
+  },
+  {
+   "scene": "bula",
+   "id": "bula-060",
+   "gid": "lbl-menos10",
+   "start": 25.5573,
+   "end": 25.6503
+  },
+  {
+   "scene": "tijera",
+   "id": "tijera-000",
+   "gid": "d4",
+   "start": 26.24,
+   "end": 26.36
+  },
+  {
+   "scene": "tijera",
+   "id": "tijera-001",
+   "gid": "d4",
+   "start": 26.3843,
+   "end": 26.4438
+  },
+  {
+   "scene": "tijera",
+   "id": "tijera-002",
+   "gid": "d4",
+   "start": 26.468,
+   "end": 26.5067
+  },
+  {
+   "scene": "tijera",
+   "id": "tijera-003",
+   "gid": "strip",
+   "start": 26.5649,
+   "end": 26.7449
+  },
+  {
+   "scene": "tijera",
+   "id": "tijera-004",
+   "gid": "strip",
+   "start": 26.8031,
+   "end": 26.9834
+  },
+  {
+   "scene": "tijera",
+   "id": "tijera-005",
+   "gid": "strip",
+   "start": 27.0416,
+   "end": 27.0766
+  },
+  {
+   "scene": "tijera",
+   "id": "tijera-006",
+   "gid": "strip",
+   "start": 27.1348,
+   "end": 27.1698
+  },
+  {
+   "scene": "tijera",
+   "id": "tijera-007",
+   "gid": "strip",
+   "start": 27.228,
+   "end": 27.263
+  },
+  {
+   "scene": "tijera",
+   "id": "tijera-008",
+   "gid": "strip",
+   "start": 27.3212,
+   "end": 27.3562
+  },
+  {
+   "scene": "tijera",
+   "id": "tijera-009",
+   "gid": "strip",
+   "start": 27.4144,
+   "end": 27.4494
+  },
+  {
+   "scene": "tijera",
+   "id": "tijera-010",
+   "gid": "strip",
+   "start": 27.5076,
+   "end": 27.5426
+  },
+  {
+   "scene": "tijera",
+   "id": "tijera-011",
+   "gid": "strip",
+   "start": 27.6008,
+   "end": 27.6358
+  },
+  {
+   "scene": "tijera",
+   "id": "tijera-012",
+   "gid": "strip",
+   "start": 27.694,
+   "end": 27.729
+  },
+  {
+   "scene": "tijera",
+   "id": "tijera-013",
+   "gid": "strip",
+   "start": 27.7872,
+   "end": 27.8222
+  },
+  {
+   "scene": "tijera",
+   "id": "tijera-014",
+   "gid": "strip",
+   "start": 27.8465,
+   "end": 27.8815
+  },
+  {
+   "scene": "tijera",
+   "id": "tijera-015",
+   "gid": "strip",
+   "start": 27.9057,
+   "end": 27.9458
+  },
+  {
+   "scene": "tijera",
+   "id": "tijera-016",
+   "gid": "strip",
+   "start": 27.97,
+   "end": 28.005
+  },
+  {
+   "scene": "tijera",
+   "id": "tijera-017",
+   "gid": "strip",
+   "start": 28.0293,
+   "end": 28.0643
+  },
+  {
+   "scene": "tijera",
+   "id": "tijera-018",
+   "gid": "strip",
+   "start": 28.0885,
+   "end": 28.1352
+  },
+  {
+   "scene": "tijera",
+   "id": "tijera-019",
+   "gid": "strip",
+   "start": 28.1594,
+   "end": 28.1986
+  },
+  {
+   "scene": "tijera",
+   "id": "tijera-020",
+   "gid": "strip",
+   "start": 28.2229,
+   "end": 28.2579
+  },
+  {
+   "scene": "tijera",
+   "id": "tijera-021",
+   "gid": "strip",
+   "start": 28.2821,
+   "end": 28.3175
+  },
+  {
+   "scene": "tijera",
+   "id": "tijera-022",
+   "gid": "strip",
+   "start": 28.3417,
+   "end": 28.3767
+  },
+  {
+   "scene": "tijera",
+   "id": "tijera-023",
+   "gid": "strip",
+   "start": 28.401,
+   "end": 28.436
+  },
+  {
+   "scene": "tijera",
+   "id": "tijera-024",
+   "gid": "strip",
+   "start": 28.4602,
+   "end": 28.4952
+  },
+  {
+   "scene": "tijera",
+   "id": "tijera-025",
+   "gid": "strip",
+   "start": 28.5195,
+   "end": 28.5545
+  },
+  {
+   "scene": "tijera",
+   "id": "tijera-026",
+   "gid": "strip",
+   "start": 28.5787,
+   "end": 28.6137
+  },
+  {
+   "scene": "tijera",
+   "id": "tijera-027",
+   "gid": "strip",
+   "start": 28.638,
+   "end": 28.673
+  },
+  {
+   "scene": "tijera",
+   "id": "tijera-028",
+   "gid": "strip",
+   "start": 28.6972,
+   "end": 28.7322
+  },
+  {
+   "scene": "tijera",
+   "id": "tijera-029",
+   "gid": "strip",
+   "start": 28.7565,
+   "end": 28.7915
+  },
+  {
+   "scene": "tijera",
+   "id": "tijera-030",
+   "gid": "strip",
+   "start": 28.8157,
+   "end": 28.8507
+  },
+  {
+   "scene": "tijera",
+   "id": "tijera-031",
+   "gid": "d15",
+   "start": 28.9089,
+   "end": 29.029
+  },
+  {
+   "scene": "tijera",
+   "id": "tijera-032",
+   "gid": "d15",
+   "start": 29.0533,
+   "end": 29.1042
+  },
+  {
+   "scene": "tijera",
+   "id": "tijera-033",
+   "gid": "d15",
+   "start": 29.1285,
+   "end": 29.2325
+  },
+  {
+   "scene": "tijera",
+   "id": "tijera-034",
+   "gid": "strip",
+   "start": 29.2907,
+   "end": 29.3728
+  },
+  {
+   "scene": "tijera",
+   "id": "tijera-035",
+   "gid": "strip",
+   "start": 29.431,
+   "end": 29.5101
+  },
+  {
+   "scene": "tijera",
+   "id": "tijera-036",
+   "gid": "scissors",
+   "start": 29.5683,
+   "end": 29.6137
+  },
+  {
+   "scene": "tijera",
+   "id": "tijera-037",
+   "gid": "scissors",
+   "start": 29.6719,
+   "end": 29.7172
+  },
+  {
+   "scene": "tijera",
+   "id": "tijera-038",
+   "gid": "scissors",
+   "start": 29.7754,
+   "end": 29.8104
+  },
+  {
+   "scene": "tijera",
+   "id": "tijera-039",
+   "gid": "scissors",
+   "start": 29.8686,
+   "end": 29.9036
+  },
+  {
+   "scene": "tijera",
+   "id": "tijera-040",
+   "gid": "candle",
+   "start": 31.931,
+   "end": 32.1729
+  },
+  {
+   "scene": "tijera",
+   "id": "tijera-041",
+   "gid": "candle",
+   "start": 32.2311,
+   "end": 32.2971
+  },
+  {
+   "scene": "tijera",
+   "id": "tijera-042",
+   "gid": "candle",
+   "start": 32.3213,
+   "end": 32.3563
+  },
+  {
+   "scene": "tijera",
+   "id": "tijera-043",
+   "gid": "flame",
+   "start": 32.4145,
+   "end": 32.599
+  },
+  {
+   "scene": "tijera",
+   "id": "tijera-044",
+   "gid": "lbl-teresa",
+   "start": 32.6233,
+   "end": 32.7074
+  },
+  {
+   "scene": "tijera",
+   "id": "tijera-045",
+   "gid": "lbl-teresa",
+   "start": 32.7316,
+   "end": 32.7666
+  },
+  {
+   "scene": "tijera",
+   "id": "tijera-046",
+   "gid": "lbl-teresa",
+   "start": 32.7909,
+   "end": 32.8447
+  },
+  {
+   "scene": "tijera",
+   "id": "tijera-047",
+   "gid": "lbl-teresa",
+   "start": 32.869,
+   "end": 32.904
+  },
+  {
+   "scene": "tijera",
+   "id": "tijera-048",
+   "gid": "lbl-teresa",
+   "start": 32.9282,
+   "end": 32.9675
+  },
+  {
+   "scene": "tijera",
+   "id": "tijera-049",
+   "gid": "lbl-teresa",
+   "start": 32.9917,
+   "end": 33.0298
+  },
+  {
+   "scene": "tijera",
+   "id": "tijera-050",
+   "gid": "lbl-teresa",
+   "start": 33.0541,
+   "end": 33.0891
+  },
+  {
+   "scene": "tijera",
+   "id": "tijera-051",
+   "gid": "lbl-teresa",
+   "start": 33.1133,
+   "end": 33.1483
+  },
+  {
+   "scene": "tijera",
+   "id": "tijera-052",
+   "gid": "lbl-teresa",
+   "start": 33.1726,
+   "end": 33.2261
+  },
+  {
+   "scene": "tijera",
+   "id": "tijera-053",
+   "gid": "lbl-teresa",
+   "start": 33.2504,
+   "end": 33.2854
+  },
+  {
+   "scene": "tijera",
+   "id": "tijera-054",
+   "gid": "lbl-teresa",
+   "start": 33.3096,
+   "end": 33.3446
+  },
+  {
+   "scene": "tijera",
+   "id": "tijera-055",
+   "gid": "lbl-teresa",
+   "start": 33.3689,
+   "end": 33.4451
+  },
+  {
+   "scene": "tijera",
+   "id": "tijera-056",
+   "gid": "lbl-teresa",
+   "start": 33.4693,
+   "end": 33.5043
+  },
+  {
+   "scene": "tijera",
+   "id": "tijera-057",
+   "gid": "lbl-teresa",
+   "start": 33.5286,
+   "end": 33.5636
+  },
+  {
+   "scene": "tijera",
+   "id": "tijera-058",
+   "gid": "lbl-teresa",
+   "start": 33.5878,
+   "end": 33.6646
+  },
+  {
+   "scene": "tijera",
+   "id": "tijera-059",
+   "gid": "lbl-teresa",
+   "start": 33.6888,
+   "end": 33.754
+  },
+  {
+   "scene": "tijera",
+   "id": "tijera-060",
+   "gid": "lbl-teresa",
+   "start": 33.7783,
+   "end": 33.8133
+  },
+  {
+   "scene": "tijera",
+   "id": "tijera-061",
+   "gid": "lbl-teresa",
+   "start": 33.8375,
+   "end": 33.8911
+  },
+  {
+   "scene": "tijera",
+   "id": "tijera-062",
+   "gid": "arrow-4",
+   "start": 33.9493,
+   "end": 34.3684
+  },
+  {
+   "scene": "tijera",
+   "id": "tijera-063",
+   "gid": "arrow-4",
+   "start": 34.4266,
+   "end": 34.4938
+  },
+  {
+   "scene": "tijera",
+   "id": "tijera-064",
+   "gid": "ring15",
+   "start": 34.552,
+   "end": 34.8362
+  },
+  {
+   "scene": "mapa",
+   "id": "mapa-000",
+   "gid": "map",
+   "start": 35.54,
+   "end": 35.7652
+  },
+  {
+   "scene": "mapa",
+   "id": "mapa-001",
+   "gid": "map",
+   "start": 35.8144,
+   "end": 35.9717
+  },
+  {
+   "scene": "mapa",
+   "id": "mapa-002",
+   "gid": "dots",
+   "start": 36.0209,
+   "end": 36.0926
+  },
+  {
+   "scene": "mapa",
+   "id": "mapa-003",
+   "gid": "dots",
+   "start": 36.1418,
+   "end": 36.2137
+  },
+  {
+   "scene": "mapa",
+   "id": "mapa-004",
+   "gid": "dots",
+   "start": 36.2629,
+   "end": 36.3351
+  },
+  {
+   "scene": "mapa",
+   "id": "mapa-005",
+   "gid": "island",
+   "start": 36.3843,
+   "end": 36.6447
+  },
+  {
+   "scene": "mapa",
+   "id": "mapa-006",
+   "gid": "arrow-gb",
+   "start": 36.908,
+   "end": 37.325
+  },
+  {
+   "scene": "mapa",
+   "id": "mapa-007",
+   "gid": "arrow-gb",
+   "start": 37.3742,
+   "end": 37.4309
+  },
+  {
+   "scene": "mapa",
+   "id": "mapa-008",
+   "gid": "lbl-1752",
+   "start": 37.581,
+   "end": 37.6526
+  },
+  {
+   "scene": "mapa",
+   "id": "mapa-009",
+   "gid": "lbl-1752",
+   "start": 37.6731,
+   "end": 37.7342
+  },
+  {
+   "scene": "mapa",
+   "id": "mapa-010",
+   "gid": "lbl-1752",
+   "start": 37.7547,
+   "end": 37.7912
+  },
+  {
+   "scene": "mapa",
+   "id": "mapa-011",
+   "gid": "lbl-1752",
+   "start": 37.8117,
+   "end": 37.9606
+  },
+  {
+   "scene": "mapa",
+   "id": "mapa-012",
+   "gid": "lbl-1752",
+   "start": 37.9811,
+   "end": 38.118
+  },
+  {
+   "scene": "mapa",
+   "id": "mapa-013",
+   "gid": "lbl-gb",
+   "start": 38.1385,
+   "end": 38.2055
+  },
+  {
+   "scene": "mapa",
+   "id": "mapa-014",
+   "gid": "lbl-gb",
+   "start": 38.226,
+   "end": 38.261
+  },
+  {
+   "scene": "mapa",
+   "id": "mapa-015",
+   "gid": "lbl-gb",
+   "start": 38.2815,
+   "end": 38.3165
+  },
+  {
+   "scene": "mapa",
+   "id": "mapa-016",
+   "gid": "lbl-gb",
+   "start": 38.337,
+   "end": 38.372
+  },
+  {
+   "scene": "mapa",
+   "id": "mapa-017",
+   "gid": "lbl-gb",
+   "start": 38.3925,
+   "end": 38.4275
+  },
+  {
+   "scene": "mapa",
+   "id": "mapa-018",
+   "gid": "lbl-gb",
+   "start": 38.448,
+   "end": 38.4926
+  },
+  {
+   "scene": "mapa",
+   "id": "mapa-019",
+   "gid": "lbl-gb",
+   "start": 38.5131,
+   "end": 38.5481
+  },
+  {
+   "scene": "mapa",
+   "id": "mapa-020",
+   "gid": "lbl-gb",
+   "start": 38.5686,
+   "end": 38.6036
+  },
+  {
+   "scene": "mapa",
+   "id": "mapa-021",
+   "gid": "lbl-gb",
+   "start": 38.6241,
+   "end": 38.6591
+  },
+  {
+   "scene": "mapa",
+   "id": "mapa-022",
+   "gid": "lbl-gb",
+   "start": 38.6796,
+   "end": 38.7146
+  },
+  {
+   "scene": "mapa",
+   "id": "mapa-023",
+   "gid": "lbl-gb",
+   "start": 38.7351,
+   "end": 38.7797
+  },
+  {
+   "scene": "mapa",
+   "id": "mapa-024",
+   "gid": "lbl-gb",
+   "start": 38.8002,
+   "end": 38.8352
+  },
+  {
+   "scene": "mapa",
+   "id": "mapa-025",
+   "gid": "lbl-gb",
+   "start": 38.8557,
+   "end": 38.8907
+  },
+  {
+   "scene": "mapa",
+   "id": "mapa-026",
+   "gid": "lbl-gb",
+   "start": 38.9112,
+   "end": 38.9758
+  },
+  {
+   "scene": "mapa",
+   "id": "mapa-027",
+   "gid": "lbl-gb",
+   "start": 38.9963,
+   "end": 39.0313
+  },
+  {
+   "scene": "mapa",
+   "id": "mapa-028",
+   "gid": "lbl-gb",
+   "start": 39.0518,
+   "end": 39.0868
+  },
+  {
+   "scene": "mapa",
+   "id": "mapa-029",
+   "gid": "lbl-gb",
+   "start": 39.1073,
+   "end": 39.1423
+  },
+  {
+   "scene": "mapa",
+   "id": "mapa-030",
+   "gid": "lbl-gb",
+   "start": 39.1628,
+   "end": 39.2083
+  },
+  {
+   "scene": "mapa",
+   "id": "mapa-031",
+   "gid": "lbl-gb",
+   "start": 39.2288,
+   "end": 39.2638
+  },
+  {
+   "scene": "mapa",
+   "id": "mapa-032",
+   "gid": "lbl-gb",
+   "start": 39.2843,
+   "end": 39.3193
+  },
+  {
+   "scene": "mapa",
+   "id": "mapa-033",
+   "gid": "lbl-gb",
+   "start": 39.3398,
+   "end": 39.3748
+  },
+  {
+   "scene": "mapa",
+   "id": "mapa-034",
+   "gid": "lbl-gb",
+   "start": 39.3953,
+   "end": 39.4303
+  },
+  {
+   "scene": "mapa",
+   "id": "mapa-035",
+   "gid": "lbl-gb",
+   "start": 39.4508,
+   "end": 39.4961
+  },
+  {
+   "scene": "despierta",
+   "id": "despierta-000",
+   "gid": "bed2",
+   "start": 40.14,
+   "end": 40.2216
+  },
+  {
+   "scene": "despierta",
+   "id": "despierta-001",
+   "gid": "bed2",
+   "start": 40.2798,
+   "end": 40.7756
+  },
+  {
+   "scene": "despierta",
+   "id": "despierta-002",
+   "gid": "bed2",
+   "start": 40.8338,
+   "end": 40.8688
+  },
+  {
+   "scene": "despierta",
+   "id": "despierta-003",
+   "gid": "bed2",
+   "start": 40.927,
+   "end": 40.962
+  },
+  {
+   "scene": "despierta",
+   "id": "despierta-004",
+   "gid": "pillow2",
+   "start": 41.0202,
+   "end": 41.1895
+  },
+  {
+   "scene": "despierta",
+   "id": "despierta-005",
+   "gid": "waker",
+   "start": 41.2477,
+   "end": 41.3695
+  },
+  {
+   "scene": "despierta",
+   "id": "despierta-006",
+   "gid": "waker",
+   "start": 41.3938,
+   "end": 41.4288
+  },
+  {
+   "scene": "despierta",
+   "id": "despierta-007",
+   "gid": "waker",
+   "start": 41.453,
+   "end": 41.488
+  },
+  {
+   "scene": "despierta",
+   "id": "despierta-008",
+   "gid": "waker",
+   "start": 41.5462,
+   "end": 41.5812
+  },
+  {
+   "scene": "despierta",
+   "id": "despierta-009",
+   "gid": "waker",
+   "start": 41.6394,
+   "end": 41.7128
+  },
+  {
+   "scene": "despierta",
+   "id": "despierta-010",
+   "gid": "waker",
+   "start": 41.771,
+   "end": 41.8184
+  },
+  {
+   "scene": "despierta",
+   "id": "despierta-011",
+   "gid": "waker",
+   "start": 41.8766,
+   "end": 41.9266
+  },
+  {
+   "scene": "despierta",
+   "id": "despierta-012",
+   "gid": "blanket2",
+   "start": 41.9848,
+   "end": 42.242
+  },
+  {
+   "scene": "despierta",
+   "id": "despierta-013",
+   "gid": "lbl-5-14",
+   "start": 42.98,
+   "end": 43.0271
+  },
+  {
+   "scene": "despierta",
+   "id": "despierta-014",
+   "gid": "lbl-5-14",
+   "start": 43.0513,
+   "end": 43.1281
+  },
+  {
+   "scene": "despierta",
+   "id": "despierta-015",
+   "gid": "lbl-5-14",
+   "start": 43.1523,
+   "end": 43.2643
+  },
+  {
+   "scene": "despierta",
+   "id": "despierta-016",
+   "gid": "lbl-5-14",
+   "start": 43.2886,
+   "end": 43.3361
+  },
+  {
+   "scene": "despierta",
+   "id": "despierta-017",
+   "gid": "lbl-5-14",
+   "start": 43.3604,
+   "end": 43.4886
+  },
+  {
+   "scene": "despierta",
+   "id": "despierta-018",
+   "gid": "lbl-5-14",
+   "start": 43.5128,
+   "end": 43.5478
+  },
+  {
+   "scene": "despierta",
+   "id": "despierta-019",
+   "gid": "lbl-5-14",
+   "start": 43.5721,
+   "end": 43.6497
+  },
+  {
+   "scene": "despierta",
+   "id": "despierta-020",
+   "gid": "lbl-5-14",
+   "start": 43.6739,
+   "end": 43.721
+  },
+  {
+   "scene": "despierta",
+   "id": "despierta-021",
+   "gid": "lbl-5-14",
+   "start": 43.7452,
+   "end": 43.8069
+  },
+  {
+   "scene": "despierta",
+   "id": "despierta-022",
+   "gid": "lbl-5-14",
+   "start": 43.8311,
+   "end": 43.903
+  },
+  {
+   "scene": "despierta",
+   "id": "despierta-023",
+   "gid": "lbl-5-14",
+   "start": 43.9273,
+   "end": 43.974
+  },
+  {
+   "scene": "despierta",
+   "id": "despierta-024",
+   "gid": "lbl-5-14",
+   "start": 43.9982,
+   "end": 44.0458
+  },
+  {
+   "scene": "despierta",
+   "id": "despierta-025",
+   "gid": "lbl-5-14",
+   "start": 44.07,
+   "end": 44.1475
+  },
+  {
+   "scene": "despierta",
+   "id": "despierta-026",
+   "gid": "lbl-5-14",
+   "start": 44.1718,
+   "end": 44.2816
+  },
+  {
+   "scene": "despierta",
+   "id": "despierta-027",
+   "gid": "lbl-5-14",
+   "start": 44.3059,
+   "end": 44.4023
+  },
+  {
+   "scene": "despierta",
+   "id": "despierta-028",
+   "gid": "lbl-5-14",
+   "start": 44.4265,
+   "end": 44.5035
+  },
+  {
+   "scene": "despierta",
+   "id": "despierta-029",
+   "gid": "lbl-5-14",
+   "start": 44.5278,
+   "end": 44.5826
+  },
+  {
+   "scene": "despierta",
+   "id": "despierta-030",
+   "gid": "lbl-5-14",
+   "start": 44.6069,
+   "end": 44.6419
+  },
+  {
+   "scene": "despierta",
+   "id": "despierta-031",
+   "gid": "lbl-5-14",
+   "start": 44.6661,
+   "end": 44.7213
+  },
+  {
+   "scene": "despierta",
+   "id": "despierta-032",
+   "gid": "lbl-5-14",
+   "start": 44.7455,
+   "end": 44.7805
+  },
+  {
+   "scene": "despierta",
+   "id": "despierta-033",
+   "gid": "lbl-5-14",
+   "start": 44.8048,
+   "end": 44.8512
+  },
+  {
+   "scene": "despierta",
+   "id": "despierta-034",
+   "gid": "lbl-5-14",
+   "start": 44.8755,
+   "end": 44.9532
+  },
+  {
+   "scene": "despierta",
+   "id": "despierta-035",
+   "gid": "lbl-5-14",
+   "start": 44.9775,
+   "end": 45.0125
+  },
+  {
+   "scene": "despierta",
+   "id": "despierta-036",
+   "gid": "lbl-5-14",
+   "start": 45.0367,
+   "end": 45.0717
+  },
+  {
+   "scene": "despierta",
+   "id": "despierta-037",
+   "gid": "lbl-5-14",
+   "start": 45.096,
+   "end": 45.2067
+  },
+  {
+   "scene": "despierta",
+   "id": "despierta-038",
+   "gid": "strike",
+   "start": 45.2649,
+   "end": 45.9134
+  },
+  {
+   "scene": "despierta",
+   "id": "despierta-039",
+   "gid": "lbl-nunca",
+   "start": 45.9377,
+   "end": 45.9727
+  },
+  {
+   "scene": "despierta",
+   "id": "despierta-040",
+   "gid": "lbl-nunca",
+   "start": 45.9969,
+   "end": 46.0454
+  },
+  {
+   "scene": "despierta",
+   "id": "despierta-041",
+   "gid": "lbl-nunca",
+   "start": 46.0696,
+   "end": 46.1184
+  },
+  {
+   "scene": "despierta",
+   "id": "despierta-042",
+   "gid": "lbl-nunca",
+   "start": 46.1427,
+   "end": 46.1777
+  },
+  {
+   "scene": "despierta",
+   "id": "despierta-043",
+   "gid": "lbl-nunca",
+   "start": 46.2019,
+   "end": 46.2369
+  },
+  {
+   "scene": "despierta",
+   "id": "despierta-044",
+   "gid": "lbl-nunca",
+   "start": 46.2612,
+   "end": 46.3096
+  },
+  {
+   "scene": "despierta",
+   "id": "despierta-045",
+   "gid": "lbl-nunca",
+   "start": 46.3339,
+   "end": 46.4021
+  },
+  {
+   "scene": "despierta",
+   "id": "despierta-046",
+   "gid": "lbl-nunca",
+   "start": 46.4264,
+   "end": 46.4614
+  },
+  {
+   "scene": "despierta",
+   "id": "despierta-047",
+   "gid": "lbl-nunca",
+   "start": 46.4856,
+   "end": 46.5543
+  },
+  {
+   "scene": "despierta",
+   "id": "despierta-048",
+   "gid": "lbl-nunca",
+   "start": 46.5785,
+   "end": 46.6755
+  },
+  {
+   "scene": "despierta",
+   "id": "despierta-049",
+   "gid": "lbl-nunca",
+   "start": 46.6997,
+   "end": 46.7348
+  },
+  {
+   "scene": "despierta",
+   "id": "despierta-050",
+   "gid": "lbl-nunca",
+   "start": 46.759,
+   "end": 46.794
+  },
+  {
+   "scene": "despierta",
+   "id": "despierta-051",
+   "gid": "lbl-nunca",
+   "start": 46.8183,
+   "end": 46.8533
+  },
+  {
+   "scene": "despierta",
+   "id": "despierta-052",
+   "gid": "lbl-nunca",
+   "start": 46.8775,
+   "end": 46.9125
+  },
+  {
+   "scene": "despierta",
+   "id": "despierta-053",
+   "gid": "lbl-nunca",
+   "start": 46.9368,
+   "end": 47.0198
+  },
+  {
+   "scene": "despierta",
+   "id": "despierta-054",
+   "gid": "lbl-nunca",
+   "start": 47.0441,
+   "end": 47.0916
+  },
+  {
+   "scene": "despierta",
+   "id": "despierta-055",
+   "gid": "lbl-nunca",
+   "start": 47.1158,
+   "end": 47.1508
+  },
+  {
+   "scene": "despierta",
+   "id": "despierta-056",
+   "gid": "lbl-nunca",
+   "start": 47.1751,
+   "end": 47.2101
+  },
+  {
+   "scene": "despierta",
+   "id": "despierta-057",
+   "gid": "lbl-nunca",
+   "start": 47.2343,
+   "end": 47.2693
+  },
+  {
+   "scene": "despierta",
+   "id": "despierta-058",
+   "gid": "lbl-nunca",
+   "start": 47.2936,
+   "end": 47.3903
+  },
+  {
+   "scene": "despierta",
+   "id": "despierta-059",
+   "gid": "lbl-nunca",
+   "start": 47.4145,
+   "end": 47.4495
+  },
+  {
+   "scene": "despierta",
+   "id": "despierta-060",
+   "gid": "lbl-nunca",
+   "start": 47.4738,
+   "end": 47.5088
+  },
+  {
+   "scene": "despierta",
+   "id": "despierta-061",
+   "gid": "lbl-nunca",
+   "start": 47.533,
+   "end": 47.6175
+  },
+  {
+   "scene": "despierta",
+   "id": "despierta-062",
+   "gid": "lbl-nunca",
+   "start": 47.6418,
+   "end": 47.6768
+  },
+  {
+   "scene": "despierta",
+   "id": "despierta-063",
+   "gid": "lbl-nunca",
+   "start": 47.701,
+   "end": 47.7497
+  },
+  {
+   "scene": "despierta",
+   "id": "despierta-064",
+   "gid": "leaf15b",
+   "start": 47.8079,
+   "end": 48.2136
+  },
+  {
+   "scene": "despierta",
+   "id": "despierta-065",
+   "gid": "leaf15b",
+   "start": 48.2718,
+   "end": 48.3715
+  },
+  {
+   "scene": "despierta",
+   "id": "despierta-066",
+   "gid": "leaf15b",
+   "start": 48.4297,
+   "end": 48.4647
+  },
+  {
+   "scene": "despierta",
+   "id": "despierta-067",
+   "gid": "leaf15b",
+   "start": 48.5229,
+   "end": 48.5579
+  },
+  {
+   "scene": "despierta",
+   "id": "despierta-068",
+   "gid": "lbl-vie2",
+   "start": 48.5821,
+   "end": 48.6171
+  },
+  {
+   "scene": "despierta",
+   "id": "despierta-069",
+   "gid": "lbl-vie2",
+   "start": 48.6414,
+   "end": 48.6764
+  },
+  {
+   "scene": "despierta",
+   "id": "despierta-070",
+   "gid": "lbl-vie2",
+   "start": 48.7006,
+   "end": 48.7356
+  },
+  {
+   "scene": "despierta",
+   "id": "despierta-071",
+   "gid": "lbl-vie2",
+   "start": 48.7599,
+   "end": 48.7949
+  },
+  {
+   "scene": "despierta",
+   "id": "despierta-072",
+   "gid": "lbl-vie2",
+   "start": 48.8191,
+   "end": 48.8885
+  },
+  {
+   "scene": "despierta",
+   "id": "despierta-073",
+   "gid": "lbl-vie2",
+   "start": 48.9128,
+   "end": 48.9478
+  },
+  {
+   "scene": "despierta",
+   "id": "despierta-074",
+   "gid": "lbl-vie2",
+   "start": 48.972,
+   "end": 49.007
+  },
+  {
+   "scene": "despierta",
+   "id": "despierta-075",
+   "gid": "lbl-vie2",
+   "start": 49.0313,
+   "end": 49.0663
+  },
+  {
+   "scene": "despierta",
+   "id": "despierta-076",
+   "gid": "lbl-vie2",
+   "start": 49.0905,
+   "end": 49.1256
+  },
+  {
+   "scene": "despierta",
+   "id": "despierta-077",
+   "gid": "lbl-vie2",
+   "start": 49.1498,
+   "end": 49.2187
+  },
+  {
+   "scene": "despierta",
+   "id": "despierta-078",
+   "gid": "lbl-vie2",
+   "start": 49.243,
+   "end": 49.3037
+  },
+  {
+   "scene": "despierta",
+   "id": "despierta-079",
+   "gid": "n15b",
+   "start": 49.3279,
+   "end": 49.4587
+  },
+  {
+   "scene": "despierta",
+   "id": "despierta-080",
+   "gid": "n15b",
+   "start": 49.4829,
+   "end": 49.7525
+  },
+  {
+   "scene": "despierta",
+   "id": "despierta-081",
+   "gid": "lbl-q",
+   "start": 49.7767,
+   "end": 49.8689
+  },
+  {
+   "scene": "despierta",
+   "id": "despierta-082",
+   "gid": "lbl-q",
+   "start": 49.8931,
+   "end": 49.9281
+  }
+ ],
+ "drags": [
+  {
+   "scene": "desfase",
+   "gid": "tip",
+   "t0": 11.616,
+   "t1": 12.416,
+   "dx": 0,
+   "dy": 174
+  },
+  {
+   "scene": "tijera",
+   "gid": "strip",
+   "t0": 30.231,
+   "t1": 30.781000000000002,
+   "dx": 0,
+   "dy": 300
+  },
+  {
+   "scene": "tijera",
+   "gid": "d15",
+   "t0": 31.031000000000002,
+   "t1": 31.581000000000003,
+   "dx": -260,
+   "dy": 0
+  }
+ ]
+}

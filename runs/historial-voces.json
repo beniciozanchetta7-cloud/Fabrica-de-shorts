@@ -10,5 +10,9 @@
   {
     "voz": "Puck",
     "salida": "runs/2026-12-16/v2-B7/audio"
+  },
+  {
+    "voz": "Eric",
+    "salida": "runs/2026-12-18/v1-B9/audio"
   }
 ]
