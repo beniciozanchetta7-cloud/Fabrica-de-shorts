@@ -1,0 +1,27 @@
+{
+  "video": "v1-B9",
+  "fecha": "2026-12-18",
+  "estilo": "B9",
+  "estado": "ok",
+  "salida": "output/final.mp4",
+  "sha256": "0e6278f0ff2713a76633a70b56eb5b76da40cbe359eef77364da72ebd70df38c",
+  "duracion_s": 51.0,
+  "tamano_bytes": 1962499,
+  "video_stream": {"codec": "h264", "ancho": 1080, "alto": 1920, "fps": 24},
+  "audio_stream": {"codec": "aac", "sample_rate": 48000, "canales": 2},
+  "sonoridad": {"integrada_lufs": -14.6, "true_peak_dbfs": -4.4, "lra_lu": 1.6},
+  "musica": "sin música (user_waived, docs/evidencia/usuario-sin-musica.md); mix_b9.py sin 3er argumento",
+  "vueltas_correccion": 0,
+  "chequeos": [
+    {"nombre": "render_b9.py sheet (hoja qa/sheet-render.png revisada)", "resultado": "pass"},
+    {"nombre": "render_b9.py strokes qa/strokes.json", "resultado": "pass", "detalle": "376 trazos, 6 escenas"},
+    {"nombre": "vendor/skill/scripts/b9_check_stroke_schedule.py", "resultado": "pass", "detalle": "peak_simultaneous_writing 1, 0 solapamientos", "reporte": "qa/stroke-schedule-review.json"},
+    {"nombre": "render_b9.py video -> output/v1-B9.picture.mp4", "resultado": "pass"},
+    {"nombre": "mix_b9.py -> output/v1-B9.mp4 (copiado a final.mp4), audio/mezcla.wav", "resultado": "pass"},
+    {"nombre": "ffprobe formato (1080x1920, 24 fps, H.264+AAC, <60 s)", "resultado": "pass"},
+    {"nombre": "ffmpeg ebur128 (~-14 LUFS)", "resultado": "pass", "detalle": "-14.6 LUFS integrados"},
+    {"nombre": "decodificación completa sin errores", "resultado": "pass"},
+    {"nombre": "cuadros de arrastres (tip, strip, d15) y final", "resultado": "pass", "detalle": "selección+cursor+movimiento visibles; menor: la selección de 'strip' sigue visible ~0.25 s hasta que empieza el arrastre de d15"}
+  ],
+  "pendiente": "Revisión a velocidad real con sonido y gate de completitud B1–B9 (b-delivery-completeness.mjs) a cargo del revisor; no se hizo escucha 1x en este agente."
+}

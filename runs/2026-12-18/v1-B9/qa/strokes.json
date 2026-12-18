@@ -40,28 +40,28 @@
    "id": "cama-005",
    "gid": "lbl-1582",
    "start": 0.948,
-   "end": 1.0129
+   "end": 1.0131
   },
   {
    "scene": "cama",
    "id": "cama-006",
    "gid": "lbl-1582",
-   "start": 1.0334,
-   "end": 1.1678
+   "start": 1.0336,
+   "end": 1.1691
   },
   {
    "scene": "cama",
    "id": "cama-007",
    "gid": "lbl-1582",
-   "start": 1.1883,
-   "end": 1.3679
+   "start": 1.1896,
+   "end": 1.3691
   },
   {
    "scene": "cama",
    "id": "cama-008",
    "gid": "lbl-1582",
-   "start": 1.3884,
-   "end": 1.5142
+   "start": 1.3896,
+   "end": 1.5158
   },
   {
    "scene": "cama",
@@ -194,21 +194,21 @@
    "id": "cama-027",
    "gid": "lbl-jue",
    "start": 4.3325,
-   "end": 4.3901
+   "end": 4.3908
   },
   {
    "scene": "cama",
    "id": "cama-028",
    "gid": "n4",
-   "start": 4.4106,
-   "end": 4.5327
+   "start": 4.4113,
+   "end": 4.5332
   },
   {
    "scene": "cama",
    "id": "cama-029",
    "gid": "n4",
-   "start": 4.5532,
-   "end": 4.6322
+   "start": 4.5537,
+   "end": 4.6338
   },
   {
    "scene": "cama",
@@ -285,147 +285,147 @@
    "id": "cama-040",
    "gid": "lbl-vie",
    "start": 6.0534,
-   "end": 6.1137
+   "end": 6.1115
   },
   {
    "scene": "cama",
    "id": "cama-041",
    "gid": "n15",
-   "start": 6.1342,
-   "end": 6.2383
+   "start": 6.132,
+   "end": 6.2364
   },
   {
    "scene": "cama",
    "id": "cama-042",
    "gid": "n15",
-   "start": 6.2588,
-   "end": 6.4729
+   "start": 6.2569,
+   "end": 6.4721
   },
   {
    "scene": "desfase",
    "id": "desfase-000",
    "gid": "lbl-cal",
    "start": 6.94,
-   "end": 6.9954
+   "end": 6.9947
   },
   {
    "scene": "desfase",
    "id": "desfase-001",
    "gid": "lbl-cal",
-   "start": 7.0166,
-   "end": 7.0516
+   "start": 7.0159,
+   "end": 7.0509
   },
   {
    "scene": "desfase",
    "id": "desfase-002",
    "gid": "lbl-cal",
-   "start": 7.0729,
-   "end": 7.1282
+   "start": 7.0722,
+   "end": 7.1276
   },
   {
    "scene": "desfase",
    "id": "desfase-003",
    "gid": "lbl-cal",
-   "start": 7.1495,
-   "end": 7.1845
+   "start": 7.1488,
+   "end": 7.1838
   },
   {
    "scene": "desfase",
    "id": "desfase-004",
    "gid": "lbl-cal",
-   "start": 7.2057,
-   "end": 7.2854
+   "start": 7.2051,
+   "end": 7.2845
   },
   {
    "scene": "desfase",
    "id": "desfase-005",
    "gid": "lbl-cal",
-   "start": 7.3067,
-   "end": 7.3417
+   "start": 7.3058,
+   "end": 7.3408
   },
   {
    "scene": "desfase",
    "id": "desfase-006",
    "gid": "lbl-cal",
-   "start": 7.3629,
-   "end": 7.4024
+   "start": 7.362,
+   "end": 7.4018
   },
   {
    "scene": "desfase",
    "id": "desfase-007",
    "gid": "lbl-cal",
-   "start": 7.4236,
-   "end": 7.4586
+   "start": 7.4231,
+   "end": 7.4581
   },
   {
    "scene": "desfase",
    "id": "desfase-008",
    "gid": "lbl-cal",
-   "start": 7.4799,
-   "end": 7.5347
+   "start": 7.4793,
+   "end": 7.5344
   },
   {
    "scene": "desfase",
    "id": "desfase-009",
    "gid": "lbl-cal",
-   "start": 7.5559,
-   "end": 7.5909
+   "start": 7.5556,
+   "end": 7.5906
   },
   {
    "scene": "desfase",
    "id": "desfase-010",
    "gid": "lbl-cal",
-   "start": 7.6122,
-   "end": 7.6669
+   "start": 7.6119,
+   "end": 7.6676
   },
   {
    "scene": "desfase",
    "id": "desfase-011",
    "gid": "lbl-cal",
-   "start": 7.6882,
-   "end": 7.7232
+   "start": 7.6889,
+   "end": 7.7239
   },
   {
    "scene": "desfase",
    "id": "desfase-012",
    "gid": "lbl-cal",
-   "start": 7.7444,
-   "end": 7.7794
+   "start": 7.7451,
+   "end": 7.7801
   },
   {
    "scene": "desfase",
    "id": "desfase-013",
    "gid": "lbl-cal",
-   "start": 7.8007,
-   "end": 7.8357
+   "start": 7.8014,
+   "end": 7.8364
   },
   {
    "scene": "desfase",
    "id": "desfase-014",
    "gid": "lbl-cal",
-   "start": 7.8569,
-   "end": 7.8919
+   "start": 7.8576,
+   "end": 7.8926
   },
   {
    "scene": "desfase",
    "id": "desfase-015",
    "gid": "lbl-cal",
-   "start": 7.9132,
-   "end": 7.9823
+   "start": 7.9139,
+   "end": 7.9825
   },
   {
    "scene": "desfase",
    "id": "desfase-016",
    "gid": "bar-cal",
-   "start": 8.0333,
-   "end": 8.5894
+   "start": 8.0335,
+   "end": 8.5896
   },
   {
    "scene": "desfase",
    "id": "desfase-017",
    "gid": "tip",
-   "start": 8.6404,
-   "end": 8.9019
+   "start": 8.6406,
+   "end": 8.9021
   },
   {
    "scene": "desfase",
@@ -439,83 +439,83 @@
    "id": "desfase-019",
    "gid": "lbl-real",
    "start": 9.6122,
-   "end": 9.6679
+   "end": 9.6678
   },
   {
    "scene": "desfase",
    "id": "desfase-020",
    "gid": "lbl-real",
-   "start": 9.6892,
-   "end": 9.7242
+   "start": 9.6891,
+   "end": 9.7241
   },
   {
    "scene": "desfase",
    "id": "desfase-021",
    "gid": "lbl-real",
-   "start": 9.7454,
-   "end": 9.7849
+   "start": 9.7453,
+   "end": 9.7853
   },
   {
    "scene": "desfase",
    "id": "desfase-022",
    "gid": "lbl-real",
-   "start": 9.8061,
-   "end": 9.8411
+   "start": 9.8066,
+   "end": 9.8416
   },
   {
    "scene": "desfase",
    "id": "desfase-023",
    "gid": "lbl-real",
-   "start": 9.8624,
-   "end": 9.9305
+   "start": 9.8628,
+   "end": 9.9319
   },
   {
    "scene": "desfase",
    "id": "desfase-024",
    "gid": "lbl-real",
-   "start": 9.9517,
-   "end": 9.9867
+   "start": 9.9531,
+   "end": 9.9881
   },
   {
    "scene": "desfase",
    "id": "desfase-025",
    "gid": "lbl-real",
-   "start": 10.008,
-   "end": 10.043
+   "start": 10.0094,
+   "end": 10.0444
   },
   {
    "scene": "desfase",
    "id": "desfase-026",
    "gid": "lbl-real",
-   "start": 10.0642,
-   "end": 10.1433
+   "start": 10.0656,
+   "end": 10.1441
   },
   {
    "scene": "desfase",
    "id": "desfase-027",
    "gid": "lbl-real",
-   "start": 10.1646,
-   "end": 10.1996
+   "start": 10.1654,
+   "end": 10.2004
   },
   {
    "scene": "desfase",
    "id": "desfase-028",
    "gid": "lbl-real",
-   "start": 10.2208,
+   "start": 10.2216,
    "end": 10.2766
   },
   {
    "scene": "desfase",
    "id": "desfase-029",
    "gid": "lbl-real",
-   "start": 10.2979,
-   "end": 10.3329
+   "start": 10.2978,
+   "end": 10.3328
   },
   {
    "scene": "desfase",
    "id": "desfase-030",
    "gid": "bar-real",
-   "start": 10.3839,
+   "start": 10.3838,
    "end": 10.9399
   },
   {
@@ -558,364 +558,364 @@
    "id": "desfase-036",
    "gid": "lbl-siglos",
    "start": 14.1165,
-   "end": 14.1795
+   "end": 14.1814
   },
   {
    "scene": "desfase",
    "id": "desfase-037",
    "gid": "lbl-siglos",
-   "start": 14.2008,
-   "end": 14.2358
+   "start": 14.2027,
+   "end": 14.2377
   },
   {
    "scene": "desfase",
    "id": "desfase-038",
    "gid": "lbl-siglos",
-   "start": 14.257,
-   "end": 14.292
+   "start": 14.2589,
+   "end": 14.2939
   },
   {
    "scene": "desfase",
    "id": "desfase-039",
    "gid": "lbl-siglos",
-   "start": 14.3133,
-   "end": 14.3547
+   "start": 14.3152,
+   "end": 14.3566
   },
   {
    "scene": "desfase",
    "id": "desfase-040",
    "gid": "lbl-siglos",
-   "start": 14.3759,
-   "end": 14.4275
+   "start": 14.3779,
+   "end": 14.4293
   },
   {
    "scene": "desfase",
    "id": "desfase-041",
    "gid": "lbl-siglos",
-   "start": 14.4487,
-   "end": 14.4837
+   "start": 14.4505,
+   "end": 14.4855
   },
   {
    "scene": "desfase",
    "id": "desfase-042",
    "gid": "lbl-siglos",
-   "start": 14.505,
-   "end": 14.5675
+   "start": 14.5068,
+   "end": 14.5705
   },
   {
    "scene": "desfase",
    "id": "desfase-043",
    "gid": "lbl-siglos",
-   "start": 14.5887,
-   "end": 14.6524
+   "start": 14.5918,
+   "end": 14.654
   },
   {
    "scene": "desfase",
    "id": "desfase-044",
    "gid": "mark21",
-   "start": 14.7034,
-   "end": 14.9651
+   "start": 14.705,
+   "end": 14.9667
   },
   {
    "scene": "desfase",
    "id": "desfase-045",
    "gid": "lbl-21",
-   "start": 14.9864,
-   "end": 15.065
+   "start": 14.9879,
+   "end": 15.0661
   },
   {
    "scene": "desfase",
    "id": "desfase-046",
    "gid": "lbl-21",
-   "start": 15.0862,
-   "end": 15.1271
+   "start": 15.0873,
+   "end": 15.1277
   },
   {
    "scene": "desfase",
    "id": "desfase-047",
    "gid": "lbl-21",
-   "start": 15.1483,
-   "end": 15.1833
+   "start": 15.1489,
+   "end": 15.1839
   },
   {
    "scene": "desfase",
    "id": "desfase-048",
    "gid": "lbl-21",
-   "start": 15.2046,
-   "end": 15.2418
+   "start": 15.2052,
+   "end": 15.2412
   },
   {
    "scene": "desfase",
    "id": "desfase-049",
    "gid": "lbl-21",
-   "start": 15.263,
+   "start": 15.2624,
    "end": 15.2996
   },
   {
    "scene": "desfase",
    "id": "desfase-050",
    "gid": "lbl-21",
-   "start": 15.3209,
-   "end": 15.3559
+   "start": 15.3208,
+   "end": 15.3558
   },
   {
    "scene": "desfase",
    "id": "desfase-051",
    "gid": "lbl-21",
    "start": 15.3771,
-   "end": 15.4279
+   "end": 15.4284
   },
   {
    "scene": "desfase",
    "id": "desfase-052",
    "gid": "lbl-21",
-   "start": 15.4491,
-   "end": 15.4841
+   "start": 15.4496,
+   "end": 15.4846
   },
   {
    "scene": "desfase",
    "id": "desfase-053",
    "gid": "lbl-21",
-   "start": 15.5054,
-   "end": 15.5404
+   "start": 15.5059,
+   "end": 15.5409
   },
   {
    "scene": "desfase",
    "id": "desfase-054",
    "gid": "horizon",
-   "start": 15.5914,
-   "end": 15.7995
+   "start": 15.5919,
+   "end": 15.8001
   },
   {
    "scene": "desfase",
    "id": "desfase-055",
    "gid": "sun",
-   "start": 15.8505,
-   "end": 15.9416
+   "start": 15.8511,
+   "end": 15.9421
   },
   {
    "scene": "desfase",
    "id": "desfase-056",
    "gid": "sun",
-   "start": 15.9926,
-   "end": 16.0276
+   "start": 15.9931,
+   "end": 16.0281
   },
   {
    "scene": "desfase",
    "id": "desfase-057",
    "gid": "sun",
-   "start": 16.0786,
-   "end": 16.1136
+   "start": 16.0791,
+   "end": 16.1141
   },
   {
    "scene": "desfase",
    "id": "desfase-058",
    "gid": "sun",
-   "start": 16.1646,
-   "end": 16.1996
+   "start": 16.1651,
+   "end": 16.2001
   },
   {
    "scene": "desfase",
    "id": "desfase-059",
    "gid": "sun",
-   "start": 16.2506,
-   "end": 16.2856
+   "start": 16.2511,
+   "end": 16.2861
   },
   {
    "scene": "desfase",
    "id": "desfase-060",
    "gid": "sun",
-   "start": 16.3366,
-   "end": 16.3716
+   "start": 16.3371,
+   "end": 16.3721
   },
   {
    "scene": "desfase",
    "id": "desfase-061",
    "gid": "lbl-equi",
-   "start": 16.3928,
-   "end": 16.4671
+   "start": 16.3934,
+   "end": 16.4658
   },
   {
    "scene": "desfase",
    "id": "desfase-062",
    "gid": "lbl-equi",
-   "start": 16.4883,
-   "end": 16.5233
+   "start": 16.487,
+   "end": 16.522
   },
   {
    "scene": "desfase",
    "id": "desfase-063",
    "gid": "lbl-equi",
-   "start": 16.5446,
-   "end": 16.5952
+   "start": 16.5433,
+   "end": 16.5941
   },
   {
    "scene": "desfase",
    "id": "desfase-064",
    "gid": "lbl-equi",
-   "start": 16.6164,
-   "end": 16.6531
+   "start": 16.6153,
+   "end": 16.6523
   },
   {
    "scene": "desfase",
    "id": "desfase-065",
    "gid": "lbl-equi",
-   "start": 16.6744,
-   "end": 16.7094
+   "start": 16.6735,
+   "end": 16.7085
   },
   {
    "scene": "desfase",
    "id": "desfase-066",
    "gid": "lbl-equi",
-   "start": 16.7306,
-   "end": 16.7656
+   "start": 16.7298,
+   "end": 16.7648
   },
   {
    "scene": "desfase",
    "id": "desfase-067",
    "gid": "lbl-equi",
-   "start": 16.7869,
-   "end": 16.8219
+   "start": 16.786,
+   "end": 16.821
   },
   {
    "scene": "desfase",
    "id": "desfase-068",
    "gid": "lbl-equi",
-   "start": 16.8431,
-   "end": 16.8781
+   "start": 16.8423,
+   "end": 16.8773
   },
   {
    "scene": "desfase",
    "id": "desfase-069",
    "gid": "lbl-equi",
-   "start": 16.8994,
-   "end": 16.936
+   "start": 16.8985,
+   "end": 16.9351
   },
   {
    "scene": "desfase",
    "id": "desfase-070",
    "gid": "lbl-equi",
-   "start": 16.9573,
-   "end": 17.0211
+   "start": 16.9564,
+   "end": 17.0197
   },
   {
    "scene": "desfase",
    "id": "desfase-071",
    "gid": "lbl-equi",
-   "start": 17.0423,
-   "end": 17.0935
+   "start": 17.0409,
+   "end": 17.0917
   },
   {
    "scene": "desfase",
    "id": "desfase-072",
    "gid": "lbl-equi",
-   "start": 17.1147,
-   "end": 17.1655
+   "start": 17.1129,
+   "end": 17.1643
   },
   {
    "scene": "desfase",
    "id": "desfase-073",
    "gid": "lbl-equi",
-   "start": 17.1867,
-   "end": 17.2217
+   "start": 17.1855,
+   "end": 17.2205
   },
   {
    "scene": "desfase",
    "id": "desfase-074",
    "gid": "lbl-equi",
-   "start": 17.243,
-   "end": 17.278
+   "start": 17.2418,
+   "end": 17.2768
   },
   {
    "scene": "desfase",
    "id": "desfase-075",
    "gid": "lbl-equi",
-   "start": 17.2992,
-   "end": 17.3628
+   "start": 17.298,
+   "end": 17.3621
   },
   {
    "scene": "desfase",
    "id": "desfase-076",
    "gid": "arrow10",
-   "start": 17.4138,
-   "end": 17.8548
+   "start": 17.4131,
+   "end": 17.8542
   },
   {
    "scene": "desfase",
    "id": "desfase-077",
    "gid": "arrow10",
-   "start": 17.9058,
-   "end": 17.9646
+   "start": 17.9052,
+   "end": 17.964
   },
   {
    "scene": "desfase",
    "id": "desfase-078",
    "gid": "lbl-10",
-   "start": 17.9859,
-   "end": 18.0266
+   "start": 17.9853,
+   "end": 18.026
   },
   {
    "scene": "desfase",
    "id": "desfase-079",
    "gid": "lbl-10",
-   "start": 18.0479,
-   "end": 18.1322
+   "start": 18.0472,
+   "end": 18.1313
   },
   {
    "scene": "desfase",
    "id": "desfase-080",
    "gid": "lbl-10",
-   "start": 18.1535,
-   "end": 18.1885
+   "start": 18.1525,
+   "end": 18.1875
   },
   {
    "scene": "desfase",
    "id": "desfase-081",
    "gid": "lbl-10",
-   "start": 18.2097,
-   "end": 18.2606
+   "start": 18.2088,
+   "end": 18.2597
   },
   {
    "scene": "desfase",
    "id": "desfase-082",
    "gid": "lbl-10",
-   "start": 18.2818,
-   "end": 18.3168
+   "start": 18.2809,
+   "end": 18.3159
   },
   {
    "scene": "desfase",
    "id": "desfase-083",
    "gid": "lbl-10",
-   "start": 18.3381,
-   "end": 18.3731
+   "start": 18.3372,
+   "end": 18.3722
   },
   {
    "scene": "desfase",
    "id": "desfase-084",
    "gid": "lbl-10",
-   "start": 18.3943,
-   "end": 18.4293
+   "start": 18.3934,
+   "end": 18.4284
   },
   {
    "scene": "desfase",
    "id": "desfase-085",
    "gid": "lbl-10",
-   "start": 18.4506,
-   "end": 18.4856
+   "start": 18.4497,
+   "end": 18.4847
   },
   {
    "scene": "desfase",
    "id": "desfase-086",
    "gid": "lbl-10",
-   "start": 18.5068,
-   "end": 18.5582
+   "start": 18.5059,
+   "end": 18.5565
   },
   {
    "scene": "desfase",
    "id": "desfase-087",
    "gid": "lbl-10",
-   "start": 18.5794,
-   "end": 18.6416
+   "start": 18.5777,
+   "end": 18.6406
   },
   {
    "scene": "bula",
@@ -1020,42 +1020,42 @@
    "id": "bula-014",
    "gid": "lbl-xiii",
    "start": 21.4425,
-   "end": 21.4798
+   "end": 21.4797
   },
   {
    "scene": "bula",
    "id": "bula-015",
    "gid": "lbl-xiii",
    "start": 21.501,
-   "end": 21.5378
+   "end": 21.5384
   },
   {
    "scene": "bula",
    "id": "bula-016",
    "gid": "lbl-xiii",
-   "start": 21.5591,
-   "end": 21.5941
+   "start": 21.5596,
+   "end": 21.5946
   },
   {
    "scene": "bula",
    "id": "bula-017",
    "gid": "lbl-xiii",
-   "start": 21.6153,
-   "end": 21.6503
+   "start": 21.6159,
+   "end": 21.6509
   },
   {
    "scene": "bula",
    "id": "bula-018",
    "gid": "lbl-xiii",
-   "start": 21.6716,
-   "end": 21.7066
+   "start": 21.6721,
+   "end": 21.7071
   },
   {
    "scene": "bula",
    "id": "bula-019",
    "gid": "signature",
-   "start": 21.7576,
-   "end": 22.1136
+   "start": 21.7581,
+   "end": 22.1142
   },
   {
    "scene": "bula",
@@ -1083,48 +1083,48 @@
    "id": "bula-023",
    "gid": "lbl-inter",
    "start": 22.616,
-   "end": 22.6553
+   "end": 22.6548
   },
   {
    "scene": "bula",
    "id": "bula-024",
    "gid": "lbl-inter",
-   "start": 22.6766,
-   "end": 22.7116
+   "start": 22.676,
+   "end": 22.711
   },
   {
    "scene": "bula",
    "id": "bula-025",
    "gid": "lbl-inter",
-   "start": 22.7328,
-   "end": 22.811
+   "start": 22.7323,
+   "end": 22.8113
   },
   {
    "scene": "bula",
    "id": "bula-026",
    "gid": "lbl-inter",
-   "start": 22.8323,
-   "end": 22.8673
+   "start": 22.8325,
+   "end": 22.8675
   },
   {
    "scene": "bula",
    "id": "bula-027",
    "gid": "lbl-inter",
-   "start": 22.8885,
-   "end": 22.9235
+   "start": 22.8888,
+   "end": 22.9238
   },
   {
    "scene": "bula",
    "id": "bula-028",
    "gid": "lbl-grav",
    "start": 23.092,
-   "end": 23.1366
+   "end": 23.1365
   },
   {
    "scene": "bula",
    "id": "bula-029",
    "gid": "lbl-grav",
-   "start": 23.1578,
+   "start": 23.1577,
    "end": 23.2124
   },
   {
@@ -1153,196 +1153,196 @@
    "id": "bula-033",
    "gid": "lbl-grav",
    "start": 23.4024,
-   "end": 23.4574
+   "end": 23.4579
   },
   {
    "scene": "bula",
    "id": "bula-034",
    "gid": "lbl-grav",
-   "start": 23.4786,
-   "end": 23.5136
+   "start": 23.4791,
+   "end": 23.5141
   },
   {
    "scene": "bula",
    "id": "bula-035",
    "gid": "lbl-grav",
-   "start": 23.5349,
-   "end": 23.5699
+   "start": 23.5354,
+   "end": 23.5704
   },
   {
    "scene": "bula",
    "id": "bula-036",
    "gid": "lbl-grav",
-   "start": 23.5911,
-   "end": 23.6261
+   "start": 23.5916,
+   "end": 23.6266
   },
   {
    "scene": "bula",
    "id": "bula-037",
    "gid": "lbl-grav",
-   "start": 23.6474,
-   "end": 23.6824
+   "start": 23.6479,
+   "end": 23.6829
   },
   {
    "scene": "bula",
    "id": "bula-038",
    "gid": "lbl-grav",
-   "start": 23.7036,
-   "end": 23.7715
+   "start": 23.7041,
+   "end": 23.7725
   },
   {
    "scene": "bula",
    "id": "bula-039",
    "gid": "lbl-grav",
-   "start": 23.7927,
-   "end": 23.8612
+   "start": 23.7938,
+   "end": 23.8624
   },
   {
    "scene": "bula",
    "id": "bula-040",
    "gid": "lbl-grav",
-   "start": 23.8824,
-   "end": 23.9174
+   "start": 23.8837,
+   "end": 23.9187
   },
   {
    "scene": "bula",
    "id": "bula-041",
    "gid": "lbl-grav",
-   "start": 23.9387,
-   "end": 23.9737
+   "start": 23.9399,
+   "end": 23.9749
   },
   {
    "scene": "bula",
    "id": "bula-042",
    "gid": "lbl-grav",
-   "start": 23.9949,
-   "end": 24.0299
+   "start": 23.9962,
+   "end": 24.0312
   },
   {
    "scene": "bula",
    "id": "bula-043",
    "gid": "lbl-grav",
-   "start": 24.0512,
-   "end": 24.091
+   "start": 24.0524,
+   "end": 24.0912
   },
   {
    "scene": "bula",
    "id": "bula-044",
    "gid": "lbl-grav",
-   "start": 24.1123,
-   "end": 24.1523
+   "start": 24.1124,
+   "end": 24.1525
   },
   {
    "scene": "bula",
    "id": "bula-045",
    "gid": "lbl-grav",
-   "start": 24.1736,
-   "end": 24.2086
+   "start": 24.1737,
+   "end": 24.2087
   },
   {
    "scene": "bula",
    "id": "bula-046",
    "gid": "lbl-grav",
-   "start": 24.2298,
-   "end": 24.2852
+   "start": 24.23,
+   "end": 24.2853
   },
   {
    "scene": "bula",
    "id": "bula-047",
    "gid": "lbl-grav",
-   "start": 24.3065,
-   "end": 24.375
+   "start": 24.3066,
+   "end": 24.3745
   },
   {
    "scene": "bula",
    "id": "bula-048",
    "gid": "seal",
-   "start": 24.426,
-   "end": 24.611
+   "start": 24.4255,
+   "end": 24.6104
   },
   {
    "scene": "bula",
    "id": "bula-049",
    "gid": "seal",
-   "start": 24.662,
-   "end": 24.7554
+   "start": 24.6614,
+   "end": 24.7548
   },
   {
    "scene": "bula",
    "id": "bula-050",
    "gid": "lbl-menos10",
-   "start": 24.7767,
-   "end": 24.8161
+   "start": 24.7761,
+   "end": 24.8153
   },
   {
    "scene": "bula",
    "id": "bula-051",
    "gid": "lbl-menos10",
-   "start": 24.8373,
-   "end": 24.899
+   "start": 24.8366,
+   "end": 24.8971
   },
   {
    "scene": "bula",
    "id": "bula-052",
    "gid": "lbl-menos10",
-   "start": 24.9202,
-   "end": 25.0483
+   "start": 24.9183,
+   "end": 25.0446
   },
   {
    "scene": "bula",
    "id": "bula-053",
    "gid": "lbl-menos10",
-   "start": 25.0695,
-   "end": 25.1158
+   "start": 25.0659,
+   "end": 25.1121
   },
   {
    "scene": "bula",
    "id": "bula-054",
    "gid": "lbl-menos10",
-   "start": 25.1371,
-   "end": 25.213
+   "start": 25.1333,
+   "end": 25.2098
   },
   {
    "scene": "bula",
    "id": "bula-055",
    "gid": "lbl-menos10",
-   "start": 25.2342,
-   "end": 25.2692
+   "start": 25.2311,
+   "end": 25.2661
   },
   {
    "scene": "bula",
    "id": "bula-056",
    "gid": "lbl-menos10",
-   "start": 25.2905,
-   "end": 25.3255
+   "start": 25.2873,
+   "end": 25.3223
   },
   {
    "scene": "bula",
    "id": "bula-057",
    "gid": "lbl-menos10",
-   "start": 25.3467,
-   "end": 25.3817
+   "start": 25.3436,
+   "end": 25.3786
   },
   {
    "scene": "bula",
    "id": "bula-058",
    "gid": "lbl-menos10",
-   "start": 25.403,
-   "end": 25.438
+   "start": 25.3998,
+   "end": 25.4348
   },
   {
    "scene": "bula",
    "id": "bula-059",
    "gid": "lbl-menos10",
-   "start": 25.4592,
-   "end": 25.5361
+   "start": 25.4561,
+   "end": 25.533
   },
   {
    "scene": "bula",
    "id": "bula-060",
    "gid": "lbl-menos10",
-   "start": 25.5573,
-   "end": 25.6503
+   "start": 25.5542,
+   "end": 25.6487
   },
   {
    "scene": "tijera",
@@ -1356,273 +1356,273 @@
    "id": "tijera-001",
    "gid": "d4",
    "start": 26.3843,
-   "end": 26.4438
+   "end": 26.4427
   },
   {
    "scene": "tijera",
    "id": "tijera-002",
    "gid": "d4",
-   "start": 26.468,
-   "end": 26.5067
+   "start": 26.467,
+   "end": 26.5052
   },
   {
    "scene": "tijera",
    "id": "tijera-003",
    "gid": "strip",
-   "start": 26.5649,
-   "end": 26.7449
+   "start": 26.5634,
+   "end": 26.7434
   },
   {
    "scene": "tijera",
    "id": "tijera-004",
    "gid": "strip",
-   "start": 26.8031,
-   "end": 26.9834
+   "start": 26.8016,
+   "end": 26.9819
   },
   {
    "scene": "tijera",
    "id": "tijera-005",
    "gid": "strip",
-   "start": 27.0416,
-   "end": 27.0766
+   "start": 27.0401,
+   "end": 27.0751
   },
   {
    "scene": "tijera",
    "id": "tijera-006",
    "gid": "strip",
-   "start": 27.1348,
-   "end": 27.1698
+   "start": 27.1333,
+   "end": 27.1683
   },
   {
    "scene": "tijera",
    "id": "tijera-007",
    "gid": "strip",
-   "start": 27.228,
-   "end": 27.263
+   "start": 27.2265,
+   "end": 27.2615
   },
   {
    "scene": "tijera",
    "id": "tijera-008",
    "gid": "strip",
-   "start": 27.3212,
-   "end": 27.3562
+   "start": 27.3197,
+   "end": 27.3547
   },
   {
    "scene": "tijera",
    "id": "tijera-009",
    "gid": "strip",
-   "start": 27.4144,
-   "end": 27.4494
+   "start": 27.4129,
+   "end": 27.4479
   },
   {
    "scene": "tijera",
    "id": "tijera-010",
    "gid": "strip",
-   "start": 27.5076,
-   "end": 27.5426
+   "start": 27.5061,
+   "end": 27.5411
   },
   {
    "scene": "tijera",
    "id": "tijera-011",
    "gid": "strip",
-   "start": 27.6008,
-   "end": 27.6358
+   "start": 27.5993,
+   "end": 27.6343
   },
   {
    "scene": "tijera",
    "id": "tijera-012",
    "gid": "strip",
-   "start": 27.694,
-   "end": 27.729
+   "start": 27.6925,
+   "end": 27.7275
   },
   {
    "scene": "tijera",
    "id": "tijera-013",
    "gid": "strip",
-   "start": 27.7872,
-   "end": 27.8222
+   "start": 27.7857,
+   "end": 27.8207
   },
   {
    "scene": "tijera",
    "id": "tijera-014",
    "gid": "strip",
-   "start": 27.8465,
-   "end": 27.8815
+   "start": 27.845,
+   "end": 27.88
   },
   {
    "scene": "tijera",
    "id": "tijera-015",
    "gid": "strip",
-   "start": 27.9057,
-   "end": 27.9458
+   "start": 27.9042,
+   "end": 27.9439
   },
   {
    "scene": "tijera",
    "id": "tijera-016",
    "gid": "strip",
-   "start": 27.97,
-   "end": 28.005
+   "start": 27.9682,
+   "end": 28.0032
   },
   {
    "scene": "tijera",
    "id": "tijera-017",
    "gid": "strip",
-   "start": 28.0293,
-   "end": 28.0643
+   "start": 28.0274,
+   "end": 28.0624
   },
   {
    "scene": "tijera",
    "id": "tijera-018",
    "gid": "strip",
-   "start": 28.0885,
-   "end": 28.1352
+   "start": 28.0867,
+   "end": 28.1332
   },
   {
    "scene": "tijera",
    "id": "tijera-019",
    "gid": "strip",
-   "start": 28.1594,
-   "end": 28.1986
+   "start": 28.1575,
+   "end": 28.1966
   },
   {
    "scene": "tijera",
    "id": "tijera-020",
    "gid": "strip",
-   "start": 28.2229,
-   "end": 28.2579
+   "start": 28.2208,
+   "end": 28.2558
   },
   {
    "scene": "tijera",
    "id": "tijera-021",
    "gid": "strip",
-   "start": 28.2821,
-   "end": 28.3175
+   "start": 28.2801,
+   "end": 28.3155
   },
   {
    "scene": "tijera",
    "id": "tijera-022",
    "gid": "strip",
-   "start": 28.3417,
-   "end": 28.3767
+   "start": 28.3397,
+   "end": 28.3747
   },
   {
    "scene": "tijera",
    "id": "tijera-023",
    "gid": "strip",
-   "start": 28.401,
-   "end": 28.436
+   "start": 28.399,
+   "end": 28.434
   },
   {
    "scene": "tijera",
    "id": "tijera-024",
    "gid": "strip",
-   "start": 28.4602,
-   "end": 28.4952
+   "start": 28.4582,
+   "end": 28.4932
   },
   {
    "scene": "tijera",
    "id": "tijera-025",
    "gid": "strip",
-   "start": 28.5195,
-   "end": 28.5545
+   "start": 28.5175,
+   "end": 28.5525
   },
   {
    "scene": "tijera",
    "id": "tijera-026",
    "gid": "strip",
-   "start": 28.5787,
-   "end": 28.6137
+   "start": 28.5767,
+   "end": 28.6117
   },
   {
    "scene": "tijera",
    "id": "tijera-027",
    "gid": "strip",
-   "start": 28.638,
-   "end": 28.673
+   "start": 28.636,
+   "end": 28.671
   },
   {
    "scene": "tijera",
    "id": "tijera-028",
    "gid": "strip",
-   "start": 28.6972,
-   "end": 28.7322
+   "start": 28.6952,
+   "end": 28.7302
   },
   {
    "scene": "tijera",
    "id": "tijera-029",
    "gid": "strip",
-   "start": 28.7565,
-   "end": 28.7915
+   "start": 28.7545,
+   "end": 28.7895
   },
   {
    "scene": "tijera",
    "id": "tijera-030",
    "gid": "strip",
-   "start": 28.8157,
-   "end": 28.8507
+   "start": 28.8137,
+   "end": 28.8487
   },
   {
    "scene": "tijera",
    "id": "tijera-031",
    "gid": "d15",
-   "start": 28.9089,
-   "end": 29.029
+   "start": 28.9069,
+   "end": 29.027
   },
   {
    "scene": "tijera",
    "id": "tijera-032",
    "gid": "d15",
-   "start": 29.0533,
-   "end": 29.1042
+   "start": 29.0513,
+   "end": 29.1016
   },
   {
    "scene": "tijera",
    "id": "tijera-033",
    "gid": "d15",
-   "start": 29.1285,
-   "end": 29.2325
+   "start": 29.1259,
+   "end": 29.228
   },
   {
    "scene": "tijera",
    "id": "tijera-034",
    "gid": "strip",
-   "start": 29.2907,
-   "end": 29.3728
+   "start": 29.2862,
+   "end": 29.3683
   },
   {
    "scene": "tijera",
    "id": "tijera-035",
    "gid": "strip",
-   "start": 29.431,
-   "end": 29.5101
+   "start": 29.4265,
+   "end": 29.5056
   },
   {
    "scene": "tijera",
    "id": "tijera-036",
    "gid": "scissors",
-   "start": 29.5683,
-   "end": 29.6137
+   "start": 29.5638,
+   "end": 29.6092
   },
   {
    "scene": "tijera",
    "id": "tijera-037",
    "gid": "scissors",
-   "start": 29.6719,
-   "end": 29.7172
+   "start": 29.6674,
+   "end": 29.7127
   },
   {
    "scene": "tijera",
    "id": "tijera-038",
    "gid": "scissors",
-   "start": 29.7754,
-   "end": 29.8104
+   "start": 29.7709,
+   "end": 29.8059
   },
   {
    "scene": "tijera",
    "id": "tijera-039",
    "gid": "scissors",
-   "start": 29.8686,
-   "end": 29.9036
+   "start": 29.8641,
+   "end": 29.8991
   },
   {
    "scene": "tijera",
@@ -1657,147 +1657,147 @@
    "id": "tijera-044",
    "gid": "lbl-teresa",
    "start": 32.6233,
-   "end": 32.7074
+   "end": 32.7076
   },
   {
    "scene": "tijera",
    "id": "tijera-045",
    "gid": "lbl-teresa",
-   "start": 32.7316,
-   "end": 32.7666
+   "start": 32.7319,
+   "end": 32.7669
   },
   {
    "scene": "tijera",
    "id": "tijera-046",
    "gid": "lbl-teresa",
-   "start": 32.7909,
-   "end": 32.8447
+   "start": 32.7911,
+   "end": 32.8451
   },
   {
    "scene": "tijera",
    "id": "tijera-047",
    "gid": "lbl-teresa",
-   "start": 32.869,
-   "end": 32.904
+   "start": 32.8694,
+   "end": 32.9044
   },
   {
    "scene": "tijera",
    "id": "tijera-048",
    "gid": "lbl-teresa",
-   "start": 32.9282,
-   "end": 32.9675
+   "start": 32.9286,
+   "end": 32.9669
   },
   {
    "scene": "tijera",
    "id": "tijera-049",
    "gid": "lbl-teresa",
-   "start": 32.9917,
-   "end": 33.0298
+   "start": 32.9912,
+   "end": 33.029
   },
   {
    "scene": "tijera",
    "id": "tijera-050",
    "gid": "lbl-teresa",
-   "start": 33.0541,
-   "end": 33.0891
+   "start": 33.0533,
+   "end": 33.0883
   },
   {
    "scene": "tijera",
    "id": "tijera-051",
    "gid": "lbl-teresa",
-   "start": 33.1133,
-   "end": 33.1483
+   "start": 33.1125,
+   "end": 33.1475
   },
   {
    "scene": "tijera",
    "id": "tijera-052",
    "gid": "lbl-teresa",
-   "start": 33.1726,
-   "end": 33.2261
+   "start": 33.1718,
+   "end": 33.2257
   },
   {
    "scene": "tijera",
    "id": "tijera-053",
    "gid": "lbl-teresa",
-   "start": 33.2504,
-   "end": 33.2854
+   "start": 33.2499,
+   "end": 33.2849
   },
   {
    "scene": "tijera",
    "id": "tijera-054",
    "gid": "lbl-teresa",
-   "start": 33.3096,
-   "end": 33.3446
+   "start": 33.3092,
+   "end": 33.3442
   },
   {
    "scene": "tijera",
    "id": "tijera-055",
    "gid": "lbl-teresa",
-   "start": 33.3689,
-   "end": 33.4451
+   "start": 33.3684,
+   "end": 33.4447
   },
   {
    "scene": "tijera",
    "id": "tijera-056",
    "gid": "lbl-teresa",
-   "start": 33.4693,
-   "end": 33.5043
+   "start": 33.4689,
+   "end": 33.5039
   },
   {
    "scene": "tijera",
    "id": "tijera-057",
    "gid": "lbl-teresa",
-   "start": 33.5286,
-   "end": 33.5636
+   "start": 33.5282,
+   "end": 33.5632
   },
   {
    "scene": "tijera",
    "id": "tijera-058",
    "gid": "lbl-teresa",
-   "start": 33.5878,
-   "end": 33.6646
+   "start": 33.5874,
+   "end": 33.6637
   },
   {
    "scene": "tijera",
    "id": "tijera-059",
    "gid": "lbl-teresa",
-   "start": 33.6888,
-   "end": 33.754
+   "start": 33.6879,
+   "end": 33.7536
   },
   {
    "scene": "tijera",
    "id": "tijera-060",
    "gid": "lbl-teresa",
-   "start": 33.7783,
-   "end": 33.8133
+   "start": 33.7779,
+   "end": 33.8129
   },
   {
    "scene": "tijera",
    "id": "tijera-061",
    "gid": "lbl-teresa",
-   "start": 33.8375,
-   "end": 33.8911
+   "start": 33.8371,
+   "end": 33.8899
   },
   {
    "scene": "tijera",
    "id": "tijera-062",
    "gid": "arrow-4",
-   "start": 33.9493,
-   "end": 34.3684
+   "start": 33.9481,
+   "end": 34.3673
   },
   {
    "scene": "tijera",
    "id": "tijera-063",
    "gid": "arrow-4",
-   "start": 34.4266,
-   "end": 34.4938
+   "start": 34.4255,
+   "end": 34.4926
   },
   {
    "scene": "tijera",
    "id": "tijera-064",
    "gid": "ring15",
-   "start": 34.552,
-   "end": 34.8362
+   "start": 34.5508,
+   "end": 34.8351
   },
   {
    "scene": "mapa",
@@ -1860,196 +1860,196 @@
    "id": "mapa-008",
    "gid": "lbl-1752",
    "start": 37.581,
-   "end": 37.6526
+   "end": 37.6522
   },
   {
    "scene": "mapa",
    "id": "mapa-009",
    "gid": "lbl-1752",
-   "start": 37.6731,
-   "end": 37.7342
+   "start": 37.6727,
+   "end": 37.7334
   },
   {
    "scene": "mapa",
    "id": "mapa-010",
    "gid": "lbl-1752",
-   "start": 37.7547,
-   "end": 37.7912
+   "start": 37.7539,
+   "end": 37.7908
   },
   {
    "scene": "mapa",
    "id": "mapa-011",
    "gid": "lbl-1752",
-   "start": 37.8117,
-   "end": 37.9606
+   "start": 37.8113,
+   "end": 37.9604
   },
   {
    "scene": "mapa",
    "id": "mapa-012",
    "gid": "lbl-1752",
-   "start": 37.9811,
-   "end": 38.118
+   "start": 37.9809,
+   "end": 38.1193
   },
   {
    "scene": "mapa",
    "id": "mapa-013",
    "gid": "lbl-gb",
-   "start": 38.1385,
-   "end": 38.2055
+   "start": 38.1398,
+   "end": 38.2073
   },
   {
    "scene": "mapa",
    "id": "mapa-014",
    "gid": "lbl-gb",
-   "start": 38.226,
-   "end": 38.261
+   "start": 38.2278,
+   "end": 38.2628
   },
   {
    "scene": "mapa",
    "id": "mapa-015",
    "gid": "lbl-gb",
-   "start": 38.2815,
-   "end": 38.3165
+   "start": 38.2833,
+   "end": 38.3183
   },
   {
    "scene": "mapa",
    "id": "mapa-016",
    "gid": "lbl-gb",
-   "start": 38.337,
-   "end": 38.372
+   "start": 38.3388,
+   "end": 38.3738
   },
   {
    "scene": "mapa",
    "id": "mapa-017",
    "gid": "lbl-gb",
-   "start": 38.3925,
-   "end": 38.4275
+   "start": 38.3943,
+   "end": 38.4293
   },
   {
    "scene": "mapa",
    "id": "mapa-018",
    "gid": "lbl-gb",
-   "start": 38.448,
-   "end": 38.4926
+   "start": 38.4498,
+   "end": 38.4954
   },
   {
    "scene": "mapa",
    "id": "mapa-019",
    "gid": "lbl-gb",
-   "start": 38.5131,
-   "end": 38.5481
+   "start": 38.5159,
+   "end": 38.5509
   },
   {
    "scene": "mapa",
    "id": "mapa-020",
    "gid": "lbl-gb",
-   "start": 38.5686,
-   "end": 38.6036
+   "start": 38.5714,
+   "end": 38.6064
   },
   {
    "scene": "mapa",
    "id": "mapa-021",
    "gid": "lbl-gb",
-   "start": 38.6241,
-   "end": 38.6591
+   "start": 38.6269,
+   "end": 38.6619
   },
   {
    "scene": "mapa",
    "id": "mapa-022",
    "gid": "lbl-gb",
-   "start": 38.6796,
-   "end": 38.7146
+   "start": 38.6824,
+   "end": 38.7174
   },
   {
    "scene": "mapa",
    "id": "mapa-023",
    "gid": "lbl-gb",
-   "start": 38.7351,
-   "end": 38.7797
+   "start": 38.7379,
+   "end": 38.7827
   },
   {
    "scene": "mapa",
    "id": "mapa-024",
    "gid": "lbl-gb",
-   "start": 38.8002,
-   "end": 38.8352
+   "start": 38.8032,
+   "end": 38.8382
   },
   {
    "scene": "mapa",
    "id": "mapa-025",
    "gid": "lbl-gb",
-   "start": 38.8557,
-   "end": 38.8907
+   "start": 38.8587,
+   "end": 38.8937
   },
   {
    "scene": "mapa",
    "id": "mapa-026",
    "gid": "lbl-gb",
-   "start": 38.9112,
-   "end": 38.9758
+   "start": 38.9142,
+   "end": 38.9792
   },
   {
    "scene": "mapa",
    "id": "mapa-027",
    "gid": "lbl-gb",
-   "start": 38.9963,
-   "end": 39.0313
+   "start": 38.9997,
+   "end": 39.0347
   },
   {
    "scene": "mapa",
    "id": "mapa-028",
    "gid": "lbl-gb",
-   "start": 39.0518,
-   "end": 39.0868
+   "start": 39.0552,
+   "end": 39.0902
   },
   {
    "scene": "mapa",
    "id": "mapa-029",
    "gid": "lbl-gb",
-   "start": 39.1073,
-   "end": 39.1423
+   "start": 39.1107,
+   "end": 39.1457
   },
   {
    "scene": "mapa",
    "id": "mapa-030",
    "gid": "lbl-gb",
-   "start": 39.1628,
-   "end": 39.2083
+   "start": 39.1662,
+   "end": 39.2113
   },
   {
    "scene": "mapa",
    "id": "mapa-031",
    "gid": "lbl-gb",
-   "start": 39.2288,
-   "end": 39.2638
+   "start": 39.2318,
+   "end": 39.2668
   },
   {
    "scene": "mapa",
    "id": "mapa-032",
    "gid": "lbl-gb",
-   "start": 39.2843,
-   "end": 39.3193
+   "start": 39.2873,
+   "end": 39.3223
   },
   {
    "scene": "mapa",
    "id": "mapa-033",
    "gid": "lbl-gb",
-   "start": 39.3398,
-   "end": 39.3748
+   "start": 39.3428,
+   "end": 39.3778
   },
   {
    "scene": "mapa",
    "id": "mapa-034",
    "gid": "lbl-gb",
-   "start": 39.3953,
-   "end": 39.4303
+   "start": 39.3983,
+   "end": 39.4333
   },
   {
    "scene": "mapa",
    "id": "mapa-035",
    "gid": "lbl-gb",
-   "start": 39.4508,
-   "end": 39.4961
+   "start": 39.4538,
+   "end": 39.4985
   },
   {
    "scene": "despierta",
@@ -2147,490 +2147,490 @@
    "id": "despierta-013",
    "gid": "lbl-5-14",
    "start": 42.98,
-   "end": 43.0271
+   "end": 43.0277
   },
   {
    "scene": "despierta",
    "id": "despierta-014",
    "gid": "lbl-5-14",
-   "start": 43.0513,
-   "end": 43.1281
+   "start": 43.052,
+   "end": 43.1293
   },
   {
    "scene": "despierta",
    "id": "despierta-015",
    "gid": "lbl-5-14",
-   "start": 43.1523,
-   "end": 43.2643
+   "start": 43.1535,
+   "end": 43.2632
   },
   {
    "scene": "despierta",
    "id": "despierta-016",
    "gid": "lbl-5-14",
-   "start": 43.2886,
-   "end": 43.3361
+   "start": 43.2874,
+   "end": 43.3343
   },
   {
    "scene": "despierta",
    "id": "despierta-017",
    "gid": "lbl-5-14",
-   "start": 43.3604,
-   "end": 43.4886
+   "start": 43.3586,
+   "end": 43.4867
   },
   {
    "scene": "despierta",
    "id": "despierta-018",
    "gid": "lbl-5-14",
-   "start": 43.5128,
-   "end": 43.5478
+   "start": 43.5109,
+   "end": 43.5459
   },
   {
    "scene": "despierta",
    "id": "despierta-019",
    "gid": "lbl-5-14",
-   "start": 43.5721,
-   "end": 43.6497
+   "start": 43.5702,
+   "end": 43.6469
   },
   {
    "scene": "despierta",
    "id": "despierta-020",
    "gid": "lbl-5-14",
-   "start": 43.6739,
-   "end": 43.721
+   "start": 43.6712,
+   "end": 43.718
   },
   {
    "scene": "despierta",
    "id": "despierta-021",
    "gid": "lbl-5-14",
-   "start": 43.7452,
-   "end": 43.8069
+   "start": 43.7423,
+   "end": 43.8033
   },
   {
    "scene": "despierta",
    "id": "despierta-022",
    "gid": "lbl-5-14",
-   "start": 43.8311,
-   "end": 43.903
+   "start": 43.8275,
+   "end": 43.8995
   },
   {
    "scene": "despierta",
    "id": "despierta-023",
    "gid": "lbl-5-14",
-   "start": 43.9273,
-   "end": 43.974
+   "start": 43.9238,
+   "end": 43.9712
   },
   {
    "scene": "despierta",
    "id": "despierta-024",
    "gid": "lbl-5-14",
-   "start": 43.9982,
-   "end": 44.0458
+   "start": 43.9955,
+   "end": 44.0421
   },
   {
    "scene": "despierta",
    "id": "despierta-025",
    "gid": "lbl-5-14",
-   "start": 44.07,
-   "end": 44.1475
+   "start": 44.0664,
+   "end": 44.1437
   },
   {
    "scene": "despierta",
    "id": "despierta-026",
    "gid": "lbl-5-14",
-   "start": 44.1718,
-   "end": 44.2816
+   "start": 44.1679,
+   "end": 44.2778
   },
   {
    "scene": "despierta",
    "id": "despierta-027",
    "gid": "lbl-5-14",
-   "start": 44.3059,
-   "end": 44.4023
+   "start": 44.3021,
+   "end": 44.3995
   },
   {
    "scene": "despierta",
    "id": "despierta-028",
    "gid": "lbl-5-14",
-   "start": 44.4265,
-   "end": 44.5035
+   "start": 44.4237,
+   "end": 44.5017
   },
   {
    "scene": "despierta",
    "id": "despierta-029",
    "gid": "lbl-5-14",
-   "start": 44.5278,
-   "end": 44.5826
+   "start": 44.526,
+   "end": 44.5802
   },
   {
    "scene": "despierta",
    "id": "despierta-030",
    "gid": "lbl-5-14",
-   "start": 44.6069,
-   "end": 44.6419
+   "start": 44.6045,
+   "end": 44.6395
   },
   {
    "scene": "despierta",
    "id": "despierta-031",
    "gid": "lbl-5-14",
-   "start": 44.6661,
-   "end": 44.7213
+   "start": 44.6637,
+   "end": 44.7192
   },
   {
    "scene": "despierta",
    "id": "despierta-032",
    "gid": "lbl-5-14",
-   "start": 44.7455,
-   "end": 44.7805
+   "start": 44.7435,
+   "end": 44.7785
   },
   {
    "scene": "despierta",
    "id": "despierta-033",
    "gid": "lbl-5-14",
-   "start": 44.8048,
-   "end": 44.8512
+   "start": 44.8027,
+   "end": 44.8496
   },
   {
    "scene": "despierta",
    "id": "despierta-034",
    "gid": "lbl-5-14",
-   "start": 44.8755,
-   "end": 44.9532
+   "start": 44.8739,
+   "end": 44.9508
   },
   {
    "scene": "despierta",
    "id": "despierta-035",
    "gid": "lbl-5-14",
-   "start": 44.9775,
-   "end": 45.0125
+   "start": 44.9751,
+   "end": 45.0101
   },
   {
    "scene": "despierta",
    "id": "despierta-036",
    "gid": "lbl-5-14",
-   "start": 45.0367,
-   "end": 45.0717
+   "start": 45.0343,
+   "end": 45.0693
   },
   {
    "scene": "despierta",
    "id": "despierta-037",
    "gid": "lbl-5-14",
-   "start": 45.096,
-   "end": 45.2067
+   "start": 45.0936,
+   "end": 45.2041
   },
   {
    "scene": "despierta",
    "id": "despierta-038",
    "gid": "strike",
-   "start": 45.2649,
-   "end": 45.9134
+   "start": 45.2623,
+   "end": 45.9109
   },
   {
    "scene": "despierta",
    "id": "despierta-039",
    "gid": "lbl-nunca",
-   "start": 45.9377,
-   "end": 45.9727
+   "start": 45.9351,
+   "end": 45.9701
   },
   {
    "scene": "despierta",
    "id": "despierta-040",
    "gid": "lbl-nunca",
-   "start": 45.9969,
-   "end": 46.0454
+   "start": 45.9944,
+   "end": 46.0429
   },
   {
    "scene": "despierta",
    "id": "despierta-041",
    "gid": "lbl-nunca",
-   "start": 46.0696,
-   "end": 46.1184
+   "start": 46.0671,
+   "end": 46.116
   },
   {
    "scene": "despierta",
    "id": "despierta-042",
    "gid": "lbl-nunca",
-   "start": 46.1427,
-   "end": 46.1777
+   "start": 46.1402,
+   "end": 46.1752
   },
   {
    "scene": "despierta",
    "id": "despierta-043",
    "gid": "lbl-nunca",
-   "start": 46.2019,
-   "end": 46.2369
+   "start": 46.1995,
+   "end": 46.2345
   },
   {
    "scene": "despierta",
    "id": "despierta-044",
    "gid": "lbl-nunca",
-   "start": 46.2612,
-   "end": 46.3096
+   "start": 46.2587,
+   "end": 46.3075
   },
   {
    "scene": "despierta",
    "id": "despierta-045",
    "gid": "lbl-nunca",
-   "start": 46.3339,
-   "end": 46.4021
+   "start": 46.3317,
+   "end": 46.3999
   },
   {
    "scene": "despierta",
    "id": "despierta-046",
    "gid": "lbl-nunca",
-   "start": 46.4264,
-   "end": 46.4614
+   "start": 46.4241,
+   "end": 46.4591
   },
   {
    "scene": "despierta",
    "id": "despierta-047",
    "gid": "lbl-nunca",
-   "start": 46.4856,
-   "end": 46.5543
+   "start": 46.4834,
+   "end": 46.5515
   },
   {
    "scene": "despierta",
    "id": "despierta-048",
    "gid": "lbl-nunca",
-   "start": 46.5785,
-   "end": 46.6755
+   "start": 46.5757,
+   "end": 46.6734
   },
   {
    "scene": "despierta",
    "id": "despierta-049",
    "gid": "lbl-nunca",
-   "start": 46.6997,
-   "end": 46.7348
+   "start": 46.6976,
+   "end": 46.7328
   },
   {
    "scene": "despierta",
    "id": "despierta-050",
    "gid": "lbl-nunca",
-   "start": 46.759,
-   "end": 46.794
+   "start": 46.757,
+   "end": 46.792
   },
   {
    "scene": "despierta",
    "id": "despierta-051",
    "gid": "lbl-nunca",
-   "start": 46.8183,
-   "end": 46.8533
+   "start": 46.8163,
+   "end": 46.8513
   },
   {
    "scene": "despierta",
    "id": "despierta-052",
    "gid": "lbl-nunca",
-   "start": 46.8775,
-   "end": 46.9125
+   "start": 46.8755,
+   "end": 46.9105
   },
   {
    "scene": "despierta",
    "id": "despierta-053",
    "gid": "lbl-nunca",
-   "start": 46.9368,
-   "end": 47.0198
+   "start": 46.9348,
+   "end": 47.0174
   },
   {
    "scene": "despierta",
    "id": "despierta-054",
    "gid": "lbl-nunca",
-   "start": 47.0441,
-   "end": 47.0916
+   "start": 47.0416,
+   "end": 47.0888
   },
   {
    "scene": "despierta",
    "id": "despierta-055",
    "gid": "lbl-nunca",
-   "start": 47.1158,
-   "end": 47.1508
+   "start": 47.113,
+   "end": 47.148
   },
   {
    "scene": "despierta",
    "id": "despierta-056",
    "gid": "lbl-nunca",
-   "start": 47.1751,
-   "end": 47.2101
+   "start": 47.1723,
+   "end": 47.2073
   },
   {
    "scene": "despierta",
    "id": "despierta-057",
    "gid": "lbl-nunca",
-   "start": 47.2343,
-   "end": 47.2693
+   "start": 47.2315,
+   "end": 47.2665
   },
   {
    "scene": "despierta",
    "id": "despierta-058",
    "gid": "lbl-nunca",
-   "start": 47.2936,
-   "end": 47.3903
+   "start": 47.2908,
+   "end": 47.3877
   },
   {
    "scene": "despierta",
    "id": "despierta-059",
    "gid": "lbl-nunca",
-   "start": 47.4145,
-   "end": 47.4495
+   "start": 47.412,
+   "end": 47.447
   },
   {
    "scene": "despierta",
    "id": "despierta-060",
    "gid": "lbl-nunca",
-   "start": 47.4738,
-   "end": 47.5088
+   "start": 47.4712,
+   "end": 47.5062
   },
   {
    "scene": "despierta",
    "id": "despierta-061",
    "gid": "lbl-nunca",
-   "start": 47.533,
-   "end": 47.6175
+   "start": 47.5305,
+   "end": 47.6154
   },
   {
    "scene": "despierta",
    "id": "despierta-062",
    "gid": "lbl-nunca",
-   "start": 47.6418,
-   "end": 47.6768
+   "start": 47.6397,
+   "end": 47.6747
   },
   {
    "scene": "despierta",
    "id": "despierta-063",
    "gid": "lbl-nunca",
-   "start": 47.701,
-   "end": 47.7497
+   "start": 47.6989,
+   "end": 47.7483
   },
   {
    "scene": "despierta",
    "id": "despierta-064",
    "gid": "leaf15b",
-   "start": 47.8079,
-   "end": 48.2136
+   "start": 47.8065,
+   "end": 48.2122
   },
   {
    "scene": "despierta",
    "id": "despierta-065",
    "gid": "leaf15b",
-   "start": 48.2718,
-   "end": 48.3715
+   "start": 48.2704,
+   "end": 48.3701
   },
   {
    "scene": "despierta",
    "id": "despierta-066",
    "gid": "leaf15b",
-   "start": 48.4297,
-   "end": 48.4647
+   "start": 48.4283,
+   "end": 48.4633
   },
   {
    "scene": "despierta",
    "id": "despierta-067",
    "gid": "leaf15b",
-   "start": 48.5229,
-   "end": 48.5579
+   "start": 48.5215,
+   "end": 48.5565
   },
   {
    "scene": "despierta",
    "id": "despierta-068",
    "gid": "lbl-vie2",
-   "start": 48.5821,
-   "end": 48.6171
+   "start": 48.5808,
+   "end": 48.6158
   },
   {
    "scene": "despierta",
    "id": "despierta-069",
    "gid": "lbl-vie2",
-   "start": 48.6414,
-   "end": 48.6764
+   "start": 48.64,
+   "end": 48.675
   },
   {
    "scene": "despierta",
    "id": "despierta-070",
    "gid": "lbl-vie2",
-   "start": 48.7006,
-   "end": 48.7356
+   "start": 48.6993,
+   "end": 48.7343
   },
   {
    "scene": "despierta",
    "id": "despierta-071",
    "gid": "lbl-vie2",
-   "start": 48.7599,
-   "end": 48.7949
+   "start": 48.7585,
+   "end": 48.7935
   },
   {
    "scene": "despierta",
    "id": "despierta-072",
    "gid": "lbl-vie2",
-   "start": 48.8191,
-   "end": 48.8885
+   "start": 48.8178,
+   "end": 48.8875
   },
   {
    "scene": "despierta",
    "id": "despierta-073",
    "gid": "lbl-vie2",
-   "start": 48.9128,
-   "end": 48.9478
+   "start": 48.9117,
+   "end": 48.9467
   },
   {
    "scene": "despierta",
    "id": "despierta-074",
    "gid": "lbl-vie2",
-   "start": 48.972,
-   "end": 49.007
+   "start": 48.971,
+   "end": 49.006
   },
   {
    "scene": "despierta",
    "id": "despierta-075",
    "gid": "lbl-vie2",
-   "start": 49.0313,
-   "end": 49.0663
+   "start": 49.0302,
+   "end": 49.0652
   },
   {
    "scene": "despierta",
    "id": "despierta-076",
    "gid": "lbl-vie2",
-   "start": 49.0905,
-   "end": 49.1256
+   "start": 49.0895,
+   "end": 49.125
   },
   {
    "scene": "despierta",
    "id": "despierta-077",
    "gid": "lbl-vie2",
-   "start": 49.1498,
-   "end": 49.2187
+   "start": 49.1493,
+   "end": 49.2186
   },
   {
    "scene": "despierta",
    "id": "despierta-078",
    "gid": "lbl-vie2",
-   "start": 49.243,
-   "end": 49.3037
+   "start": 49.2429,
+   "end": 49.3039
   },
   {
    "scene": "despierta",
    "id": "despierta-079",
    "gid": "n15b",
-   "start": 49.3279,
-   "end": 49.4587
+   "start": 49.3281,
+   "end": 49.4581
   },
   {
    "scene": "despierta",
    "id": "despierta-080",
    "gid": "n15b",
-   "start": 49.4829,
-   "end": 49.7525
+   "start": 49.4823,
+   "end": 49.7522
   },
   {
    "scene": "despierta",
    "id": "despierta-081",
    "gid": "lbl-q",
-   "start": 49.7767,
-   "end": 49.8689
+   "start": 49.7764,
+   "end": 49.8691
   },
   {
    "scene": "despierta",
    "id": "despierta-082",
    "gid": "lbl-q",
-   "start": 49.8931,
-   "end": 49.9281
+   "start": 49.8933,
+   "end": 49.9283
   }
  ],
  "drags": [
