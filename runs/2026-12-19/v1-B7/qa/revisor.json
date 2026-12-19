@@ -1,0 +1,19 @@
+{
+  "veredicto": "SI",
+  "bloqueantes": [],
+  "menores": [
+    "Gancho 3,0-6,0 s: el cartel '1903' cuelga con un hilo justo sobre el fuselaje del avión de pasajeros moderno, así que puede leerse como si el jet fuera 'de 1903'; el Flyer real es el dibujito diminuto a los pies del narrador (~80 px de ancho), que en el teléfono casi no se reconoce (qa/revisor/combo1.png, sheet_00s.png).",
+    "Gancho: 'más corto que las alas de un avión de pasajeros' sin decir 'grande': es cierto para el jumbo de 4 motores que se dibuja (747: 59,6-68,4 m contra 36,6 m del vuelo), pero no para un 737/A320 (~34-36 m). En b5 la narración ya dice 'grande'.",
+    "23-24,5 s: la línea de distancia en la arena crece, pero no aparece el número '37 m' (solo '12 S'); el dato queda solo en voz y subtítulo (qa/revisor/combo3.png).",
+    "Final 48,8-53,3 s: la caja del tipeo 'TODO GRAN VUELO EMPIEZA CORTO.' tapa la mitad de arriba del reloj (se ve solo la parte amarilla) (sheet_48s.png).",
+    "47,6-48,3 s: en el gesto de duda, el brazo de Wilbur cruza por delante del torso de Orville (strip_question_46.9-48.4.png).",
+    "Subtítulos c08 'Diecisiete' (6,45 s) y c25 'Recorrió' (22,65 s) parecen entrar ~0,2-0,3 s después de la voz según el stem; 'novecientos tres.' (c11) entra 0,25 s después según words.json. '¿Te hubieras' dura 0,38 s."
+  ],
+  "no_verificado": [
+    "Escucha a 1x: voz, efectos y fin sin música (solo medí: -14,1 LUFS, true peak -1,7 dBFS, sin saturación, silencios cortos entre frases y 3,1 s de silencio al final tras el tipeo).",
+    "Visionado a 1x: fluidez del despegue y del vuelco, ritmo y lectura de subtítulos cortos.",
+    "Derechos de audio (pendientes en qa/b7-final-v1/review-revisor.json; declarados CC0 de la biblioteca de la skill y voz TTS propia, no re-verificados).",
+    "b7-review check con review-revisor.json falla con 'full-speed whole-film playback remains pending' (requiere visionado/escucha humana a 1x); solo completé reviewer, reference_match y captions_semantics_sync. review.json original sin tocar. Salida: qa/revisor/b7-check-revisor.out."
+  ],
+  "resumen_para_el_usuario": "Los datos están bien según NPS y Smithsonian: 17/12/1903 en Kitty Hawk, 12 s y unos 37 m, cuatro vuelos, el último de Wilbur de 59 s y unos 260 m, y la ráfaga que volcó y rompió el avión. El dibujo está al nivel de los B7 aprobados; lo más flojo es el gancho, donde el cartel '1903' queda colgado sobre el avión moderno y el Flyer real se ve chiquito. Falta que lo mires y escuches a velocidad normal en el portal."
+}

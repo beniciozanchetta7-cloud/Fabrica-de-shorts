@@ -1,0 +1,340 @@
+{
+  "schema": 1,
+  "style": "B7",
+  "evidence_sha256": "02f147e997bf028aa3ff33c8b83e6162e6077b3ffae623968b3bed4b86f29eb8",
+  "reviewer": {
+    "id": "fabrica-revisor-independiente",
+    "method": "Hojas de cuadros cada 0,5 s de todo el MP4 final (qa/revisor/sheet_*.png), tiras a 4-8 fps del testigo (7-9,5 s), despegue (18,4-20,8 s), vuelco (37,4-39,9 s) y pregunta final (46,9-48,4 s), cuadros sueltos a resolución completa (qa/revisor/f_*.png, combo1-3.png); ebur128/astats/silencedetect sobre el MP4 y el stem de voz; captions de b7-plan.json contra audio/words.json; datos contra NPS/Smithsonian (WebFetch/WebSearch). Sin reproducción a 1x ni escucha.",
+    "independent": true,
+    "limitations": "No puedo reproducir a 1x en tiempo real ni escuchar. full_playback, full_listening, principal_motion, geometry_contact, continuity_story, sound_mix_rights y ending quedan pending; derechos de audio no re-verificados."
+  },
+  "full_playback": {
+    "status": "pending",
+    "observations": [
+      {
+        "time": 0.0,
+        "detail": "Pending: solo cuadros cada 0,5 s y tiras a 4-8 fps; sin reproducción continua a 1x (qa/revisor/sheet_00s.png .. sheet_48s.png)",
+        "evidence_ids": [
+          "final-video"
+        ]
+      }
+    ],
+    "speed": 1,
+    "ranges": []
+  },
+  "full_listening": {
+    "status": "pending",
+    "observations": [
+      {
+        "time": 0.0,
+        "detail": "Pending: el revisor no puede escuchar. Medido: I=-14,1 LUFS, true peak -1,7 dBFS, LRA 4,3 LU, flat factor 0; silencios solo entre frases (<0,6 s) y 50,7-53,8 s tras el tipeo final (sin música, user_waived).",
+        "evidence_ids": [
+          "final-video",
+          "narrator"
+        ]
+      }
+    ],
+    "speed": 1,
+    "ranges": []
+  },
+  "checks": {
+    "reference_match": {
+      "status": "pass",
+      "observations": [
+        {
+          "time": 1.0,
+          "detail": "Narrador stickman con gorro teal, grilla 6x nítida, playa nocturna con paleta coherente con v2-B7 2026-12-16 (qa/revisor/sheet_00s.png)",
+          "evidence_ids": [
+            "hook"
+          ]
+        },
+        {
+          "time": 8.4,
+          "detail": "Playa con cartel 17 DIC 1903 / KITTY HAWK legibles y tres testigos; el de la izquierda señala el poste (qa/revisor/strip_testigo_7.0-9.5.png)",
+          "evidence_ids": [
+            "beach"
+          ]
+        },
+        {
+          "time": 14.0,
+          "detail": "Flyer biplano de madera/tela con Orville (sombrero marrón) acostado boca abajo en el ala inferior y Wilbur (sombrero gris) junto a la punta del ala (combo1.png)",
+          "evidence_ids": [
+            "launch"
+          ]
+        },
+        {
+          "time": 19.5,
+          "detail": "Despegue: el avión se eleva, Wilbur levanta los brazos y sale; contador 0→12 S (strip_despegue_18.4-20.8_8fps.png)",
+          "evidence_ids": [
+            "flight"
+          ]
+        },
+        {
+          "time": 26.8,
+          "detail": "Gag: avión de pasajeros de 4 motores con líneas punteadas desde las puntas de ala más anchas que la línea entre los hermanos (combo2.png)",
+          "evidence_ids": [
+            "gag"
+          ]
+        },
+        {
+          "time": 30.5,
+          "detail": "Marcas de conteo en la arena y cartel 4 VUELOS (sheet_24s.png)",
+          "evidence_ids": [
+            "tally"
+          ]
+        },
+        {
+          "time": 33.0,
+          "detail": "Piloto del 4.º vuelo con sombrero gris (Wilbur), contador 59 S y metros hasta ~260 (sheet_32s.png)",
+          "evidence_ids": [
+            "wilbur"
+          ]
+        },
+        {
+          "time": 38.4,
+          "detail": "Nube enojada sopla; el avión se levanta, da vueltas y cae roto en piezas (strip_vuelco_37.4-39.9_8fps.png)",
+          "evidence_ids": [
+            "gust"
+          ]
+        },
+        {
+          "time": 44.5,
+          "detail": "Reloj circular que se llena y cartel MENOS DE 2 MIN junto al avión roto (sheet_40s.png)",
+          "evidence_ids": [
+            "total"
+          ]
+        },
+        {
+          "time": 47.8,
+          "detail": "Hermanos con gesto de duda y signo de pregunta (strip_question_46.9-48.4.png)",
+          "evidence_ids": [
+            "question"
+          ]
+        },
+        {
+          "time": 50.0,
+          "detail": "Tipeo bitmap en caja navy 'TODO GRAN VUELO / EMPIEZA CORTO.' con escena atenuada y fundido a negro (sheet_48s.png)",
+          "evidence_ids": [
+            "ending"
+          ]
+        }
+      ]
+    },
+    "principal_motion": {
+      "status": "pending",
+      "observations": []
+    },
+    "geometry_contact": {
+      "status": "pending",
+      "observations": []
+    },
+    "continuity_story": {
+      "status": "pending",
+      "observations": []
+    },
+    "captions_semantics_sync": {
+      "status": "pass",
+      "observations": [
+        {
+          "time": 0.0,
+          "detail": "53 subtítulos de una línea; bounds medidos máx. 234-846 px (612/1080 = 56,7%, márgenes >= 21,7%), todos centrados en x=540, banda y=1356-1416 fija. Texto completo igual a la narración. Inicio de cue = palabra en words.json salvo c08 (+0,19), c11 (+0,25), c25 (+0,11), c33 (+0,51 vs whisper, pero la voz real retoma ~28,88 s tras silencio, sincronizado).",
+          "evidence_ids": [
+            "c01"
+          ]
+        },
+        {
+          "time": 6.45,
+          "detail": "c08 'Diecisiete' y c25 'Recorrió' (22,65) parecen arrancar ~0,2-0,3 s después de la voz según el stem; confirmar a 1x.",
+          "evidence_ids": [
+            "c08",
+            "c25"
+          ]
+        },
+        {
+          "time": 47.12,
+          "detail": "'¿Te hubieras' dura 0,38 s: lectura justa a 1x.",
+          "evidence_ids": [
+            "c52"
+          ]
+        }
+      ]
+    },
+    "sound_mix_rights": {
+      "status": "pending",
+      "observations": []
+    },
+    "ending": {
+      "status": "pending",
+      "observations": []
+    }
+  },
+  "audio_rights": [
+    {
+      "id": "narrator",
+      "status": "pending",
+      "source": "",
+      "license_or_permission": "",
+      "attribution": "",
+      "reason": ""
+    },
+    {
+      "id": "ending-keys",
+      "status": "pending",
+      "source": "",
+      "license_or_permission": "",
+      "attribution": "",
+      "reason": ""
+    },
+    {
+      "id": "foley-footstep-snow-000",
+      "status": "pending",
+      "source": "",
+      "license_or_permission": "",
+      "attribution": "",
+      "reason": ""
+    },
+    {
+      "id": "foley-footstep-snow-001",
+      "status": "pending",
+      "source": "",
+      "license_or_permission": "",
+      "attribution": "",
+      "reason": ""
+    },
+    {
+      "id": "foley-footstep-snow-002",
+      "status": "pending",
+      "source": "",
+      "license_or_permission": "",
+      "attribution": "",
+      "reason": ""
+    },
+    {
+      "id": "foley-footstep-snow-003",
+      "status": "pending",
+      "source": "",
+      "license_or_permission": "",
+      "attribution": "",
+      "reason": ""
+    },
+    {
+      "id": "foley-impactplank-medium-000",
+      "status": "pending",
+      "source": "",
+      "license_or_permission": "",
+      "attribution": "",
+      "reason": ""
+    },
+    {
+      "id": "foley-impactplank-medium-001",
+      "status": "pending",
+      "source": "",
+      "license_or_permission": "",
+      "attribution": "",
+      "reason": ""
+    },
+    {
+      "id": "foley-impactsoft-medium-000",
+      "status": "pending",
+      "source": "",
+      "license_or_permission": "",
+      "attribution": "",
+      "reason": ""
+    },
+    {
+      "id": "foley-impactwood-heavy-000",
+      "status": "pending",
+      "source": "",
+      "license_or_permission": "",
+      "attribution": "",
+      "reason": ""
+    },
+    {
+      "id": "foley-impactwood-light-000",
+      "status": "pending",
+      "source": "",
+      "license_or_permission": "",
+      "attribution": "",
+      "reason": ""
+    },
+    {
+      "id": "foley-confirmation-001",
+      "status": "pending",
+      "source": "",
+      "license_or_permission": "",
+      "attribution": "",
+      "reason": ""
+    },
+    {
+      "id": "foley-glass-002",
+      "status": "pending",
+      "source": "",
+      "license_or_permission": "",
+      "attribution": "",
+      "reason": ""
+    },
+    {
+      "id": "foley-tick-001",
+      "status": "pending",
+      "source": "",
+      "license_or_permission": "",
+      "attribution": "",
+      "reason": ""
+    },
+    {
+      "id": "foley-cloth1",
+      "status": "pending",
+      "source": "",
+      "license_or_permission": "",
+      "attribution": "",
+      "reason": ""
+    },
+    {
+      "id": "foley-cloth2",
+      "status": "pending",
+      "source": "",
+      "license_or_permission": "",
+      "attribution": "",
+      "reason": ""
+    },
+    {
+      "id": "foley-sfx100v2-air-01",
+      "status": "pending",
+      "source": "",
+      "license_or_permission": "",
+      "attribution": "",
+      "reason": ""
+    },
+    {
+      "id": "foley-sfx100v2-air-02",
+      "status": "pending",
+      "source": "",
+      "license_or_permission": "",
+      "attribution": "",
+      "reason": ""
+    },
+    {
+      "id": "foley-sfx100v2-air-03",
+      "status": "pending",
+      "source": "",
+      "license_or_permission": "",
+      "attribution": "",
+      "reason": ""
+    },
+    {
+      "id": "foley-sfx100v2-loop-machine-01",
+      "status": "pending",
+      "source": "",
+      "license_or_permission": "",
+      "attribution": "",
+      "reason": ""
+    }
+  ],
+  "user_acceptance": {
+    "status": "pending",
+    "required": false,
+    "by": "",
+    "evidence": "",
+    "media_sha256": "eb7e96649175cd181dc8a747535b869c4896e319bca177cb70fb92827ef069c8"
+  }
+}

@@ -1,0 +1,26 @@
+{
+ "fecha": "2026-12-19",
+ "estilos": [
+  "B7",
+  "B9"
+ ],
+ "videos": [
+  {
+   "id": "2026-12-19-B7",
+   "titulo": "El primer vuelo fue más corto que un ala",
+   "estado": "pendiente",
+   "voz": "Sadachbia",
+   "duracion_s": 53.79,
+   "revisor": "SI (menores: cartel 1903 sobre el jet moderno, falta '37 m' en pantalla)"
+  },
+  {
+   "id": "2026-12-19-B9",
+   "titulo": "Por qué los pájaros no se electrocutan en los cables",
+   "estado": "pendiente",
+   "voz": "Achird",
+   "duracion_s": 49.38,
+   "revisor": "SI (menores: pico −1.2 dBTP, circuito tachado ambiguo)"
+  }
+ ],
+ "errores": []
+}
