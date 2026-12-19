@@ -1,0 +1,40 @@
+{
+  "veredicto": "SI",
+  "video": "runs/2026-12-19/v2-B9/output/final.mp4",
+  "sha256": "6364361536d64ed400b183ba240fe545bfbf579d9789085d55258711df580e0a",
+  "bloqueantes": [],
+  "menores": [
+    "Pico real -1.2 dBTP (astats: pico de muestra -1.24 dB) contra el objetivo de -1.5: excede por 0.3 dB. -14.2 LUFS, LRA 2.3 LU, sin NaN ni recortes planos (flat factor 0). Para TikTok, que recodifica a AAC, el riesgo de distorsión audible es bajo. No bloquea, pero conviene bajar el techo del loudnorm (por ejemplo TP=-2) en la plantilla para próximos videos.",
+    "Escena 'personas' (34.6–42.4 s): el lazo 'circuito' tachado con X roja flota arriba a la derecha y no está unido al cuerpo (cable→mano→cuerpo→pies→tierra). La X quiere decir 'peligro', pero puede leerse como 'no hay circuito', justo cuando la voz dice 'cierra el circuito'. Además solo hay un cable dibujado, así que 'tocar dos cables' (36.7–37.3 s) no tiene imagen, y entre 37.0 y 38.8 s el dibujo no avanza (1.8 s). No es engañoso, porque la voz, el '!' y 'es muy peligroso' son claros. Tampoco se lee como instrucción: la mano no toca el cable y no hay pasos ni consejos.",
+    "La persona levanta el brazo hacia el cable y el trazo del brazo cruza la cara (41.9 s). Se entiende, pero queda raro. Una postura de 'no tocar' sería más clara.",
+    "Voltajes ilustrativos: la voz dice 'miles de voltios' y el dibujo escribe '1000 V'. En el pájaro grande, al cable de abajo se le pone '0 V', cuando en la realidad los dos cables suelen estar energizados con fases distintas. Como simplificación de 'diferencia de voltaje' es correcta (la corriente va de 1000 V a 0 V) y no induce a error.",
+    "Tipografía: en 'desvía', 'sí' y 'Ahí' (subtítulos y 'sí pasa' dibujado) la í lleva el punto y la tilde a la vez, y la tilde queda corrida a la derecha (18.5 s, 30.5–34.5 s). Se lee bien.",
+    "El poste (27.4–28.5 s) se dibuja aparte al borde derecho y el pájaro no lo toca. Está bien porque la voz lo da como alternativa ('o un cable y un poste'). Las crucetas llegan a unos 10 px del borde.",
+    "Escena 'patas' (11.6–22.8 s): el primer plano muestra solo la panza y las patas, sin cabeza. Durante 11 s no se ve que es la paloma, salvo por el subtítulo.",
+    "Escena 'reglas' 6.0–7.3 s: solo hay un rayo mientras la voz dice 'La electricidad necesita dos cosas'. Los dos puntos aparecen recién a 7.3 s."
+  ],
+  "no_verificado": [
+    "Escucha a 1x: inteligibilidad de la voz Achird, volumen y causalidad de los efectos (glass/click/pluck/drop en el arrastre 25.15/25.85 s), clics o cortes audibles. Solo se midieron niveles: ebur128 -14.2 LUFS, TP -1.2 dBTP, LRA 2.3 LU. Silencios mayores a 0.6 s solo en 45.29–45.99 (pausa antes de '¿Qué otro misterio') y en la cola final 47.59–49.37.",
+    "Visionado a 1x: ritmo perceptual de la lapicera y legibilidad del arrastre (25.15–25.85 s, 0.7 s). Se revisaron los cuadros cada 0.5 s y todos los cuadros a 24 fps del arrastre y de ±0.5 s en cada corte, pero no en movimiento.",
+    "Control de completitud de la skill (b-delivery-completeness.mjs): no se corrió. Requiere visionado y escucha a 1x y el informe B9 de seis compuertas; sigue not_checked, igual que en v1-B9.",
+    "Música: no hay, a pedido del usuario (docs/evidencia/usuario-sin-musica.md). No se evaluó.",
+    "Comparación con el MP4 maestro: runs/2026-12-11-muestra-B9/output/b9-v2-sin-musica.mp4 no existe (ya lo había anotado v1-B9). Se comparó con las hojas de v1-B9, que usa el mismo renderer, la misma lapicera y los mismos subtítulos."
+  ],
+  "chequeos_hechos": {
+    "formato": "1080x1920 9:16, 24 fps, 1185 cuadros, 49.375 s (<60 s), H.264 + AAC 48 kHz estéreo. Sin cuadros negros ni vacíos.",
+    "cortes": "Cortes limpios en 5.708 / 11.625 / 22.833 / 34.625 / 42.417 s, sin fundidos. Tiempo de lectura entre el fin de la lapicera y el corte: 0.71 / 0.58 / 0.87 / 1.35 / 0.75 s. Final en lienzo completo, quieto 47.42–49.38 s (cola después de la voz, que termina a 47.59 s).",
+    "una_lapicera": "qa/stroke-schedule-review.json: pass, 246 trazos, pico 1, 0 solapamientos. En las hojas se ve un solo frente de escritura (letras que crecen de a una, pájaros trazo a trazo).",
+    "arrastre": "Pájaro grande completo: selección con caja azul y cursor (24.92 s), traslado continuo de unos 16 cuadros (25.17–25.83 s) en diagonal hacia abajo a la izquierda, aterrizaje con la punta del ala en el cable de arriba y las patas en el de abajo, y suelta (la caja desaparece a 26.13 s). La lapicera no escribe durante el arrastre y el resultado queda en el lienzo. El arrastre tiene sentido: 'toca dos cables'.",
+    "subtitulos": "30 cues de una línea, gris, y≈1430 px. Los inicios coinciden con words.json con ±0.15 s (por ejemplo 'Pero si…' 23.46 s, cuando la voz arranca después del silencio 22.91–23.33 s, porque whisper estiró 'Pero'). El último se va a 48.33 s.",
+    "datos": "Verificado en la web: sin diferencia de potencial no circula corriente (las dos patas sobre el mismo cable quedan prácticamente al mismo potencial, con nanovoltios); tocar dos cables, o un cable y tierra o un poste, cierra el circuito; las aves grandes se electrocutan en los postes de distribución al unir fase con fase o fase con tierra, por ejemplo entre el ala y la pata (USGS/APLIC). El dibujo del pájaro grande (contacto ala–cable arriba y pata–cable abajo) coincide con esto. No hay consejos ni instrucciones de seguridad: el video explica y dice 'es muy peligroso'.",
+    "fuentes_web": [
+      "https://van.physics.illinois.edu/ask/listing/1341",
+      "https://www.sciencefocus.com/science/why-dont-birds-get-electrocuted-while-perching-on-power-lines/",
+      "https://sciencedemonstrations.fas.harvard.edu/presentations/bird-high-voltage-transmission-line",
+      "https://www.usgs.gov/publications/electrocution",
+      "https://law.resource.org/pub/us/cfr/ibr/002/aplic.raptor.1996.pdf"
+    ]
+  },
+  "evidencia": "runs/2026-12-19/v2-B9/qa/revisor/ (sheet_q05_*.png, cut24_*.png, drag_bigbird_24fps.png, detalle_dudosos.png, f18.5_subtitulo_desvia.png, inicio_subt.png, frames/)",
+  "resumen_para_el_usuario": "El video está bien: la física es correcta y está verificada, la lapicera dibuja de a un trazo, el arrastre del pájaro grande se entiende y los subtítulos coinciden con la voz. Detalles menores: el pico de audio está 0,3 dB por encima del objetivo (no se va a notar en TikTok), y en la escena de la persona el circuito tachado podría leerse como 'no hay circuito'. Miralo una vez con sonido a velocidad normal antes de subirlo."
+}

@@ -1,0 +1,470 @@
+{
+  "video": "v1",
+  "fecha": "2026-12-19",
+  "estilo": "B7",
+  "estado": "listo_para_render",
+  "titulo": "El primer vuelo fue más corto que un ala",
+  "por_que_estilo": "Asignado por el orquestador (contexto.json: v1 → B7). Encaja: historia breve con giro y personajes con acciones físicas claras (Orville acostado en la palanca, Wilbur sosteniendo la punta del ala y corriendo, marcas en la arena, la ráfaga que vuelca el avión) que el teatro pixel B7 cuenta con actores y causa-efecto; el dato central (37 m vs. las alas de un avión de pasajeros) se resuelve con un gag visual de escala.",
+  "formato": {
+    "ratio": "9:16",
+    "lienzo_logico": [
+      180,
+      320
+    ],
+    "escala": 6,
+    "salida": [
+      1080,
+      1920
+    ],
+    "fps": 24,
+    "duracion_s": 53.8,
+    "fin_voz_s": 47.86,
+    "inicio_final_tipeado_s": 48.3,
+    "actores": "capa 90x160 ampliada 2x (sin cambios de la plantilla); pilotos acostados con make_pose (lean ~70°), sin dibujo aparte",
+    "gramatica_visual": "sin cambios: alfabeto B7 aprobado + mapa de tildes del proyecto, banda de subtítulo y=220-242, margen 32 (máx. 116/180; el más ancho mide 102)"
+  },
+  "reparto": {
+    "Orville": "gorra marrón con visera + bigote; acostado boca abajo en el ala de abajo con la mano en la palanca (la palanca va de la mano al ala)",
+    "Wilbur": "bombín gris con cinta; sostiene la punta del ala de arriba (reach) y corre al lado; pilotea el cuarto vuelo",
+    "Testigos": "3 hombres de la estación de salvamento con gorra azul; sujetan la gorra con la mano en la ráfaga",
+    "Narrador": "chico del gorro turquesa (identidad B7 aprobada de la plantilla), solo en el gancho"
+  },
+  "escenas": [
+    {
+      "id": "hook",
+      "inicio": 0.0,
+      "fin": 6.0,
+      "voz": "El primer vuelo con motor de la historia fue más corto que las alas de un avión de pasajeros.",
+      "accion": "Gancho: sello 1903; el chico señala el avioncito de 1903 y baja el ala gigante de un avión de pasajeros genérico; abre los brazos",
+      "actor_objeto": "Chico de gorro turquesa, ícono del Flyer, avión de pasajeros genérico visto de frente, título 1903",
+      "disparo": [
+        0.45,
+        4.3
+      ],
+      "eventos_sfx": [
+        "stamp-1903",
+        "wing-arrive"
+      ]
+    },
+    {
+      "id": "beach",
+      "inicio": 6.0,
+      "fin": 12.5,
+      "voz": "de pasajeros. Diecisiete de diciembre de mil novecientos tres. Una playa ventosa en Kitty Hawk, Estados Unidos.",
+      "accion": "17 de diciembre de 1903 en Kitty Hawk: baja el cartel de la fecha, sopla una ráfaga, los testigos sujetan la gorra y cae el cartel del lugar",
+      "actor_objeto": "Cartel 17 DIC 1903 / KITTY HAWK, testigos con gorra, riel de lanzamiento, viento y arena",
+      "disparo": [
+        6.4,
+        11.4
+      ],
+      "eventos_sfx": [
+        "sign-date",
+        "gust-beach",
+        "sign-place"
+      ]
+    },
+    {
+      "id": "launch",
+      "inicio": 12.5,
+      "fin": 18.6,
+      "voz": "Estados Unidos. Orville Wright va acostado en un avión de madera y tela. Su hermano Wilbur corre al lado.",
+      "accion": "Orville acostado boca abajo en el avión de madera y tela (rótulos MADERA y TELA); arranca el motor; Wilbur toma la punta del ala y corre al lado",
+      "actor_objeto": "Orville (gorra y bigote) con la mano en la palanca, Flyer en el riel, hélice, Wilbur (bombín) con la mano en la punta del ala",
+      "disparo": [
+        13.1,
+        18.5
+      ],
+      "eventos_sfx": [
+        "engine-1",
+        "tag-madera",
+        "tag-tela",
+        "wing-grip",
+        "sand-step1",
+        "sand-step2",
+        "sand-step3",
+        "sand-step4",
+        "sand-step5",
+        "sand-step6",
+        "sand-step7"
+      ]
+    },
+    {
+      "id": "flight",
+      "inicio": 18.6,
+      "fin": 24.6,
+      "voz": "corre al lado. El avión despega y, doce segundos después, aterriza. Recorrió treinta y siete metros.",
+      "accion": "Despega: Wilbur suelta el ala y festeja, cronómetro hasta 12 S, aterriza; la cinta en la arena mide 37 M",
+      "actor_objeto": "Flyer en el aire, Orville, Wilbur, cronómetro, cinta de medir",
+      "disparo": [
+        19.14,
+        22.0
+      ],
+      "eventos_sfx": [
+        "takeoff",
+        "tick12-1",
+        "tick12-2",
+        "tick12-3",
+        "tick12-4",
+        "tick12-5",
+        "tick12-6",
+        "tick12-7",
+        "tick12-8",
+        "tick12-9",
+        "tick12-10",
+        "tick12-11",
+        "tick12-12",
+        "landing",
+        "meter-37"
+      ]
+    },
+    {
+      "id": "gag",
+      "inicio": 24.6,
+      "fin": 28.6,
+      "voz": "metros. Menos que las alas de punta a punta de un avión de pasajeros grande.",
+      "accion": "Gag: baja un avión de pasajeros genérico sobre la línea de 37 m y sus alas la superan de punta a punta; los hermanos miran arriba",
+      "actor_objeto": "Línea 37 M, ícono del Flyer, avión de pasajeros genérico, Orville señala, Wilbur se toca la cabeza",
+      "disparo": [
+        24.9,
+        27.5
+      ],
+      "eventos_sfx": [
+        "jet-arrive",
+        "tip-left",
+        "tip-right"
+      ]
+    },
+    {
+      "id": "tally",
+      "inicio": 28.6,
+      "fin": 31.3,
+      "voz": "grande. Ese día hicieron cuatro vuelos.",
+      "accion": "Cuatro vuelos: Wilbur traza cuatro marcas en la arena con un palo; aparece 4 VUELOS y Orville asiente",
+      "actor_objeto": "Wilbur, palo (punta en la arena), marcas, rótulo 4 VUELOS, Orville",
+      "disparo": [
+        29.96,
+        30.96
+      ],
+      "eventos_sfx": [
+        "tally-1",
+        "tally-2",
+        "tally-3",
+        "tally-4",
+        "label-4"
+      ]
+    },
+    {
+      "id": "wilbur",
+      "inicio": 31.3,
+      "fin": 36.1,
+      "voz": "cuatro vuelos. En el último, Wilbur voló casi un minuto y unos doscientos sesenta metros.",
+      "accion": "El último vuelo: Wilbur pilotea acostado, el cronómetro llega a 59 S y la distancia a 260 M; aterriza",
+      "actor_objeto": "Wilbur en el Flyer, cronómetro, contador de metros, estela en la arena",
+      "disparo": [
+        31.6,
+        35.72
+      ],
+      "eventos_sfx": [
+        "engine-2",
+        "w-takeoff",
+        "clock-59",
+        "meter-260",
+        "w-landing"
+      ]
+    },
+    {
+      "id": "gust",
+      "inicio": 36.1,
+      "fin": 42.1,
+      "voz": "sesenta metros. Pero poco después, una ráfaga volcó el avión y lo rompió. Nunca más volvió a volar.",
+      "accion": "La ráfaga: una nube-villano sopla, el avión se levanta, da una vuelta entera, golpea la arena y queda roto; los hermanos se agarran la cabeza",
+      "actor_objeto": "Nube con cara, Flyer, arena, Orville y Wilbur (manos en la cabeza), retazo de tela",
+      "disparo": [
+        37.56,
+        39.3
+      ],
+      "eventos_sfx": [
+        "gust",
+        "flip",
+        "tumble-hit",
+        "tumble-hit2",
+        "crash",
+        "scrap-flap"
+      ]
+    },
+    {
+      "id": "total",
+      "inicio": 42.1,
+      "fin": 46.9,
+      "voz": "volvió a volar. El avión que cambió la historia voló, en total, menos de dos minutos.",
+      "accion": "En total, menos de dos minutos: el reloj suma los cuatro vuelos (12+12+15+59 s) sobre una vuelta de 2 minutos y aparece MENOS DE 2 MIN",
+      "actor_objeto": "Reloj de 2 minutos, segmentos por vuelo, rótulo, avión roto, Orville señala",
+      "disparo": [
+        42.9,
+        44.7
+      ],
+      "eventos_sfx": [
+        "seg-1",
+        "seg-2",
+        "seg-3",
+        "seg-4",
+        "total-label"
+      ]
+    },
+    {
+      "id": "question",
+      "inicio": 46.9,
+      "fin": 48.3,
+      "voz": "dos minutos. ¿Te hubieras subido?",
+      "accion": "Pregunta: Orville invita señalando el avión, Wilbur se encoge de hombros y aparece un signo de pregunta",
+      "actor_objeto": "Orville, Wilbur, avión roto, signo ?",
+      "disparo": [
+        47.15,
+        47.6
+      ],
+      "eventos_sfx": [
+        "q-pop"
+      ]
+    },
+    {
+      "id": "ending",
+      "inicio": 48.3,
+      "fin": 53.8,
+      "voz": "(sin voz: reflexión final tipeada)",
+      "accion": "Reflexión final tipeada después de la última frase sobre la escena atenuada",
+      "actor_objeto": "Texto pixel, hermanos y avión roto",
+      "disparo": [
+        48.35,
+        51.0
+      ],
+      "eventos_sfx": []
+    }
+  ],
+  "subtitulos": {
+    "cantidad": 53,
+    "una_linea": true,
+    "ancho_max_logico": 102,
+    "ancho_max_pct": 56.7,
+    "alineados_a": "audio/words.json (palabras exactas de la voz)"
+  },
+  "final": {
+    "reflexion": [
+      "TODO GRAN VUELO",
+      "EMPIEZA CORTO."
+    ],
+    "tipeo": "2 cuadros por letra desde 48.3 s, pulso hasta el fundido"
+  },
+  "voz": {
+    "nombre": "Sadachbia",
+    "proveedor": "gemini",
+    "modelo": "gemini-3.1-flash-tts-preview",
+    "duracion_s": 48.16,
+    "archivo": "audio/narration.wav",
+    "alineacion": "whisper small (local) alineado al texto exacto",
+    "distinta_a": "historial: Puck (2026-12-16 v2-B7), Eric (2026-12-18 v1-B9), Will, Zubenelgenubi; esta es Sadachbia y quedó registrada en runs/historial-voces.json para que el v2-B9 de hoy elija otra",
+    "credito": "Narración: voz \"Sadachbia\" de Google Gemini TTS (gemini-3.1-flash-tts-preview), generada para este video; sin atribución obligatoria"
+  },
+  "musica": {
+    "estado": "user_waived",
+    "evidencia": "docs/evidencia/usuario-sin-musica.md",
+    "nota": "mix_b7.py deja la música en cero salvo CON_MUSICA=1"
+  },
+  "efectos": {
+    "origen": "Biblioteca de la skill (vendor/skill/assets/b-audio-library), exportados con audio-library.mjs export a sfx/biblioteca/ (CREDITS.md, audio-selection.json, evidencia y licencias)",
+    "licencia": "CC0-1.0 todos (atribución no requerida)",
+    "lista": [
+      {
+        "id": "kenney-impact-impact-wood-heavy-000",
+        "titulo": "Impact Wood Heavy 000",
+        "autor": "Kenney",
+        "licencia": "CC0-1.0",
+        "fuente": "https://kenney.nl/assets/impact-sounds",
+        "archivo": "sfx/biblioteca/audio/kenney-impact/impactWood_heavy_000.ogg",
+        "usado": true
+      },
+      {
+        "id": "kenney-impact-impact-wood-light-000",
+        "titulo": "Impact Wood Light 000",
+        "autor": "Kenney",
+        "licencia": "CC0-1.0",
+        "fuente": "https://kenney.nl/assets/impact-sounds",
+        "archivo": "sfx/biblioteca/audio/kenney-impact/impactWood_light_000.ogg",
+        "usado": true
+      },
+      {
+        "id": "kenney-impact-impact-plank-medium-000",
+        "titulo": "Impact Plank Medium 000",
+        "autor": "Kenney",
+        "licencia": "CC0-1.0",
+        "fuente": "https://kenney.nl/assets/impact-sounds",
+        "archivo": "sfx/biblioteca/audio/kenney-impact/impactPlank_medium_000.ogg",
+        "usado": true
+      },
+      {
+        "id": "kenney-impact-impact-plank-medium-001",
+        "titulo": "Impact Plank Medium 001",
+        "autor": "Kenney",
+        "licencia": "CC0-1.0",
+        "fuente": "https://kenney.nl/assets/impact-sounds",
+        "archivo": "sfx/biblioteca/audio/kenney-impact/impactPlank_medium_001.ogg",
+        "usado": true
+      },
+      {
+        "id": "kenney-impact-impact-soft-medium-000",
+        "titulo": "Impact Soft Medium 000",
+        "autor": "Kenney",
+        "licencia": "CC0-1.0",
+        "fuente": "https://kenney.nl/assets/impact-sounds",
+        "archivo": "sfx/biblioteca/audio/kenney-impact/impactSoft_medium_000.ogg",
+        "usado": true
+      },
+      {
+        "id": "kenney-impact-footstep-snow-000",
+        "titulo": "Footstep Snow 000",
+        "autor": "Kenney",
+        "licencia": "CC0-1.0",
+        "fuente": "https://kenney.nl/assets/impact-sounds",
+        "archivo": "sfx/biblioteca/audio/kenney-impact/footstep_snow_000.ogg",
+        "usado": true
+      },
+      {
+        "id": "kenney-impact-footstep-snow-001",
+        "titulo": "Footstep Snow 001",
+        "autor": "Kenney",
+        "licencia": "CC0-1.0",
+        "fuente": "https://kenney.nl/assets/impact-sounds",
+        "archivo": "sfx/biblioteca/audio/kenney-impact/footstep_snow_001.ogg",
+        "usado": true
+      },
+      {
+        "id": "kenney-impact-footstep-snow-002",
+        "titulo": "Footstep Snow 002",
+        "autor": "Kenney",
+        "licencia": "CC0-1.0",
+        "fuente": "https://kenney.nl/assets/impact-sounds",
+        "archivo": "sfx/biblioteca/audio/kenney-impact/footstep_snow_002.ogg",
+        "usado": true
+      },
+      {
+        "id": "kenney-impact-footstep-snow-003",
+        "titulo": "Footstep Snow 003",
+        "autor": "Kenney",
+        "licencia": "CC0-1.0",
+        "fuente": "https://kenney.nl/assets/impact-sounds",
+        "archivo": "sfx/biblioteca/audio/kenney-impact/footstep_snow_003.ogg",
+        "usado": true
+      },
+      {
+        "id": "rubberduck-general-100-2-sfx100v2-air-01",
+        "titulo": "sfx100v2 air 01",
+        "autor": "rubberduck",
+        "licencia": "CC0-1.0",
+        "fuente": "https://opengameart.org/content/100-cc0-sfx-2",
+        "archivo": "sfx/biblioteca/audio/rubberduck-general-100-2/sfx100v2_air_01.ogg",
+        "usado": true
+      },
+      {
+        "id": "rubberduck-general-100-2-sfx100v2-air-02",
+        "titulo": "sfx100v2 air 02",
+        "autor": "rubberduck",
+        "licencia": "CC0-1.0",
+        "fuente": "https://opengameart.org/content/100-cc0-sfx-2",
+        "archivo": "sfx/biblioteca/audio/rubberduck-general-100-2/sfx100v2_air_02.ogg",
+        "usado": true
+      },
+      {
+        "id": "rubberduck-general-100-2-sfx100v2-air-03",
+        "titulo": "sfx100v2 air 03",
+        "autor": "rubberduck",
+        "licencia": "CC0-1.0",
+        "fuente": "https://opengameart.org/content/100-cc0-sfx-2",
+        "archivo": "sfx/biblioteca/audio/rubberduck-general-100-2/sfx100v2_air_03.ogg",
+        "usado": true
+      },
+      {
+        "id": "rubberduck-general-100-2-sfx100v2-loop-machine-01",
+        "titulo": "sfx100v2 loop machine 01",
+        "autor": "rubberduck",
+        "licencia": "CC0-1.0",
+        "fuente": "https://opengameart.org/content/100-cc0-sfx-2",
+        "archivo": "sfx/biblioteca/audio/rubberduck-general-100-2/sfx100v2_loop_machine_01.ogg",
+        "usado": true
+      },
+      {
+        "id": "kenney-interface-tick-001",
+        "titulo": "Tick 001",
+        "autor": "Kenney",
+        "licencia": "CC0-1.0",
+        "fuente": "https://kenney.nl/assets/interface-sounds",
+        "archivo": "sfx/biblioteca/audio/kenney-interface/tick_001.ogg",
+        "usado": true
+      },
+      {
+        "id": "kenney-interface-glass-002",
+        "titulo": "Glass 002",
+        "autor": "Kenney",
+        "licencia": "CC0-1.0",
+        "fuente": "https://kenney.nl/assets/interface-sounds",
+        "archivo": "sfx/biblioteca/audio/kenney-interface/glass_002.ogg",
+        "usado": true
+      },
+      {
+        "id": "kenney-interface-confirmation-001",
+        "titulo": "Confirmation 001",
+        "autor": "Kenney",
+        "licencia": "CC0-1.0",
+        "fuente": "https://kenney.nl/assets/interface-sounds",
+        "archivo": "sfx/biblioteca/audio/kenney-interface/confirmation_001.ogg",
+        "usado": true
+      },
+      {
+        "id": "kenney-rpg-cloth1",
+        "titulo": "Cloth1",
+        "autor": "Kenney",
+        "licencia": "CC0-1.0",
+        "fuente": "https://kenney.nl/assets/rpg-audio",
+        "archivo": "sfx/biblioteca/audio/kenney-rpg/cloth1.ogg",
+        "usado": true
+      },
+      {
+        "id": "kenney-rpg-cloth2",
+        "titulo": "Cloth2",
+        "autor": "Kenney",
+        "licencia": "CC0-1.0",
+        "fuente": "https://kenney.nl/assets/rpg-audio",
+        "archivo": "sfx/biblioteca/audio/kenney-rpg/cloth2.ogg",
+        "usado": true
+      }
+    ],
+    "tecleo_final": "key_samples de b7_reflective_ending (generado por código, propio)",
+    "notas": "Motor del Flyer = loop 'machine 01' recortado con fundidos (evento con 'dur'); pisadas en arena = footstep_snow de Kenney (crujido granular); viento = 'air 01/02/03' de rubberduck."
+  },
+  "creditos_texto": "Voz: Sadachbia (Google Gemini TTS). Efectos: Kenney (kenney.nl) y rubberduck (opengameart.org), CC0.",
+  "fuentes_guion": [
+    "https://www.nps.gov/articles/firstflight.htm",
+    "https://airandspace.si.edu/stories/editorial/wright-brothers-made-history-kitty-hawk"
+  ],
+  "codigo": {
+    "carpeta": "director/",
+    "copiado_de": "plantillas/B7/ (mix_b7.py y plan_b7.py en la versión arreglada del v2-B7 2026-12-16)",
+    "cambios": [
+      "render_b7.py: escenas, textos, tiempos, eventos y subtítulos nuevos (playa de Kitty Hawk con paneo, Flyer de madera y tela como sprite, avión de pasajeros genérico sin marca, nube-villano, reloj de 2 minutos); accesorios cap/derby/hat",
+      "plan_b7.py: beats, regiones y voz de este video",
+      "mix_b7.py: además de lo del v2, un evento con 'dur' recorta un loop con fundidos (motor)"
+    ],
+    "lib": "b7_pixel_primitives, b7_pure_pixel_kit, b7_reflective_ending copiadas sin cambios"
+  },
+  "para_render": [
+    "cd runs/2026-12-19/v1-B7",
+    "python3 director/render_b7.py video output/final.mp4   # deja output/final.picture.mp4 y qa/caption-bounds-logical.json",
+    "python3 director/mix_b7.py output/final.picture.mp4 output/final.mp4",
+    "python3 director/plan_b7.py   # reescribe b7-plan.json con los límites medidos",
+    "luego b7-review.mjs init/check y b-delivery-completeness con --style B7 --ratio 9:16"
+  ],
+  "qa_director": "Se recorrieron en memoria los 1291 cuadros sin errores (contactos reach y subtítulos dentro del margen); hojas de contacto revisadas a mano. b7-plan.json de prueba generado (se rehace tras el render). No se hizo el render final ni la mezcla.",
+  "pendiente": [
+    "Render final + mezcla y revisión a velocidad real con sonido",
+    "Gate b7-review y completitud (creativa pendiente hasta ver el MP4)",
+    "Mirar a 1x: lectura del piloto acostado (piernas finas), el giro del vuelco y el avión roto, y que el ala gigante del gancho no tape el 1903"
+  ]
+}

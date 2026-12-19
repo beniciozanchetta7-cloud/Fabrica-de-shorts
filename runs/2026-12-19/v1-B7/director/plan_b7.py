@@ -24,55 +24,54 @@ def _ids(prefix):
     return [e['id'] for e in R.EVENTS if e['id'].startswith(prefix)]
 
 
-STRUM = R.STRUM_DUET
-STRUM_T = R.STRUM_TRUTH
+T_FLIP, TALLY, TOTAL_SEG = R.T_FLIP, R.TALLY, R.TOTAL_SEG
 BEATS = {
-    'hook': ('Mohr rasguea la guitarra en la iglesia; un signo de pregunta aparece sobre el órgano del coro y él se encoge de hombros',
-             'Mohr (cuello clerical, crucecita), guitarra colgada, órgano del coro, signo de pregunta',
-             'Mohr quieto con la guitarra colgada', 'Rasgueó, miró el órgano con el "?" y se encogió de hombros',
-             (0.15, 0.8), 1.0, (1.0, 6.4), 6.9, [[0.15, 4.6], [4.6, 5.6], [5.2, 6.9]], _ids('strum-h') + ['q-pop']),
-    'village': ('Nochebuena de 1818 en Oberndorf: suena la campana, Mohr camina sobre la nieve hasta la iglesia y abre la puerta',
-                'Campana, cartel 24 DIC 1818 / OBERNDORF, Mohr, huellas, puerta', 'Pueblo nevado, campana quieta, Mohr a la izquierda',
-                'Mohr en la puerta abierta con luz cálida, huellas detrás', (7.0, 7.5), E['bell-1'], (7.5, 12.3), 12.5,
-                [[7.5, 9.0], [7.7, 11.3], [10.05, 10.4], [11.35, 12.5]], ['bell-1'] + _ids('snow-step') + ['sign-drop', 'door-open']),
-    'letter': ('Mohr abre el cajón del escritorio y saca la letra; aparece 1816 en el papel',
-               'Mano de Mohr, perilla del cajón, papel con la letra', 'Mohr mirando la ventana, cajón cerrado',
-               'Papel abierto entre las dos manos con 1816, Mohr contento', (12.9, 14.5), E['drawer-open'], (14.6, 16.9), 17.6,
-               [[12.9, 13.3], [13.9, 15.1], [15.1, 16.3], [16.64, 17.6]], ['drawer-open', 'paper-grab', 'year-1816']),
-    'handoff': ('Mohr camina hasta el organista Gruber, le entrega la letra y a Gruber se le prende la lamparita',
-                'Mohr, papel, Gruber (bufanda roja), teclado del órgano, lamparita', 'Gruber de espaldas tocando el teclado',
-                'Gruber con el papel y la lamparita prendida, ambos contentos', (20.05, 20.5), E['paper-handoff'], (20.6, 22.0), 22.3,
-                [[18.1, 19.62], [19.4, 20.05], [20.05, 21.1], [21.5, 22.3]], _ids('wood-step') + ['paper-handoff', 'bulb']),
-    'duet': ('Esa noche cantan los dos en la iglesia: Mohr rasguea la guitarra, Gruber canta grave con la mano en el pecho; la gente se mece',
-             'Mohr y guitarra, Gruber, notas, gente en los bancos', 'Mohr baja la guitarra, Gruber a su lado',
-             'Dueto en marcha, planos cerrados de Mohr y luego de Gruber', (22.6, 23.4), STRUM[0], (23.8, 28.9), 29.0,
-             [[22.6, 23.8], [23.8, 26.1], [26.1, 27.3], [27.3, 29.1]], _ids('strum-d') + ['strum-mohr']),
-    'title': ('Esa canción es Noche de Paz: se iluminan las ventanas, salen notas, suena la campana y aparece el título palabra por palabra',
-              'Ventanas de la iglesia, notas, campana, título', 'Iglesia de noche con ventanas apagadas',
-              'Título NOCHE DE PAZ completo sobre la iglesia, campana meciéndose', (29.1, 29.3), E['window-glow'], (29.3, 31.56), 31.7,
-              [[29.3, 30.5], [30.5, 31.9]], ['window-glow', 'bell-2']),
-    'myth': ('Relato (en sepia): el narrador señala el órgano, aparece una grieta y ratones muerden los fuelles; después señala la guitarra',
-             'Narrador de gorro turquesa, órgano, grieta, ratones, fuelles, guitarra apoyada', 'Coro alto con el órgano entero',
-             'Órgano agrietado, ratones en los fuelles, narrador señalando la guitarra', (32.25, 32.7), E['organ-crack'], (34.1, 35.7), 36.2,
-             [[32.25, 32.7], [34.0, 35.3], [35.3, 36.2]], ['organ-crack', 'mouse-1', 'mouse-2']),
-    'no-proof': ('Pero no hay pruebas: los ratones se van, la grieta se borra, cae el sello SIN PRUEBAS y el narrador se encoge de hombros',
-                 'Ratones, grieta, sello, narrador', 'Órgano agrietado en sepia', 'Órgano sano en color, sello SIN PRUEBAS, narrador con las palmas arriba',
-                 (36.3, 37.0), E['stamp'], (37.04, 37.85), 38.0, [[36.3, 37.0], [37.04, 37.6], [37.45, 38.1]], ['stamp']),
-    'truth': ('Lo que sí sabemos: guitarra y dos voces, el órgano callado al fondo; en "dos voces" cantan los dos a la vez',
-              'Mohr y guitarra, Gruber, notas, órgano del coro', 'Mohr con la guitarra lista', 'Los dos cantando juntos en plano cerrado',
-              (38.15, 38.4), STRUM_T[0], (38.4, 42.2), 42.3, [[38.15, 40.4], [40.4, 41.44], [41.44, 42.4]], _ids('strum-t') + ['strum-guitarra']),
-    'question': ('Pregunta al espectador: Mohr deja de tocar, se da vuelta y se encoge de hombros; Gruber lo mira',
-                 'Mohr, Gruber', 'Mohr tocando de perfil', 'Mohr de frente al otro lado con las palmas arriba',
-                 (42.45, 42.75), 42.75, (42.9, 43.4), 43.6, [[42.45, 43.35], [43.1, 44.2]], []),
-    'ending': ('Reflexión final tipeada después de la última frase; Mohr vuelve a la guitarra y da un último rasgueo, Gruber asiente',
-               'Texto pixel, Mohr y guitarra, Gruber', 'Pregunta hecha', 'Reflexión completa pulsando; último rasgueo y asentimiento',
-               (44.2, 44.25), 44.25, (44.25, 46.6), 48.0, [[44.25, 45.7], [45.2, 46.6], [47.4, 47.9]], ['last-strum']),
+    'hook': ('Gancho: sello 1903; el chico señala el avioncito de 1903 y baja el ala gigante de un avión de pasajeros genérico; abre los brazos',
+             'Chico de gorro turquesa, ícono del Flyer, avión de pasajeros genérico visto de frente, título 1903',
+             'Playa con el avioncito en la arena', 'Ala gigante cubriendo el cuadro de lado a lado, chico con los brazos abiertos',
+             (0.0, 0.4), E['stamp-1903'], (0.45, 4.3), 5.6, [[0.4, 1.3], [2.6, 3.3], [3.85, 4.3]], ['stamp-1903', 'wing-arrive']),
+    'beach': ('17 de diciembre de 1903 en Kitty Hawk: baja el cartel de la fecha, sopla una ráfaga, los testigos sujetan la gorra y cae el cartel del lugar',
+              'Cartel 17 DIC 1903 / KITTY HAWK, testigos con gorra, riel de lanzamiento, viento y arena', 'Playa vacía con el poste',
+              'Ambos carteles colgados, testigos de nuevo quietos', (6.0, 6.15), E['sign-date'], (6.4, 11.4), 12.3,
+              [[6.15, 6.4], [9.95, 10.4], [10.65, 10.9]], ['sign-date', 'gust-beach', 'sign-place']),
+    'launch': ('Orville acostado boca abajo en el avión de madera y tela (rótulos MADERA y TELA); arranca el motor; Wilbur toma la punta del ala y corre al lado',
+               'Orville (gorra y bigote) con la mano en la palanca, Flyer en el riel, hélice, Wilbur (bombín) con la mano en la punta del ala',
+               'Avión quieto en el riel, motor apagado', 'Avión rodando por el riel con Wilbur corriendo al lado', (12.5, 13.0), E['engine-1'],
+               (13.1, 18.5), 18.6, [[13.1, 15.0], [15.24, 16.2], [16.35, 16.7], [17.3, 18.6]],
+               ['engine-1', 'tag-madera', 'tag-tela', 'wing-grip'] + _ids('sand-step')),
+    'flight': ('Despega: Wilbur suelta el ala y festeja, cronómetro hasta 12 S, aterriza; la cinta en la arena mide 37 M',
+               'Flyer en el aire, Orville, Wilbur, cronómetro, cinta de medir', 'Avión en el riel a punto de despegar',
+               'Avión aterrizado, Orville feliz, rótulo 37 M', (18.6, 19.1), E['takeoff'], (19.14, 22.0), 24.0,
+               [[19.14, 19.8], [19.8, 21.52], [21.52, 22.0], [22.5, 24.0]], ['takeoff'] + _ids('tick12') + ['landing', 'meter-37']),
+    'gag': ('Gag: baja un avión de pasajeros genérico sobre la línea de 37 m y sus alas la superan de punta a punta; los hermanos miran arriba',
+            'Línea 37 M, ícono del Flyer, avión de pasajeros genérico, Orville señala, Wilbur se toca la cabeza',
+            'Línea de 37 m con los hermanos en cada punta', 'Alas marcadas de punta a punta mucho más anchas que la línea',
+            (24.6, 24.9), E['jet-arrive'], (24.9, 27.5), 28.4, [[24.9, 25.5], [26.0, 26.9], [27.2, 27.5]], ['jet-arrive', 'tip-left', 'tip-right']),
+    'tally': ('Cuatro vuelos: Wilbur traza cuatro marcas en la arena con un palo; aparece 4 VUELOS y Orville asiente',
+              'Wilbur, palo (punta en la arena), marcas, rótulo 4 VUELOS, Orville', 'Arena lisa', 'Cuatro marcas y el rótulo 4 VUELOS',
+              (29.7, 29.96), TALLY[0], (29.96, 30.96), 31.2, [[29.76, 30.86], [30.96, 31.3]], _ids('tally') + ['label-4']),
+    'wilbur': ('El último vuelo: Wilbur pilotea acostado, el cronómetro llega a 59 S y la distancia a 260 M; aterriza',
+               'Wilbur en el Flyer, cronómetro, contador de metros, estela en la arena', 'Avión en el suelo listo',
+               'Avión aterrizado con 59 S y 260 M', (31.3, 31.6), E['w-takeoff'], (31.6, 35.72), 36.0,
+               [[31.6, 32.2], [32.9, 33.96], [34.12, 35.72], [35.1, 35.6]], ['engine-2', 'w-takeoff', 'clock-59', 'meter-260', 'w-landing']),
+    'gust': ('La ráfaga: una nube-villano sopla, el avión se levanta, da una vuelta entera, golpea la arena y queda roto; los hermanos se agarran la cabeza',
+             'Nube con cara, Flyer, arena, Orville y Wilbur (manos en la cabeza), retazo de tela', 'Avión entero en la arena',
+             'Avión roto; hermanos tristes; la nube se va', (36.45, 37.56), T_FLIP, (37.56, 39.3), 41.6,
+             [[36.45, 37.56], [37.56, 38.02], [38.02, 39.3], [39.5, 41.6]], ['gust', 'flip', 'tumble-hit', 'tumble-hit2', 'crash', 'scrap-flap']),
+    'total': ('En total, menos de dos minutos: el reloj suma los cuatro vuelos (12+12+15+59 s) sobre una vuelta de 2 minutos y aparece MENOS DE 2 MIN',
+              'Reloj de 2 minutos, segmentos por vuelo, rótulo, avión roto, Orville señala', 'Avión roto en la playa',
+              'Reloj sin completar la vuelta y rótulo MENOS DE 2 MIN', (42.5, 42.9), TOTAL_SEG[0], (42.9, 44.7), 45.5,
+              [[42.4, 42.8], [42.9, 44.7], [45.3, 45.5]], _ids('seg-') + ['total-label']),
+    'question': ('Pregunta: Orville invita señalando el avión, Wilbur se encoge de hombros y aparece un signo de pregunta',
+                 'Orville, Wilbur, avión roto, signo ?', 'Hermanos mirando el avión', 'Signo ? sobre el avión, Wilbur con las palmas arriba',
+                 (46.9, 47.1), E['q-pop'], (47.15, 47.6), 48.2, [[47.1, 47.6]], ['q-pop']),
+    'ending': ('Reflexión final tipeada después de la última frase sobre la escena atenuada',
+               'Texto pixel, hermanos y avión roto', 'Pregunta hecha', 'Reflexión completa; fundido a negro',
+               (48.3, 48.35), 48.35, (48.35, 51.0), 52.0, [[48.35, 51.0], [53.1, 53.8]], []),
 }
-STRUM = R.STRUM_DUET
-STRUM_T = R.STRUM_TRUTH
 
 
-NO_SFX = {'question': 'Gesto de encogerse de hombros sin contacto material; la voz lleva la pregunta'}
+NO_SFX = {'ending': 'El final tipeado lleva su propio tecleo (b7_reflective_ending.key_samples)'}
 
 
 def cue_for(a, b):
@@ -107,16 +106,16 @@ def main():
                      'drawn_width': w, 'safe_width': (R.W - 2 * R.CAP_MARGIN) * S, 'bounds': box,
                      'left_margin': box['left'], 'right_margin': R.W * S - box['right']})
     regions = {
-        'hook': (0, 26, 130, 206), 'village': (0, 26, 179, 210), 'letter': (60, 120, 172, 206), 'handoff': (0, 96, 179, 206),
-        'duet': (0, 0, 179, 216), 'title': (20, 30, 179, 206), 'myth': (0, 30, 179, 206), 'no-proof': (0, 30, 179, 206),
-        'truth': (0, 0, 179, 216), 'question': (0, 0, 179, 216), 'ending': (20, 30, 179, 206)}
+        'hook': (0, 10, 179, 210), 'beach': (0, 84, 179, 206), 'launch': (0, 100, 179, 208), 'flight': (0, 20, 179, 218),
+        'gag': (0, 30, 179, 218), 'tally': (20, 30, 160, 218), 'wilbur': (0, 20, 179, 210), 'gust': (0, 20, 179, 208),
+        'total': (0, 40, 179, 208), 'question': (0, 40, 179, 208), 'ending': (20, 30, 179, 208)}
     run = R.RUN
     files = ['director/render_b7.py', 'director/mix_b7.py', 'director/plan_b7.py', 'director/lib/b7_pixel_primitives.py',
              'director/lib/b7_pure_pixel_kit.py', 'director/lib/b7_reflective_ending.py', 'audio/narration.wav',
              'audio/words.json', 'qa/caption-bounds-logical.json']
     files += sorted({'sfx/biblioteca/audio/' + e['sfx'] for e in R.EVENTS})
     assets = [{'id': aid(f), 'path': f, 'role': 'renderer/source' if f.endswith('.py') else 'production input'} for f in files]
-    audio = [{'id': 'narrator', 'kind': 'speech', 'provenance': 'Gemini TTS (gemini-3.1-flash-tts-preview), voz aprobada Puck, generada con tools/voz.py para este video', 'asset_id': 'asset-narration'},
+    audio = [{'id': 'narrator', 'kind': 'speech', 'provenance': 'Gemini TTS (gemini-3.1-flash-tts-preview), voz aprobada Sadachbia, generada con tools/voz.py para este video', 'asset_id': 'asset-narration'},
              {'id': 'ending-keys', 'kind': 'sfx', 'provenance': 'Tecleo determinístico de b7_reflective_ending.key_samples', 'asset_id': 'asset-b7-reflective-ending-src'}]
     for f in sorted({e['sfx'] for e in R.EVENTS}):
         audio.append({'id': rid(f), 'kind': 'sfx', 'provenance': f'Biblioteca de la skill (CC0): {f}', 'asset_id': aid('sfx/biblioteca/audio/' + f)})
@@ -127,7 +126,7 @@ def main():
         'beats': beats, 'captions': caps, 'assets': assets, 'audio_resources': audio,
         'portrait_layout': {
             'native_recomposition': True,
-            'recomposition_evidence': 'director/render_b7.py: escenas compuestas de forma nativa en 180x320 (coro alto con órgano arriba a la izquierda y bancos debajo, campanario vertical, órgano de tubos alto en el coro, escritorio con cajón); actores en capa 2x como la referencia vertical V3',
+            'recomposition_evidence': 'director/render_b7.py: escenas compuestas de forma nativa en 180x320 (cielo alto para títulos, contadores y el avión de pasajeros; mar y dunas en franjas; playa con el Flyer y actores sobre el suelo; banda de subtítulo abajo); actores en capa 2x como la referencia vertical V3',
             'logical_canvas': {'width': R.W, 'height': R.H}, 'integer_scale': S, 'resampling': 'nearest-neighbor',
             'caption_safe_area': {'left': R.CAP_MARGIN * S, 'top': R.BAND[1] * S, 'right': (R.W - R.CAP_MARGIN) * S, 'bottom': (R.BAND[3] + 1) * S},
             'caption_measurement': {'font': 'Alfabeto B7 aprobado (7 filas) a escala 1 + mapa explícito del proyecto con 2 filas de tildes (Á É Í Ó Ú Ñ Ü ¿ ¡)',

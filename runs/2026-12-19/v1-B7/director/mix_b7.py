@@ -1,6 +1,6 @@
 import os
 #!/usr/bin/env python3
-"""Mezcla B7 (v2 2026-12-16): voz + SFX de la lista EVENTS + tecleo del final. Sin música (decisión 2026-12-13).
+"""Mezcla B7 (v1 2026-12-19): voz + SFX de la lista EVENTS + tecleo del final. Sin música (decisión 2026-12-13).
 Uso: python3 mix_b7.py picture.mp4 final.mp4
 """
 import subprocess
@@ -74,6 +74,11 @@ def main(picture, out):
             n = int(e['dur'] * SR)
             clip = np.resize(static, n)
             fade = np.minimum(1, np.minimum(np.arange(n), n - np.arange(n)) / (0.15 * SR))
+            place(sfx, clip * fade, e['t'], db(e['gain']))
+        elif 'dur' in e:   # loop recortado (motor): se repite si hace falta y cierra con fundidos
+            n = int(e['dur'] * SR)
+            clip = np.resize(load(LIB / e['sfx']), n)
+            fade = np.minimum(1, np.minimum(np.arange(n), n - np.arange(n)) / (0.2 * SR))
             place(sfx, clip * fade, e['t'], db(e['gain']))
         else:
             place(sfx, load(LIB / e['sfx']), e['t'], db(e['gain']))

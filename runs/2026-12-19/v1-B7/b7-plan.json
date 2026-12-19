@@ -1,0 +1,2182 @@
+{
+ "schema": 1,
+ "style": "B7",
+ "author_id": "fabrica-director-claude",
+ "duration": 53.8,
+ "require_user_acceptance": false,
+ "narration": "El primer vuelo con motor de la historia fue más corto que las alas de un avión de pasajeros. Diecisiete de diciembre de mil novecientos tres. Una playa ventosa en Kitty Hawk, Estados Unidos. Orville Wright va acostado en un avión de madera y tela. Su hermano Wilbur corre al lado. El avión despega y, doce segundos después, aterriza. Recorrió treinta y siete metros. Menos que las alas de punta a punta de un avión de pasajeros grande. Ese día hicieron cuatro vuelos. En el último, Wilbur voló casi un minuto y unos doscientos sesenta metros. Pero poco después, una ráfaga volcó el avión y lo rompió. Nunca más volvió a volar. El avión que cambió la historia voló, en total, menos de dos minutos. ¿Te hubieras subido?",
+ "beats": [
+  {
+   "id": "hook",
+   "start": 0.0,
+   "end": 6.0,
+   "intent": "Gancho: sello 1903; el chico señala el avioncito de 1903 y baja el ala gigante de un avión de pasajeros genérico; abre los brazos",
+   "actor_object": "Chico de gorro turquesa, ícono del Flyer, avión de pasajeros genérico visto de frente, título 1903",
+   "before": "Playa con el avioncito en la arena",
+   "after": "Ala gigante cubriendo el cuadro de lado a lado, chico con los brazos abiertos",
+   "cue": {
+    "text": "El primer vuelo con motor de la historia fue más corto que las alas de un avión de pasajeros.",
+    "start": 0.0,
+    "end": 6.0
+   },
+   "anticipation": [
+    0.0,
+    0.4
+   ],
+   "trigger": 0.45,
+   "response": [
+    0.45,
+    4.3
+   ],
+   "settle": 5.6,
+   "principal_action": [
+    [
+     0.4,
+     1.3
+    ],
+    [
+     2.6,
+     3.3
+    ],
+    [
+     3.85,
+     4.3
+    ]
+   ],
+   "sfx": [
+    {
+     "id": "sfx-stamp-1903",
+     "event_id": "hook",
+     "resource_id": "foley-impactwood-heavy-000",
+     "offset": 0.0,
+     "time": 0.45,
+     "purpose": "Sonido causal del evento stamp-1903"
+    },
+    {
+     "id": "sfx-wing-arrive",
+     "event_id": "hook",
+     "resource_id": "foley-sfx100v2-air-02",
+     "offset": 2.25,
+     "time": 2.7,
+     "purpose": "Sonido causal del evento wing-arrive"
+    }
+   ]
+  },
+  {
+   "id": "beach",
+   "start": 6.0,
+   "end": 12.5,
+   "intent": "17 de diciembre de 1903 en Kitty Hawk: baja el cartel de la fecha, sopla una ráfaga, los testigos sujetan la gorra y cae el cartel del lugar",
+   "actor_object": "Cartel 17 DIC 1903 / KITTY HAWK, testigos con gorra, riel de lanzamiento, viento y arena",
+   "before": "Playa vacía con el poste",
+   "after": "Ambos carteles colgados, testigos de nuevo quietos",
+   "cue": {
+    "text": "de pasajeros. Diecisiete de diciembre de mil novecientos tres. Una playa ventosa en Kitty Hawk, Estados Unidos.",
+    "start": 6.0,
+    "end": 12.5
+   },
+   "anticipation": [
+    6.0,
+    6.15
+   ],
+   "trigger": 6.4,
+   "response": [
+    6.4,
+    11.4
+   ],
+   "settle": 12.3,
+   "principal_action": [
+    [
+     6.15,
+     6.4
+    ],
+    [
+     9.95,
+     10.4
+    ],
+    [
+     10.65,
+     10.9
+    ]
+   ],
+   "sfx": [
+    {
+     "id": "sfx-sign-date",
+     "event_id": "beach",
+     "resource_id": "foley-impactwood-light-000",
+     "offset": 0.0,
+     "time": 6.4,
+     "purpose": "Sonido causal del evento sign-date"
+    },
+    {
+     "id": "sfx-gust-beach",
+     "event_id": "beach",
+     "resource_id": "foley-sfx100v2-air-01",
+     "offset": 3.55,
+     "time": 9.95,
+     "purpose": "Sonido causal del evento gust-beach"
+    },
+    {
+     "id": "sfx-sign-place",
+     "event_id": "beach",
+     "resource_id": "foley-impactwood-heavy-000",
+     "offset": 4.5,
+     "time": 10.9,
+     "purpose": "Sonido causal del evento sign-place"
+    }
+   ]
+  },
+  {
+   "id": "launch",
+   "start": 12.5,
+   "end": 18.6,
+   "intent": "Orville acostado boca abajo en el avión de madera y tela (rótulos MADERA y TELA); arranca el motor; Wilbur toma la punta del ala y corre al lado",
+   "actor_object": "Orville (gorra y bigote) con la mano en la palanca, Flyer en el riel, hélice, Wilbur (bombín) con la mano en la punta del ala",
+   "before": "Avión quieto en el riel, motor apagado",
+   "after": "Avión rodando por el riel con Wilbur corriendo al lado",
+   "cue": {
+    "text": "Estados Unidos. Orville Wright va acostado en un avión de madera y tela. Su hermano Wilbur corre al lado.",
+    "start": 12.5,
+    "end": 18.6
+   },
+   "anticipation": [
+    12.5,
+    13.0
+   ],
+   "trigger": 13.1,
+   "response": [
+    13.1,
+    18.5
+   ],
+   "settle": 18.6,
+   "principal_action": [
+    [
+     13.1,
+     15.0
+    ],
+    [
+     15.24,
+     16.2
+    ],
+    [
+     16.35,
+     16.7
+    ],
+    [
+     17.3,
+     18.6
+    ]
+   ],
+   "sfx": [
+    {
+     "id": "sfx-engine-1",
+     "event_id": "launch",
+     "resource_id": "foley-sfx100v2-loop-machine-01",
+     "offset": 0.0,
+     "time": 13.1,
+     "purpose": "Sonido causal del evento engine-1"
+    },
+    {
+     "id": "sfx-tag-madera",
+     "event_id": "launch",
+     "resource_id": "foley-glass-002",
+     "offset": 2.14,
+     "time": 15.24,
+     "purpose": "Sonido causal del evento tag-madera"
+    },
+    {
+     "id": "sfx-tag-tela",
+     "event_id": "launch",
+     "resource_id": "foley-glass-002",
+     "offset": 2.7,
+     "time": 15.8,
+     "purpose": "Sonido causal del evento tag-tela"
+    },
+    {
+     "id": "sfx-wing-grip",
+     "event_id": "launch",
+     "resource_id": "foley-cloth1",
+     "offset": 3.6,
+     "time": 16.7,
+     "purpose": "Sonido causal del evento wing-grip"
+    },
+    {
+     "id": "sfx-sand-step1",
+     "event_id": "launch",
+     "resource_id": "foley-footstep-snow-001",
+     "offset": 4.5,
+     "time": 17.6,
+     "purpose": "Sonido causal del evento sand-step1"
+    },
+    {
+     "id": "sfx-sand-step2",
+     "event_id": "launch",
+     "resource_id": "foley-footstep-snow-002",
+     "offset": 4.8,
+     "time": 17.9,
+     "purpose": "Sonido causal del evento sand-step2"
+    },
+    {
+     "id": "sfx-sand-step3",
+     "event_id": "launch",
+     "resource_id": "foley-footstep-snow-003",
+     "offset": 5.1,
+     "time": 18.2,
+     "purpose": "Sonido causal del evento sand-step3"
+    },
+    {
+     "id": "sfx-sand-step4",
+     "event_id": "launch",
+     "resource_id": "foley-footstep-snow-000",
+     "offset": 5.4,
+     "time": 18.5,
+     "purpose": "Sonido causal del evento sand-step4"
+    },
+    {
+     "id": "sfx-sand-step5",
+     "event_id": "launch",
+     "resource_id": "foley-footstep-snow-001",
+     "offset": 5.7,
+     "time": 18.8,
+     "purpose": "Sonido causal del evento sand-step5"
+    },
+    {
+     "id": "sfx-sand-step6",
+     "event_id": "launch",
+     "resource_id": "foley-footstep-snow-002",
+     "offset": 6.0,
+     "time": 19.1,
+     "purpose": "Sonido causal del evento sand-step6"
+    },
+    {
+     "id": "sfx-sand-step7",
+     "event_id": "launch",
+     "resource_id": "foley-footstep-snow-003",
+     "offset": 6.3,
+     "time": 19.4,
+     "purpose": "Sonido causal del evento sand-step7"
+    }
+   ]
+  },
+  {
+   "id": "flight",
+   "start": 18.6,
+   "end": 24.6,
+   "intent": "Despega: Wilbur suelta el ala y festeja, cronómetro hasta 12 S, aterriza; la cinta en la arena mide 37 M",
+   "actor_object": "Flyer en el aire, Orville, Wilbur, cronómetro, cinta de medir",
+   "before": "Avión en el riel a punto de despegar",
+   "after": "Avión aterrizado, Orville feliz, rótulo 37 M",
+   "cue": {
+    "text": "corre al lado. El avión despega y, doce segundos después, aterriza. Recorrió treinta y siete metros.",
+    "start": 18.6,
+    "end": 24.6
+   },
+   "anticipation": [
+    18.6,
+    19.1
+   ],
+   "trigger": 19.14,
+   "response": [
+    19.14,
+    22.0
+   ],
+   "settle": 24.0,
+   "principal_action": [
+    [
+     19.14,
+     19.8
+    ],
+    [
+     19.8,
+     21.52
+    ],
+    [
+     21.52,
+     22.0
+    ],
+    [
+     22.5,
+     24.0
+    ]
+   ],
+   "sfx": [
+    {
+     "id": "sfx-takeoff",
+     "event_id": "flight",
+     "resource_id": "foley-sfx100v2-air-02",
+     "offset": 0.0,
+     "time": 19.14,
+     "purpose": "Sonido causal del evento takeoff"
+    },
+    {
+     "id": "sfx-tick12-1",
+     "event_id": "flight",
+     "resource_id": "foley-tick-001",
+     "offset": 0.198,
+     "time": 19.338,
+     "purpose": "Sonido causal del evento tick12-1"
+    },
+    {
+     "id": "sfx-tick12-2",
+     "event_id": "flight",
+     "resource_id": "foley-tick-001",
+     "offset": 0.397,
+     "time": 19.537,
+     "purpose": "Sonido causal del evento tick12-2"
+    },
+    {
+     "id": "sfx-tick12-3",
+     "event_id": "flight",
+     "resource_id": "foley-tick-001",
+     "offset": 0.595,
+     "time": 19.735,
+     "purpose": "Sonido causal del evento tick12-3"
+    },
+    {
+     "id": "sfx-tick12-4",
+     "event_id": "flight",
+     "resource_id": "foley-tick-001",
+     "offset": 0.793,
+     "time": 19.933,
+     "purpose": "Sonido causal del evento tick12-4"
+    },
+    {
+     "id": "sfx-tick12-5",
+     "event_id": "flight",
+     "resource_id": "foley-tick-001",
+     "offset": 0.992,
+     "time": 20.132,
+     "purpose": "Sonido causal del evento tick12-5"
+    },
+    {
+     "id": "sfx-tick12-6",
+     "event_id": "flight",
+     "resource_id": "foley-tick-001",
+     "offset": 1.19,
+     "time": 20.33,
+     "purpose": "Sonido causal del evento tick12-6"
+    },
+    {
+     "id": "sfx-tick12-7",
+     "event_id": "flight",
+     "resource_id": "foley-tick-001",
+     "offset": 1.388,
+     "time": 20.528,
+     "purpose": "Sonido causal del evento tick12-7"
+    },
+    {
+     "id": "sfx-tick12-8",
+     "event_id": "flight",
+     "resource_id": "foley-tick-001",
+     "offset": 1.587,
+     "time": 20.727,
+     "purpose": "Sonido causal del evento tick12-8"
+    },
+    {
+     "id": "sfx-tick12-9",
+     "event_id": "flight",
+     "resource_id": "foley-tick-001",
+     "offset": 1.785,
+     "time": 20.925,
+     "purpose": "Sonido causal del evento tick12-9"
+    },
+    {
+     "id": "sfx-tick12-10",
+     "event_id": "flight",
+     "resource_id": "foley-tick-001",
+     "offset": 1.983,
+     "time": 21.123,
+     "purpose": "Sonido causal del evento tick12-10"
+    },
+    {
+     "id": "sfx-tick12-11",
+     "event_id": "flight",
+     "resource_id": "foley-tick-001",
+     "offset": 2.182,
+     "time": 21.322,
+     "purpose": "Sonido causal del evento tick12-11"
+    },
+    {
+     "id": "sfx-tick12-12",
+     "event_id": "flight",
+     "resource_id": "foley-tick-001",
+     "offset": 2.38,
+     "time": 21.52,
+     "purpose": "Sonido causal del evento tick12-12"
+    },
+    {
+     "id": "sfx-landing",
+     "event_id": "flight",
+     "resource_id": "foley-impactsoft-medium-000",
+     "offset": 2.38,
+     "time": 21.52,
+     "purpose": "Sonido causal del evento landing"
+    },
+    {
+     "id": "sfx-meter-37",
+     "event_id": "flight",
+     "resource_id": "foley-confirmation-001",
+     "offset": 4.86,
+     "time": 24.0,
+     "purpose": "Sonido causal del evento meter-37"
+    }
+   ]
+  },
+  {
+   "id": "gag",
+   "start": 24.6,
+   "end": 28.6,
+   "intent": "Gag: baja un avión de pasajeros genérico sobre la línea de 37 m y sus alas la superan de punta a punta; los hermanos miran arriba",
+   "actor_object": "Línea 37 M, ícono del Flyer, avión de pasajeros genérico, Orville señala, Wilbur se toca la cabeza",
+   "before": "Línea de 37 m con los hermanos en cada punta",
+   "after": "Alas marcadas de punta a punta mucho más anchas que la línea",
+   "cue": {
+    "text": "metros. Menos que las alas de punta a punta de un avión de pasajeros grande.",
+    "start": 24.6,
+    "end": 28.6
+   },
+   "anticipation": [
+    24.6,
+    24.9
+   ],
+   "trigger": 24.9,
+   "response": [
+    24.9,
+    27.5
+   ],
+   "settle": 28.4,
+   "principal_action": [
+    [
+     24.9,
+     25.5
+    ],
+    [
+     26.0,
+     26.9
+    ],
+    [
+     27.2,
+     27.5
+    ]
+   ],
+   "sfx": [
+    {
+     "id": "sfx-jet-arrive",
+     "event_id": "gag",
+     "resource_id": "foley-sfx100v2-air-01",
+     "offset": 0.0,
+     "time": 24.9,
+     "purpose": "Sonido causal del evento jet-arrive"
+    },
+    {
+     "id": "sfx-tip-left",
+     "event_id": "gag",
+     "resource_id": "foley-glass-002",
+     "offset": 1.24,
+     "time": 26.14,
+     "purpose": "Sonido causal del evento tip-left"
+    },
+    {
+     "id": "sfx-tip-right",
+     "event_id": "gag",
+     "resource_id": "foley-glass-002",
+     "offset": 1.72,
+     "time": 26.62,
+     "purpose": "Sonido causal del evento tip-right"
+    }
+   ]
+  },
+  {
+   "id": "tally",
+   "start": 28.6,
+   "end": 31.3,
+   "intent": "Cuatro vuelos: Wilbur traza cuatro marcas en la arena con un palo; aparece 4 VUELOS y Orville asiente",
+   "actor_object": "Wilbur, palo (punta en la arena), marcas, rótulo 4 VUELOS, Orville",
+   "before": "Arena lisa",
+   "after": "Cuatro marcas y el rótulo 4 VUELOS",
+   "cue": {
+    "text": "grande. Ese día hicieron cuatro vuelos.",
+    "start": 28.6,
+    "end": 31.3
+   },
+   "anticipation": [
+    29.7,
+    29.96
+   ],
+   "trigger": 29.96,
+   "response": [
+    29.96,
+    30.96
+   ],
+   "settle": 31.2,
+   "principal_action": [
+    [
+     29.76,
+     30.86
+    ],
+    [
+     30.96,
+     31.3
+    ]
+   ],
+   "sfx": [
+    {
+     "id": "sfx-tally-1",
+     "event_id": "tally",
+     "resource_id": "foley-impactwood-light-000",
+     "offset": 0.0,
+     "time": 29.96,
+     "purpose": "Sonido causal del evento tally-1"
+    },
+    {
+     "id": "sfx-tally-2",
+     "event_id": "tally",
+     "resource_id": "foley-impactwood-light-000",
+     "offset": 0.26,
+     "time": 30.22,
+     "purpose": "Sonido causal del evento tally-2"
+    },
+    {
+     "id": "sfx-tally-3",
+     "event_id": "tally",
+     "resource_id": "foley-impactwood-light-000",
+     "offset": 0.52,
+     "time": 30.48,
+     "purpose": "Sonido causal del evento tally-3"
+    },
+    {
+     "id": "sfx-tally-4",
+     "event_id": "tally",
+     "resource_id": "foley-impactwood-light-000",
+     "offset": 0.78,
+     "time": 30.74,
+     "purpose": "Sonido causal del evento tally-4"
+    },
+    {
+     "id": "sfx-label-4",
+     "event_id": "tally",
+     "resource_id": "foley-confirmation-001",
+     "offset": 1.0,
+     "time": 30.96,
+     "purpose": "Sonido causal del evento label-4"
+    }
+   ]
+  },
+  {
+   "id": "wilbur",
+   "start": 31.3,
+   "end": 36.1,
+   "intent": "El último vuelo: Wilbur pilotea acostado, el cronómetro llega a 59 S y la distancia a 260 M; aterriza",
+   "actor_object": "Wilbur en el Flyer, cronómetro, contador de metros, estela en la arena",
+   "before": "Avión en el suelo listo",
+   "after": "Avión aterrizado con 59 S y 260 M",
+   "cue": {
+    "text": "cuatro vuelos. En el último, Wilbur voló casi un minuto y unos doscientos sesenta metros.",
+    "start": 31.3,
+    "end": 36.1
+   },
+   "anticipation": [
+    31.3,
+    31.6
+   ],
+   "trigger": 31.6,
+   "response": [
+    31.6,
+    35.72
+   ],
+   "settle": 36.0,
+   "principal_action": [
+    [
+     31.6,
+     32.2
+    ],
+    [
+     32.9,
+     33.96
+    ],
+    [
+     34.12,
+     35.72
+    ],
+    [
+     35.1,
+     35.6
+    ]
+   ],
+   "sfx": [
+    {
+     "id": "sfx-engine-2",
+     "event_id": "wilbur",
+     "resource_id": "foley-sfx100v2-loop-machine-01",
+     "offset": -0.3,
+     "time": 31.3,
+     "purpose": "Sonido causal del evento engine-2"
+    },
+    {
+     "id": "sfx-w-takeoff",
+     "event_id": "wilbur",
+     "resource_id": "foley-sfx100v2-air-03",
+     "offset": 0.0,
+     "time": 31.6,
+     "purpose": "Sonido causal del evento w-takeoff"
+    },
+    {
+     "id": "sfx-clock-59",
+     "event_id": "wilbur",
+     "resource_id": "foley-confirmation-001",
+     "offset": 2.36,
+     "time": 33.96,
+     "purpose": "Sonido causal del evento clock-59"
+    },
+    {
+     "id": "sfx-meter-260",
+     "event_id": "wilbur",
+     "resource_id": "foley-confirmation-001",
+     "offset": 4.12,
+     "time": 35.72,
+     "purpose": "Sonido causal del evento meter-260"
+    },
+    {
+     "id": "sfx-w-landing",
+     "event_id": "wilbur",
+     "resource_id": "foley-impactsoft-medium-000",
+     "offset": 4.0,
+     "time": 35.6,
+     "purpose": "Sonido causal del evento w-landing"
+    }
+   ]
+  },
+  {
+   "id": "gust",
+   "start": 36.1,
+   "end": 42.1,
+   "intent": "La ráfaga: una nube-villano sopla, el avión se levanta, da una vuelta entera, golpea la arena y queda roto; los hermanos se agarran la cabeza",
+   "actor_object": "Nube con cara, Flyer, arena, Orville y Wilbur (manos en la cabeza), retazo de tela",
+   "before": "Avión entero en la arena",
+   "after": "Avión roto; hermanos tristes; la nube se va",
+   "cue": {
+    "text": "sesenta metros. Pero poco después, una ráfaga volcó el avión y lo rompió. Nunca más volvió a volar.",
+    "start": 36.1,
+    "end": 42.1
+   },
+   "anticipation": [
+    36.45,
+    37.56
+   ],
+   "trigger": 38.02,
+   "response": [
+    37.56,
+    39.3
+   ],
+   "settle": 41.6,
+   "principal_action": [
+    [
+     36.45,
+     37.56
+    ],
+    [
+     37.56,
+     38.02
+    ],
+    [
+     38.02,
+     39.3
+    ],
+    [
+     39.5,
+     41.6
+    ]
+   ],
+   "sfx": [
+    {
+     "id": "sfx-gust",
+     "event_id": "gust",
+     "resource_id": "foley-sfx100v2-air-01",
+     "offset": -0.46,
+     "time": 37.56,
+     "purpose": "Sonido causal del evento gust"
+    },
+    {
+     "id": "sfx-flip",
+     "event_id": "gust",
+     "resource_id": "foley-cloth2",
+     "offset": 0.0,
+     "time": 38.02,
+     "purpose": "Sonido causal del evento flip"
+    },
+    {
+     "id": "sfx-tumble-hit",
+     "event_id": "gust",
+     "resource_id": "foley-impactplank-medium-000",
+     "offset": 0.6,
+     "time": 38.62,
+     "purpose": "Sonido causal del evento tumble-hit"
+    },
+    {
+     "id": "sfx-tumble-hit2",
+     "event_id": "gust",
+     "resource_id": "foley-impactplank-medium-001",
+     "offset": 0.93,
+     "time": 38.95,
+     "purpose": "Sonido causal del evento tumble-hit2"
+    },
+    {
+     "id": "sfx-crash",
+     "event_id": "gust",
+     "resource_id": "foley-impactwood-heavy-000",
+     "offset": 1.28,
+     "time": 39.3,
+     "purpose": "Sonido causal del evento crash"
+    },
+    {
+     "id": "sfx-scrap-flap",
+     "event_id": "gust",
+     "resource_id": "foley-cloth1",
+     "offset": 2.38,
+     "time": 40.4,
+     "purpose": "Sonido causal del evento scrap-flap"
+    }
+   ]
+  },
+  {
+   "id": "total",
+   "start": 42.1,
+   "end": 46.9,
+   "intent": "En total, menos de dos minutos: el reloj suma los cuatro vuelos (12+12+15+59 s) sobre una vuelta de 2 minutos y aparece MENOS DE 2 MIN",
+   "actor_object": "Reloj de 2 minutos, segmentos por vuelo, rótulo, avión roto, Orville señala",
+   "before": "Avión roto en la playa",
+   "after": "Reloj sin completar la vuelta y rótulo MENOS DE 2 MIN",
+   "cue": {
+    "text": "volvió a volar. El avión que cambió la historia voló, en total, menos de dos minutos.",
+    "start": 42.1,
+    "end": 46.9
+   },
+   "anticipation": [
+    42.5,
+    42.9
+   ],
+   "trigger": 42.9,
+   "response": [
+    42.9,
+    44.7
+   ],
+   "settle": 45.5,
+   "principal_action": [
+    [
+     42.4,
+     42.8
+    ],
+    [
+     42.9,
+     44.7
+    ],
+    [
+     45.3,
+     45.5
+    ]
+   ],
+   "sfx": [
+    {
+     "id": "sfx-seg-1",
+     "event_id": "total",
+     "resource_id": "foley-tick-001",
+     "offset": 0.0,
+     "time": 42.9,
+     "purpose": "Sonido causal del evento seg-1"
+    },
+    {
+     "id": "sfx-seg-2",
+     "event_id": "total",
+     "resource_id": "foley-tick-001",
+     "offset": 0.5,
+     "time": 43.4,
+     "purpose": "Sonido causal del evento seg-2"
+    },
+    {
+     "id": "sfx-seg-3",
+     "event_id": "total",
+     "resource_id": "foley-tick-001",
+     "offset": 1.0,
+     "time": 43.9,
+     "purpose": "Sonido causal del evento seg-3"
+    },
+    {
+     "id": "sfx-seg-4",
+     "event_id": "total",
+     "resource_id": "foley-tick-001",
+     "offset": 1.5,
+     "time": 44.4,
+     "purpose": "Sonido causal del evento seg-4"
+    },
+    {
+     "id": "sfx-total-label",
+     "event_id": "total",
+     "resource_id": "foley-confirmation-001",
+     "offset": 2.4,
+     "time": 45.3,
+     "purpose": "Sonido causal del evento total-label"
+    }
+   ]
+  },
+  {
+   "id": "question",
+   "start": 46.9,
+   "end": 48.3,
+   "intent": "Pregunta: Orville invita señalando el avión, Wilbur se encoge de hombros y aparece un signo de pregunta",
+   "actor_object": "Orville, Wilbur, avión roto, signo ?",
+   "before": "Hermanos mirando el avión",
+   "after": "Signo ? sobre el avión, Wilbur con las palmas arriba",
+   "cue": {
+    "text": "dos minutos. ¿Te hubieras subido?",
+    "start": 46.9,
+    "end": 48.3
+   },
+   "anticipation": [
+    46.9,
+    47.1
+   ],
+   "trigger": 47.15,
+   "response": [
+    47.15,
+    47.6
+   ],
+   "settle": 48.2,
+   "principal_action": [
+    [
+     47.1,
+     47.6
+    ]
+   ],
+   "sfx": [
+    {
+     "id": "sfx-q-pop",
+     "event_id": "question",
+     "resource_id": "foley-glass-002",
+     "offset": 0.0,
+     "time": 47.15,
+     "purpose": "Sonido causal del evento q-pop"
+    }
+   ]
+  },
+  {
+   "id": "ending",
+   "start": 48.3,
+   "end": 53.8,
+   "intent": "Reflexión final tipeada después de la última frase sobre la escena atenuada",
+   "actor_object": "Texto pixel, hermanos y avión roto",
+   "before": "Pregunta hecha",
+   "after": "Reflexión completa; fundido a negro",
+   "cue": {
+    "text": "(sin voz: reflexión final tipeada)",
+    "start": 48.3,
+    "end": 53.8
+   },
+   "anticipation": [
+    48.3,
+    48.35
+   ],
+   "trigger": 48.35,
+   "response": [
+    48.35,
+    51.0
+   ],
+   "settle": 52.0,
+   "principal_action": [
+    [
+     48.35,
+     51.0
+    ],
+    [
+     53.1,
+     53.8
+    ]
+   ],
+   "sfx": [],
+   "no_sfx_reason": "El final tipeado lleva su propio tecleo (b7_reflective_ending.key_samples)"
+  }
+ ],
+ "captions": [
+  {
+   "id": "c01",
+   "start": 0.0,
+   "end": 1.14,
+   "text": "El primer vuelo",
+   "line_count": 1,
+   "drawn_width": 504,
+   "safe_width": 696,
+   "bounds": {
+    "left": 288,
+    "top": 1356,
+    "right": 792,
+    "bottom": 1416
+   },
+   "left_margin": 288,
+   "right_margin": 288
+  },
+  {
+   "id": "c02",
+   "start": 1.14,
+   "end": 1.62,
+   "text": "con motor",
+   "line_count": 1,
+   "drawn_width": 312,
+   "safe_width": 696,
+   "bounds": {
+    "left": 384,
+    "top": 1356,
+    "right": 696,
+    "bottom": 1416
+   },
+   "left_margin": 384,
+   "right_margin": 384
+  },
+  {
+   "id": "c03",
+   "start": 1.62,
+   "end": 2.26,
+   "text": "de la historia",
+   "line_count": 1,
+   "drawn_width": 456,
+   "safe_width": 696,
+   "bounds": {
+    "left": 312,
+    "top": 1356,
+    "right": 768,
+    "bottom": 1416
+   },
+   "left_margin": 312,
+   "right_margin": 312
+  },
+  {
+   "id": "c04",
+   "start": 2.26,
+   "end": 3.56,
+   "text": "fue más corto",
+   "line_count": 1,
+   "drawn_width": 444,
+   "safe_width": 696,
+   "bounds": {
+    "left": 318,
+    "top": 1356,
+    "right": 762,
+    "bottom": 1416
+   },
+   "left_margin": 318,
+   "right_margin": 318
+  },
+  {
+   "id": "c05",
+   "start": 3.56,
+   "end": 4.24,
+   "text": "que las alas",
+   "line_count": 1,
+   "drawn_width": 408,
+   "safe_width": 696,
+   "bounds": {
+    "left": 336,
+    "top": 1356,
+    "right": 744,
+    "bottom": 1416
+   },
+   "left_margin": 336,
+   "right_margin": 336
+  },
+  {
+   "id": "c06",
+   "start": 4.24,
+   "end": 4.76,
+   "text": "de un avión",
+   "line_count": 1,
+   "drawn_width": 360,
+   "safe_width": 696,
+   "bounds": {
+    "left": 360,
+    "top": 1356,
+    "right": 720,
+    "bottom": 1416
+   },
+   "left_margin": 360,
+   "right_margin": 360
+  },
+  {
+   "id": "c07",
+   "start": 4.76,
+   "end": 6.45,
+   "text": "de pasajeros.",
+   "line_count": 1,
+   "drawn_width": 432,
+   "safe_width": 696,
+   "bounds": {
+    "left": 324,
+    "top": 1356,
+    "right": 756,
+    "bottom": 1416
+   },
+   "left_margin": 324,
+   "right_margin": 324
+  },
+  {
+   "id": "c08",
+   "start": 6.45,
+   "end": 6.9,
+   "text": "Diecisiete",
+   "line_count": 1,
+   "drawn_width": 324,
+   "safe_width": 696,
+   "bounds": {
+    "left": 378,
+    "top": 1356,
+    "right": 702,
+    "bottom": 1416
+   },
+   "left_margin": 378,
+   "right_margin": 378
+  },
+  {
+   "id": "c09",
+   "start": 6.9,
+   "end": 7.6,
+   "text": "de diciembre",
+   "line_count": 1,
+   "drawn_width": 396,
+   "safe_width": 696,
+   "bounds": {
+    "left": 342,
+    "top": 1356,
+    "right": 738,
+    "bottom": 1416
+   },
+   "left_margin": 342,
+   "right_margin": 342
+  },
+  {
+   "id": "c10",
+   "start": 7.6,
+   "end": 8.21,
+   "text": "de mil",
+   "line_count": 1,
+   "drawn_width": 192,
+   "safe_width": 696,
+   "bounds": {
+    "left": 444,
+    "top": 1356,
+    "right": 636,
+    "bottom": 1416
+   },
+   "left_margin": 444,
+   "right_margin": 444
+  },
+  {
+   "id": "c11",
+   "start": 8.21,
+   "end": 9.36,
+   "text": "novecientos tres.",
+   "line_count": 1,
+   "drawn_width": 564,
+   "safe_width": 696,
+   "bounds": {
+    "left": 258,
+    "top": 1356,
+    "right": 822,
+    "bottom": 1416
+   },
+   "left_margin": 258,
+   "right_margin": 258
+  },
+  {
+   "id": "c12",
+   "start": 9.36,
+   "end": 10.46,
+   "text": "Una playa ventosa",
+   "line_count": 1,
+   "drawn_width": 588,
+   "safe_width": 696,
+   "bounds": {
+    "left": 246,
+    "top": 1356,
+    "right": 834,
+    "bottom": 1416
+   },
+   "left_margin": 246,
+   "right_margin": 246
+  },
+  {
+   "id": "c13",
+   "start": 10.46,
+   "end": 11.62,
+   "text": "en Kitty Hawk,",
+   "line_count": 1,
+   "drawn_width": 450,
+   "safe_width": 696,
+   "bounds": {
+    "left": 312,
+    "top": 1356,
+    "right": 762,
+    "bottom": 1416
+   },
+   "left_margin": 312,
+   "right_margin": 318
+  },
+  {
+   "id": "c14",
+   "start": 11.62,
+   "end": 12.82,
+   "text": "Estados Unidos.",
+   "line_count": 1,
+   "drawn_width": 492,
+   "safe_width": 696,
+   "bounds": {
+    "left": 294,
+    "top": 1356,
+    "right": 786,
+    "bottom": 1416
+   },
+   "left_margin": 294,
+   "right_margin": 294
+  },
+  {
+   "id": "c15",
+   "start": 12.82,
+   "end": 13.6,
+   "text": "Orville Wright",
+   "line_count": 1,
+   "drawn_width": 468,
+   "safe_width": 696,
+   "bounds": {
+    "left": 306,
+    "top": 1356,
+    "right": 774,
+    "bottom": 1416
+   },
+   "left_margin": 306,
+   "right_margin": 306
+  },
+  {
+   "id": "c16",
+   "start": 13.6,
+   "end": 14.56,
+   "text": "va acostado",
+   "line_count": 1,
+   "drawn_width": 384,
+   "safe_width": 696,
+   "bounds": {
+    "left": 348,
+    "top": 1356,
+    "right": 732,
+    "bottom": 1416
+   },
+   "left_margin": 348,
+   "right_margin": 348
+  },
+  {
+   "id": "c17",
+   "start": 14.56,
+   "end": 15.08,
+   "text": "en un avión",
+   "line_count": 1,
+   "drawn_width": 360,
+   "safe_width": 696,
+   "bounds": {
+    "left": 360,
+    "top": 1356,
+    "right": 720,
+    "bottom": 1416
+   },
+   "left_margin": 360,
+   "right_margin": 360
+  },
+  {
+   "id": "c18",
+   "start": 15.08,
+   "end": 16.56,
+   "text": "de madera y tela.",
+   "line_count": 1,
+   "drawn_width": 552,
+   "safe_width": 696,
+   "bounds": {
+    "left": 264,
+    "top": 1356,
+    "right": 816,
+    "bottom": 1416
+   },
+   "left_margin": 264,
+   "right_margin": 264
+  },
+  {
+   "id": "c19",
+   "start": 16.56,
+   "end": 17.38,
+   "text": "Su hermano Wilbur",
+   "line_count": 1,
+   "drawn_width": 576,
+   "safe_width": 696,
+   "bounds": {
+    "left": 252,
+    "top": 1356,
+    "right": 828,
+    "bottom": 1416
+   },
+   "left_margin": 252,
+   "right_margin": 252
+  },
+  {
+   "id": "c20",
+   "start": 17.38,
+   "end": 18.76,
+   "text": "corre al lado.",
+   "line_count": 1,
+   "drawn_width": 456,
+   "safe_width": 696,
+   "bounds": {
+    "left": 312,
+    "top": 1356,
+    "right": 768,
+    "bottom": 1416
+   },
+   "left_margin": 312,
+   "right_margin": 312
+  },
+  {
+   "id": "c21",
+   "start": 18.76,
+   "end": 19.72,
+   "text": "El avión despega",
+   "line_count": 1,
+   "drawn_width": 540,
+   "safe_width": 696,
+   "bounds": {
+    "left": 270,
+    "top": 1356,
+    "right": 810,
+    "bottom": 1416
+   },
+   "left_margin": 270,
+   "right_margin": 270
+  },
+  {
+   "id": "c22",
+   "start": 19.72,
+   "end": 20.73,
+   "text": "y, doce segundos",
+   "line_count": 1,
+   "drawn_width": 534,
+   "safe_width": 696,
+   "bounds": {
+    "left": 270,
+    "top": 1356,
+    "right": 804,
+    "bottom": 1416
+   },
+   "left_margin": 270,
+   "right_margin": 276
+  },
+  {
+   "id": "c23",
+   "start": 20.73,
+   "end": 21.57,
+   "text": "después,",
+   "line_count": 1,
+   "drawn_width": 270,
+   "safe_width": 696,
+   "bounds": {
+    "left": 402,
+    "top": 1356,
+    "right": 672,
+    "bottom": 1416
+   },
+   "left_margin": 402,
+   "right_margin": 408
+  },
+  {
+   "id": "c24",
+   "start": 21.57,
+   "end": 22.65,
+   "text": "aterriza.",
+   "line_count": 1,
+   "drawn_width": 288,
+   "safe_width": 696,
+   "bounds": {
+    "left": 396,
+    "top": 1356,
+    "right": 684,
+    "bottom": 1416
+   },
+   "left_margin": 396,
+   "right_margin": 396
+  },
+  {
+   "id": "c25",
+   "start": 22.65,
+   "end": 23.1,
+   "text": "Recorrió",
+   "line_count": 1,
+   "drawn_width": 276,
+   "safe_width": 696,
+   "bounds": {
+    "left": 402,
+    "top": 1356,
+    "right": 678,
+    "bottom": 1416
+   },
+   "left_margin": 402,
+   "right_margin": 402
+  },
+  {
+   "id": "c26",
+   "start": 23.1,
+   "end": 23.98,
+   "text": "treinta y siete",
+   "line_count": 1,
+   "drawn_width": 492,
+   "safe_width": 696,
+   "bounds": {
+    "left": 294,
+    "top": 1356,
+    "right": 786,
+    "bottom": 1416
+   },
+   "left_margin": 294,
+   "right_margin": 294
+  },
+  {
+   "id": "c27",
+   "start": 23.98,
+   "end": 24.97,
+   "text": "metros.",
+   "line_count": 1,
+   "drawn_width": 228,
+   "safe_width": 696,
+   "bounds": {
+    "left": 426,
+    "top": 1356,
+    "right": 654,
+    "bottom": 1416
+   },
+   "left_margin": 426,
+   "right_margin": 426
+  },
+  {
+   "id": "c28",
+   "start": 24.97,
+   "end": 25.98,
+   "text": "Menos que las alas",
+   "line_count": 1,
+   "drawn_width": 612,
+   "safe_width": 696,
+   "bounds": {
+    "left": 234,
+    "top": 1356,
+    "right": 846,
+    "bottom": 1416
+   },
+   "left_margin": 234,
+   "right_margin": 234
+  },
+  {
+   "id": "c29",
+   "start": 25.98,
+   "end": 26.98,
+   "text": "de punta a punta",
+   "line_count": 1,
+   "drawn_width": 540,
+   "safe_width": 696,
+   "bounds": {
+    "left": 270,
+    "top": 1356,
+    "right": 810,
+    "bottom": 1416
+   },
+   "left_margin": 270,
+   "right_margin": 270
+  },
+  {
+   "id": "c30",
+   "start": 26.98,
+   "end": 27.46,
+   "text": "de un avión",
+   "line_count": 1,
+   "drawn_width": 360,
+   "safe_width": 696,
+   "bounds": {
+    "left": 360,
+    "top": 1356,
+    "right": 720,
+    "bottom": 1416
+   },
+   "left_margin": 360,
+   "right_margin": 360
+  },
+  {
+   "id": "c31",
+   "start": 27.46,
+   "end": 28.04,
+   "text": "de pasajeros",
+   "line_count": 1,
+   "drawn_width": 420,
+   "safe_width": 696,
+   "bounds": {
+    "left": 330,
+    "top": 1356,
+    "right": 750,
+    "bottom": 1416
+   },
+   "left_margin": 330,
+   "right_margin": 330
+  },
+  {
+   "id": "c32",
+   "start": 28.04,
+   "end": 28.87,
+   "text": "grande.",
+   "line_count": 1,
+   "drawn_width": 228,
+   "safe_width": 696,
+   "bounds": {
+    "left": 426,
+    "top": 1356,
+    "right": 654,
+    "bottom": 1416
+   },
+   "left_margin": 426,
+   "right_margin": 426
+  },
+  {
+   "id": "c33",
+   "start": 28.87,
+   "end": 29.96,
+   "text": "Ese día hicieron",
+   "line_count": 1,
+   "drawn_width": 516,
+   "safe_width": 696,
+   "bounds": {
+    "left": 282,
+    "top": 1356,
+    "right": 798,
+    "bottom": 1416
+   },
+   "left_margin": 282,
+   "right_margin": 282
+  },
+  {
+   "id": "c34",
+   "start": 29.96,
+   "end": 31.42,
+   "text": "cuatro vuelos.",
+   "line_count": 1,
+   "drawn_width": 468,
+   "safe_width": 696,
+   "bounds": {
+    "left": 306,
+    "top": 1356,
+    "right": 774,
+    "bottom": 1416
+   },
+   "left_margin": 306,
+   "right_margin": 306
+  },
+  {
+   "id": "c35",
+   "start": 31.42,
+   "end": 32.32,
+   "text": "En el último,",
+   "line_count": 1,
+   "drawn_width": 414,
+   "safe_width": 696,
+   "bounds": {
+    "left": 330,
+    "top": 1356,
+    "right": 744,
+    "bottom": 1416
+   },
+   "left_margin": 330,
+   "right_margin": 336
+  },
+  {
+   "id": "c36",
+   "start": 32.32,
+   "end": 32.9,
+   "text": "Wilbur voló",
+   "line_count": 1,
+   "drawn_width": 372,
+   "safe_width": 696,
+   "bounds": {
+    "left": 354,
+    "top": 1356,
+    "right": 726,
+    "bottom": 1416
+   },
+   "left_margin": 354,
+   "right_margin": 354
+  },
+  {
+   "id": "c37",
+   "start": 32.9,
+   "end": 33.96,
+   "text": "casi un minuto",
+   "line_count": 1,
+   "drawn_width": 456,
+   "safe_width": 696,
+   "bounds": {
+    "left": 312,
+    "top": 1356,
+    "right": 768,
+    "bottom": 1416
+   },
+   "left_margin": 312,
+   "right_margin": 312
+  },
+  {
+   "id": "c38",
+   "start": 33.96,
+   "end": 35.04,
+   "text": "y unos doscientos",
+   "line_count": 1,
+   "drawn_width": 576,
+   "safe_width": 696,
+   "bounds": {
+    "left": 252,
+    "top": 1356,
+    "right": 828,
+    "bottom": 1416
+   },
+   "left_margin": 252,
+   "right_margin": 252
+  },
+  {
+   "id": "c39",
+   "start": 35.04,
+   "end": 36.3,
+   "text": "sesenta metros.",
+   "line_count": 1,
+   "drawn_width": 504,
+   "safe_width": 696,
+   "bounds": {
+    "left": 288,
+    "top": 1356,
+    "right": 792,
+    "bottom": 1416
+   },
+   "left_margin": 288,
+   "right_margin": 288
+  },
+  {
+   "id": "c40",
+   "start": 36.3,
+   "end": 37.4,
+   "text": "Pero poco después,",
+   "line_count": 1,
+   "drawn_width": 606,
+   "safe_width": 696,
+   "bounds": {
+    "left": 234,
+    "top": 1356,
+    "right": 840,
+    "bottom": 1416
+   },
+   "left_margin": 234,
+   "right_margin": 240
+  },
+  {
+   "id": "c41",
+   "start": 37.4,
+   "end": 38.07,
+   "text": "una ráfaga",
+   "line_count": 1,
+   "drawn_width": 348,
+   "safe_width": 696,
+   "bounds": {
+    "left": 366,
+    "top": 1356,
+    "right": 714,
+    "bottom": 1416
+   },
+   "left_margin": 366,
+   "right_margin": 366
+  },
+  {
+   "id": "c42",
+   "start": 38.07,
+   "end": 38.96,
+   "text": "volcó el avión",
+   "line_count": 1,
+   "drawn_width": 468,
+   "safe_width": 696,
+   "bounds": {
+    "left": 306,
+    "top": 1356,
+    "right": 774,
+    "bottom": 1416
+   },
+   "left_margin": 306,
+   "right_margin": 306
+  },
+  {
+   "id": "c43",
+   "start": 38.96,
+   "end": 40.28,
+   "text": "y lo rompió.",
+   "line_count": 1,
+   "drawn_width": 372,
+   "safe_width": 696,
+   "bounds": {
+    "left": 354,
+    "top": 1356,
+    "right": 726,
+    "bottom": 1416
+   },
+   "left_margin": 354,
+   "right_margin": 354
+  },
+  {
+   "id": "c44",
+   "start": 40.28,
+   "end": 40.9,
+   "text": "Nunca más",
+   "line_count": 1,
+   "drawn_width": 312,
+   "safe_width": 696,
+   "bounds": {
+    "left": 384,
+    "top": 1356,
+    "right": 696,
+    "bottom": 1416
+   },
+   "left_margin": 384,
+   "right_margin": 384
+  },
+  {
+   "id": "c45",
+   "start": 40.9,
+   "end": 42.34,
+   "text": "volvió a volar.",
+   "line_count": 1,
+   "drawn_width": 480,
+   "safe_width": 696,
+   "bounds": {
+    "left": 300,
+    "top": 1356,
+    "right": 780,
+    "bottom": 1416
+   },
+   "left_margin": 300,
+   "right_margin": 300
+  },
+  {
+   "id": "c46",
+   "start": 42.34,
+   "end": 42.8,
+   "text": "El avión",
+   "line_count": 1,
+   "drawn_width": 264,
+   "safe_width": 696,
+   "bounds": {
+    "left": 408,
+    "top": 1356,
+    "right": 672,
+    "bottom": 1416
+   },
+   "left_margin": 408,
+   "right_margin": 408
+  },
+  {
+   "id": "c47",
+   "start": 42.8,
+   "end": 43.4,
+   "text": "que cambió",
+   "line_count": 1,
+   "drawn_width": 336,
+   "safe_width": 696,
+   "bounds": {
+    "left": 372,
+    "top": 1356,
+    "right": 708,
+    "bottom": 1416
+   },
+   "left_margin": 372,
+   "right_margin": 372
+  },
+  {
+   "id": "c48",
+   "start": 43.4,
+   "end": 43.95,
+   "text": "la historia",
+   "line_count": 1,
+   "drawn_width": 360,
+   "safe_width": 696,
+   "bounds": {
+    "left": 360,
+    "top": 1356,
+    "right": 720,
+    "bottom": 1416
+   },
+   "left_margin": 360,
+   "right_margin": 360
+  },
+  {
+   "id": "c49",
+   "start": 43.95,
+   "end": 45.2,
+   "text": "voló, en total,",
+   "line_count": 1,
+   "drawn_width": 480,
+   "safe_width": 696,
+   "bounds": {
+    "left": 300,
+    "top": 1356,
+    "right": 780,
+    "bottom": 1416
+   },
+   "left_margin": 300,
+   "right_margin": 300
+  },
+  {
+   "id": "c50",
+   "start": 45.2,
+   "end": 45.78,
+   "text": "menos de",
+   "line_count": 1,
+   "drawn_width": 276,
+   "safe_width": 696,
+   "bounds": {
+    "left": 402,
+    "top": 1356,
+    "right": 678,
+    "bottom": 1416
+   },
+   "left_margin": 402,
+   "right_margin": 402
+  },
+  {
+   "id": "c51",
+   "start": 45.78,
+   "end": 47.12,
+   "text": "dos minutos.",
+   "line_count": 1,
+   "drawn_width": 384,
+   "safe_width": 696,
+   "bounds": {
+    "left": 348,
+    "top": 1356,
+    "right": 732,
+    "bottom": 1416
+   },
+   "left_margin": 348,
+   "right_margin": 348
+  },
+  {
+   "id": "c52",
+   "start": 47.12,
+   "end": 47.5,
+   "text": "¿Te hubieras",
+   "line_count": 1,
+   "drawn_width": 408,
+   "safe_width": 696,
+   "bounds": {
+    "left": 336,
+    "top": 1356,
+    "right": 744,
+    "bottom": 1416
+   },
+   "left_margin": 336,
+   "right_margin": 336
+  },
+  {
+   "id": "c53",
+   "start": 47.5,
+   "end": 48.3,
+   "text": "subido?",
+   "line_count": 1,
+   "drawn_width": 240,
+   "safe_width": 696,
+   "bounds": {
+    "left": 420,
+    "top": 1356,
+    "right": 660,
+    "bottom": 1416
+   },
+   "left_margin": 420,
+   "right_margin": 420
+  }
+ ],
+ "assets": [
+  {
+   "id": "asset-render-b7-src",
+   "path": "director/render_b7.py",
+   "role": "renderer/source"
+  },
+  {
+   "id": "asset-mix-b7-src",
+   "path": "director/mix_b7.py",
+   "role": "renderer/source"
+  },
+  {
+   "id": "asset-plan-b7-src",
+   "path": "director/plan_b7.py",
+   "role": "renderer/source"
+  },
+  {
+   "id": "asset-b7-pixel-primitives-src",
+   "path": "director/lib/b7_pixel_primitives.py",
+   "role": "renderer/source"
+  },
+  {
+   "id": "asset-b7-pure-pixel-kit-src",
+   "path": "director/lib/b7_pure_pixel_kit.py",
+   "role": "renderer/source"
+  },
+  {
+   "id": "asset-b7-reflective-ending-src",
+   "path": "director/lib/b7_reflective_ending.py",
+   "role": "renderer/source"
+  },
+  {
+   "id": "asset-narration",
+   "path": "audio/narration.wav",
+   "role": "production input"
+  },
+  {
+   "id": "asset-words",
+   "path": "audio/words.json",
+   "role": "production input"
+  },
+  {
+   "id": "asset-caption-bounds-logical",
+   "path": "qa/caption-bounds-logical.json",
+   "role": "production input"
+  },
+  {
+   "id": "asset-footstep-snow-000",
+   "path": "sfx/biblioteca/audio/kenney-impact/footstep_snow_000.ogg",
+   "role": "production input"
+  },
+  {
+   "id": "asset-footstep-snow-001",
+   "path": "sfx/biblioteca/audio/kenney-impact/footstep_snow_001.ogg",
+   "role": "production input"
+  },
+  {
+   "id": "asset-footstep-snow-002",
+   "path": "sfx/biblioteca/audio/kenney-impact/footstep_snow_002.ogg",
+   "role": "production input"
+  },
+  {
+   "id": "asset-footstep-snow-003",
+   "path": "sfx/biblioteca/audio/kenney-impact/footstep_snow_003.ogg",
+   "role": "production input"
+  },
+  {
+   "id": "asset-impactplank-medium-000",
+   "path": "sfx/biblioteca/audio/kenney-impact/impactPlank_medium_000.ogg",
+   "role": "production input"
+  },
+  {
+   "id": "asset-impactplank-medium-001",
+   "path": "sfx/biblioteca/audio/kenney-impact/impactPlank_medium_001.ogg",
+   "role": "production input"
+  },
+  {
+   "id": "asset-impactsoft-medium-000",
+   "path": "sfx/biblioteca/audio/kenney-impact/impactSoft_medium_000.ogg",
+   "role": "production input"
+  },
+  {
+   "id": "asset-impactwood-heavy-000",
+   "path": "sfx/biblioteca/audio/kenney-impact/impactWood_heavy_000.ogg",
+   "role": "production input"
+  },
+  {
+   "id": "asset-impactwood-light-000",
+   "path": "sfx/biblioteca/audio/kenney-impact/impactWood_light_000.ogg",
+   "role": "production input"
+  },
+  {
+   "id": "asset-confirmation-001",
+   "path": "sfx/biblioteca/audio/kenney-interface/confirmation_001.ogg",
+   "role": "production input"
+  },
+  {
+   "id": "asset-glass-002",
+   "path": "sfx/biblioteca/audio/kenney-interface/glass_002.ogg",
+   "role": "production input"
+  },
+  {
+   "id": "asset-tick-001",
+   "path": "sfx/biblioteca/audio/kenney-interface/tick_001.ogg",
+   "role": "production input"
+  },
+  {
+   "id": "asset-cloth1",
+   "path": "sfx/biblioteca/audio/kenney-rpg/cloth1.ogg",
+   "role": "production input"
+  },
+  {
+   "id": "asset-cloth2",
+   "path": "sfx/biblioteca/audio/kenney-rpg/cloth2.ogg",
+   "role": "production input"
+  },
+  {
+   "id": "asset-sfx100v2-air-01",
+   "path": "sfx/biblioteca/audio/rubberduck-general-100-2/sfx100v2_air_01.ogg",
+   "role": "production input"
+  },
+  {
+   "id": "asset-sfx100v2-air-02",
+   "path": "sfx/biblioteca/audio/rubberduck-general-100-2/sfx100v2_air_02.ogg",
+   "role": "production input"
+  },
+  {
+   "id": "asset-sfx100v2-air-03",
+   "path": "sfx/biblioteca/audio/rubberduck-general-100-2/sfx100v2_air_03.ogg",
+   "role": "production input"
+  },
+  {
+   "id": "asset-sfx100v2-loop-machine-01",
+   "path": "sfx/biblioteca/audio/rubberduck-general-100-2/sfx100v2_loop_machine_01.ogg",
+   "role": "production input"
+  }
+ ],
+ "audio_resources": [
+  {
+   "id": "narrator",
+   "kind": "speech",
+   "provenance": "Gemini TTS (gemini-3.1-flash-tts-preview), voz aprobada Sadachbia, generada con tools/voz.py para este video",
+   "asset_id": "asset-narration"
+  },
+  {
+   "id": "ending-keys",
+   "kind": "sfx",
+   "provenance": "Tecleo determinístico de b7_reflective_ending.key_samples",
+   "asset_id": "asset-b7-reflective-ending-src"
+  },
+  {
+   "id": "foley-footstep-snow-000",
+   "kind": "sfx",
+   "provenance": "Biblioteca de la skill (CC0): kenney-impact/footstep_snow_000.ogg",
+   "asset_id": "asset-footstep-snow-000"
+  },
+  {
+   "id": "foley-footstep-snow-001",
+   "kind": "sfx",
+   "provenance": "Biblioteca de la skill (CC0): kenney-impact/footstep_snow_001.ogg",
+   "asset_id": "asset-footstep-snow-001"
+  },
+  {
+   "id": "foley-footstep-snow-002",
+   "kind": "sfx",
+   "provenance": "Biblioteca de la skill (CC0): kenney-impact/footstep_snow_002.ogg",
+   "asset_id": "asset-footstep-snow-002"
+  },
+  {
+   "id": "foley-footstep-snow-003",
+   "kind": "sfx",
+   "provenance": "Biblioteca de la skill (CC0): kenney-impact/footstep_snow_003.ogg",
+   "asset_id": "asset-footstep-snow-003"
+  },
+  {
+   "id": "foley-impactplank-medium-000",
+   "kind": "sfx",
+   "provenance": "Biblioteca de la skill (CC0): kenney-impact/impactPlank_medium_000.ogg",
+   "asset_id": "asset-impactplank-medium-000"
+  },
+  {
+   "id": "foley-impactplank-medium-001",
+   "kind": "sfx",
+   "provenance": "Biblioteca de la skill (CC0): kenney-impact/impactPlank_medium_001.ogg",
+   "asset_id": "asset-impactplank-medium-001"
+  },
+  {
+   "id": "foley-impactsoft-medium-000",
+   "kind": "sfx",
+   "provenance": "Biblioteca de la skill (CC0): kenney-impact/impactSoft_medium_000.ogg",
+   "asset_id": "asset-impactsoft-medium-000"
+  },
+  {
+   "id": "foley-impactwood-heavy-000",
+   "kind": "sfx",
+   "provenance": "Biblioteca de la skill (CC0): kenney-impact/impactWood_heavy_000.ogg",
+   "asset_id": "asset-impactwood-heavy-000"
+  },
+  {
+   "id": "foley-impactwood-light-000",
+   "kind": "sfx",
+   "provenance": "Biblioteca de la skill (CC0): kenney-impact/impactWood_light_000.ogg",
+   "asset_id": "asset-impactwood-light-000"
+  },
+  {
+   "id": "foley-confirmation-001",
+   "kind": "sfx",
+   "provenance": "Biblioteca de la skill (CC0): kenney-interface/confirmation_001.ogg",
+   "asset_id": "asset-confirmation-001"
+  },
+  {
+   "id": "foley-glass-002",
+   "kind": "sfx",
+   "provenance": "Biblioteca de la skill (CC0): kenney-interface/glass_002.ogg",
+   "asset_id": "asset-glass-002"
+  },
+  {
+   "id": "foley-tick-001",
+   "kind": "sfx",
+   "provenance": "Biblioteca de la skill (CC0): kenney-interface/tick_001.ogg",
+   "asset_id": "asset-tick-001"
+  },
+  {
+   "id": "foley-cloth1",
+   "kind": "sfx",
+   "provenance": "Biblioteca de la skill (CC0): kenney-rpg/cloth1.ogg",
+   "asset_id": "asset-cloth1"
+  },
+  {
+   "id": "foley-cloth2",
+   "kind": "sfx",
+   "provenance": "Biblioteca de la skill (CC0): kenney-rpg/cloth2.ogg",
+   "asset_id": "asset-cloth2"
+  },
+  {
+   "id": "foley-sfx100v2-air-01",
+   "kind": "sfx",
+   "provenance": "Biblioteca de la skill (CC0): rubberduck-general-100-2/sfx100v2_air_01.ogg",
+   "asset_id": "asset-sfx100v2-air-01"
+  },
+  {
+   "id": "foley-sfx100v2-air-02",
+   "kind": "sfx",
+   "provenance": "Biblioteca de la skill (CC0): rubberduck-general-100-2/sfx100v2_air_02.ogg",
+   "asset_id": "asset-sfx100v2-air-02"
+  },
+  {
+   "id": "foley-sfx100v2-air-03",
+   "kind": "sfx",
+   "provenance": "Biblioteca de la skill (CC0): rubberduck-general-100-2/sfx100v2_air_03.ogg",
+   "asset_id": "asset-sfx100v2-air-03"
+  },
+  {
+   "id": "foley-sfx100v2-loop-machine-01",
+   "kind": "sfx",
+   "provenance": "Biblioteca de la skill (CC0): rubberduck-general-100-2/sfx100v2_loop_machine_01.ogg",
+   "asset_id": "asset-sfx100v2-loop-machine-01"
+  }
+ ],
+ "portrait_layout": {
+  "native_recomposition": true,
+  "recomposition_evidence": "director/render_b7.py: escenas compuestas de forma nativa en 180x320 (cielo alto para títulos, contadores y el avión de pasajeros; mar y dunas en franjas; playa con el Flyer y actores sobre el suelo; banda de subtítulo abajo); actores en capa 2x como la referencia vertical V3",
+  "logical_canvas": {
+   "width": 180,
+   "height": 320
+  },
+  "integer_scale": 6,
+  "resampling": "nearest-neighbor",
+  "caption_safe_area": {
+   "left": 192,
+   "top": 1320,
+   "right": 888,
+   "bottom": 1458
+  },
+  "caption_measurement": {
+   "font": "Alfabeto B7 aprobado (7 filas) a escala 1 + mapa explícito del proyecto con 2 filas de tildes (Á É Í Ó Ú Ñ Ü ¿ ¡)",
+   "method": "Límites reales devueltos por draw_caption de las primitivas (glifo + sombra), por cue, en el render",
+   "includes_shadow": true
+  },
+  "required_action_regions": [
+   {
+    "beat_id": "hook",
+    "bounds": {
+     "left": 0,
+     "top": 60,
+     "right": 1080,
+     "bottom": 1266
+    }
+   },
+   {
+    "beat_id": "beach",
+    "bounds": {
+     "left": 0,
+     "top": 504,
+     "right": 1080,
+     "bottom": 1242
+    }
+   },
+   {
+    "beat_id": "launch",
+    "bounds": {
+     "left": 0,
+     "top": 600,
+     "right": 1080,
+     "bottom": 1254
+    }
+   },
+   {
+    "beat_id": "flight",
+    "bounds": {
+     "left": 0,
+     "top": 120,
+     "right": 1080,
+     "bottom": 1314
+    }
+   },
+   {
+    "beat_id": "gag",
+    "bounds": {
+     "left": 0,
+     "top": 180,
+     "right": 1080,
+     "bottom": 1314
+    }
+   },
+   {
+    "beat_id": "tally",
+    "bounds": {
+     "left": 120,
+     "top": 180,
+     "right": 966,
+     "bottom": 1314
+    }
+   },
+   {
+    "beat_id": "wilbur",
+    "bounds": {
+     "left": 0,
+     "top": 120,
+     "right": 1080,
+     "bottom": 1266
+    }
+   },
+   {
+    "beat_id": "gust",
+    "bounds": {
+     "left": 0,
+     "top": 120,
+     "right": 1080,
+     "bottom": 1254
+    }
+   },
+   {
+    "beat_id": "total",
+    "bounds": {
+     "left": 0,
+     "top": 240,
+     "right": 1080,
+     "bottom": 1254
+    }
+   },
+   {
+    "beat_id": "question",
+    "bounds": {
+     "left": 0,
+     "top": 240,
+     "right": 1080,
+     "bottom": 1254
+    }
+   },
+   {
+    "beat_id": "ending",
+    "bounds": {
+     "left": 120,
+     "top": 180,
+     "right": 1080,
+     "bottom": 1254
+    }
+   }
+  ]
+ }
+}
