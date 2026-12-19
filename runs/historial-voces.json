@@ -14,5 +14,13 @@
   {
     "voz": "Eric",
     "salida": "runs/2026-12-18/v1-B9/audio"
+  },
+  {
+    "voz": "Sadachbia",
+    "salida": "runs/2026-12-19/v1-B7/audio"
+  },
+  {
+    "voz": "Achird",
+    "salida": "runs/2026-12-19/v2-B9/audio"
   }
 ]

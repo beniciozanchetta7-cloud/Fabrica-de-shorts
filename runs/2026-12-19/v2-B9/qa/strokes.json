@@ -1,0 +1,1736 @@
+{
+ "strokes": [
+  {
+   "scene": "paloma",
+   "id": "paloma-000",
+   "gid": "wire",
+   "start": -0.06,
+   "end": 0.2383
+  },
+  {
+   "scene": "paloma",
+   "id": "paloma-001",
+   "gid": "poles",
+   "start": 0.2983,
+   "end": 0.4916
+  },
+  {
+   "scene": "paloma",
+   "id": "paloma-002",
+   "gid": "poles",
+   "start": 0.5516,
+   "end": 0.7451
+  },
+  {
+   "scene": "paloma",
+   "id": "paloma-003",
+   "gid": "poles",
+   "start": 0.8051,
+   "end": 0.8401
+  },
+  {
+   "scene": "paloma",
+   "id": "paloma-004",
+   "gid": "poles",
+   "start": 0.9001,
+   "end": 0.9351
+  },
+  {
+   "scene": "paloma",
+   "id": "paloma-005",
+   "gid": "lbl-miles",
+   "start": 1.4,
+   "end": 1.435
+  },
+  {
+   "scene": "paloma",
+   "id": "paloma-006",
+   "gid": "lbl-miles",
+   "start": 1.46,
+   "end": 1.5044
+  },
+  {
+   "scene": "paloma",
+   "id": "paloma-007",
+   "gid": "lbl-miles",
+   "start": 1.5294,
+   "end": 1.573
+  },
+  {
+   "scene": "paloma",
+   "id": "paloma-008",
+   "gid": "lbl-miles",
+   "start": 1.598,
+   "end": 1.633
+  },
+  {
+   "scene": "paloma",
+   "id": "paloma-009",
+   "gid": "lbl-miles",
+   "start": 1.658,
+   "end": 1.693
+  },
+  {
+   "scene": "paloma",
+   "id": "paloma-010",
+   "gid": "lbl-miles",
+   "start": 1.718,
+   "end": 1.7555
+  },
+  {
+   "scene": "paloma",
+   "id": "paloma-011",
+   "gid": "lbl-miles",
+   "start": 1.7805,
+   "end": 1.869
+  },
+  {
+   "scene": "paloma",
+   "id": "paloma-012",
+   "gid": "lbl-miles",
+   "start": 1.894,
+   "end": 1.9698
+  },
+  {
+   "scene": "paloma",
+   "id": "paloma-013",
+   "gid": "lbl-miles",
+   "start": 1.9948,
+   "end": 2.0321
+  },
+  {
+   "scene": "paloma",
+   "id": "paloma-014",
+   "gid": "lbl-miles",
+   "start": 2.0571,
+   "end": 2.1194
+  },
+  {
+   "scene": "paloma",
+   "id": "paloma-015",
+   "gid": "lbl-miles",
+   "start": 2.1444,
+   "end": 2.2326
+  },
+  {
+   "scene": "paloma",
+   "id": "paloma-016",
+   "gid": "lbl-miles",
+   "start": 2.2576,
+   "end": 2.2926
+  },
+  {
+   "scene": "paloma",
+   "id": "paloma-017",
+   "gid": "lbl-miles",
+   "start": 2.3176,
+   "end": 2.3526
+  },
+  {
+   "scene": "paloma",
+   "id": "paloma-018",
+   "gid": "lbl-miles",
+   "start": 2.3776,
+   "end": 2.4544
+  },
+  {
+   "scene": "paloma",
+   "id": "paloma-019",
+   "gid": "lbl-miles",
+   "start": 2.4794,
+   "end": 2.5175
+  },
+  {
+   "scene": "paloma",
+   "id": "paloma-020",
+   "gid": "lbl-miles",
+   "start": 2.5425,
+   "end": 2.5863
+  },
+  {
+   "scene": "paloma",
+   "id": "paloma-021",
+   "gid": "lbl-miles",
+   "start": 2.6113,
+   "end": 2.6463
+  },
+  {
+   "scene": "paloma",
+   "id": "paloma-022",
+   "gid": "lbl-miles",
+   "start": 2.6713,
+   "end": 2.7063
+  },
+  {
+   "scene": "paloma",
+   "id": "paloma-023",
+   "gid": "lbl-miles",
+   "start": 2.7313,
+   "end": 2.7663
+  },
+  {
+   "scene": "paloma",
+   "id": "paloma-024",
+   "gid": "lbl-miles",
+   "start": 2.7913,
+   "end": 2.8682
+  },
+  {
+   "scene": "paloma",
+   "id": "paloma-025",
+   "gid": "lbl-miles",
+   "start": 2.8932,
+   "end": 2.9696
+  },
+  {
+   "scene": "paloma",
+   "id": "paloma-026",
+   "gid": "dove",
+   "start": 3.12,
+   "end": 3.4101
+  },
+  {
+   "scene": "paloma",
+   "id": "paloma-027",
+   "gid": "dove",
+   "start": 3.4701,
+   "end": 3.609
+  },
+  {
+   "scene": "paloma",
+   "id": "paloma-028",
+   "gid": "dove",
+   "start": 3.634,
+   "end": 3.669
+  },
+  {
+   "scene": "paloma",
+   "id": "paloma-029",
+   "gid": "dove",
+   "start": 3.729,
+   "end": 3.764
+  },
+  {
+   "scene": "paloma",
+   "id": "paloma-030",
+   "gid": "dove",
+   "start": 3.824,
+   "end": 3.8784
+  },
+  {
+   "scene": "paloma",
+   "id": "paloma-031",
+   "gid": "dove",
+   "start": 3.9384,
+   "end": 4.0575
+  },
+  {
+   "scene": "paloma",
+   "id": "paloma-032",
+   "gid": "dove",
+   "start": 4.1175,
+   "end": 4.1525
+  },
+  {
+   "scene": "paloma",
+   "id": "paloma-033",
+   "gid": "dove",
+   "start": 4.2125,
+   "end": 4.2475
+  },
+  {
+   "scene": "paloma",
+   "id": "paloma-034",
+   "gid": "dove",
+   "start": 4.3075,
+   "end": 4.3425
+  },
+  {
+   "scene": "paloma",
+   "id": "paloma-035",
+   "gid": "dove",
+   "start": 4.4025,
+   "end": 4.4375
+  },
+  {
+   "scene": "paloma",
+   "id": "paloma-036",
+   "gid": "q1",
+   "start": 4.84,
+   "end": 4.9349
+  },
+  {
+   "scene": "paloma",
+   "id": "paloma-037",
+   "gid": "q1",
+   "start": 4.9599,
+   "end": 4.9949
+  },
+  {
+   "scene": "reglas",
+   "id": "reglas-000",
+   "gid": "bolt",
+   "start": 5.64,
+   "end": 5.9164
+  },
+  {
+   "scene": "reglas",
+   "id": "reglas-001",
+   "gid": "dots",
+   "start": 7.3,
+   "end": 7.4433
+  },
+  {
+   "scene": "reglas",
+   "id": "reglas-002",
+   "gid": "dots",
+   "start": 7.4925,
+   "end": 7.6369
+  },
+  {
+   "scene": "reglas",
+   "id": "reglas-003",
+   "gid": "arrowAB",
+   "start": 8.72,
+   "end": 9.3946
+  },
+  {
+   "scene": "reglas",
+   "id": "reglas-004",
+   "gid": "arrowAB",
+   "start": 9.4438,
+   "end": 9.5006
+  },
+  {
+   "scene": "reglas",
+   "id": "reglas-005",
+   "gid": "lbl-camino",
+   "start": 9.5211,
+   "end": 9.582
+  },
+  {
+   "scene": "reglas",
+   "id": "reglas-006",
+   "gid": "lbl-camino",
+   "start": 9.6025,
+   "end": 9.6375
+  },
+  {
+   "scene": "reglas",
+   "id": "reglas-007",
+   "gid": "lbl-camino",
+   "start": 9.658,
+   "end": 9.7194
+  },
+  {
+   "scene": "reglas",
+   "id": "reglas-008",
+   "gid": "lbl-camino",
+   "start": 9.7399,
+   "end": 9.7749
+  },
+  {
+   "scene": "reglas",
+   "id": "reglas-009",
+   "gid": "lbl-camino",
+   "start": 9.7954,
+   "end": 9.8391
+  },
+  {
+   "scene": "reglas",
+   "id": "reglas-010",
+   "gid": "lbl-camino",
+   "start": 9.8596,
+   "end": 9.9037
+  },
+  {
+   "scene": "reglas",
+   "id": "reglas-011",
+   "gid": "lbl-camino",
+   "start": 9.9242,
+   "end": 9.9592
+  },
+  {
+   "scene": "reglas",
+   "id": "reglas-012",
+   "gid": "lbl-camino",
+   "start": 9.9797,
+   "end": 10.0147
+  },
+  {
+   "scene": "reglas",
+   "id": "reglas-013",
+   "gid": "lbl-camino",
+   "start": 10.0352,
+   "end": 10.0702
+  },
+  {
+   "scene": "reglas",
+   "id": "reglas-014",
+   "gid": "lbl-camino",
+   "start": 10.0907,
+   "end": 10.1344
+  },
+  {
+   "scene": "reglas",
+   "id": "reglas-015",
+   "gid": "lbl-camino",
+   "start": 10.1549,
+   "end": 10.2313
+  },
+  {
+   "scene": "reglas",
+   "id": "reglas-016",
+   "gid": "lbl-1000",
+   "start": 10.2518,
+   "end": 10.3009
+  },
+  {
+   "scene": "reglas",
+   "id": "reglas-017",
+   "gid": "lbl-1000",
+   "start": 10.3214,
+   "end": 10.4237
+  },
+  {
+   "scene": "reglas",
+   "id": "reglas-018",
+   "gid": "lbl-1000",
+   "start": 10.4442,
+   "end": 10.5464
+  },
+  {
+   "scene": "reglas",
+   "id": "reglas-019",
+   "gid": "lbl-1000",
+   "start": 10.5669,
+   "end": 10.6683
+  },
+  {
+   "scene": "reglas",
+   "id": "reglas-020",
+   "gid": "lbl-1000",
+   "start": 10.6888,
+   "end": 10.7283
+  },
+  {
+   "scene": "reglas",
+   "id": "reglas-021",
+   "gid": "lbl-1000",
+   "start": 10.7488,
+   "end": 10.7887
+  },
+  {
+   "scene": "reglas",
+   "id": "reglas-022",
+   "gid": "lbl-0",
+   "start": 10.8092,
+   "end": 10.9119
+  },
+  {
+   "scene": "reglas",
+   "id": "reglas-023",
+   "gid": "lbl-0",
+   "start": 10.9324,
+   "end": 10.9724
+  },
+  {
+   "scene": "reglas",
+   "id": "reglas-024",
+   "gid": "lbl-0",
+   "start": 10.9929,
+   "end": 11.0331
+  },
+  {
+   "scene": "patas",
+   "id": "patas-000",
+   "gid": "wire",
+   "start": 11.54,
+   "end": 11.7806
+  },
+  {
+   "scene": "patas",
+   "id": "patas-001",
+   "gid": "wire",
+   "start": 11.8406,
+   "end": 12.0802
+  },
+  {
+   "scene": "patas",
+   "id": "patas-002",
+   "gid": "belly",
+   "start": 12.1402,
+   "end": 12.3709
+  },
+  {
+   "scene": "patas",
+   "id": "patas-003",
+   "gid": "leg0",
+   "start": 12.4309,
+   "end": 12.5213
+  },
+  {
+   "scene": "patas",
+   "id": "patas-004",
+   "gid": "leg0",
+   "start": 12.5813,
+   "end": 12.6318
+  },
+  {
+   "scene": "patas",
+   "id": "patas-005",
+   "gid": "leg1",
+   "start": 12.6918,
+   "end": 12.7817
+  },
+  {
+   "scene": "patas",
+   "id": "patas-006",
+   "gid": "leg1",
+   "start": 12.8417,
+   "end": 12.8916
+  },
+  {
+   "scene": "patas",
+   "id": "patas-007",
+   "gid": "v-left",
+   "start": 13.74,
+   "end": 13.7947
+  },
+  {
+   "scene": "patas",
+   "id": "patas-008",
+   "gid": "v-left",
+   "start": 13.8197,
+   "end": 13.9366
+  },
+  {
+   "scene": "patas",
+   "id": "patas-009",
+   "gid": "v-left",
+   "start": 13.9616,
+   "end": 14.0785
+  },
+  {
+   "scene": "patas",
+   "id": "patas-010",
+   "gid": "v-left",
+   "start": 14.1035,
+   "end": 14.2204
+  },
+  {
+   "scene": "patas",
+   "id": "patas-011",
+   "gid": "v-left",
+   "start": 14.2454,
+   "end": 14.2898
+  },
+  {
+   "scene": "patas",
+   "id": "patas-012",
+   "gid": "v-left",
+   "start": 14.3148,
+   "end": 14.3593
+  },
+  {
+   "scene": "patas",
+   "id": "patas-013",
+   "gid": "v-right",
+   "start": 15.38,
+   "end": 15.4357
+  },
+  {
+   "scene": "patas",
+   "id": "patas-014",
+   "gid": "v-right",
+   "start": 15.4607,
+   "end": 15.5776
+  },
+  {
+   "scene": "patas",
+   "id": "patas-015",
+   "gid": "v-right",
+   "start": 15.6026,
+   "end": 15.7189
+  },
+  {
+   "scene": "patas",
+   "id": "patas-016",
+   "gid": "v-right",
+   "start": 15.7439,
+   "end": 15.8598
+  },
+  {
+   "scene": "patas",
+   "id": "patas-017",
+   "gid": "v-right",
+   "start": 15.8848,
+   "end": 15.9306
+  },
+  {
+   "scene": "patas",
+   "id": "patas-018",
+   "gid": "v-right",
+   "start": 15.9556,
+   "end": 16.0006
+  },
+  {
+   "scene": "patas",
+   "id": "patas-019",
+   "gid": "approx",
+   "start": 16.0606,
+   "end": 16.1666
+  },
+  {
+   "scene": "patas",
+   "id": "patas-020",
+   "gid": "approx",
+   "start": 16.2266,
+   "end": 16.3325
+  },
+  {
+   "scene": "patas",
+   "id": "patas-021",
+   "gid": "cur1",
+   "start": 18.1,
+   "end": 18.4784
+  },
+  {
+   "scene": "patas",
+   "id": "patas-022",
+   "gid": "cur1",
+   "start": 18.5384,
+   "end": 18.6076
+  },
+  {
+   "scene": "patas",
+   "id": "patas-023",
+   "gid": "noup",
+   "start": 18.74,
+   "end": 18.9754
+  },
+  {
+   "scene": "patas",
+   "id": "patas-024",
+   "gid": "noup",
+   "start": 19.0354,
+   "end": 19.1047
+  },
+  {
+   "scene": "patas",
+   "id": "patas-025",
+   "gid": "nox",
+   "start": 19.7,
+   "end": 19.8147
+  },
+  {
+   "scene": "patas",
+   "id": "patas-026",
+   "gid": "nox",
+   "start": 19.8747,
+   "end": 19.9876
+  },
+  {
+   "scene": "patas",
+   "id": "patas-027",
+   "gid": "cur2",
+   "start": 20.44,
+   "end": 21.2477
+  },
+  {
+   "scene": "patas",
+   "id": "patas-028",
+   "gid": "cur2",
+   "start": 21.3077,
+   "end": 21.3769
+  },
+  {
+   "scene": "patas",
+   "id": "patas-029",
+   "gid": "lbl-cable",
+   "start": 21.4019,
+   "end": 21.4369
+  },
+  {
+   "scene": "patas",
+   "id": "patas-030",
+   "gid": "lbl-cable",
+   "start": 21.4619,
+   "end": 21.4969
+  },
+  {
+   "scene": "patas",
+   "id": "patas-031",
+   "gid": "lbl-cable",
+   "start": 21.5219,
+   "end": 21.5569
+  },
+  {
+   "scene": "patas",
+   "id": "patas-032",
+   "gid": "lbl-cable",
+   "start": 21.5819,
+   "end": 21.6408
+  },
+  {
+   "scene": "patas",
+   "id": "patas-033",
+   "gid": "lbl-cable",
+   "start": 21.6658,
+   "end": 21.7008
+  },
+  {
+   "scene": "patas",
+   "id": "patas-034",
+   "gid": "lbl-cable",
+   "start": 21.7258,
+   "end": 21.7608
+  },
+  {
+   "scene": "patas",
+   "id": "patas-035",
+   "gid": "lbl-cable",
+   "start": 21.7858,
+   "end": 21.8362
+  },
+  {
+   "scene": "patas",
+   "id": "patas-036",
+   "gid": "lbl-cable",
+   "start": 21.8612,
+   "end": 21.8962
+  },
+  {
+   "scene": "patas",
+   "id": "patas-037",
+   "gid": "lbl-cable",
+   "start": 21.9212,
+   "end": 21.9562
+  },
+  {
+   "scene": "grande",
+   "id": "grande-000",
+   "gid": "wires",
+   "start": 22.74,
+   "end": 22.937
+  },
+  {
+   "scene": "grande",
+   "id": "grande-001",
+   "gid": "wires",
+   "start": 22.997,
+   "end": 23.1938
+  },
+  {
+   "scene": "grande",
+   "id": "grande-002",
+   "gid": "bigbird",
+   "start": 23.2538,
+   "end": 23.2888
+  },
+  {
+   "scene": "grande",
+   "id": "grande-003",
+   "gid": "bigbird",
+   "start": 23.3488,
+   "end": 23.3838
+  },
+  {
+   "scene": "grande",
+   "id": "grande-004",
+   "gid": "bigbird",
+   "start": 23.4438,
+   "end": 23.4788
+  },
+  {
+   "scene": "grande",
+   "id": "grande-005",
+   "gid": "bigbird",
+   "start": 23.5388,
+   "end": 23.5738
+  },
+  {
+   "scene": "grande",
+   "id": "grande-006",
+   "gid": "bigbird",
+   "start": 23.6338,
+   "end": 23.7626
+  },
+  {
+   "scene": "grande",
+   "id": "grande-007",
+   "gid": "bigbird",
+   "start": 23.8226,
+   "end": 23.8843
+  },
+  {
+   "scene": "grande",
+   "id": "grande-008",
+   "gid": "bigbird",
+   "start": 23.9093,
+   "end": 23.9443
+  },
+  {
+   "scene": "grande",
+   "id": "grande-009",
+   "gid": "bigbird",
+   "start": 23.9693,
+   "end": 24.0043
+  },
+  {
+   "scene": "grande",
+   "id": "grande-010",
+   "gid": "bigbird",
+   "start": 24.0643,
+   "end": 24.0993
+  },
+  {
+   "scene": "grande",
+   "id": "grande-011",
+   "gid": "bigbird",
+   "start": 24.1593,
+   "end": 24.2549
+  },
+  {
+   "scene": "grande",
+   "id": "grande-012",
+   "gid": "bigbird",
+   "start": 24.3149,
+   "end": 24.4254
+  },
+  {
+   "scene": "grande",
+   "id": "grande-013",
+   "gid": "bigbird",
+   "start": 24.4854,
+   "end": 24.5809
+  },
+  {
+   "scene": "grande",
+   "id": "grande-014",
+   "gid": "bigbird",
+   "start": 24.6409,
+   "end": 24.7515
+  },
+  {
+   "scene": "grande",
+   "id": "grande-015",
+   "gid": "pole",
+   "start": 27.52,
+   "end": 27.7573
+  },
+  {
+   "scene": "grande",
+   "id": "grande-016",
+   "gid": "pole",
+   "start": 27.8173,
+   "end": 27.8523
+  },
+  {
+   "scene": "grande",
+   "id": "grande-017",
+   "gid": "pole",
+   "start": 27.9123,
+   "end": 27.9473
+  },
+  {
+   "scene": "grande",
+   "id": "grande-018",
+   "gid": "lbl-poste",
+   "start": 27.9723,
+   "end": 28.0073
+  },
+  {
+   "scene": "grande",
+   "id": "grande-019",
+   "gid": "lbl-poste",
+   "start": 28.0323,
+   "end": 28.0872
+  },
+  {
+   "scene": "grande",
+   "id": "grande-020",
+   "gid": "lbl-poste",
+   "start": 28.1122,
+   "end": 28.18
+  },
+  {
+   "scene": "grande",
+   "id": "grande-021",
+   "gid": "lbl-poste",
+   "start": 28.205,
+   "end": 28.2722
+  },
+  {
+   "scene": "grande",
+   "id": "grande-022",
+   "gid": "lbl-poste",
+   "start": 28.2972,
+   "end": 28.3356
+  },
+  {
+   "scene": "grande",
+   "id": "grande-023",
+   "gid": "lbl-poste",
+   "start": 28.3606,
+   "end": 28.3956
+  },
+  {
+   "scene": "grande",
+   "id": "grande-024",
+   "gid": "lbl-poste",
+   "start": 28.4206,
+   "end": 28.5006
+  },
+  {
+   "scene": "grande",
+   "id": "grande-025",
+   "gid": "lbl-v1",
+   "start": 28.92,
+   "end": 28.9721
+  },
+  {
+   "scene": "grande",
+   "id": "grande-026",
+   "gid": "lbl-v1",
+   "start": 28.9971,
+   "end": 29.1048
+  },
+  {
+   "scene": "grande",
+   "id": "grande-027",
+   "gid": "lbl-v1",
+   "start": 29.1298,
+   "end": 29.237
+  },
+  {
+   "scene": "grande",
+   "id": "grande-028",
+   "gid": "lbl-v1",
+   "start": 29.262,
+   "end": 29.3701
+  },
+  {
+   "scene": "grande",
+   "id": "grande-029",
+   "gid": "lbl-v1",
+   "start": 29.3951,
+   "end": 29.4364
+  },
+  {
+   "scene": "grande",
+   "id": "grande-030",
+   "gid": "lbl-v1",
+   "start": 29.4614,
+   "end": 29.5035
+  },
+  {
+   "scene": "grande",
+   "id": "grande-031",
+   "gid": "lbl-v0",
+   "start": 29.5285,
+   "end": 29.6362
+  },
+  {
+   "scene": "grande",
+   "id": "grande-032",
+   "gid": "lbl-v0",
+   "start": 29.6612,
+   "end": 29.7035
+  },
+  {
+   "scene": "grande",
+   "id": "grande-033",
+   "gid": "lbl-v0",
+   "start": 29.7285,
+   "end": 29.771
+  },
+  {
+   "scene": "grande",
+   "id": "grande-034",
+   "gid": "path",
+   "start": 30.8,
+   "end": 31.3398
+  },
+  {
+   "scene": "grande",
+   "id": "grande-035",
+   "gid": "path",
+   "start": 31.3998,
+   "end": 31.469
+  },
+  {
+   "scene": "grande",
+   "id": "grande-036",
+   "gid": "sparks",
+   "start": 31.64,
+   "end": 31.675
+  },
+  {
+   "scene": "grande",
+   "id": "grande-037",
+   "gid": "sparks",
+   "start": 31.7,
+   "end": 31.735
+  },
+  {
+   "scene": "grande",
+   "id": "grande-038",
+   "gid": "sparks",
+   "start": 31.76,
+   "end": 31.795
+  },
+  {
+   "scene": "grande",
+   "id": "grande-039",
+   "gid": "sparks",
+   "start": 31.82,
+   "end": 31.855
+  },
+  {
+   "scene": "grande",
+   "id": "grande-040",
+   "gid": "sparks",
+   "start": 31.88,
+   "end": 31.915
+  },
+  {
+   "scene": "grande",
+   "id": "grande-041",
+   "gid": "sparks",
+   "start": 31.94,
+   "end": 31.975
+  },
+  {
+   "scene": "grande",
+   "id": "grande-042",
+   "gid": "sparks",
+   "start": 32.0,
+   "end": 32.035
+  },
+  {
+   "scene": "grande",
+   "id": "grande-043",
+   "gid": "sparks",
+   "start": 32.06,
+   "end": 32.095
+  },
+  {
+   "scene": "grande",
+   "id": "grande-044",
+   "gid": "sparks",
+   "start": 32.12,
+   "end": 32.155
+  },
+  {
+   "scene": "grande",
+   "id": "grande-045",
+   "gid": "sparks",
+   "start": 32.18,
+   "end": 32.215
+  },
+  {
+   "scene": "grande",
+   "id": "grande-046",
+   "gid": "lbl-sipasa",
+   "start": 32.42,
+   "end": 32.5068
+  },
+  {
+   "scene": "grande",
+   "id": "grande-047",
+   "gid": "lbl-sipasa",
+   "start": 32.5318,
+   "end": 32.5668
+  },
+  {
+   "scene": "grande",
+   "id": "grande-048",
+   "gid": "lbl-sipasa",
+   "start": 32.5918,
+   "end": 32.6268
+  },
+  {
+   "scene": "grande",
+   "id": "grande-049",
+   "gid": "lbl-sipasa",
+   "start": 32.6518,
+   "end": 32.6868
+  },
+  {
+   "scene": "grande",
+   "id": "grande-050",
+   "gid": "lbl-sipasa",
+   "start": 32.7118,
+   "end": 32.7544
+  },
+  {
+   "scene": "grande",
+   "id": "grande-051",
+   "gid": "lbl-sipasa",
+   "start": 32.7794,
+   "end": 32.8492
+  },
+  {
+   "scene": "grande",
+   "id": "grande-052",
+   "gid": "lbl-sipasa",
+   "start": 32.8742,
+   "end": 32.9092
+  },
+  {
+   "scene": "grande",
+   "id": "grande-053",
+   "gid": "lbl-sipasa",
+   "start": 32.9342,
+   "end": 33.0039
+  },
+  {
+   "scene": "grande",
+   "id": "grande-054",
+   "gid": "lbl-sipasa",
+   "start": 33.0289,
+   "end": 33.1151
+  },
+  {
+   "scene": "grande",
+   "id": "grande-055",
+   "gid": "lbl-sipasa",
+   "start": 33.1401,
+   "end": 33.1751
+  },
+  {
+   "scene": "grande",
+   "id": "grande-056",
+   "gid": "lbl-sipasa",
+   "start": 33.2001,
+   "end": 33.2696
+  },
+  {
+   "scene": "personas",
+   "id": "personas-000",
+   "gid": "wire",
+   "start": 34.54,
+   "end": 34.7399
+  },
+  {
+   "scene": "personas",
+   "id": "personas-001",
+   "gid": "ground",
+   "start": 34.7963,
+   "end": 34.997
+  },
+  {
+   "scene": "personas",
+   "id": "personas-002",
+   "gid": "ground",
+   "start": 35.0534,
+   "end": 35.0884
+  },
+  {
+   "scene": "personas",
+   "id": "personas-003",
+   "gid": "ground",
+   "start": 35.1448,
+   "end": 35.1798
+  },
+  {
+   "scene": "personas",
+   "id": "personas-004",
+   "gid": "ground",
+   "start": 35.2362,
+   "end": 35.2712
+  },
+  {
+   "scene": "personas",
+   "id": "personas-005",
+   "gid": "ground",
+   "start": 35.3276,
+   "end": 35.3626
+  },
+  {
+   "scene": "personas",
+   "id": "personas-006",
+   "gid": "ground",
+   "start": 35.419,
+   "end": 35.454
+  },
+  {
+   "scene": "personas",
+   "id": "personas-007",
+   "gid": "ground",
+   "start": 35.5104,
+   "end": 35.5454
+  },
+  {
+   "scene": "personas",
+   "id": "personas-008",
+   "gid": "ground",
+   "start": 35.6018,
+   "end": 35.6368
+  },
+  {
+   "scene": "personas",
+   "id": "personas-009",
+   "gid": "ground",
+   "start": 35.6932,
+   "end": 35.7282
+  },
+  {
+   "scene": "personas",
+   "id": "personas-010",
+   "gid": "ground",
+   "start": 35.7846,
+   "end": 35.8196
+  },
+  {
+   "scene": "personas",
+   "id": "personas-011",
+   "gid": "ground",
+   "start": 35.876,
+   "end": 35.911
+  },
+  {
+   "scene": "personas",
+   "id": "personas-012",
+   "gid": "person",
+   "start": 35.9674,
+   "end": 36.1099
+  },
+  {
+   "scene": "personas",
+   "id": "personas-013",
+   "gid": "person",
+   "start": 36.1334,
+   "end": 36.1684
+  },
+  {
+   "scene": "personas",
+   "id": "personas-014",
+   "gid": "person",
+   "start": 36.1919,
+   "end": 36.2269
+  },
+  {
+   "scene": "personas",
+   "id": "personas-015",
+   "gid": "person",
+   "start": 36.2833,
+   "end": 36.3183
+  },
+  {
+   "scene": "personas",
+   "id": "personas-016",
+   "gid": "person",
+   "start": 36.3747,
+   "end": 36.4377
+  },
+  {
+   "scene": "personas",
+   "id": "personas-017",
+   "gid": "person",
+   "start": 36.4941,
+   "end": 36.5533
+  },
+  {
+   "scene": "personas",
+   "id": "personas-018",
+   "gid": "person",
+   "start": 36.6097,
+   "end": 36.6896
+  },
+  {
+   "scene": "personas",
+   "id": "personas-019",
+   "gid": "person",
+   "start": 36.746,
+   "end": 36.8141
+  },
+  {
+   "scene": "personas",
+   "id": "personas-020",
+   "gid": "person",
+   "start": 36.8705,
+   "end": 36.9365
+  },
+  {
+   "scene": "personas",
+   "id": "personas-021",
+   "gid": "lbl-tierra",
+   "start": 38.82,
+   "end": 38.8593
+  },
+  {
+   "scene": "personas",
+   "id": "personas-022",
+   "gid": "lbl-tierra",
+   "start": 38.8828,
+   "end": 38.9178
+  },
+  {
+   "scene": "personas",
+   "id": "personas-023",
+   "gid": "lbl-tierra",
+   "start": 38.9413,
+   "end": 38.9763
+  },
+  {
+   "scene": "personas",
+   "id": "personas-024",
+   "gid": "lbl-tierra",
+   "start": 38.9998,
+   "end": 39.0348
+  },
+  {
+   "scene": "personas",
+   "id": "personas-025",
+   "gid": "lbl-tierra",
+   "start": 39.0583,
+   "end": 39.1398
+  },
+  {
+   "scene": "personas",
+   "id": "personas-026",
+   "gid": "lbl-tierra",
+   "start": 39.1633,
+   "end": 39.1983
+  },
+  {
+   "scene": "personas",
+   "id": "personas-027",
+   "gid": "lbl-tierra",
+   "start": 39.2218,
+   "end": 39.2568
+  },
+  {
+   "scene": "personas",
+   "id": "personas-028",
+   "gid": "lbl-tierra",
+   "start": 39.2803,
+   "end": 39.3153
+  },
+  {
+   "scene": "personas",
+   "id": "personas-029",
+   "gid": "lbl-tierra",
+   "start": 39.3388,
+   "end": 39.3738
+  },
+  {
+   "scene": "personas",
+   "id": "personas-030",
+   "gid": "lbl-tierra",
+   "start": 39.3973,
+   "end": 39.4323
+  },
+  {
+   "scene": "personas",
+   "id": "personas-031",
+   "gid": "lbl-tierra",
+   "start": 39.4558,
+   "end": 39.5118
+  },
+  {
+   "scene": "personas",
+   "id": "personas-032",
+   "gid": "loop",
+   "start": 39.5682,
+   "end": 40.0615
+  },
+  {
+   "scene": "personas",
+   "id": "personas-033",
+   "gid": "loop",
+   "start": 40.1179,
+   "end": 40.1582
+  },
+  {
+   "scene": "personas",
+   "id": "personas-034",
+   "gid": "lbl-circuito",
+   "start": 40.1817,
+   "end": 40.2392
+  },
+  {
+   "scene": "personas",
+   "id": "personas-035",
+   "gid": "lbl-circuito",
+   "start": 40.2627,
+   "end": 40.2977
+  },
+  {
+   "scene": "personas",
+   "id": "personas-036",
+   "gid": "lbl-circuito",
+   "start": 40.3212,
+   "end": 40.3562
+  },
+  {
+   "scene": "personas",
+   "id": "personas-037",
+   "gid": "lbl-circuito",
+   "start": 40.3797,
+   "end": 40.4147
+  },
+  {
+   "scene": "personas",
+   "id": "personas-038",
+   "gid": "lbl-circuito",
+   "start": 40.4382,
+   "end": 40.4732
+  },
+  {
+   "scene": "personas",
+   "id": "personas-039",
+   "gid": "lbl-circuito",
+   "start": 40.4967,
+   "end": 40.5531
+  },
+  {
+   "scene": "personas",
+   "id": "personas-040",
+   "gid": "lbl-circuito",
+   "start": 40.5766,
+   "end": 40.6168
+  },
+  {
+   "scene": "personas",
+   "id": "personas-041",
+   "gid": "lbl-circuito",
+   "start": 40.6403,
+   "end": 40.6753
+  },
+  {
+   "scene": "personas",
+   "id": "personas-042",
+   "gid": "lbl-circuito",
+   "start": 40.6988,
+   "end": 40.7338
+  },
+  {
+   "scene": "personas",
+   "id": "personas-043",
+   "gid": "lbl-circuito",
+   "start": 40.7573,
+   "end": 40.7923
+  },
+  {
+   "scene": "personas",
+   "id": "personas-044",
+   "gid": "lbl-circuito",
+   "start": 40.8158,
+   "end": 40.8549
+  },
+  {
+   "scene": "personas",
+   "id": "personas-045",
+   "gid": "lbl-circuito",
+   "start": 40.8784,
+   "end": 40.9134
+  },
+  {
+   "scene": "personas",
+   "id": "personas-046",
+   "gid": "lbl-circuito",
+   "start": 40.9369,
+   "end": 41.0071
+  },
+  {
+   "scene": "personas",
+   "id": "personas-047",
+   "gid": "loopx",
+   "start": 41.0635,
+   "end": 41.2758
+  },
+  {
+   "scene": "personas",
+   "id": "personas-048",
+   "gid": "loopx",
+   "start": 41.3322,
+   "end": 41.5441
+  },
+  {
+   "scene": "personas",
+   "id": "personas-049",
+   "gid": "lbl-peligro",
+   "start": 41.5676,
+   "end": 41.6099
+  },
+  {
+   "scene": "personas",
+   "id": "personas-050",
+   "gid": "lbl-peligro",
+   "start": 41.6334,
+   "end": 41.6684
+  },
+  {
+   "scene": "cierre",
+   "id": "cierre-000",
+   "gid": "wire",
+   "start": 42.34,
+   "end": 42.5699
+  },
+  {
+   "scene": "cierre",
+   "id": "cierre-001",
+   "gid": "dove",
+   "start": 42.6299,
+   "end": 42.8178
+  },
+  {
+   "scene": "cierre",
+   "id": "cierre-002",
+   "gid": "dove",
+   "start": 42.8778,
+   "end": 42.9665
+  },
+  {
+   "scene": "cierre",
+   "id": "cierre-003",
+   "gid": "dove",
+   "start": 42.9915,
+   "end": 43.0265
+  },
+  {
+   "scene": "cierre",
+   "id": "cierre-004",
+   "gid": "dove",
+   "start": 43.0865,
+   "end": 43.1215
+  },
+  {
+   "scene": "cierre",
+   "id": "cierre-005",
+   "gid": "dove",
+   "start": 43.1815,
+   "end": 43.2166
+  },
+  {
+   "scene": "cierre",
+   "id": "cierre-006",
+   "gid": "dove",
+   "start": 43.2766,
+   "end": 43.353
+  },
+  {
+   "scene": "cierre",
+   "id": "cierre-007",
+   "gid": "dove",
+   "start": 43.413,
+   "end": 43.448
+  },
+  {
+   "scene": "cierre",
+   "id": "cierre-008",
+   "gid": "dove",
+   "start": 43.508,
+   "end": 43.543
+  },
+  {
+   "scene": "cierre",
+   "id": "cierre-009",
+   "gid": "dove",
+   "start": 43.603,
+   "end": 43.638
+  },
+  {
+   "scene": "cierre",
+   "id": "cierre-010",
+   "gid": "dove",
+   "start": 43.698,
+   "end": 43.733
+  },
+  {
+   "scene": "cierre",
+   "id": "cierre-011",
+   "gid": "lbl-voltios",
+   "start": 43.758,
+   "end": 43.793
+  },
+  {
+   "scene": "cierre",
+   "id": "cierre-012",
+   "gid": "lbl-voltios",
+   "start": 43.818,
+   "end": 43.853
+  },
+  {
+   "scene": "cierre",
+   "id": "cierre-013",
+   "gid": "lbl-voltios",
+   "start": 43.878,
+   "end": 43.9781
+  },
+  {
+   "scene": "cierre",
+   "id": "cierre-014",
+   "gid": "lbl-voltios",
+   "start": 44.0031,
+   "end": 44.0522
+  },
+  {
+   "scene": "cierre",
+   "id": "cierre-015",
+   "gid": "lbl-voltios",
+   "start": 44.0772,
+   "end": 44.1332
+  },
+  {
+   "scene": "cierre",
+   "id": "cierre-016",
+   "gid": "lbl-voltios",
+   "start": 44.1582,
+   "end": 44.1932
+  },
+  {
+   "scene": "cierre",
+   "id": "cierre-017",
+   "gid": "lbl-voltios",
+   "start": 44.2182,
+   "end": 44.2532
+  },
+  {
+   "scene": "cierre",
+   "id": "cierre-018",
+   "gid": "lbl-voltios",
+   "start": 44.2782,
+   "end": 44.3132
+  },
+  {
+   "scene": "cierre",
+   "id": "cierre-019",
+   "gid": "lbl-voltios",
+   "start": 44.3382,
+   "end": 44.4378
+  },
+  {
+   "scene": "cierre",
+   "id": "cierre-020",
+   "gid": "lbl-voltios",
+   "start": 44.4628,
+   "end": 44.5617
+  },
+  {
+   "scene": "cierre",
+   "id": "cierre-021",
+   "gid": "strike",
+   "start": 44.6217,
+   "end": 44.8735
+  },
+  {
+   "scene": "cierre",
+   "id": "cierre-022",
+   "gid": "arrow-camino",
+   "start": 44.9335,
+   "end": 46.0912
+  },
+  {
+   "scene": "cierre",
+   "id": "cierre-023",
+   "gid": "arrow-camino",
+   "start": 46.1512,
+   "end": 46.2204
+  },
+  {
+   "scene": "cierre",
+   "id": "cierre-024",
+   "gid": "lbl-camino2",
+   "start": 46.2454,
+   "end": 46.3347
+  },
+  {
+   "scene": "cierre",
+   "id": "cierre-025",
+   "gid": "lbl-camino2",
+   "start": 46.3597,
+   "end": 46.3962
+  },
+  {
+   "scene": "cierre",
+   "id": "cierre-026",
+   "gid": "lbl-camino2",
+   "start": 46.4212,
+   "end": 46.5107
+  },
+  {
+   "scene": "cierre",
+   "id": "cierre-027",
+   "gid": "lbl-camino2",
+   "start": 46.5357,
+   "end": 46.5725
+  },
+  {
+   "scene": "cierre",
+   "id": "cierre-028",
+   "gid": "lbl-camino2",
+   "start": 46.5975,
+   "end": 46.6623
+  },
+  {
+   "scene": "cierre",
+   "id": "cierre-029",
+   "gid": "lbl-camino2",
+   "start": 46.6873,
+   "end": 46.7525
+  },
+  {
+   "scene": "cierre",
+   "id": "cierre-030",
+   "gid": "lbl-camino2",
+   "start": 46.7775,
+   "end": 46.8125
+  },
+  {
+   "scene": "cierre",
+   "id": "cierre-031",
+   "gid": "lbl-camino2",
+   "start": 46.8375,
+   "end": 46.8739
+  },
+  {
+   "scene": "cierre",
+   "id": "cierre-032",
+   "gid": "lbl-camino2",
+   "start": 46.8989,
+   "end": 46.9353
+  },
+  {
+   "scene": "cierre",
+   "id": "cierre-033",
+   "gid": "lbl-camino2",
+   "start": 46.9603,
+   "end": 47.0248
+  },
+  {
+   "scene": "cierre",
+   "id": "cierre-034",
+   "gid": "lbl-camino2",
+   "start": 47.0498,
+   "end": 47.1615
+  },
+  {
+   "scene": "cierre",
+   "id": "cierre-035",
+   "gid": "q2",
+   "start": 47.1865,
+   "end": 47.2984
+  },
+  {
+   "scene": "cierre",
+   "id": "cierre-036",
+   "gid": "q2",
+   "start": 47.3234,
+   "end": 47.3584
+  }
+ ],
+ "drags": [
+  {
+   "scene": "grande",
+   "gid": "bigbird",
+   "t0": 25.150000000000002,
+   "t1": 25.85,
+   "dx": -80,
+   "dy": 190
+  }
+ ]
+}

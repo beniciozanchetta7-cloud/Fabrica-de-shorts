@@ -1,0 +1,755 @@
+{
+  "words": [
+    {
+      "word": "Ese",
+      "start": 0.0,
+      "end": 0.58,
+      "matched": true
+    },
+    {
+      "word": "cable",
+      "start": 0.58,
+      "end": 0.92,
+      "matched": true
+    },
+    {
+      "word": "tiene",
+      "start": 0.92,
+      "end": 1.4,
+      "matched": true
+    },
+    {
+      "word": "miles",
+      "start": 1.4,
+      "end": 1.9,
+      "matched": true
+    },
+    {
+      "word": "de",
+      "start": 1.9,
+      "end": 2.16,
+      "matched": true
+    },
+    {
+      "word": "voltios,",
+      "start": 2.16,
+      "end": 2.62,
+      "matched": true
+    },
+    {
+      "word": "y",
+      "start": 2.78,
+      "end": 2.96,
+      "matched": true
+    },
+    {
+      "word": "la",
+      "start": 2.96,
+      "end": 3.12,
+      "matched": true
+    },
+    {
+      "word": "paloma",
+      "start": 3.12,
+      "end": 3.44,
+      "matched": true
+    },
+    {
+      "word": "ni",
+      "start": 3.44,
+      "end": 3.7,
+      "matched": true
+    },
+    {
+      "word": "se",
+      "start": 3.7,
+      "end": 3.84,
+      "matched": true
+    },
+    {
+      "word": "entera.",
+      "start": 3.84,
+      "end": 4.22,
+      "matched": true
+    },
+    {
+      "word": "¿Por",
+      "start": 4.84,
+      "end": 4.98,
+      "matched": true
+    },
+    {
+      "word": "qué?",
+      "start": 4.98,
+      "end": 5.14,
+      "matched": true
+    },
+    {
+      "word": "La",
+      "start": 5.84,
+      "end": 6.12,
+      "matched": true
+    },
+    {
+      "word": "electricidad",
+      "start": 6.12,
+      "end": 6.78,
+      "matched": true
+    },
+    {
+      "word": "necesita",
+      "start": 6.78,
+      "end": 7.3,
+      "matched": true
+    },
+    {
+      "word": "dos",
+      "start": 7.3,
+      "end": 7.74,
+      "matched": true
+    },
+    {
+      "word": "cosas:",
+      "start": 7.74,
+      "end": 8.06,
+      "matched": true
+    },
+    {
+      "word": "un",
+      "start": 8.54,
+      "end": 8.72,
+      "matched": true
+    },
+    {
+      "word": "camino",
+      "start": 8.72,
+      "end": 9.06,
+      "matched": true
+    },
+    {
+      "word": "y",
+      "start": 9.42,
+      "end": 9.62,
+      "matched": true
+    },
+    {
+      "word": "una",
+      "start": 9.62,
+      "end": 9.82,
+      "matched": true
+    },
+    {
+      "word": "diferencia",
+      "start": 9.82,
+      "end": 10.22,
+      "matched": true
+    },
+    {
+      "word": "de",
+      "start": 10.22,
+      "end": 10.58,
+      "matched": true
+    },
+    {
+      "word": "voltaje.",
+      "start": 10.58,
+      "end": 11.08,
+      "matched": true
+    },
+    {
+      "word": "Las",
+      "start": 11.72,
+      "end": 11.88,
+      "matched": true
+    },
+    {
+      "word": "dos",
+      "start": 11.88,
+      "end": 12.06,
+      "matched": true
+    },
+    {
+      "word": "patas",
+      "start": 12.06,
+      "end": 12.42,
+      "matched": true
+    },
+    {
+      "word": "de",
+      "start": 12.42,
+      "end": 12.52,
+      "matched": true
+    },
+    {
+      "word": "la",
+      "start": 12.52,
+      "end": 12.62,
+      "matched": true
+    },
+    {
+      "word": "paloma",
+      "start": 12.62,
+      "end": 12.98,
+      "matched": true
+    },
+    {
+      "word": "están",
+      "start": 12.98,
+      "end": 13.28,
+      "matched": true
+    },
+    {
+      "word": "sobre",
+      "start": 13.28,
+      "end": 13.58,
+      "matched": true
+    },
+    {
+      "word": "el",
+      "start": 13.58,
+      "end": 13.74,
+      "matched": true
+    },
+    {
+      "word": "mismo",
+      "start": 13.74,
+      "end": 14.02,
+      "matched": true
+    },
+    {
+      "word": "cable,",
+      "start": 14.02,
+      "end": 14.32,
+      "matched": true
+    },
+    {
+      "word": "prácticamente",
+      "start": 14.72,
+      "end": 15.24,
+      "matched": true
+    },
+    {
+      "word": "al",
+      "start": 15.24,
+      "end": 15.58,
+      "matched": true
+    },
+    {
+      "word": "mismo",
+      "start": 15.58,
+      "end": 15.88,
+      "matched": true
+    },
+    {
+      "word": "voltaje.",
+      "start": 15.88,
+      "end": 16.4,
+      "matched": true
+    },
+    {
+      "word": "Sin",
+      "start": 16.9,
+      "end": 17.16,
+      "matched": true
+    },
+    {
+      "word": "diferencia,",
+      "start": 17.16,
+      "end": 17.64,
+      "matched": true
+    },
+    {
+      "word": "la",
+      "start": 18.04,
+      "end": 18.1,
+      "matched": true
+    },
+    {
+      "word": "corriente",
+      "start": 18.1,
+      "end": 18.54,
+      "matched": true
+    },
+    {
+      "word": "no",
+      "start": 18.54,
+      "end": 18.88,
+      "matched": true
+    },
+    {
+      "word": "se",
+      "start": 18.88,
+      "end": 19.04,
+      "matched": true
+    },
+    {
+      "word": "desvía",
+      "start": 19.04,
+      "end": 19.4,
+      "matched": true
+    },
+    {
+      "word": "por",
+      "start": 19.4,
+      "end": 19.6,
+      "matched": true
+    },
+    {
+      "word": "el",
+      "start": 19.6,
+      "end": 19.7,
+      "matched": true
+    },
+    {
+      "word": "pájaro:",
+      "start": 19.7,
+      "end": 20.04,
+      "matched": true
+    },
+    {
+      "word": "sigue",
+      "start": 20.44,
+      "end": 20.76,
+      "matched": true
+    },
+    {
+      "word": "por",
+      "start": 20.76,
+      "end": 20.98,
+      "matched": true
+    },
+    {
+      "word": "el",
+      "start": 20.98,
+      "end": 21.08,
+      "matched": true
+    },
+    {
+      "word": "cable,",
+      "start": 21.08,
+      "end": 21.32,
+      "matched": true
+    },
+    {
+      "word": "que",
+      "start": 21.64,
+      "end": 21.74,
+      "matched": true
+    },
+    {
+      "word": "conduce",
+      "start": 21.74,
+      "end": 22.16,
+      "matched": true
+    },
+    {
+      "word": "mucho",
+      "start": 22.16,
+      "end": 22.5,
+      "matched": true
+    },
+    {
+      "word": "mejor.",
+      "start": 22.5,
+      "end": 22.8,
+      "matched": true
+    },
+    {
+      "word": "Pero",
+      "start": 22.8,
+      "end": 23.88,
+      "matched": true
+    },
+    {
+      "word": "si",
+      "start": 23.88,
+      "end": 24.2,
+      "matched": true
+    },
+    {
+      "word": "un",
+      "start": 24.2,
+      "end": 24.36,
+      "matched": true
+    },
+    {
+      "word": "pájaro",
+      "start": 24.36,
+      "end": 24.72,
+      "matched": true
+    },
+    {
+      "word": "grande",
+      "start": 24.72,
+      "end": 25.1,
+      "matched": true
+    },
+    {
+      "word": "toca",
+      "start": 25.1,
+      "end": 25.46,
+      "matched": true
+    },
+    {
+      "word": "dos",
+      "start": 25.46,
+      "end": 25.84,
+      "matched": true
+    },
+    {
+      "word": "cables,",
+      "start": 25.84,
+      "end": 26.2,
+      "matched": true
+    },
+    {
+      "word": "o",
+      "start": 26.68,
+      "end": 26.76,
+      "matched": true
+    },
+    {
+      "word": "un",
+      "start": 26.76,
+      "end": 26.88,
+      "matched": true
+    },
+    {
+      "word": "cable",
+      "start": 26.88,
+      "end": 27.18,
+      "matched": true
+    },
+    {
+      "word": "y",
+      "start": 27.18,
+      "end": 27.38,
+      "matched": true
+    },
+    {
+      "word": "un",
+      "start": 27.38,
+      "end": 27.52,
+      "matched": true
+    },
+    {
+      "word": "poste,",
+      "start": 27.52,
+      "end": 27.98,
+      "matched": true
+    },
+    {
+      "word": "une",
+      "start": 28.34,
+      "end": 28.56,
+      "matched": true
+    },
+    {
+      "word": "dos",
+      "start": 28.56,
+      "end": 28.92,
+      "matched": true
+    },
+    {
+      "word": "voltajes",
+      "start": 28.92,
+      "end": 29.44,
+      "matched": true
+    },
+    {
+      "word": "distintos.",
+      "start": 29.44,
+      "end": 29.74,
+      "matched": true
+    },
+    {
+      "word": "Ahí",
+      "start": 30.54,
+      "end": 30.8,
+      "matched": true
+    },
+    {
+      "word": "cierra",
+      "start": 30.8,
+      "end": 31.28,
+      "matched": true
+    },
+    {
+      "word": "el",
+      "start": 31.28,
+      "end": 31.44,
+      "matched": true
+    },
+    {
+      "word": "circuito,",
+      "start": 31.44,
+      "end": 31.98,
+      "matched": true
+    },
+    {
+      "word": "y",
+      "start": 32.3,
+      "end": 32.32,
+      "matched": true
+    },
+    {
+      "word": "la",
+      "start": 32.32,
+      "end": 32.42,
+      "matched": true
+    },
+    {
+      "word": "corriente",
+      "start": 32.42,
+      "end": 32.88,
+      "matched": true
+    },
+    {
+      "word": "sí",
+      "start": 32.88,
+      "end": 33.18,
+      "matched": true
+    },
+    {
+      "word": "pasa",
+      "start": 33.18,
+      "end": 33.48,
+      "matched": true
+    },
+    {
+      "word": "por",
+      "start": 33.48,
+      "end": 33.7,
+      "matched": true
+    },
+    {
+      "word": "su",
+      "start": 33.7,
+      "end": 33.82,
+      "matched": true
+    },
+    {
+      "word": "cuerpo.",
+      "start": 33.82,
+      "end": 34.1,
+      "matched": true
+    },
+    {
+      "word": "Con",
+      "start": 35.0,
+      "end": 35.14,
+      "matched": true
+    },
+    {
+      "word": "las",
+      "start": 35.14,
+      "end": 35.28,
+      "matched": true
+    },
+    {
+      "word": "personas",
+      "start": 35.28,
+      "end": 35.6,
+      "matched": true
+    },
+    {
+      "word": "pasa",
+      "start": 35.6,
+      "end": 35.84,
+      "matched": true
+    },
+    {
+      "word": "igual:",
+      "start": 35.84,
+      "end": 36.1,
+      "matched": true
+    },
+    {
+      "word": "tocar",
+      "start": 36.68,
+      "end": 36.94,
+      "matched": true
+    },
+    {
+      "word": "dos",
+      "start": 36.94,
+      "end": 37.28,
+      "matched": true
+    },
+    {
+      "word": "cables,",
+      "start": 37.28,
+      "end": 37.7,
+      "matched": true
+    },
+    {
+      "word": "o",
+      "start": 38.04,
+      "end": 38.12,
+      "matched": true
+    },
+    {
+      "word": "un",
+      "start": 38.12,
+      "end": 38.24,
+      "matched": true
+    },
+    {
+      "word": "cable",
+      "start": 38.24,
+      "end": 38.5,
+      "matched": true
+    },
+    {
+      "word": "y",
+      "start": 38.5,
+      "end": 38.7,
+      "matched": true
+    },
+    {
+      "word": "la",
+      "start": 38.7,
+      "end": 38.82,
+      "matched": true
+    },
+    {
+      "word": "tierra,",
+      "start": 38.82,
+      "end": 39.12,
+      "matched": true
+    },
+    {
+      "word": "cierra",
+      "start": 39.46,
+      "end": 39.9,
+      "matched": true
+    },
+    {
+      "word": "el",
+      "start": 39.9,
+      "end": 40.06,
+      "matched": true
+    },
+    {
+      "word": "circuito,",
+      "start": 40.06,
+      "end": 40.68,
+      "matched": true
+    },
+    {
+      "word": "y",
+      "start": 40.84,
+      "end": 40.88,
+      "matched": true
+    },
+    {
+      "word": "es",
+      "start": 40.88,
+      "end": 41.02,
+      "matched": true
+    },
+    {
+      "word": "muy",
+      "start": 41.02,
+      "end": 41.34,
+      "matched": true
+    },
+    {
+      "word": "peligroso.",
+      "start": 41.34,
+      "end": 42.0,
+      "matched": true
+    },
+    {
+      "word": "La",
+      "start": 42.58,
+      "end": 42.92,
+      "matched": true
+    },
+    {
+      "word": "clave",
+      "start": 42.92,
+      "end": 43.18,
+      "matched": true
+    },
+    {
+      "word": "no",
+      "start": 43.18,
+      "end": 43.44,
+      "matched": true
+    },
+    {
+      "word": "son",
+      "start": 43.44,
+      "end": 43.68,
+      "matched": true
+    },
+    {
+      "word": "los",
+      "start": 43.68,
+      "end": 43.8,
+      "matched": true
+    },
+    {
+      "word": "voltios,",
+      "start": 43.8,
+      "end": 44.24,
+      "matched": true
+    },
+    {
+      "word": "sino",
+      "start": 44.46,
+      "end": 44.72,
+      "matched": true
+    },
+    {
+      "word": "el",
+      "start": 44.72,
+      "end": 44.88,
+      "matched": true
+    },
+    {
+      "word": "camino.",
+      "start": 44.88,
+      "end": 45.14,
+      "matched": true
+    },
+    {
+      "word": "¿Qué",
+      "start": 45.94,
+      "end": 46.04,
+      "matched": true
+    },
+    {
+      "word": "otro",
+      "start": 46.12,
+      "end": 46.24,
+      "matched": true
+    },
+    {
+      "word": "misterio",
+      "start": 46.24,
+      "end": 46.68,
+      "matched": true
+    },
+    {
+      "word": "querés",
+      "start": 46.68,
+      "end": 46.94,
+      "matched": true
+    },
+    {
+      "word": "ver",
+      "start": 46.94,
+      "end": 47.08,
+      "matched": true
+    },
+    {
+      "word": "dibujado?",
+      "start": 47.08,
+      "end": 47.54,
+      "matched": true
+    }
+  ],
+  "method": "whisper small (local) alineado al texto exacto"
+}

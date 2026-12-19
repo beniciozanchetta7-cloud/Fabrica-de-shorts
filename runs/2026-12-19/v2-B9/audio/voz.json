@@ -1,0 +1,10 @@
+{
+  "voz": "Achird",
+  "proveedor": "gemini",
+  "modelo": "gemini-3.1-flash-tts-preview",
+  "id": "Achird",
+  "caracteres": 684,
+  "duracion_s": 47.88,
+  "alineacion": "whisper small (local) alineado al texto exacto",
+  "intentos_fallidos": []
+}

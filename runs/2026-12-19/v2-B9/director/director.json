@@ -1,0 +1,262 @@
+{
+  "video": "v2",
+  "fecha": "2026-12-19",
+  "estilo": "B9",
+  "estado": "listo_para_render",
+  "titulo": "Por qué los pájaros no se electrocutan en los cables",
+  "por_que_estilo": "Asignado por el orquestador (contexto.json: v2 → B9). Encaja: es un 'por qué pasa X' de ciencia cotidiana que se explica como diagrama de una sola lapicera (cable, paloma, flechas de corriente, voltajes) y la edición en vivo de B9 cuenta el giro: el pájaro grande se arrastra hasta tocar los dos cables y recién ahí se cierra el circuito.",
+  "formato": {
+    "ratio": "9:16",
+    "lienzo_logico": [
+      360,
+      640
+    ],
+    "escala": 3,
+    "salida": [
+      1080,
+      1920
+    ],
+    "fps": 24,
+    "duracion_s": 49.4,
+    "cuadros": 1185,
+    "fin_voz_s": 47.88,
+    "gramatica_visual": "sin cambios respecto de la plantilla B9 aprobada: una sola lapicera global por lienzo, Hershey futural con tildes propias, tinta negra/rojo/gris, subtítulo gris y=478 cap 13, ancho máx 320, UI de arrastre de la plantilla; cortes limpios, final en lienzo blanco completo sin fundido"
+  },
+  "escenas": [
+    {
+      "id": "paloma",
+      "inicio": 0.0,
+      "fin": 5.7,
+      "voz": "Ese cable tiene miles de voltios, y la paloma ni se entera. ¿Por qué?",
+      "accion": "Cable colgado entre dos postes, \"miles de voltios\" en rojo, paloma posada con las dos patas apoyadas sobre el cable, \"?\".",
+      "lapicera": [
+        -0.06,
+        4.99
+      ],
+      "ritmo": "x1.00",
+      "arrastres": []
+    },
+    {
+      "id": "reglas",
+      "inicio": 5.7,
+      "fin": 11.6,
+      "voz": "La electricidad necesita dos cosas: un camino y una diferencia de voltaje.",
+      "accion": "Rayo rojo; dos puntos; flecha roja de uno al otro con \"camino\"; \"1000 V\" (rojo) y \"0 V\" bajo cada punto.",
+      "lapicera": [
+        5.64,
+        11.04
+      ],
+      "ritmo": "x1.22",
+      "arrastres": []
+    },
+    {
+      "id": "patas",
+      "inicio": 11.6,
+      "fin": 22.8,
+      "voz": "Las dos patas de la paloma están sobre el mismo cable, prácticamente al mismo voltaje. Sin diferencia, la corriente no se desvía por el pájaro: sigue por el cable, que conduce mucho mejor.",
+      "accion": "Primer plano: cable grueso, panza y dos patas con dedos que abrazan el cable; \"1000 V\" bajo cada pata con \"≈\" rojo; flecha roja de corriente por el cable, flecha gris que intenta subir por el pájaro tachada con X roja, la corriente sigue por debajo; \"mejor\".",
+      "lapicera": [
+        11.54,
+        21.96
+      ],
+      "ritmo": "x1.00",
+      "arrastres": []
+    },
+    {
+      "id": "grande",
+      "inicio": 22.8,
+      "fin": 34.6,
+      "voz": "Pero si un pájaro grande toca dos cables, o un cable y un poste, une dos voltajes distintos. Ahí cierra el circuito, y la corriente sí pasa por su cuerpo.",
+      "accion": "Dos cables; pájaro grande de alas abiertas dibujado arriba y ARRASTRADO (selección, cursor, movimiento continuo, soltar) hasta quedar con las patas en el cable de abajo y la punta del ala en el de arriba; poste gris \"poste\"; \"1000 V\" / \"0 V\"; flecha roja del ala a las patas (circuito), chispas simbólicas en los contactos y \"sí pasa\". Cara neutra, sin sufrimiento.",
+      "lapicera": [
+        22.74,
+        33.27
+      ],
+      "ritmo": "x1.00",
+      "arrastres": [
+        {
+          "gid": "bigbird",
+          "t0": 25.15,
+          "t1": 25.85,
+          "dx": -80,
+          "dy": 190
+        }
+      ]
+    },
+    {
+      "id": "personas",
+      "inicio": 34.6,
+      "fin": 42.4,
+      "voz": "Con las personas pasa igual: tocar dos cables, o un cable y la tierra, cierra el circuito, y es muy peligroso.",
+      "accion": "Cable arriba, suelo rayado \"tierra\"; persona parada en el suelo con la mano que se acerca pero NO toca el cable; lazo rojo \"circuito\" con flecha, tachado con X roja; \"!\" rojo junto a la mano.",
+      "lapicera": [
+        34.54,
+        41.67
+      ],
+      "ritmo": "x1.06",
+      "arrastres": []
+    },
+    {
+      "id": "cierre",
+      "inicio": 42.4,
+      "fin": 49.4,
+      "voz": "La clave no son los voltios, sino el camino. ¿Qué otro misterio querés ver dibujado?",
+      "accion": "Vuelve la paloma tranquila (otro encuadre, más grande); \"voltios\" tachado en rojo; flecha roja a lo largo del cable y \"camino\" en rojo; \"?\" gris.",
+      "lapicera": [
+        42.34,
+        47.36
+      ],
+      "ritmo": "x1.00",
+      "arrastres": []
+    }
+  ],
+  "arrastres_editor": "1 arrastre real con significado: el pájaro grande (completo) se selecciona, se lleva en movimiento continuo 80 px a la izquierda y 190 px hacia abajo hasta que las patas apoyan en el cable de abajo y la punta del ala toca el de arriba, y se suelta (25.15–25.85 s, sobre 'toca dos cables'); la lapicera se detiene durante la operación.",
+  "subtitulos": {
+    "cantidad": 29,
+    "una_linea": true,
+    "ancho_max_logico": 306,
+    "limite": 320,
+    "alineados_a": "audio/words.json (palabras exactas de la voz; build_caps verifica igualdad)",
+    "fin_ultimo_s": 48.3
+  },
+  "voz": {
+    "nombre": "Achird",
+    "proveedor": "gemini",
+    "modelo": "gemini-3.1-flash-tts-preview",
+    "voice": "Achird",
+    "duracion_s": 47.88,
+    "archivo": "audio/narration.wav",
+    "alineacion": "whisper small (local) alineado al texto exacto",
+    "distinta_a_v1": "v1-B7 usó Sadachbia (runs/2026-12-19/v1-B7/audio/voz.json); voz.py eligió Achird sin forzar (menos usada en el historial). Se corrió después de que el v1-B7 terminó de escribir el historial; runs/historial-voces.json quedó con ambas entradas.",
+    "credito": "Narración: voz \"Achird\" de Google Gemini TTS (gemini-3.1-flash-tts-preview), generada para este video con el cupo gratis"
+  },
+  "musica": {
+    "estado": "user_waived",
+    "evidencia": "docs/evidencia/usuario-sin-musica.md",
+    "nota": "mix_b9.py acepta un 3er argumento de música; NO pasarlo"
+  },
+  "efectos": {
+    "origen": "Biblioteca de la skill ya exportada (runs/2026-12-11-muestra-B9/sfx/biblioteca), copiada a sfx/biblioteca/ igual que el B9 del 18, con CREDITS.md, audio-selection.json, evidencia y licencias",
+    "licencia": "CC0-1.0 (Kenney Interface Sounds; atribución no requerida)",
+    "eventos": [
+      {
+        "evento": "q1",
+        "t": 4.84,
+        "archivo": "glass_002.ogg",
+        "db": -18
+      },
+      {
+        "evento": "bolt",
+        "t": 5.64,
+        "archivo": "glass_002.ogg",
+        "db": -18
+      },
+      {
+        "evento": "arrowAB",
+        "t": 8.72,
+        "archivo": "click_002.ogg",
+        "db": -16
+      },
+      {
+        "evento": "approx",
+        "t": 16.059,
+        "archivo": "pluck_001.ogg",
+        "db": -17
+      },
+      {
+        "evento": "nox",
+        "t": 19.7,
+        "archivo": "pluck_001.ogg",
+        "db": -16
+      },
+      {
+        "evento": "cur2",
+        "t": 20.44,
+        "archivo": "click_002.ogg",
+        "db": -17
+      },
+      {
+        "evento": "grab-bigbird",
+        "t": 25.15,
+        "archivo": "click_002.ogg",
+        "db": -14
+      },
+      {
+        "evento": "drop-bigbird",
+        "t": 25.85,
+        "archivo": "drop_002.ogg",
+        "db": -13
+      },
+      {
+        "evento": "pole",
+        "t": 27.52,
+        "archivo": "click_002.ogg",
+        "db": -18
+      },
+      {
+        "evento": "path",
+        "t": 30.8,
+        "archivo": "click_002.ogg",
+        "db": -15
+      },
+      {
+        "evento": "sparks",
+        "t": 31.64,
+        "archivo": "glass_002.ogg",
+        "db": -17
+      },
+      {
+        "evento": "loopx",
+        "t": 41.063,
+        "archivo": "pluck_001.ogg",
+        "db": -16
+      },
+      {
+        "evento": "strike",
+        "t": 44.623,
+        "archivo": "pluck_001.ogg",
+        "db": -16
+      },
+      {
+        "evento": "arrow-camino",
+        "t": 44.935,
+        "archivo": "click_002.ogg",
+        "db": -16
+      },
+      {
+        "evento": "q2",
+        "t": 47.188,
+        "archivo": "glass_002.ogg",
+        "db": -18
+      }
+    ]
+  },
+  "creditos_texto": "Voz: Achird (Google Gemini TTS). Efectos: Kenney (kenney.nl), CC0.",
+  "imagenes_generadas": "ninguna",
+  "fuentes_guion": [
+    "https://van.physics.illinois.edu/ask/listing/1341",
+    "https://www.sciencefocus.com/science/why-dont-birds-get-electrocuted-while-perching-on-power-lines/"
+  ],
+  "codigo": {
+    "carpeta": "director/",
+    "copiado_de": "plantillas/B9/",
+    "cambios": [
+      "render_b9.py: DUR 49.4, escenas/textos/tiempos y subtítulos nuevos; helpers locales sag_wire(), pigeon(), big_bird() hechos con las mismas primitivas (wobble/line/poly/ellipse/curve); fin del último subtítulo 48.3",
+      "mix_b9.py: solo la lista de eventos de efectos (gids nuevos) y el docstring 'sin música'"
+    ],
+    "lib": "HersheyFonts sin cambios"
+  },
+  "para_render": [
+    "cd /home/user/Fabrica-de-shorts/runs/2026-12-19/v2-B9 && mkdir -p output",
+    "python3 director/render_b9.py strokes qa/strokes.json && python3 ../../../vendor/skill/scripts/b9_check_stroke_schedule.py $PWD/qa/strokes.json --report $PWD/qa/stroke-schedule-review.json",
+    "python3 director/render_b9.py video output/v2-B9.picture.mp4",
+    "python3 director/mix_b9.py output/v2-B9.picture.mp4 output/v2-B9.mp4   # sin 3er argumento: sin música; deja audio/mezcla.wav"
+  ],
+  "qa_director": "Chequeo de una lapicera: pass (0 solapamientos, pico 1, qa/stroke-schedule-review.json). Todas las escenas dejan ≥0.5 s de lectura antes del corte; aceleración máx x1.22 (reglas). Hojas qa/sheet.png y qa/sheet-escenas.png revisadas a mano (contactos: patas de las palomas sobre el cable, pies del pájaro grande en el cable de abajo y ala en el de arriba tras soltar, persona parada en el suelo con la mano sin tocar el cable). No se hizo el render final ni la escucha a 1x.",
+  "pendiente": [
+    "Render final y mezcla (agente de render)",
+    "Revisión a velocidad real con sonido; revisor B9",
+    "Menores conocidos: los voltajes \"1000 V\"/\"0 V\" son ilustrativos (el guion dice 'miles de voltios' sin cifra); antes del arrastre el pájaro grande queda unos 1.3 s arriba del cable superior (es el estado de partida del arrastre); el lazo 'circuito' de la escena personas es un ícono aparte, no pasa por la persona (a propósito: la mano no toca)",
+    "Alineación de la voz por Whisper: 'Pero' figura 22.80–23.88 (pausa absorbida); el subtítulo usa end-0.45 → arranca 23.43"
+  ]
+}
