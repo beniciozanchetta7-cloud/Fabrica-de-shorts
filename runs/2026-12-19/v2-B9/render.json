@@ -1,0 +1,24 @@
+{
+  "video": "v2-B9",
+  "fecha": "2026-12-19",
+  "estado": "ok",
+  "salida": "output/final.mp4",
+  "duracion_s": 49.375,
+  "tamano_bytes": 1833305,
+  "video_stream": {"codec": "h264", "resolucion": [1080, 1920], "fps": 24},
+  "audio_stream": {"codec": "aac", "sample_rate": 48000, "canales": 2},
+  "sonoridad": {"integrada_lufs": -14.2, "true_peak_dbtp": -1.2},
+  "musica": "ninguna (docs/evidencia/usuario-sin-musica.md)",
+  "chequeos": [
+    {"comando": "python3 director/render_b9.py sheet qa/sheet-render.png", "resultado": "ok, hoja revisada a mano"},
+    {"comando": "python3 director/render_b9.py strokes qa/strokes.json", "resultado": "ok"},
+    {"comando": "python3 vendor/skill/scripts/b9_check_stroke_schedule.py qa/strokes.json --report qa/stroke-schedule-review.json", "resultado": "pass", "detalle": "246 trazos, 6 escenas, pico 1, 0 solapamientos"},
+    {"comando": "python3 director/render_b9.py video output/v2-B9.picture.mp4", "resultado": "ok"},
+    {"comando": "python3 director/mix_b9.py output/v2-B9.picture.mp4 output/v2-B9.mp4", "resultado": "ok (vuelta 2)"},
+    {"comando": "ffprobe + ffmpeg ebur128", "resultado": "pass: 1080x1920, 24 fps, H.264+AAC, 49.375 s < 60 s, -14.2 LUFS"}
+  ],
+  "vueltas_correccion": 1,
+  "correcciones": [
+    "Vuelta 1: la mezcla con loudnorm de una pasada daba -15.8 LUFS. Se cambió director/mix_b9.py a loudnorm de dos pasadas (lineal, medido en estéreo): -14.2 LUFS, true peak -1.2 dBTP."
+  ]
+}

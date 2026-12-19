@@ -63,8 +63,16 @@ def main(picture, out, music=None):
     wav = R.RUN / 'audio/mezcla.wav'
     subprocess.run(['ffmpeg', '-loglevel', 'error', '-y', '-f', 'f32le', '-ar', str(SR), '-ac', '1', '-i', '-', str(wav)],
                    input=mix.astype(np.float32).tobytes(), check=True)
+    # loudnorm en dos pasadas (lineal), medido ya en estéreo: la de una pasada quedaba en -15.8 LUFS
+    ln = 'aformat=channel_layouts=stereo,loudnorm=I=-14:TP=-1.5:LRA=11'
+    meas = subprocess.run(['ffmpeg', '-hide_banner', '-i', str(wav), '-af', ln + ':print_format=json', '-f', 'null', '-'],
+                          capture_output=True, text=True, check=True).stderr
+    import json as _json
+    m = _json.loads(meas[meas.rindex('{'):meas.rindex('}') + 1])
+    ln += (f":measured_I={m['input_i']}:measured_TP={m['input_tp']}:measured_LRA={m['input_lra']}"
+           f":measured_thresh={m['input_thresh']}:offset={m['target_offset']}:linear=true")
     subprocess.run(['ffmpeg', '-loglevel', 'error', '-y', '-i', str(picture), '-i', str(wav), '-c:v', 'copy',
-                    '-af', 'loudnorm=I=-14:TP=-1.5:LRA=11', '-c:a', 'aac', '-b:a', '192k', '-ar', '48000', '-ac', '2',
+                    '-af', ln, '-c:a', 'aac', '-b:a', '192k', '-ar', '48000', '-ac', '2',
                     '-shortest', '-movflags', '+faststart', str(out)], check=True)
     print(out)
 
