@@ -1,0 +1,19 @@
+{
+ "fecha": "2026-12-19",
+ "proposito": "Turno nocturno: 2 shorts",
+ "estilos_noche": ["B7", "B9"],
+ "estilos_habilitados": ["B3", "B7", "B9"],
+ "asignacion": {"v1": "B7", "v2": "B9"},
+ "temas_recientes": [
+  {"id": "2026-12-18-B9", "estado": "subido", "tema": "Los 10 días que nunca existieron (octubre de 1582, calendario gregoriano)"},
+  {"id": "2026-12-18-B3", "estado": "error", "tema": "Por qué los copos de nieve tienen 6 puntas (pendiente de reintento en B3; no usar en B7/B9)"},
+  {"id": "2026-12-16-B7", "estado": "subido", "tema": "Noche de Paz se estrenó con una guitarra (1818)"},
+  {"id": "2026-12-13-B9", "estado": "subido", "tema": "Estaciones por la inclinación del eje, no la distancia al Sol"},
+  {"id": "2026-12-13-B7", "estado": "subido", "tema": "Tregua de Navidad de 1914"},
+  {"id": "muestra-b7", "estado": "subido", "tema": "Estática de la tele y fondo cósmico de microondas"}
+ ],
+ "comentarios_usuario": [],
+ "senales_estado": "El usuario aprobó y subió a borradores todos los videos de ciencia cotidiana e historia breve con giro (incluidos Noche de Paz y los 10 días de 1582). Sin comentarios escritos.",
+ "ideas_previas_no_usadas": ["Por qué los pájaros no se electrocutan en los cables (runs/2026-12-16/ideas.json, idea-4)"],
+ "reglas": "Sin música. Sin imágenes generadas. Nada se publica: quedan en el portal en estado pendiente."
+}

@@ -1,0 +1,85 @@
+{
+ "fecha": "2026-12-19",
+ "fuentes_consultadas": [
+  {"url": "https://ads.tiktok.com/business/creativecenter/", "consultado": "2026-12-19", "hallazgo": "No se consultó directamente en este turno (búsqueda rápida); sin dato de hashtags por región."},
+  {"url": "https://www.que.es/2026/12/01/trends-tiktok-diciembre-2026/", "consultado": "2026-12-19", "hallazgo": "Trends de diciembre: cestas de invierno, baile de Jingle Bell Rock, 'comer en tu ciudad'. Los formatos anclados a fechas (Navidad) duran 2-3 semanas. Métricas: sin dato."},
+  {"url": "https://hsbnoticias.com/noticias/las-burr-baskets-y-los-villancicos-remix-lideran-los-trends-de-tiktok-en-diciembre", "consultado": "2026-12-19", "hallazgo": "Burr baskets y villancicos remix lideran diciembre; dependen de audio/productos, fuera de línea editorial."},
+  {"url": "https://www.cronista.com/infotechnology/internet/tiktok-2026-cuales-son-las-tendencias-que-la-plataforma-anticipa-para-este-ano", "consultado": "2026-12-19", "hallazgo": "TikTok Next 2026: curiosidad y contenido real/historias como tendencias del año."},
+  {"url": "https://www.nps.gov/articles/firstflight.htm", "consultado": "2026-12-19", "hallazgo": "Primer vuelo: 17/12/1903, 12 segundos, 120 pies (~37 m); cuarto vuelo de Wilbur, 852 pies en 59 s."},
+  {"url": "https://science.nasa.gov/resource/the-story-behind-apollo-8s-famous-earthrise-photo/", "consultado": "2026-12-19", "hallazgo": "Earthrise, 24/12/1968: la Tierra había salido en tres órbitas previas sin que la vieran; Anders: '¡Mirá eso!' y pide película color."},
+  {"url": "https://www.vam.ac.uk/articles/the-first-christmas-card", "consultado": "2026-12-19", "hallazgo": "Primera tarjeta navideña comercial: Henry Cole / J. C. Horsley, 1843, ~1000 copias; diario de Cole del 17/12/1843."}
+ ],
+ "señales_del_usuario": "Sin comentarios escritos. Aprobó y subió a borradores todos los videos de ciencia cotidiana e historia breve con giro (Noche de Paz 1818, 10 días de 1582, tregua de 1914, estaciones, estática de la tele). Buscar más historia breve con giro (idealmente con anclaje navideño/efeméride) y 'por qué pasa X'. Evitar copos de nieve (pendiente en B3), calendario y solsticio/estaciones.",
+ "ideas": [
+  {
+   "id": "idea-1",
+   "titulo": "El primer vuelo duró menos que cruzar un avión de punta a punta",
+   "tipo": "historia",
+   "gancho": "El primer vuelo con motor de la historia fue más corto que el ala de un avión de pasajeros.",
+   "resumen": "El 17 de diciembre de 1903, en Kitty Hawk, Orville Wright voló 12 segundos y 37 metros: menos que la envergadura de un Boeing 747 actual (unos 60-68 m). Ese mismo día hicieron cuatro vuelos; el último, de Wilbur, llegó a 260 metros en 59 segundos. Giro: después del cuarto vuelo una ráfaga de viento volcó el avión y lo dañó, y nunca más volvió a volar.",
+   "por_que_ahora": "Efeméride de hace dos días (17/12); formato 'historia breve con giro' que el usuario aprobó repetidamente. Tendencia específica del tema: sin dato.",
+   "fuentes_del_dato": ["https://www.nps.gov/articles/firstflight.htm", "https://airandspace.si.edu/stories/editorial/wright-brothers-made-history-kitty-hawk"],
+   "hashtags_sugeridos": ["#historia", "#sabiasque", "#aviones", "#curiosidades", "#hermanoswright"],
+   "estilos_que_le_quedan": [
+    {"estilo": "B7", "motivo": "MEJOR: es una escena teatral con personajes (los dos hermanos, testigos en la playa, el viento como 'villano' final); el avioncito pixel recorriendo 37 m junto a un ala gigante es un gag visual claro."},
+    {"estilo": "B9", "motivo": "Funciona: una lapicera traza la línea del vuelo y después, al lado, el ala del avión moderno que la supera."}
+   ],
+   "riesgos": "Mencionar el 747 como medida genérica, sin logo ni marca protagonista (o decir 'un avión de pasajeros grande'). Distancias intermedias difieren entre fuentes: usar solo primer y último vuelo.",
+   "puntaje": {"gancho": 9, "tendencia": 6, "afinidad_usuario": 9, "facilidad_visual": 9, "total": 8.25}
+  },
+  {
+   "id": "idea-2",
+   "titulo": "La foto de Nochebuena que casi nadie vio venir (Earthrise, 1968)",
+   "tipo": "historia",
+   "gancho": "En Nochebuena de 1968, tres astronautas vieron algo que ningún humano había visto: la Tierra 'saliendo'.",
+   "resumen": "El Apolo 8 llevaba tres órbitas a la Luna y la Tierra ya había 'salido' sobre el horizonte lunar, pero nadie la había visto. Cuando la nave giró, Anders la vio por la ventanilla, gritó y pidió película a color a sus compañeros; para cuando la cargaron, casi se les escapa. Giro: la misión era estudiar la Luna, y lo más recordado terminó siendo una foto de la Tierra.",
+   "por_que_ahora": "Aniversario el 24/12, en plena semana navideña; los formatos anclados a Navidad duran 2-3 semanas (que.es). Mismo tipo de historia navideña con giro que Noche de Paz y la tregua. Métricas: sin dato.",
+   "fuentes_del_dato": ["https://science.nasa.gov/resource/the-story-behind-apollo-8s-famous-earthrise-photo/", "https://www.nationalgeographic.com/science/article/earthrise-apollo-8-photo-at-50-how-it-changed-the-world"],
+   "hashtags_sugeridos": ["#espacio", "#historia", "#navidad", "#sabiasque", "#luna"],
+   "estilos_que_le_quedan": [
+    {"estilo": "B7", "motivo": "MEJOR: tres personajes en una cápsula, diálogo en escena ('¿tenés película a color?'), la Tierra pixel apareciendo por la ventanilla: teatro puro."},
+    {"estilo": "B9", "motivo": "Funciona: el horizonte lunar y la Tierra dibujados con una sola línea; menos fuerte para el diálogo entre personajes."}
+   ],
+   "riesgos": "No usar la foto real ni marcas de cámara/película; dibujarla. Hay disputa sobre quién tomó la primera foto en blanco y negro (Anders o Borman): no afirmarlo.",
+   "puntaje": {"gancho": 8, "tendencia": 7, "afinidad_usuario": 9, "facilidad_visual": 8, "total": 8.0}
+  },
+  {
+   "id": "idea-3",
+   "titulo": "Por qué los pájaros no se electrocutan en los cables",
+   "tipo": "explicacion",
+   "gancho": "Ese cable tiene miles de voltios y la paloma ni se entera. ¿Por qué?",
+   "resumen": "La corriente necesita una diferencia de voltaje y un camino. Las dos patas del pájaro están en el mismo cable, al mismo voltaje, así que la corriente sigue por el cable. Giro: si un pájaro grande toca dos cables o el cable y el poste, cierra el circuito y ahí sí.",
+   "por_que_ahora": "Idea previa no usada (runs/2026-12-16/ideas.json, idea-4) que sigue valiendo: ciencia cotidiana 'por qué pasa X', línea aprobada por el usuario. Tendencia específica: sin dato.",
+   "fuentes_del_dato": ["https://van.physics.illinois.edu/ask/listing/1341", "https://www.sciencefocus.com/science/why-dont-birds-get-electrocuted-while-perching-on-power-lines/"],
+   "hashtags_sugeridos": ["#porque", "#ciencia", "#electricidad", "#sabiasque", "#curiosidades"],
+   "estilos_que_le_quedan": [
+    {"estilo": "B9", "motivo": "MEJOR: es un diagrama que se construye con una sola lapicera: cable, pájaro, flecha de corriente que lo esquiva, y el segundo cable que cierra el circuito."},
+    {"estilo": "B7", "motivo": "Posible con humor (palomas tranquilas, pájaro grande que abre las alas), pero la explicación pide diagrama."}
+   ],
+   "riesgos": "Cerrar con advertencia: para una persona tocar un cable es mortal. Chispazo simbólico, sin animales sufriendo.",
+   "puntaje": {"gancho": 8, "tendencia": 5, "afinidad_usuario": 9, "facilidad_visual": 10, "total": 8.0}
+  },
+  {
+   "id": "idea-4",
+   "titulo": "La primera tarjeta de Navidad causó escándalo",
+   "tipo": "historia",
+   "gancho": "La primera tarjeta de Navidad de la historia fue criticada por… mostrar a una familia brindando.",
+   "resumen": "En 1843, en Londres, Henry Cole no daba abasto para contestar cartas navideñas y le encargó al pintor John Horsley un diseño para imprimir: unas 1000 copias. En el centro, una familia (niños incluidos) brindando con vino, lo que algunos criticaron por promover la bebida. Giro: hoy se mandan millones por año y una copia original se subastó en 2001 por más de 20.000 libras.",
+   "por_que_ahora": "Plena temporada navideña; el diario de Cole registra el diseño el 17/12/1843. Historia breve con giro de Navidad, como Noche de Paz (aprobada). Métricas: sin dato.",
+   "fuentes_del_dato": ["https://www.vam.ac.uk/articles/the-first-christmas-card", "https://www.smithsonianmag.com/history/history-christmas-card-180957487/"],
+   "hashtags_sugeridos": ["#navidad", "#historia", "#sabiasque", "#curiosidades", "#tarjetasnavideñas"],
+   "estilos_que_le_quedan": [
+    {"estilo": "B9", "motivo": "MEJOR: meta y natural: la lapicera 'dibuja' la tarjeta a mano como lo hizo Horsley (familia en el centro, escenas de caridad a los costados)."},
+    {"estilo": "B7", "motivo": "Funciona: Cole agobiado por cartas, el pintor en escena, señores victorianos escandalizados."}
+   ],
+   "riesgos": "Mención de alcohol y niños: contarlo como dato histórico sin celebrarlo; no mostrar niños bebiendo, solo la mesa. El precio de subasta varía según fuente (≈22.250-22.500 £): decir 'más de 20.000 libras'.",
+   "puntaje": {"gancho": 8, "tendencia": 7, "afinidad_usuario": 8, "facilidad_visual": 9, "total": 8.0}
+  }
+ ],
+ "descartadas": [
+  {"tema": "Copos de nieve de 6 puntas", "motivo": "Pendiente de reintento en B3; no usar en B7/B9."},
+  {"tema": "Solsticio del 21/12", "motivo": "Se repite con el video de las estaciones (13/12)."},
+  {"tema": "Trends de diciembre (burr baskets, Jingle Bell Rock, comer en tu ciudad)", "motivo": "Dependen de audio/productos; fuera de la línea editorial y el canal no usa música."},
+  {"tema": "Papá Noel vestido de rojo 'por una gaseosa'", "motivo": "Marca registrada como protagonista y mito con matices."}
+ ]
+}

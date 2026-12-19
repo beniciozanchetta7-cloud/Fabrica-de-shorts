@@ -1,0 +1,8 @@
+{
+  "kind": "speech",
+  "model": "gemini-3.1-flash-tts-preview",
+  "requested_at": "2026-12-19T06:12:00.143Z",
+  "request_id": "dea42a35-b325-4399-9605-b23bbb779207",
+  "status": "submitted_or_unknown",
+  "warning": "One request only; inspect provider history before retrying"
+}

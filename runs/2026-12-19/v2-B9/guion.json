@@ -1,0 +1,72 @@
+{
+ "idea_elegida": "idea-3",
+ "por_que": "Es el 'por qué pasa X' de ciencia cotidiana que el usuario viene aprobando, y en B9 se construye como un diagrama con una sola lapicera (cable, pájaro, flecha de corriente, segundo cable). idea-1 está reservada para v1 y las de historia navideña encajan mejor en B7.",
+ "titulo": "Por qué los pájaros no se electrocutan en los cables",
+ "narracion": "Ese cable tiene miles de voltios, y la paloma ni se entera. ¿Por qué? La electricidad necesita dos cosas: un camino y una diferencia de voltaje. Las dos patas de la paloma están sobre el mismo cable, prácticamente al mismo voltaje. Sin diferencia, la corriente no se desvía por el pájaro: sigue por el cable, que conduce mucho mejor. Pero si un pájaro grande toca dos cables, o un cable y un poste, une dos voltajes distintos. Ahí cierra el circuito, y la corriente sí pasa por su cuerpo. Con las personas pasa igual: tocar dos cables, o un cable y la tierra, cierra el circuito, y es muy peligroso. La clave no son los voltios, sino el camino. ¿Qué otro misterio querés ver dibujado?",
+ "beats": [
+  {
+   "id": "b1",
+   "parte": "gancho",
+   "texto": "Ese cable tiene miles de voltios, y la paloma ni se entera. ¿Por qué?",
+   "idea_visual": "Línea del cable cruzando la hoja; la lapicera dibuja una paloma posada, tranquila. Un signo de pregunta encima."
+  },
+  {
+   "id": "b2",
+   "parte": "desarrollo",
+   "texto": "La electricidad necesita dos cosas: un camino y una diferencia de voltaje.",
+   "idea_visual": "Dos puntos marcados, una flecha que va de uno al otro; al lado, la palabra 'camino'."
+  },
+  {
+   "id": "b3",
+   "parte": "desarrollo",
+   "texto": "Las dos patas de la paloma están sobre el mismo cable, prácticamente al mismo voltaje.",
+   "idea_visual": "Zoom a las dos patitas sobre el cable; un mismo número dibujado debajo de cada pata."
+  },
+  {
+   "id": "b4",
+   "parte": "desarrollo",
+   "texto": "Sin diferencia, la corriente no se desvía por el pájaro: sigue por el cable, que conduce mucho mejor.",
+   "idea_visual": "Flechas de corriente avanzando por el cable y pasando por debajo de la paloma, sin subir por ella."
+  },
+  {
+   "id": "b5",
+   "parte": "desarrollo",
+   "texto": "Pero si un pájaro grande toca dos cables, o un cable y un poste, une dos voltajes distintos.",
+   "idea_visual": "Un pájaro grande dibujado con las alas abiertas, una punta en cada cable; los dos cables con números distintos."
+  },
+  {
+   "id": "b6",
+   "parte": "desarrollo",
+   "texto": "Ahí cierra el circuito, y la corriente sí pasa por su cuerpo.",
+   "idea_visual": "La flecha ahora sube por un ala y baja por la otra; chispazo simbólico en trazo simple, sin mostrar sufrimiento."
+  },
+  {
+   "id": "b7",
+   "parte": "cierre",
+   "texto": "Con las personas pasa igual: tocar dos cables, o un cable y la tierra, cierra el circuito, y es muy peligroso.",
+   "idea_visual": "Silueta simple de una mano que no llega a tocar; el circuito dibujado como un lazo cerrado con una X de peligro."
+  },
+  {
+   "id": "b8",
+   "parte": "cierre",
+   "texto": "La clave no son los voltios, sino el camino. ¿Qué otro misterio querés ver dibujado?",
+   "idea_visual": "Vuelta a la paloma tranquila sobre el cable; la lapicera escribe 'camino' y un signo de pregunta."
+  }
+ ],
+ "palabras": 125,
+ "duracion_estimada_s": 50,
+ "fuentes": [
+  "https://van.physics.illinois.edu/ask/listing/1341",
+  "https://www.sciencefocus.com/science/why-dont-birds-get-electrocuted-while-perching-on-power-lines/"
+ ],
+ "caption": "La paloma se para sobre miles de voltios y no le pasa nada. La clave no es el voltaje, es el camino. ¿Lo sabías?",
+ "hashtags": [
+  "#porque",
+  "#ciencia",
+  "#electricidad",
+  "#sabiasque",
+  "#curiosidades"
+ ],
+ "creditos": [],
+ "verificacion": "1) Los cables de las líneas eléctricas tienen miles de voltios (dicho de forma genérica, sin cifra exacta): Illinois Physics / Science Focus. 2) La corriente necesita una diferencia de voltaje y un camino cerrado: Illinois Physics. 3) Las dos patas están en el mismo cable a prácticamente el mismo voltaje (la diferencia es mínima), así que casi no circula corriente por el pájaro; el cable conduce mucho mejor: Illinois Physics / Science Focus. 4) Un pájaro grande que toca dos cables, o un cable y un poste/elemento a tierra, cierra el circuito y se electrocuta: Science Focus (y resumen de idea-3). 5) Para una persona, tocar dos cables o un cable y la tierra cierra el circuito y es peligroso: mismo principio físico, Illinois Physics / Science Focus; formulado como explicación, no como instrucción."
+}
