@@ -1,0 +1,37 @@
+{
+  "video": "v1-B7",
+  "fecha": "2026-12-19",
+  "estilo": "B7",
+  "estado": "renderizado_pendiente_revision",
+  "salida": "output/final.mp4",
+  "sha256": "eb7e96649175cd181dc8a747535b869c4896e319bca177cb70fb92827ef069c8",
+  "duracion_s": 53.792,
+  "tamano_bytes": 3881720,
+  "video_stream": {"codec": "h264", "ancho": 1080, "alto": 1920, "fps": 24, "cuadros": 1291},
+  "audio_stream": {"codec": "aac", "sample_rate": 48000, "canales": 2, "bitrate": "180k"},
+  "sonoridad": {"integrada_lufs": -14.1, "true_peak_dbfs": -1.7, "lra_lu": 4.3},
+  "musica": "user_waived (docs/evidencia/usuario-sin-musica.md)",
+  "pasos": [
+    "python3 director/render_b7.py video output/final.mp4  -> output/final.picture.mp4 + qa/caption-bounds-logical.json",
+    "python3 director/mix_b7.py output/final.picture.mp4 output/final.mp4  (ganancia medida + alimiter, ya incluido del v2-B7 2026-12-16)",
+    "python3 director/plan_b7.py -> b7-plan.json (regenerado sobre el render final)",
+    "node vendor/skill/scripts/b7-review.mjs init --video output/final.mp4 --plan b7-plan.json --out qa/b7-final-v1",
+    "node vendor/skill/scripts/b7-review.mjs check --evidence qa/b7-final-v1/evidence.json --review qa/b7-final-v1/review.json",
+    "node vendor/skill/scripts/b-delivery-completeness.mjs init --style B7 --ratio 9:16 --media output/final.mp4 --output qa/delivery-completeness.json"
+  ],
+  "vueltas_correccion": 3,
+  "correcciones": [
+    {"vuelta": 1, "problema": "b7-review init: 'SFX must ... derive its time from the same beat trigger' — sand-step5..7 (18.8/19.1/19.4 s) estaban asignados al beat launch, que termina en 18.6", "arreglo": "director/plan_b7.py: _ids() filtra por tiempo; pisadas ≥18.6 s pasan al beat flight (Wilbur sigue corriendo al principio del vuelo)", "resultado": "pasa ese chequeo"},
+    {"vuelta": 2, "problema": "b7-review init: 'beat gust has response before trigger' — disparo declarado en T_FLIP (38.02) pero la respuesta empieza en 37.56", "arreglo": "director/plan_b7.py: disparo del beat gust = T_GUST (37.56), el instante en que la ráfaga levanta el avión (así lo anima render_b7)", "resultado": "pasa ese chequeo"},
+    {"vuelta": 3, "problema": "b7-review init: 'principal inactivity exceeds 2.5 seconds' — en la playa no había acción principal entre 6.4 s (cartel de fecha) y 9.95 s (ráfaga)", "arreglo": "director/render_b7.py (escena beach): al oír la fecha los testigos se dan vuelta (ya estaba) y el de la izquierda señala el poste del cartel 17 DIC 1903 de 7.2 a 9.35 s (solo él: el brazo de los otros cruzaba la cara del vecino; apuntado al poste para que el brazo no quede tapado por la cabeza); plan_b7.py declara la acción [7.2, 9.35]", "resultado": "b7-review init technical_status pass"}
+  ],
+  "chequeos": [
+    {"nombre": "ffprobe formato (1080x1920, 24 fps, H.264+AAC, <60 s)", "resultado": "pass", "detalle": "53.79 s, 1291 cuadros"},
+    {"nombre": "ebur128 sonoridad ~-14 LUFS, pico real <= -1 dBTP", "resultado": "pass", "detalle": "-14.1 LUFS integrada, true peak -1.7 dBFS, LRA 4.3 LU"},
+    {"nombre": "render_b7 (reach/subtítulos medidos, 1291 cuadros)", "resultado": "pass"},
+    {"nombre": "b7-review init (técnico)", "resultado": "pass", "evidencia": "qa/b7-final-v1/evidence.json", "salida": "qa/b7-init.out", "technical_status": "pass", "delivery_ready": false},
+    {"nombre": "b7-review check", "resultado": "pendiente_revisor", "salida": "B7 review: actual reviewer identity/method/independence declaration is missing", "archivo": "qa/b7-check.out", "nota": "Requiere revisión creativa a 1x con sonido (qa/b7-final-v1/review.json); no se llenó desde render para no fabricar observaciones."},
+    {"nombre": "b-delivery-completeness init --style B7 --ratio 9:16", "resultado": "plantilla_creada", "archivo": "qa/delivery-completeness.json", "nota": "status not_checked: el revisor declara alcance y componentes (música = user_waived)"}
+  ],
+  "qa_visual": "qa/frames/sheet.png (9 cuadros del MP4 final: gancho, playa con el testigo señalando, lanzamiento, vuelo, gag, Wilbur, vuelco, total, pregunta final). Mirar a 1x: lectura del piloto acostado, el vuelco y el avión roto, y el gesto nuevo del testigo en la playa."
+}

@@ -66,8 +66,8 @@
    "id": "beach",
    "start": 6.0,
    "end": 12.5,
-   "intent": "17 de diciembre de 1903 en Kitty Hawk: baja el cartel de la fecha, sopla una ráfaga, los testigos sujetan la gorra y cae el cartel del lugar",
-   "actor_object": "Cartel 17 DIC 1903 / KITTY HAWK, testigos con gorra, riel de lanzamiento, viento y arena",
+   "intent": "17 de diciembre de 1903 en Kitty Hawk: baja el cartel de la fecha, los testigos se dan vuelta y uno lo señala, sopla una ráfaga, los testigos sujetan la gorra y cae el cartel del lugar",
+   "actor_object": "Cartel 17 DIC 1903 / KITTY HAWK, testigos con gorra (se dan vuelta; el primero señala la fecha), riel de lanzamiento, viento y arena",
    "before": "Playa vacía con el poste",
    "after": "Ambos carteles colgados, testigos de nuevo quietos",
    "cue": {
@@ -89,6 +89,10 @@
     [
      6.15,
      6.4
+    ],
+    [
+     7.2,
+     9.35
     ],
     [
      9.95,
@@ -231,30 +235,6 @@
      "offset": 5.4,
      "time": 18.5,
      "purpose": "Sonido causal del evento sand-step4"
-    },
-    {
-     "id": "sfx-sand-step5",
-     "event_id": "launch",
-     "resource_id": "foley-footstep-snow-001",
-     "offset": 5.7,
-     "time": 18.8,
-     "purpose": "Sonido causal del evento sand-step5"
-    },
-    {
-     "id": "sfx-sand-step6",
-     "event_id": "launch",
-     "resource_id": "foley-footstep-snow-002",
-     "offset": 6.0,
-     "time": 19.1,
-     "purpose": "Sonido causal del evento sand-step6"
-    },
-    {
-     "id": "sfx-sand-step7",
-     "event_id": "launch",
-     "resource_id": "foley-footstep-snow-003",
-     "offset": 6.3,
-     "time": 19.4,
-     "purpose": "Sonido causal del evento sand-step7"
     }
    ]
   },
@@ -300,6 +280,30 @@
     ]
    ],
    "sfx": [
+    {
+     "id": "sfx-sand-step5",
+     "event_id": "flight",
+     "resource_id": "foley-footstep-snow-001",
+     "offset": -0.34,
+     "time": 18.8,
+     "purpose": "Sonido causal del evento sand-step5"
+    },
+    {
+     "id": "sfx-sand-step6",
+     "event_id": "flight",
+     "resource_id": "foley-footstep-snow-002",
+     "offset": -0.04,
+     "time": 19.1,
+     "purpose": "Sonido causal del evento sand-step6"
+    },
+    {
+     "id": "sfx-sand-step7",
+     "event_id": "flight",
+     "resource_id": "foley-footstep-snow-003",
+     "offset": 0.26,
+     "time": 19.4,
+     "purpose": "Sonido causal del evento sand-step7"
+    },
     {
      "id": "sfx-takeoff",
      "event_id": "flight",
@@ -663,7 +667,7 @@
     36.45,
     37.56
    ],
-   "trigger": 38.02,
+   "trigger": 37.56,
    "response": [
     37.56,
     39.3
@@ -692,7 +696,7 @@
      "id": "sfx-gust",
      "event_id": "gust",
      "resource_id": "foley-sfx100v2-air-01",
-     "offset": -0.46,
+     "offset": 0.0,
      "time": 37.56,
      "purpose": "Sonido causal del evento gust"
     },
@@ -700,7 +704,7 @@
      "id": "sfx-flip",
      "event_id": "gust",
      "resource_id": "foley-cloth2",
-     "offset": 0.0,
+     "offset": 0.46,
      "time": 38.02,
      "purpose": "Sonido causal del evento flip"
     },
@@ -708,7 +712,7 @@
      "id": "sfx-tumble-hit",
      "event_id": "gust",
      "resource_id": "foley-impactplank-medium-000",
-     "offset": 0.6,
+     "offset": 1.06,
      "time": 38.62,
      "purpose": "Sonido causal del evento tumble-hit"
     },
@@ -716,7 +720,7 @@
      "id": "sfx-tumble-hit2",
      "event_id": "gust",
      "resource_id": "foley-impactplank-medium-001",
-     "offset": 0.93,
+     "offset": 1.39,
      "time": 38.95,
      "purpose": "Sonido causal del evento tumble-hit2"
     },
@@ -724,7 +728,7 @@
      "id": "sfx-crash",
      "event_id": "gust",
      "resource_id": "foley-impactwood-heavy-000",
-     "offset": 1.28,
+     "offset": 1.74,
      "time": 39.3,
      "purpose": "Sonido causal del evento crash"
     },
@@ -732,7 +736,7 @@
      "id": "sfx-scrap-flap",
      "event_id": "gust",
      "resource_id": "foley-cloth1",
-     "offset": 2.38,
+     "offset": 2.84,
      "time": 40.4,
      "purpose": "Sonido causal del evento scrap-flap"
     }

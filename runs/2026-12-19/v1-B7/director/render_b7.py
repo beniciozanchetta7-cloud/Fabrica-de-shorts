@@ -671,8 +671,12 @@ def shot_beach(t, frame):
     for k, hip in enumerate(WITNESSES):
         hold = ease(seg(t, EV['gust-beach'] + 0.05 + k * 0.08, EV['gust-beach'] + 0.35 + k * 0.08))
         hold *= 1 - ease(seg(t, 11.9 + k * 0.1, 12.3 + k * 0.1))
-        hands = {'right': blend_hand(IDLE_R, HATHOLD, hold), 'left': IDLE_L}
         look = 1 if t < 7.2 + k * 0.4 else -1
+        # al oír la fecha los testigos se dan vuelta y el primero señala el cartel 17 DIC 1903 (llena 6.4→9.95 con acción);
+        # solo el de la izquierda señala: el brazo de los otros cruzaría la cara del vecino
+        pt = ease(seg(t, 7.3, 7.6)) * (1 - ease(seg(t, 9.0, 9.35))) if k == 0 else 0.0
+        rest = blend_hand(IDLE_R, point_to(hip, -1, (20, 150)), pt)  # hacia el poste del cartel: el brazo queda bajo la cabeza y se lee
+        hands = {'right': blend_hand(rest, HATHOLD, hold), 'left': IDLE_L}
         cast.actor(hip, look=look, hands=hands, lean=-0.07 * gust * look, acc='hat',
                    expr='shock' if 10.0 <= t < 10.6 else 'neutral', blink=blink_at(t, k * 0.9))
     stage = cast.paste(img)

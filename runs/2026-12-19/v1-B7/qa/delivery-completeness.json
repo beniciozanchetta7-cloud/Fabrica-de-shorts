@@ -1,0 +1,92 @@
+{
+  "schema_version": 1,
+  "style": "B7",
+  "ratio": "9:16",
+  "delivery_classification": "not_checked",
+  "output": {
+    "file": "/home/user/Fabrica-de-shorts/runs/2026-12-19/v1-B7/output/final.mp4",
+    "sha256": "eb7e96649175cd181dc8a747535b869c4896e319bca177cb70fb92827ef069c8",
+    "duration": 53.791667,
+    "width": 1080,
+    "height": 1920
+  },
+  "reference": {
+    "file": "",
+    "sha256": "",
+    "study_observations": ""
+  },
+  "approved_script": {
+    "file": "",
+    "sha256": ""
+  },
+  "reviewer": {
+    "id": "",
+    "inspected_at": "",
+    "actual_picture_playback": false,
+    "actual_encoded_audio_listening": false
+  },
+  "full_scope_review": {
+    "verdict": "not_checked",
+    "ranges": []
+  },
+  "components": {
+    "captions": {
+      "verdict": "not_checked",
+      "plan": {
+        "file": "",
+        "sha256": ""
+      },
+      "items": [],
+      "all_planned_items_checked": false,
+      "rendered_in_candidate": false,
+      "encoded_review": {
+        "verdict": "not_checked",
+        "observation": ""
+      },
+      "user_override": null
+    },
+    "sfx": {
+      "verdict": "not_checked",
+      "plan": {
+        "file": "",
+        "sha256": ""
+      },
+      "items": [],
+      "all_planned_items_checked": false,
+      "rendered_in_candidate": false,
+      "encoded_review": {
+        "verdict": "not_checked",
+        "observation": ""
+      },
+      "user_override": null
+    },
+    "music": {
+      "verdict": "not_checked",
+      "plan": {
+        "file": "",
+        "sha256": ""
+      },
+      "items": [],
+      "all_planned_items_checked": false,
+      "rendered_in_candidate": false,
+      "encoded_review": {
+        "verdict": "not_checked",
+        "observation": ""
+      },
+      "user_override": null,
+      "intentional_silence": []
+    }
+  },
+  "style_specific_acceptance": {
+    "verdict": "not_checked",
+    "style": "",
+    "ratio": "",
+    "output_sha256": "",
+    "evidence": {
+      "file": "",
+      "sha256": ""
+    }
+  },
+  "unresolved_issues": [],
+  "note": "All fields start unchecked. Populate only after actual playback/listening. This gate never substitutes for style-specific visual/motion/text/audio, rights or user-approval gates."
+}

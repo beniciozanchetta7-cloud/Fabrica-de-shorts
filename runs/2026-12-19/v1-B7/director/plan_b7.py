@@ -20,8 +20,10 @@ S = R.SCALE
 E = R.EV
 
 # id, intent, actor/objeto, antes, después, (anticipación), disparo, (respuesta), asentado, acción principal, eventos sfx
-def _ids(prefix):
-    return [e['id'] for e in R.EVENTS if e['id'].startswith(prefix)]
+def _ids(prefix, t0=None, t1=None):
+    # t0/t1: solo eventos dentro de ese tramo (la carrera de Wilbur cruza el corte launch→flight)
+    return [e['id'] for e in R.EVENTS if e['id'].startswith(prefix)
+            and (t0 is None or e['t'] >= t0) and (t1 is None or e['t'] < t1)]
 
 
 T_FLIP, TALLY, TOTAL_SEG = R.T_FLIP, R.TALLY, R.TOTAL_SEG
@@ -30,19 +32,19 @@ BEATS = {
              'Chico de gorro turquesa, ícono del Flyer, avión de pasajeros genérico visto de frente, título 1903',
              'Playa con el avioncito en la arena', 'Ala gigante cubriendo el cuadro de lado a lado, chico con los brazos abiertos',
              (0.0, 0.4), E['stamp-1903'], (0.45, 4.3), 5.6, [[0.4, 1.3], [2.6, 3.3], [3.85, 4.3]], ['stamp-1903', 'wing-arrive']),
-    'beach': ('17 de diciembre de 1903 en Kitty Hawk: baja el cartel de la fecha, sopla una ráfaga, los testigos sujetan la gorra y cae el cartel del lugar',
-              'Cartel 17 DIC 1903 / KITTY HAWK, testigos con gorra, riel de lanzamiento, viento y arena', 'Playa vacía con el poste',
+    'beach': ('17 de diciembre de 1903 en Kitty Hawk: baja el cartel de la fecha, los testigos se dan vuelta y uno lo señala, sopla una ráfaga, los testigos sujetan la gorra y cae el cartel del lugar',
+              'Cartel 17 DIC 1903 / KITTY HAWK, testigos con gorra (se dan vuelta; el primero señala la fecha), riel de lanzamiento, viento y arena', 'Playa vacía con el poste',
               'Ambos carteles colgados, testigos de nuevo quietos', (6.0, 6.15), E['sign-date'], (6.4, 11.4), 12.3,
-              [[6.15, 6.4], [9.95, 10.4], [10.65, 10.9]], ['sign-date', 'gust-beach', 'sign-place']),
+              [[6.15, 6.4], [7.2, 9.35], [9.95, 10.4], [10.65, 10.9]], ['sign-date', 'gust-beach', 'sign-place']),
     'launch': ('Orville acostado boca abajo en el avión de madera y tela (rótulos MADERA y TELA); arranca el motor; Wilbur toma la punta del ala y corre al lado',
                'Orville (gorra y bigote) con la mano en la palanca, Flyer en el riel, hélice, Wilbur (bombín) con la mano en la punta del ala',
                'Avión quieto en el riel, motor apagado', 'Avión rodando por el riel con Wilbur corriendo al lado', (12.5, 13.0), E['engine-1'],
                (13.1, 18.5), 18.6, [[13.1, 15.0], [15.24, 16.2], [16.35, 16.7], [17.3, 18.6]],
-               ['engine-1', 'tag-madera', 'tag-tela', 'wing-grip'] + _ids('sand-step')),
+               ['engine-1', 'tag-madera', 'tag-tela', 'wing-grip'] + _ids('sand-step', t1=18.6)),
     'flight': ('Despega: Wilbur suelta el ala y festeja, cronómetro hasta 12 S, aterriza; la cinta en la arena mide 37 M',
                'Flyer en el aire, Orville, Wilbur, cronómetro, cinta de medir', 'Avión en el riel a punto de despegar',
                'Avión aterrizado, Orville feliz, rótulo 37 M', (18.6, 19.1), E['takeoff'], (19.14, 22.0), 24.0,
-               [[19.14, 19.8], [19.8, 21.52], [21.52, 22.0], [22.5, 24.0]], ['takeoff'] + _ids('tick12') + ['landing', 'meter-37']),
+               [[19.14, 19.8], [19.8, 21.52], [21.52, 22.0], [22.5, 24.0]], _ids('sand-step', t0=18.6) + ['takeoff'] + _ids('tick12') + ['landing', 'meter-37']),
     'gag': ('Gag: baja un avión de pasajeros genérico sobre la línea de 37 m y sus alas la superan de punta a punta; los hermanos miran arriba',
             'Línea 37 M, ícono del Flyer, avión de pasajeros genérico, Orville señala, Wilbur se toca la cabeza',
             'Línea de 37 m con los hermanos en cada punta', 'Alas marcadas de punta a punta mucho más anchas que la línea',
@@ -56,7 +58,7 @@ BEATS = {
                [[31.6, 32.2], [32.9, 33.96], [34.12, 35.72], [35.1, 35.6]], ['engine-2', 'w-takeoff', 'clock-59', 'meter-260', 'w-landing']),
     'gust': ('La ráfaga: una nube-villano sopla, el avión se levanta, da una vuelta entera, golpea la arena y queda roto; los hermanos se agarran la cabeza',
              'Nube con cara, Flyer, arena, Orville y Wilbur (manos en la cabeza), retazo de tela', 'Avión entero en la arena',
-             'Avión roto; hermanos tristes; la nube se va', (36.45, 37.56), T_FLIP, (37.56, 39.3), 41.6,
+             'Avión roto; hermanos tristes; la nube se va', (36.45, 37.56), R.T_GUST, (37.56, 39.3), 41.6,
              [[36.45, 37.56], [37.56, 38.02], [38.02, 39.3], [39.5, 41.6]], ['gust', 'flip', 'tumble-hit', 'tumble-hit2', 'crash', 'scrap-flap']),
     'total': ('En total, menos de dos minutos: el reloj suma los cuatro vuelos (12+12+15+59 s) sobre una vuelta de 2 minutos y aparece MENOS DE 2 MIN',
               'Reloj de 2 minutos, segmentos por vuelo, rótulo, avión roto, Orville señala', 'Avión roto en la playa',
