@@ -118,7 +118,7 @@ NFRAMES = int(DUR * FPS)
 
 # anclas de cada beat
 _iSU = wi('Su')
-_iLA2 = wi('La', 1, _iSU)                  # "La Tierra ya había salido"
+_iLA2 = wi('ya', 1, _iSU) - 2              # "La Tierra ya había salido" (wi('La') caía en "la Luna.": _norm ignora mayúsculas)
 _iCUARTA = wi('cuarta')
 _iPIDIO = wi('Pidió')
 _iCASI = wi('casi')
@@ -130,12 +130,12 @@ A = dict(
     su=ts('Su'), fotografiar=ts('fotografiar'), la_tierra_ya=WORDS[_iLA2]['start'], tres2=ts('tres', 1, _iLA2),
     veces=ts('veces'), sin=ts('sin'), viera=ts('viera'),
     en_cuarta=WORDS[_iCUARTA - 2]['start'], giro=ts('giró'), anders2=ts('Anders', 1, _iCUARTA),
-    miren=ts('¡Miren'), ahi=ts('¡Ahí'), tierra4=ts('Tierra!'),
+    miren=ts('¡Miren'), ahi=ts('¡Ahí'), tierra4=ts('Tierra!', 1, wi('¡Ahí')),
     pidio=ts('Pidió'), rollo=ts('rollo'), rapido=ts('rápido.'), revolvieron=ts('Revolvieron'), uno=ts('uno.'),
     uno_end=te('uno.'),
     la_casi=WORDS[_iCASI - 2]['start'], escapa=ts('escapa,'), pero=ts('pero'), sacar=ts('sacar'), foto=ts('foto.'),
     fueron2=WORDS[_iFUERON2]['start'], estudiar=ts('estudiar'), recordado=ts('recordado'), foto2=ts('foto', 1, _iFUERON2),
-    tierra_fin=ts('Tierra.'), que=ts('¿Qué', 1, _iFUERON2), gritado=ts('gritado'),
+    tierra_fin=ts('Tierra.', 1, _iFUERON2), que=ts('¿Qué', 1, _iFUERON2), gritado=ts('gritado'),
 )
 
 # ---------------------------------------------------------------- paleta (espacio, Luna gris, Tierra azul, cabina)
@@ -176,7 +176,7 @@ T = dict(
     name_b=A['borman'], name_l=A['lovell'], name_a=A['anders'],
     apolo=A['apolo'], primeros=A['primeros'],
     photo1=A['fotografiar'] + 0.25, photo2=A['fotografiar'] + 0.95,
-    turn_rcs=A['giro'] - 0.05, bubble=A['miren'] + 0.02, point=A['ahi'],
+    turn_rcs=A['giro'] - 0.2, bubble=A['miren'] + 0.02, point=A['ahi'],
     ask=A['rollo'] - 0.1, latch_b=A['revolvieron'] + 0.05, latch_l=A['revolvieron'] + 0.35,
     found=A['uno'] + 0.05, handoff=A['uno_end'] + 0.45,
     load=A['la_casi'] + 0.35, step=A['pero'] - 0.2, flash=A['foto'] + 0.05,
@@ -736,6 +736,9 @@ def shot_cabin(t, frame):
 
 
 # ---------------------------------------------------------------- 2. nombres: cada uno saluda al oír su nombre
+NAMES_END = {sid: b for sid, a, b in SHOTS}['names']   # fin del plano names
+
+
 def shot_names(t, frame):
     img, _, _ = cabin_stage(t, 'empty')
     d = ImageDraw.Draw(img)
@@ -744,7 +747,9 @@ def shot_names(t, frame):
     cast = Cast()
     for k, who in enumerate(('borman', 'lovell', 'anders')):
         tt = times[who]
-        wv = ease(seg(t, tt - 0.05, tt + 0.2)) * (1 - ease(seg(t, tt + 0.7, tt + 0.95)))
+        # el saludo termina antes del corte a la órbita (el de Anders quedaba cortado por el plano)
+        w_end = min(tt + 0.95, NAMES_END - 0.02)
+        wv = ease(seg(t, tt - 0.05, tt + 0.15)) * (1 - ease(seg(t, w_end - 0.25, w_end)))
         hand = blend_hand(IDLE_R, WAVE, wv)
         hand = (hand[0] + (1.2 * math.sin((t - tt) * 14) if 0 < wv < 1.01 and wv > 0.6 else 0), hand[1])
         cast.actor(who, look=-1 if who == 'anders' else 1, hands={'right': hand},
@@ -907,15 +912,30 @@ def shot_laps(t, frame):
 
 
 # ---------------------------------------------------------------- 6. cuarta vuelta: la nave gira
+TURN_LEN = 0.8   # el giro termina antes del corte a "Anders gritó"
+
+
+# "En la cuarta vuelta": la nave sale de detrás de la Luna (borde derecho) y recorre el frente
+# de la órbita hasta el punto del giro; así no hay hueco sin acción entre el gag y el giro.
+ARC_A0, ARC_A1 = -math.pi * 0.35, math.pi * 0.5
+ARC_T0 = SHOTS[6][1] + 0.1          # arranca apenas entra el plano
+ARC_T1 = T['turn_rcs']              # llega justo cuando encienden los propulsores
+
+
+def turn_angle(t):
+    a = lerp(ARC_A0, ARC_A1, seg(t, ARC_T0, ARC_T1))
+    return a + 0.12 * seg(t, ARC_T1, SHOTS[6][2])     # deriva lenta mientras gira
+
+
 def shot_turn(t, frame):
-    a = math.pi * 0.55 + 0.35 * seg(t, SHOTS[6][1], SHOTS[6][2])
-    rot = math.pi * ease(seg(t, EV['rcs-1'], EV['rcs-1'] + 0.9))
-    puff = 1.0 if EV['rcs-1'] <= t < EV['rcs-1'] + 0.9 else 0.0
-    img = orbit_scene(t, a, rot, puff)
+    a = turn_angle(t)
+    rot = math.pi * ease(seg(t, EV['rcs-1'], EV['rcs-1'] + TURN_LEN))
+    puff = 1.0 if EV['rcs-1'] <= t < EV['rcs-1'] + TURN_LEN else 0.0
+    img = orbit_scene(t, a, rot, puff, trail_from=ARC_A0)
     d = ImageDraw.Draw(img)
     lap_counter(d, 4, gold=True)
     if t >= EV['rcs-1'] + 0.1:
-        g = ease(seg(t, EV['rcs-1'] + 0.1, EV['rcs-1'] + 0.9))
+        g = ease(seg(t, EV['rcs-1'] + 0.1, EV['rcs-1'] + TURN_LEN))
         x, y = orbit_pos(a)
         # flecha de giro alrededor de la nave
         for k in range(int(10 * g)):
@@ -1126,11 +1146,18 @@ def legacy_stage(t, frame):
     return img
 
 
+PHOTO_PT = (A['foto2'] - 0.1, A['tierra_fin'] + 0.5)   # Borman señala la foto en "una foto de la Tierra"
+
+
 def legacy_cast(t, img, shrug=0.0, q=False):
     cast = Cast()
     pt = ease(seg(t, T['stack'] - 0.1, T['stack'] + 0.2)) * (1 - ease(seg(t, T['glow'] - 0.1, T['glow'] + 0.2)))
-    cast.actor('borman', look=1, hands={'right': blend_hand(IDLE_R, point_to(HIPS['borman'], 1, (150, 170)), pt)},
-               expr='neutral' if t < T['glow'] else 'happy', blink=blink_at(t, 0))
+    # "es una foto de la Tierra": Borman pasa de la pila de la Luna a señalar la foto de la Tierra
+    # (sin contacto, brazo de largo fijo; la línea del brazo cae dentro del cuadro de la foto)
+    fp = ease(seg(t, PHOTO_PT[0], PHOTO_PT[0] + 0.25)) * (1 - ease(seg(t, PHOTO_PT[1] - 0.25, PHOTO_PT[1])))
+    hb = blend_hand(IDLE_R, point_to(HIPS['borman'], 1, (150, 170)), pt)
+    hf = blend_hand(IDLE_L, point_to(HIPS['borman'], 1, (90, 90)), fp)   # brazo blanco: se lee sobre el compartimento
+    cast.actor('borman', look=1, hands={'right': hb, 'left': hf}, expr='neutral' if t < T['glow'] else 'happy', blink=blink_at(t, 0))
     cast.actor('lovell', look=1, expr='neutral' if t < T['glow'] else 'happy', blink=blink_at(t, 1))
     hands = {'right': blend_hand(IDLE_R, SHRUG_R, shrug), 'left': blend_hand(IDLE_L, SHRUG_L, shrug)}
     pa = cast.actor('anders', look=-1 if t >= T['glow'] + 0.4 else 1, hands=hands, expr='happy' if t >= T['glow'] else 'neutral',

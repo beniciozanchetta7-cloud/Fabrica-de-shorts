@@ -1,0 +1,95 @@
+{
+  "video": "v2-B7",
+  "fecha": "2026-12-20",
+  "estilo": "B7",
+  "estado": "listo",
+  "salida": "output/final.mp4",
+  "sha256": "93e58d0f8fbccaf6d2232bcad037fd235afb8b5f290ef2282736222afe7b4cb5",
+  "duracion_s": 52.083,
+  "tamano_bytes": 2276387,
+  "video_stream": {
+    "codec": "h264",
+    "ancho": 1080,
+    "alto": 1920,
+    "fps": 24,
+    "cuadros": 1250
+  },
+  "audio_stream": {
+    "codec": "aac",
+    "sample_rate": 48000,
+    "canales": 2,
+    "bitrate": "183k"
+  },
+  "sonoridad": {
+    "integrada_lufs": -14.0,
+    "true_peak_dbfs": -1.5,
+    "lra_lu": 7.8
+  },
+  "musica": "sin música (mix_b7.py solo la agrega con CON_MUSICA=1)",
+  "pasos": [
+    "python3 director/render_b7.py video output/final.mp4  -> output/final.picture.mp4 + qa/caption-bounds-logical.json",
+    "python3 director/mix_b7.py output/final.picture.mp4 output/final.mp4  (ganancia medida + alimiter a -14 LUFS)",
+    "python3 director/plan_b7.py -> b7-plan.json (regenerado sobre el último render)",
+    "node vendor/skill/scripts/b7-review.mjs init --video output/final.mp4 --plan b7-plan.json --out qa/b7-final-v2  (salida en qa/b7-init.out)"
+  ],
+  "vueltas_correccion": 4,
+  "correcciones": [
+    {
+      "vuelta": 1,
+      "problema": "b7-review init: 'response names is outside its scope' — el saludo de Anders (10.82 + 0.95 s) seguía después del corte a la órbita (11.31)",
+      "arreglo": "render_b7.py shot_names: el saludo termina antes de NAMES_END (fin del plano); plan_b7.py recorta respuesta/acción de Anders al fin del plano",
+      "resultado": "pasa ese chequeo"
+    },
+    {
+      "vuelta": 2,
+      "problema": "b7-review init: 'response job is outside its scope' — anclas de voz mal resueltas: wi('La', 1, _iSU) caía en 'la Luna.' (17.42 en vez de 'La Tierra ya' 18.48) porque _norm ignora mayúsculas; además ts('Tierra!') y ts('Tierra.') tomaban la primera 'Tierra' (7.24 s), dejando la respuesta de shout en [26.08, 7.84]",
+      "arreglo": "render_b7.py: _iLA2 = wi('ya', 1, _iSU) - 2; tierra4 busca después de '¡Ahí'; tierra_fin después de 'Fueron'. Plano job pasa a 15.92–18.43 y el gag laps a 18.43–22.55",
+      "resultado": "pasa ese chequeo"
+    },
+    {
+      "vuelta": 3,
+      "problema": "b7-review init: 'response turn is outside its scope' — el giro de la nave (24.47 + 0.9) terminaba después del corte (25.24)",
+      "arreglo": "render_b7.py: turn_rcs = giró − 0.2 (24.32, en 'nave') y TURN_LEN = 0.8 (rotación, chorro y flecha); plan_b7.py usa R.TURN_LEN",
+      "resultado": "pasa ese chequeo; aparece el siguiente (inactividad > 2.5 s), sin vueltas restantes"
+    },
+    {
+      "vuelta": 4,
+      "problema": "b7-review init: 'principal inactivity exceeds 2.5 seconds across beat boundaries' (huecos 21.60→24.32 y 42.19→44.99)",
+      "arreglo": "render_b7.py: en 'En la cuarta vuelta' la nave sale de detrás de la Luna y recorre el frente de la órbita con estela (ARC_T0=22.65 → ARC_T1=giro 24.32), luego gira; en 'es una foto de la Tierra' Borman levanta el brazo y señala la foto de la Tierra (PHOTO_PT 42.70→43.92, sin contacto, brazo de largo fijo). plan_b7.py declara ambos tramos como acción principal (turn y legacy). Audio y guion sin cambios.",
+      "resultado": "pass; hueco máximo de acción principal 2.26 s (final 2.40 s)"
+    }
+  ],
+  "chequeos": [
+    {
+      "nombre": "ffprobe formato (1080x1920, 24 fps, H.264+AAC, <60 s)",
+      "resultado": "pass",
+      "detalle": "52.08 s, 1250 cuadros"
+    },
+    {
+      "nombre": "ebur128 sonoridad ~-14 LUFS, pico real <= -1 dBTP",
+      "resultado": "pass",
+      "detalle": "-14.0 LUFS integrada, true peak -1.5 dBFS, LRA 7.8 LU"
+    },
+    {
+      "nombre": "render_b7 (subtítulos medidos, 1250 cuadros)",
+      "resultado": "pass"
+    },
+    {
+      "nombre": "b7-review init (técnico)",
+      "resultado": "pass",
+      "salida": "qa/b7-init.out",
+      "detalle": "technical_status pass, delivery_ready false (falta b7-review check)"
+    },
+    {
+      "nombre": "b7-review check",
+      "resultado": "no_corrido",
+      "nota": "init en pass; pendiente para el agente revisor"
+    },
+    {
+      "nombre": "b-delivery-completeness init --style B7 --ratio 9:16",
+      "resultado": "no_corrido",
+      "nota": "init de b7-review en pass; pendiente"
+    }
+  ],
+  "evidencia_b7": "qa/b7-final-v2/evidence.json"
+}

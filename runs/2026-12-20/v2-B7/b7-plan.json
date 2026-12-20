@@ -130,7 +130,7 @@
    "trigger": 9.14,
    "response": [
     9.14,
-    11.72
+    11.290000000000001
    ],
    "settle": 11.31,
    "principal_action": [
@@ -144,7 +144,7 @@
     ],
     [
      10.82,
-     11.72
+     11.290000000000001
     ]
    ],
    "sfx": [
@@ -233,7 +233,7 @@
   {
    "id": "job",
    "start": 15.92,
-   "end": 17.37,
+   "end": 18.43,
    "intent": "Su trabajo: Anders sube la cámara a la ventanilla llena de cráteres y dispara; salen fotos de la Luna",
    "actor_object": "Anders, cámara sin marca, ventanilla con la Luna, pila de fotos",
    "before": "Cámara abajo",
@@ -241,7 +241,7 @@
    "cue": {
     "text": "de la Luna. Su trabajo era fotografiar la Luna.",
     "start": 15.92,
-    "end": 17.37
+    "end": 18.43
    },
    "anticipation": [
     16.32,
@@ -252,7 +252,7 @@
     17.01,
     17.91
    ],
-   "settle": 17.37,
+   "settle": 18.43,
    "principal_action": [
     [
      16.12,
@@ -284,7 +284,7 @@
   },
   {
    "id": "laps",
-   "start": 17.37,
+   "start": 18.43,
    "end": 22.55,
    "intent": "Gag: contador VUELTA 1-2-3; la Tierra sale en el ojo de buey de atrás mientras los tres miran la Luna; Anders sigue fotografiando",
    "actor_object": "Ojo de buey, Tierra, contador, Borman con libreta, Lovell señalando cráteres, Anders con cámara",
@@ -292,31 +292,31 @@
    "after": "VUELTA 3, la Tierra volvió a esconderse",
    "cue": {
     "text": "fotografiar la Luna. La Tierra ya había salido tres veces, sin que nadie la viera.",
-    "start": 17.37,
+    "start": 18.43,
     "end": 22.55
    },
    "anticipation": [
-    17.42,
-    17.62
+    18.48,
+    18.68
    ],
-   "trigger": 17.62,
+   "trigger": 18.68,
    "response": [
-    17.62,
-    21.809666666666665
+    18.68,
+    21.810333333333332
    ],
    "settle": 22.55,
    "principal_action": [
     [
-     17.42,
-     18.737333333333332
+     18.48,
+     19.514666666666667
     ],
     [
-     18.817,
-     20.13433333333333
+     19.523,
+     20.557666666666666
     ],
     [
-     20.213,
-     21.53033333333333
+     20.567,
+     21.601666666666667
     ]
    ],
    "sfx": [
@@ -325,23 +325,23 @@
      "event_id": "laps",
      "resource_id": "foley-tick-001",
      "offset": 0.0,
-     "time": 17.62,
+     "time": 18.68,
      "purpose": "Sonido causal del evento lap-1"
     },
     {
      "id": "sfx-lap-2",
      "event_id": "laps",
      "resource_id": "foley-tick-001",
-     "offset": 1.397,
-     "time": 19.017,
+     "offset": 1.043,
+     "time": 19.723,
      "purpose": "Sonido causal del evento lap-2"
     },
     {
      "id": "sfx-lap-3",
      "event_id": "laps",
      "resource_id": "foley-tick-001",
-     "offset": 2.793,
-     "time": 20.413,
+     "offset": 2.087,
+     "time": 20.767,
      "purpose": "Sonido causal del evento lap-3"
     }
    ]
@@ -350,10 +350,10 @@
    "id": "turn",
    "start": 22.55,
    "end": 25.24,
-   "intent": "Cuarta vuelta: la nave gira con chorros de los propulsores",
-   "actor_object": "Nave, Luna, contador VUELTA 4, flecha de giro",
-   "before": "Nave orientada hacia la Luna",
-   "after": "Nave dada vuelta",
+   "intent": "Cuarta vuelta: la nave sale de detrás de la Luna dejando su estela y, en el punto del giro, gira con chorros de los propulsores",
+   "actor_object": "Nave, Luna, estela, contador VUELTA 4, flecha de giro",
+   "before": "Nave escondida detrás de la Luna",
+   "after": "Nave dada vuelta después de recorrer el frente de la órbita",
    "cue": {
     "text": "la viera. En la cuarta vuelta, la nave giró y Anders gritó:",
     "start": 22.55,
@@ -361,18 +361,22 @@
    },
    "anticipation": [
     22.6,
-    24.47
+    24.32
    ],
-   "trigger": 24.47,
+   "trigger": 24.32,
    "response": [
-    24.47,
-    25.369999999999997
+    24.32,
+    25.12
    ],
    "settle": 25.24,
    "principal_action": [
     [
-     24.47,
-     25.369999999999997
+     22.650000000000002,
+     24.32
+    ],
+    [
+     24.32,
+     25.12
     ]
    ],
    "sfx": [
@@ -380,7 +384,7 @@
      "id": "sfx-lap-4",
      "event_id": "turn",
      "resource_id": "foley-lowthreetone",
-     "offset": -1.57,
+     "offset": -1.42,
      "time": 22.900000000000002,
      "purpose": "Sonido causal del evento lap-4"
     },
@@ -389,7 +393,7 @@
      "event_id": "turn",
      "resource_id": "foley-sfx100v2-air-03",
      "offset": 0.0,
-     "time": 24.47,
+     "time": 24.32,
      "purpose": "Sonido causal del evento rcs-1"
     },
     {
@@ -397,7 +401,7 @@
      "event_id": "turn",
      "resource_id": "foley-sfx100v2-air-01",
      "offset": 0.45,
-     "time": 24.919999999999998,
+     "time": 24.77,
      "purpose": "Sonido causal del evento rcs-2"
     }
    ]
@@ -422,13 +426,13 @@
    "trigger": 26.08,
    "response": [
     26.08,
-    7.84
+    28.94
    ],
    "settle": 29.32,
    "principal_action": [
     [
      25.439999999999998,
-     7.84
+     28.94
     ]
    ],
    "sfx": [
@@ -614,7 +618,7 @@
    "id": "legacy",
    "start": 39.26,
    "end": 44.690000000000005,
-   "intent": "Borman señala la pila de fotos de la Luna (crece, rótulo LUNA, se apaga); la foto de la Tierra brilla con rótulo TIERRA",
+   "intent": "Borman señala la pila de fotos de la Luna (crece, rótulo LUNA, se apaga); la foto de la Tierra brilla con rótulo TIERRA y Borman la señala",
    "actor_object": "Pila de fotos, foto de la Tierra, tres astronautas",
    "before": "Una foto de la Tierra",
    "after": "La foto de la Tierra destacada",
@@ -641,6 +645,10 @@
     [
      41.79,
      42.19
+    ],
+    [
+     42.699999999999996,
+     43.92
     ]
    ],
    "sfx": [
