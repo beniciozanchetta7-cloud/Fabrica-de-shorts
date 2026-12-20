@@ -1,0 +1,28 @@
+{
+  "video": "v1-B3",
+  "estilo": "B3",
+  "estado": "ok",
+  "final_mp4": "runs/2026-12-20/v1-B3/output/final.mp4",
+  "duracion_s": 46.115,
+  "duracion_proyecto_s": 46.082313,
+  "tamano_bytes": 2655947,
+  "sha256": "b8d0a102dfe2ab5fe2c3be10bf7bd1e0ce94ac028e91b268f30331c1465d0955",
+  "formato": {"ancho": 1080, "alto": 1920, "fps": 24, "frames": 1106, "video": "h264 (High, yuv420p)", "audio": "aac 48 kHz estéreo 192k"},
+  "sonoridad": {"integrada_lufs": -14.1, "pico_true_dbtp": -3.5, "lra_lu": 2.4},
+  "fingerprint_proyecto": "c0e04b8065becf49df92060def23cea46470f474a8cb3ac8e06526bfdb039360",
+  "chequeos": [
+    {"chequeo": "autopilot validate (vuelta 1, 06:10–07:31)", "resultado": "pass", "detalle": "valid:true, portrait bounded_diagnostic_pass en las 8 tomas, checked_seconds 46.082; status technical_only (visual no revisado)", "log": "output/validate.log"},
+    {"chequeo": "autopilot preview --seconds 46.082313 (07:52–09:24)", "resultado": "pass", "detalle": "motion paint + portrait paint pasaron; 1383 frames a 30 fps, full_decode pass, 37 subtítulos", "log": "output/preview.log", "reporte": "output/preview-report.json"},
+    {"chequeo": "conversión a entrega (ffmpeg)", "resultado": "pass", "detalle": "fps 30->24, audio +12 dB con limitador (oversampling 192 kHz) -> -14.1 LUFS, pico -3.5 dBTP; sin pista de capítulos/datos; decodificación completa sin errores"}
+  ],
+  "chequeos_auxiliares": [
+    {"chequeo": "checkBStylePortraitPaint de la skill solo sobre tomas 6 y 7 (script en scratchpad, en núcleos libres)", "resultado": "pass", "nota": "diagnóstico paralelo, no reemplaza al validate oficial", "log": "output/shard-6.log, output/shard-7.log"},
+    {"chequeo": "checkBStyleMotionPaint de la skill sobre 46.08 s", "resultado": "pass", "log": "output/motion-check.log"}
+  ],
+  "notas": [
+    "render.md da la ruta ../../vendor/skill/scripts/autopilot.mjs, pero desde runs/<fecha>/<video>/ la ruta correcta es ../../../vendor/skill/scripts/autopilot.mjs (el primer arranque falló por eso).",
+    "preview vuelve a correr toda la verificación de pintura (~85 min) antes de codificar; validate + preview en serie tardan ~3 h 15 min en esta máquina.",
+    "La revisión visual independiente (accept-visual / approve) no se hizo: queda para el revisor.",
+    "No se modificó director/build_project.py ni project.json."
+  ]
+}
