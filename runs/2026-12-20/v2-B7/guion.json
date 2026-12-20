@@ -1,0 +1,66 @@
+{
+ "idea_elegida": "idea-2",
+ "por_que": "Es la efeméride del 24/12, en plena semana navideña, y una historia breve con giro como las que el usuario siempre aprueba. Es teatro puro para B7: tres personajes en una cápsula, diálogo y la Tierra apareciendo por la ventanilla. idea-4 queda de reserva, pero tiene el riesgo del alcohol con niños.",
+ "titulo": "La Nochebuena en que la Tierra salió",
+ "narracion": "En Nochebuena de mil novecientos sesenta y ocho, tres astronautas vieron algo que nadie había visto: la Tierra saliendo. Borman, Lovell y Anders, del Apolo ocho, fueron los primeros en dar vueltas alrededor de la Luna. Su trabajo era fotografiar la Luna. La Tierra ya había salido tres veces, sin que nadie la viera. En la cuarta vuelta, la nave giró y Anders gritó: ¡Miren eso! ¡Ahí sale la Tierra! Pidió un rollo a color, rápido. Revolvieron la cabina buscando uno. La Tierra casi se les escapa, pero Anders llegó a sacar la foto. Fueron a estudiar la Luna, y lo más recordado es una foto de la Tierra. ¿Qué habrías gritado en su lugar?",
+ "beats": [
+  {
+   "id": "b1",
+   "parte": "gancho",
+   "texto": "En Nochebuena de mil novecientos sesenta y ocho, tres astronautas vieron algo que nadie había visto: la Tierra saliendo.",
+   "idea_visual": "Título '24/12/1968'. Escenario de teatro pixel: horizonte lunar gris y negro; una esfera azul pixel asoma por el borde. Cartel 'Nochebuena'."
+  },
+  {
+   "id": "b2",
+   "parte": "desarrollo",
+   "texto": "Borman, Lovell y Anders, del Apolo ocho, fueron los primeros en dar vueltas alrededor de la Luna.",
+   "idea_visual": "Tres personajes pixel con trajes blancos dentro de una cápsula cónica genérica; carteles con sus nombres. La cápsula traza una órbita alrededor de la Luna."
+  },
+  {
+   "id": "b3",
+   "parte": "desarrollo",
+   "texto": "Su trabajo era fotografiar la Luna. La Tierra ya había salido tres veces, sin que nadie la viera.",
+   "idea_visual": "Anders con una cámara genérica apuntando a cráteres. Afuera, detrás de ellos, la Tierra asoma; contador de vueltas 1, 2, 3 y nadie mira (gag)."
+  },
+  {
+   "id": "b4",
+   "parte": "desarrollo",
+   "texto": "En la cuarta vuelta, la nave giró y Anders gritó: ¡Miren eso! ¡Ahí sale la Tierra!",
+   "idea_visual": "La cápsula rota; Anders pegado a la ventanilla, globo de diálogo '¡Miren eso!'. La Tierra azul y blanca sube sobre el horizonte lunar."
+  },
+  {
+   "id": "b5",
+   "parte": "desarrollo",
+   "texto": "Pidió un rollo a color, rápido. Revolvieron la cabina buscando uno.",
+   "idea_visual": "Globo '¿Un rollo a color?'. Lovell y Borman abren compartimentos, vuelan objetos en gravedad cero; rollo sin marca encontrado."
+  },
+  {
+   "id": "b6",
+   "parte": "desarrollo",
+   "texto": "La Tierra casi se les escapa, pero Anders llegó a sacar la foto.",
+   "idea_visual": "La Tierra se desliza hacia el borde de la ventanilla; Anders cambia de ventanilla; flash pixel y cuadro congelado con la escena dibujada (no la foto real)."
+  },
+  {
+   "id": "b7",
+   "parte": "cierre",
+   "texto": "Fueron a estudiar la Luna, y lo más recordado es una foto de la Tierra. ¿Qué habrías gritado en su lugar?",
+   "idea_visual": "Los tres miran por la ventanilla en silencio; la Luna queda atrás, la Tierra al centro. Signo de pregunta pixel sobre la cápsula."
+  }
+ ],
+ "palabras": 115,
+ "duracion_estimada_s": 46,
+ "fuentes": [
+  "https://science.nasa.gov/resource/the-story-behind-apollo-8s-famous-earthrise-photo/",
+  "https://www.nationalgeographic.com/science/article/earthrise-apollo-8-photo-at-50-how-it-changed-the-world"
+ ],
+ "caption": "En Nochebuena de 1968, tres astronautas vieron salir la Tierra y casi no llegan a sacarle la foto. ¿Qué habrías gritado?",
+ "hashtags": [
+  "#sabiasque",
+  "#historia",
+  "#espacio",
+  "#luna",
+  "#navidad"
+ ],
+ "creditos": [],
+ "verificacion": "1) 24/12/1968, Nochebuena, Apolo 8 en órbita lunar: NASA. 2) Tripulación Frank Borman, Jim Lovell y Bill Anders, primeros humanos en orbitar la Luna: NASA / National Geographic. 3) La misión tenía como tarea fotografiar la superficie lunar: NASA (la foto de la Tierra no estaba en el plan). 4) La Tierra había salido en las tres órbitas previas sin que la vieran, por la orientación de la nave: NASA. 5) En la cuarta órbita la nave giró y Anders la vio por la ventanilla, exclamó y pidió película a color (cita parafraseada del 'Oh my God, look at that... There's the Earth coming up' de la transcripción): NASA. 6) Buscaron el rollo y la Tierra se movió a otra ventanilla antes de que Anders tomara la foto en color: NASA. Anders tomó la foto en color Earthrise; no se afirma quién tomó la primera en blanco y negro (disputa Anders/Borman). 7) Giro 'fueron a estudiar la Luna y lo más recordado es una foto de la Tierra': National Geographic (la foto como una de las más influyentes). No se usa la lectura del Génesis."
+}
