@@ -1,0 +1,383 @@
+{
+  "schema": 1,
+  "style": "B7",
+  "evidence_sha256": "db3ee8fe2133824c4de9ae12e21c17ca731f93f5747f5f05e3fed944386b5429",
+  "reviewer": {
+    "id": "fabrica-revisor-independiente",
+    "method": "Hojas de cuadros cada 0,5 s de todo el MP4 final (qa/revisor/sheet_*.png), tiras de 6-10 fps del arco 22,5-24,5 s, giro 24,2-25,4 s, foto 37,9-39,5 s, legado 39,3-40,5 s y señalamiento 42,5-44,1 s (qa/revisor/strip_*.png), cuadros sueltos a resolución completa (qa/revisor/f_*.png, combo_40.3_43.5.png); ebur128/astats/silencedetect sobre el MP4 y RMS del stem de voz; captions de b7-plan.json contra audio/words.json y el stem; datos contra NASA/National Geographic (WebFetch/WebSearch). Sin reproducción a 1x ni escucha.",
+    "independent": true,
+    "limitations": "No puedo reproducir a 1x ni escuchar. full_playback, full_listening, principal_motion, geometry_contact, continuity_story, sound_mix_rights y ending quedan pending; derechos de audio no re-verificados."
+  },
+  "full_playback": {
+    "status": "pending",
+    "observations": [],
+    "speed": 1,
+    "ranges": []
+  },
+  "full_listening": {
+    "status": "pending",
+    "observations": [],
+    "speed": 1,
+    "ranges": []
+  },
+  "checks": {
+    "reference_match": {
+      "status": "pass",
+      "observations": [
+        {
+          "time": 1.7,
+          "detail": "Cartel 24/12/1968 + NOCHEBUENA, nave genérica sin marcas cruzando, Tierra pixel asomando sobre el horizonte lunar; grilla 6x nítida (sheet_00s.png)",
+          "evidence_ids": [
+            "hook"
+          ]
+        },
+        {
+          "time": 6.2,
+          "detail": "Cabina cónica con los tres astronautas stickman blancos, paleta coherente con los B7 aprobados; Tierra asoma en la ventanilla a 7,5 s (sheet_00s.png)",
+          "evidence_ids": [
+            "cabin"
+          ]
+        },
+        {
+          "time": 10.15,
+          "detail": "Carteles BORMAN/LOVELL/ANDERS aparecen en orden con la voz; Anders saluda (sheet_08s.png)",
+          "evidence_ids": [
+            "names"
+          ]
+        },
+        {
+          "time": 13.62,
+          "detail": "Cartel APOLO 8, la nave recorre la órbita alrededor de la Luna con rótulo PRIMEROS EN (sheet_08s.png)",
+          "evidence_ids": [
+            "orbit"
+          ]
+        },
+        {
+          "time": 17.18,
+          "detail": "Anders con cámara sin marca hacia la ventanilla con cráteres; pila de fotos crece (sheet_16s.png)",
+          "evidence_ids": [
+            "job"
+          ]
+        },
+        {
+          "time": 20.49,
+          "detail": "Contador VUELTA 1-3 y la Tierra asoma en el ojo de buey con '?', nadie mira (gag) (sheet_16s.png)",
+          "evidence_ids": [
+            "laps"
+          ]
+        },
+        {
+          "time": 23.89,
+          "detail": "Acción nueva: la nave sale de detrás de la Luna y recorre el frente con estela 22,65-24,32 s, luego gira ~180° hasta 25,1 s; VUELTA 4 (strip_arco_22.5-24.5_6fps.png, strip_giro_24.2-25.4_10fps.png)",
+          "evidence_ids": [
+            "turn"
+          ]
+        },
+        {
+          "time": 27.28,
+          "detail": "Globo '!!' sobre Anders, la Tierra sube en la ventanilla grande 25,5-28 s (sheet_24s.png)",
+          "evidence_ids": [
+            "shout"
+          ]
+        },
+        {
+          "time": 32.0,
+          "detail": "Globo con rollo de color y '?', Borman y Lovell abren compartimentos, objetos flotan y aparece el rollo (sheet_24s.png, sheet_32s.png)",
+          "evidence_ids": [
+            "roll"
+          ]
+        },
+        {
+          "time": 36.97,
+          "detail": "La Tierra se desliza al borde de la ventanilla, flash a ~38,3 s y aparece la foto dibujada (no la real) (strip_foto_37.9-39.5.png)",
+          "evidence_ids": [
+            "photo"
+          ]
+        },
+        {
+          "time": 41.98,
+          "detail": "Pila de fotos de la Luna se apaga, foto de la Tierra crece con rótulo TIERRA; acción nueva 42,70-43,92 s: Borman levanta el brazo y señala (strip_senala_42.5-44.1.png)",
+          "evidence_ids": [
+            "legacy"
+          ]
+        },
+        {
+          "time": 45.69,
+          "detail": "Signo '?' pixel sobre Anders y gesto de duda (sheet_40s.png)",
+          "evidence_ids": [
+            "question"
+          ]
+        },
+        {
+          "time": 49.39,
+          "detail": "Tipeo pixel 'FUERON POR LA LUNA / Y VIERON SU CASA.' con escena atenuada y fundido (sheet_48s.png)",
+          "evidence_ids": [
+            "ending"
+          ]
+        }
+      ]
+    },
+    "principal_motion": {
+      "status": "pending",
+      "observations": []
+    },
+    "geometry_contact": {
+      "status": "pending",
+      "observations": []
+    },
+    "continuity_story": {
+      "status": "pending",
+      "observations": []
+    },
+    "captions_semantics_sync": {
+      "status": "pass",
+      "observations": [
+        {
+          "time": 0.0,
+          "detail": "46 subtítulos de una línea; bounds medidos (qa/caption-bounds-logical.json / b7-plan) máx. 204-870 px (666/1080 = 61,7%, márgenes >= 18,9%), centrados en x=537-540 (error <= 3 px = medio píxel lógico), banda y=1356-1416 fija. Texto completo igual a la narración. Inicios coinciden con words.json salvo c17 (+0,21 s) y c29/c31 (+0,11 s).",
+          "evidence_ids": [
+            "c01",
+            "c02",
+            "c03",
+            "c04",
+            "c05",
+            "c06",
+            "c07",
+            "c08",
+            "c09",
+            "c10",
+            "c11",
+            "c12",
+            "c13",
+            "c14",
+            "c15",
+            "c16",
+            "c17",
+            "c18",
+            "c19",
+            "c20",
+            "c21",
+            "c22",
+            "c23",
+            "c24",
+            "c25",
+            "c26",
+            "c27",
+            "c28",
+            "c29",
+            "c30",
+            "c31",
+            "c32",
+            "c33",
+            "c34",
+            "c35",
+            "c36",
+            "c37",
+            "c38",
+            "c39",
+            "c40",
+            "c41",
+            "c42",
+            "c43",
+            "c44",
+            "c45",
+            "c46"
+          ]
+        },
+        {
+          "time": 26.51,
+          "detail": "c26 '¡Miren eso!' entra 0,45 s después según words.json, pero el RMS del stem de voz muestra la palabra a ~26,68 s (words.json desalineado ahí): el subtítulo llega 0,17 s antes de la voz, correcto.",
+          "evidence_ids": [
+            "c25",
+            "c26"
+          ]
+        }
+      ]
+    },
+    "sound_mix_rights": {
+      "status": "pending",
+      "observations": []
+    },
+    "ending": {
+      "status": "pending",
+      "observations": []
+    }
+  },
+  "audio_rights": [
+    {
+      "id": "narrator",
+      "status": "pending",
+      "source": "",
+      "license_or_permission": "",
+      "attribution": "",
+      "reason": ""
+    },
+    {
+      "id": "ending-keys",
+      "status": "pending",
+      "source": "",
+      "license_or_permission": "",
+      "attribution": "",
+      "reason": ""
+    },
+    {
+      "id": "foley-lowthreetone",
+      "status": "pending",
+      "source": "",
+      "license_or_permission": "",
+      "attribution": "",
+      "reason": ""
+    },
+    {
+      "id": "foley-impactsoft-medium-000",
+      "status": "pending",
+      "source": "",
+      "license_or_permission": "",
+      "attribution": "",
+      "reason": ""
+    },
+    {
+      "id": "foley-impactwood-heavy-000",
+      "status": "pending",
+      "source": "",
+      "license_or_permission": "",
+      "attribution": "",
+      "reason": ""
+    },
+    {
+      "id": "foley-confirmation-001",
+      "status": "pending",
+      "source": "",
+      "license_or_permission": "",
+      "attribution": "",
+      "reason": ""
+    },
+    {
+      "id": "foley-glass-002",
+      "status": "pending",
+      "source": "",
+      "license_or_permission": "",
+      "attribution": "",
+      "reason": ""
+    },
+    {
+      "id": "foley-question-001",
+      "status": "pending",
+      "source": "",
+      "license_or_permission": "",
+      "attribution": "",
+      "reason": ""
+    },
+    {
+      "id": "foley-tick-001",
+      "status": "pending",
+      "source": "",
+      "license_or_permission": "",
+      "attribution": "",
+      "reason": ""
+    },
+    {
+      "id": "foley-cloth1",
+      "status": "pending",
+      "source": "",
+      "license_or_permission": "",
+      "attribution": "",
+      "reason": ""
+    },
+    {
+      "id": "foley-cloth2",
+      "status": "pending",
+      "source": "",
+      "license_or_permission": "",
+      "attribution": "",
+      "reason": ""
+    },
+    {
+      "id": "foley-metalclick",
+      "status": "pending",
+      "source": "",
+      "license_or_permission": "",
+      "attribution": "",
+      "reason": ""
+    },
+    {
+      "id": "foley-metallatch",
+      "status": "pending",
+      "source": "",
+      "license_or_permission": "",
+      "attribution": "",
+      "reason": ""
+    },
+    {
+      "id": "foley-camera-01",
+      "status": "pending",
+      "source": "",
+      "license_or_permission": "",
+      "attribution": "",
+      "reason": ""
+    },
+    {
+      "id": "foley-camera-02",
+      "status": "pending",
+      "source": "",
+      "license_or_permission": "",
+      "attribution": "",
+      "reason": ""
+    },
+    {
+      "id": "foley-sfx100v2-air-01",
+      "status": "pending",
+      "source": "",
+      "license_or_permission": "",
+      "attribution": "",
+      "reason": ""
+    },
+    {
+      "id": "foley-sfx100v2-air-02",
+      "status": "pending",
+      "source": "",
+      "license_or_permission": "",
+      "attribution": "",
+      "reason": ""
+    },
+    {
+      "id": "foley-sfx100v2-air-03",
+      "status": "pending",
+      "source": "",
+      "license_or_permission": "",
+      "attribution": "",
+      "reason": ""
+    },
+    {
+      "id": "foley-sfx100v2-items-01",
+      "status": "pending",
+      "source": "",
+      "license_or_permission": "",
+      "attribution": "",
+      "reason": ""
+    },
+    {
+      "id": "foley-sfx100v2-items-02",
+      "status": "pending",
+      "source": "",
+      "license_or_permission": "",
+      "attribution": "",
+      "reason": ""
+    },
+    {
+      "id": "foley-sfx100v2-loop-machine-02",
+      "status": "pending",
+      "source": "",
+      "license_or_permission": "",
+      "attribution": "",
+      "reason": ""
+    }
+  ],
+  "user_acceptance": {
+    "status": "pending",
+    "required": false,
+    "by": "",
+    "evidence": "",
+    "media_sha256": "93e58d0f8fbccaf6d2232bcad037fd235afb8b5f290ef2282736222afe7b4cb5"
+  }
+}

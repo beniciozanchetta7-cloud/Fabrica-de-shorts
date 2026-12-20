@@ -1,0 +1,18 @@
+{
+  "veredicto": "SI",
+  "bloqueantes": [],
+  "menores": [
+    "Final 46,7-52 s: la caja del tipeo 'FUERON POR LA LUNA / Y VIERON SU CASA.' tapa los torsos de los tres astronautas y asoma un pedazo del rótulo 'LUNA' a la derecha ('IA') (qa/revisor/sheet_48s.png).",
+    "Acción nueva 42,70-43,92 s: Borman levanta el brazo hacia arriba, pero la mano queda sobre su panel de pared y no apunta claramente a la foto de la Tierra (arriba a la derecha); en 39,9-40,8 s su brazo se estira hacia Lovell sin llegar a la pila de fotos (qa/revisor/combo_40.3_43.5.png, strip_senala_42.5-44.1.png).",
+    "Según NASA, la Tierra pasó de la ventanilla de Borman a la ventanilla lateral de Anders mientras la nave giraba; el video la muestra deslizándose al borde de una sola ventanilla (el guion pedía 'Anders cambia de ventanilla'). La narración no lo afirma, así que no es un error, solo una simplificación. 'Su trabajo era fotografiar la Luna' también simplifica: fotografiar la superficie era una de sus tareas, no la única.",
+    "Subtítulo c17 'fotografiar la Luna.' entra unos 0,2 s después de la voz (16,97 contra 16,76 s en words.json); c29 y c31 entran unos 0,1 s tarde. Ojo: words.json está desalineado en '¡Miren' (dice 26,06; en el stem la palabra arranca a ~26,68), así que c26 en realidad está bien."
+  ],
+  "no_verificado": [
+    "Escucha a 1x: voz, efectos, final sin música y fluidez general. Solo medí: -14,0 LUFS, true peak -1,5 dBFS, sin saturación (flat factor 0), un silencio de 0,66 s a 21,9 s y 2,5 s de silencio al final tras el tipeo.",
+    "Visionado a 1x: fluidez del arco y el giro de la nave (22,65-25,1 s), del revuelo de la cabina y del gesto de Borman; ritmo de los subtítulos cortos (c14 'alrededor' 0,42 s, c27 '¡Ahí sale' 0,38 s).",
+    "Nombre exacto de la voz Gemini: no quedó registrado. voz.json la infiere como Zubenelgenubi por descarte (f0 mediana); hay que confirmarlo escuchando.",
+    "Derechos de audio (Foley de la biblioteca de la skill y voz TTS): no los re-verifiqué; en review.json siguen pending.",
+    "b7-review check con qa/b7-final-v2/review-revisor.json da exit 1 con 'full-speed whole-film playback remains pending' (hace falta visionado/escucha humana a 1x). Solo completé reviewer, reference_match y captions_semantics_sync; el review.json original no lo toqué. Salida: qa/revisor/b7-check-revisor.out."
+  ],
+  "resumen_para_el_usuario": "Los datos están bien según NASA: 24/12/1968, Borman, Lovell y Anders fueron los primeros en orbitar la Luna, vieron salir la Tierra en la cuarta vuelta, buscaron un rollo a color y Anders sacó la foto. El dibujo está al nivel de los B7 aprobados y las dos acciones nuevas (el arco y giro de la nave y Borman señalando) se ven bien; lo más flojo es el final, donde el texto tapa a los astronautas. Falta que lo mires y escuches a velocidad normal, y que confirmes que la voz es Zubenelgenubi."
+}
