@@ -1,0 +1,51 @@
+{
+ "fecha": "2026-12-20",
+ "estilos_noche": [
+  "B3",
+  "B7"
+ ],
+ "estilos_habilitados": [
+  "B3",
+  "B7",
+  "B9"
+ ],
+ "asignacion": {
+  "v1": "B3",
+  "v2": "B7"
+ },
+ "temas_recientes": [
+  {
+   "id": "2026-12-19-B7",
+   "estado": "subido",
+   "tema": "Primer vuelo de los hermanos Wright (1903)"
+  },
+  {
+   "id": "2026-12-19-B9",
+   "estado": "subido",
+   "tema": "Por qué los pájaros no se electrocutan en los cables"
+  },
+  {
+   "id": "2026-12-18-B9",
+   "estado": "subido",
+   "tema": "Los 10 días que nunca existieron (1582)"
+  },
+  {
+   "id": "2026-12-16-B7",
+   "estado": "subido",
+   "tema": "Noche de Paz con guitarra (1818)"
+  },
+  {
+   "id": "2026-12-13-B9",
+   "estado": "subido",
+   "tema": "Estaciones e inclinación del eje"
+  },
+  {
+   "id": "2026-12-13-B7",
+   "estado": "subido",
+   "tema": "Tregua de Navidad de 1914"
+  }
+ ],
+ "comentarios_usuario": [],
+ "senales_estado": "El usuario aprueba y sube a borradores todo lo de ciencia cotidiana e historia breve con giro. Sin comentarios escritos.",
+ "reglas": "Sin música. Sin imágenes generadas. Nada se publica: quedan en el portal en estado pendiente."
+}

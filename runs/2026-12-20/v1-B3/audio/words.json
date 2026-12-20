@@ -1,0 +1,565 @@
+{
+  "words": [
+    {
+      "word": "Si",
+      "start": 0.0,
+      "end": 0.174
+    },
+    {
+      "word": "tu",
+      "start": 0.221,
+      "end": 0.29
+    },
+    {
+      "word": "adorno",
+      "start": 0.337,
+      "end": 0.615
+    },
+    {
+      "word": "de",
+      "start": 0.65,
+      "end": 0.708
+    },
+    {
+      "word": "Navidad",
+      "start": 0.743,
+      "end": 1.207
+    },
+    {
+      "word": "tiene",
+      "start": 1.277,
+      "end": 1.509
+    },
+    {
+      "word": "un",
+      "start": 1.556,
+      "end": 1.614
+    },
+    {
+      "word": "copo",
+      "start": 1.683,
+      "end": 1.927
+    },
+    {
+      "word": "de",
+      "start": 1.974,
+      "end": 2.032
+    },
+    {
+      "word": "nieve",
+      "start": 2.09,
+      "end": 2.368
+    },
+    {
+      "word": "de",
+      "start": 2.415,
+      "end": 2.473
+    },
+    {
+      "word": "ocho",
+      "start": 2.543,
+      "end": 2.763
+    },
+    {
+      "word": "puntas,",
+      "start": 2.798,
+      "end": 3.471
+    },
+    {
+      "word": "está",
+      "start": 3.564,
+      "end": 3.831
+    },
+    {
+      "word": "mal",
+      "start": 3.924,
+      "end": 4.098
+    },
+    {
+      "word": "dibujado.",
+      "start": 4.156,
+      "end": 4.992
+    },
+    {
+      "word": "Los",
+      "start": 5.596,
+      "end": 5.759
+    },
+    {
+      "word": "copos",
+      "start": 5.817,
+      "end": 6.072
+    },
+    {
+      "word": "de",
+      "start": 6.107,
+      "end": 6.165
+    },
+    {
+      "word": "nieve",
+      "start": 6.211,
+      "end": 6.432
+    },
+    {
+      "word": "reales",
+      "start": 6.502,
+      "end": 6.908
+    },
+    {
+      "word": "casi",
+      "start": 6.978,
+      "end": 7.221
+    },
+    {
+      "word": "siempre",
+      "start": 7.268,
+      "end": 7.639
+    },
+    {
+      "word": "tienen",
+      "start": 7.674,
+      "end": 7.941
+    },
+    {
+      "word": "seis",
+      "start": 7.999,
+      "end": 8.208
+    },
+    {
+      "word": "puntas.",
+      "start": 8.278,
+      "end": 9.021
+    },
+    {
+      "word": "Y",
+      "start": 9.532,
+      "end": 9.613
+    },
+    {
+      "word": "el",
+      "start": 9.683,
+      "end": 9.741
+    },
+    {
+      "word": "responsable",
+      "start": 9.81,
+      "end": 10.472
+    },
+    {
+      "word": "es",
+      "start": 10.542,
+      "end": 10.635
+    },
+    {
+      "word": "el",
+      "start": 10.716,
+      "end": 10.786
+    },
+    {
+      "word": "agua.",
+      "start": 10.855,
+      "end": 11.401
+    },
+    {
+      "word": "Cuando",
+      "start": 12.353,
+      "end": 12.597
+    },
+    {
+      "word": "el",
+      "start": 12.62,
+      "end": 12.678
+    },
+    {
+      "word": "agua",
+      "start": 12.748,
+      "end": 12.934
+    },
+    {
+      "word": "se",
+      "start": 12.968,
+      "end": 13.05
+    },
+    {
+      "word": "congela,",
+      "start": 13.096,
+      "end": 13.874
+    },
+    {
+      "word": "sus",
+      "start": 14.083,
+      "end": 14.269
+    },
+    {
+      "word": "moléculas",
+      "start": 14.327,
+      "end": 14.814
+    },
+    {
+      "word": "se",
+      "start": 14.838,
+      "end": 14.919
+    },
+    {
+      "word": "enganchan",
+      "start": 14.942,
+      "end": 15.453
+    },
+    {
+      "word": "con",
+      "start": 15.511,
+      "end": 15.627
+    },
+    {
+      "word": "unos",
+      "start": 15.697,
+      "end": 15.859
+    },
+    {
+      "word": "enlaces",
+      "start": 15.929,
+      "end": 16.382
+    },
+    {
+      "word": "llamados",
+      "start": 16.405,
+      "end": 16.846
+    },
+    {
+      "word": "puentes",
+      "start": 16.928,
+      "end": 17.345
+    },
+    {
+      "word": "de",
+      "start": 17.392,
+      "end": 17.45
+    },
+    {
+      "word": "hidrógeno.",
+      "start": 17.473,
+      "end": 18.414
+    },
+    {
+      "word": "Esos",
+      "start": 19.226,
+      "end": 19.505
+    },
+    {
+      "word": "enlaces",
+      "start": 19.575,
+      "end": 20.051
+    },
+    {
+      "word": "las",
+      "start": 20.109,
+      "end": 20.225
+    },
+    {
+      "word": "ordenan",
+      "start": 20.283,
+      "end": 20.62
+    },
+    {
+      "word": "en",
+      "start": 20.666,
+      "end": 20.712
+    },
+    {
+      "word": "hexágonos,",
+      "start": 20.747,
+      "end": 21.479
+    },
+    {
+      "word": "como",
+      "start": 21.525,
+      "end": 21.711
+    },
+    {
+      "word": "un",
+      "start": 21.757,
+      "end": 21.804
+    },
+    {
+      "word": "panal",
+      "start": 21.873,
+      "end": 22.129
+    },
+    {
+      "word": "de",
+      "start": 22.175,
+      "end": 22.222
+    },
+    {
+      "word": "abejas.",
+      "start": 22.257,
+      "end": 22.965
+    },
+    {
+      "word": "Ese",
+      "start": 23.476,
+      "end": 23.719
+    },
+    {
+      "word": "hexágono",
+      "start": 23.754,
+      "end": 24.23
+    },
+    {
+      "word": "diminuto",
+      "start": 24.277,
+      "end": 24.787
+    },
+    {
+      "word": "es",
+      "start": 24.846,
+      "end": 24.904
+    },
+    {
+      "word": "la",
+      "start": 24.962,
+      "end": 25.031
+    },
+    {
+      "word": "semilla",
+      "start": 25.078,
+      "end": 25.449
+    },
+    {
+      "word": "del",
+      "start": 25.496,
+      "end": 25.612
+    },
+    {
+      "word": "copo.",
+      "start": 25.681,
+      "end": 26.262
+    },
+    {
+      "word": "Mientras",
+      "start": 26.866,
+      "end": 27.226
+    },
+    {
+      "word": "crece",
+      "start": 27.284,
+      "end": 27.562
+    },
+    {
+      "word": "en",
+      "start": 27.585,
+      "end": 27.632
+    },
+    {
+      "word": "la",
+      "start": 27.69,
+      "end": 27.748
+    },
+    {
+      "word": "nube,",
+      "start": 27.806,
+      "end": 28.375
+    },
+    {
+      "word": "le",
+      "start": 28.526,
+      "end": 28.607
+    },
+    {
+      "word": "salen",
+      "start": 28.654,
+      "end": 28.897
+    },
+    {
+      "word": "ramas",
+      "start": 28.99,
+      "end": 29.281
+    },
+    {
+      "word": "desde",
+      "start": 29.315,
+      "end": 29.501
+    },
+    {
+      "word": "sus",
+      "start": 29.548,
+      "end": 29.71
+    },
+    {
+      "word": "seis",
+      "start": 29.733,
+      "end": 29.977
+    },
+    {
+      "word": "esquinas.",
+      "start": 30.047,
+      "end": 30.813
+    },
+    {
+      "word": "Cada",
+      "start": 31.417,
+      "end": 31.672
+    },
+    {
+      "word": "copo",
+      "start": 31.73,
+      "end": 31.985
+    },
+    {
+      "word": "termina",
+      "start": 32.032,
+      "end": 32.403
+    },
+    {
+      "word": "con",
+      "start": 32.461,
+      "end": 32.589
+    },
+    {
+      "word": "un",
+      "start": 32.659,
+      "end": 32.705
+    },
+    {
+      "word": "dibujo",
+      "start": 32.752,
+      "end": 33.088
+    },
+    {
+      "word": "distinto,",
+      "start": 33.135,
+      "end": 33.948
+    },
+    {
+      "word": "pero",
+      "start": 34.098,
+      "end": 34.307
+    },
+    {
+      "word": "casi",
+      "start": 34.366,
+      "end": 34.609
+    },
+    {
+      "word": "todos",
+      "start": 34.679,
+      "end": 34.969
+    },
+    {
+      "word": "repiten",
+      "start": 35.039,
+      "end": 35.422
+    },
+    {
+      "word": "el",
+      "start": 35.48,
+      "end": 35.538
+    },
+    {
+      "word": "mismo",
+      "start": 35.608,
+      "end": 35.898
+    },
+    {
+      "word": "número:",
+      "start": 35.944,
+      "end": 36.56
+    },
+    {
+      "word": "seis.",
+      "start": 37.164,
+      "end": 37.767
+    },
+    {
+      "word": "Así",
+      "start": 38.208,
+      "end": 38.464
+    },
+    {
+      "word": "que",
+      "start": 38.522,
+      "end": 38.615
+    },
+    {
+      "word": "ese",
+      "start": 38.638,
+      "end": 38.766
+    },
+    {
+      "word": "adorno",
+      "start": 38.789,
+      "end": 39.114
+    },
+    {
+      "word": "de",
+      "start": 39.16,
+      "end": 39.218
+    },
+    {
+      "word": "ocho",
+      "start": 39.288,
+      "end": 39.474
+    },
+    {
+      "word": "puntas",
+      "start": 39.52,
+      "end": 40.008
+    },
+    {
+      "word": "es",
+      "start": 40.101,
+      "end": 40.263
+    },
+    {
+      "word": "más",
+      "start": 40.333,
+      "end": 40.565
+    },
+    {
+      "word": "arte",
+      "start": 40.623,
+      "end": 40.855
+    },
+    {
+      "word": "que",
+      "start": 40.914,
+      "end": 40.983
+    },
+    {
+      "word": "ciencia.",
+      "start": 41.03,
+      "end": 41.738
+    },
+    {
+      "word": "¿Y",
+      "start": 42.434,
+      "end": 42.609
+    },
+    {
+      "word": "el",
+      "start": 42.655,
+      "end": 42.725
+    },
+    {
+      "word": "tuyo",
+      "start": 42.794,
+      "end": 43.027
+    },
+    {
+      "word": "cuántas",
+      "start": 43.073,
+      "end": 43.41
+    },
+    {
+      "word": "puntas",
+      "start": 43.456,
+      "end": 43.804
+    },
+    {
+      "word": "tiene?",
+      "start": 43.874,
+      "end": 44.582
+    }
+  ],
+  "method": "elevenlabs with-timestamps (alineación por caracteres)"
+}
