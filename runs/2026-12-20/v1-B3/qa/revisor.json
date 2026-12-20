@@ -1,0 +1,35 @@
+{
+  "video": "runs/2026-12-20/v1-B3",
+  "archivo_revisado": "output/final.mp4",
+  "sha256": "b8d0a102dfe2ab5fe2c3be10bf7bd1e0ce94ac028e91b268f30331c1465d0955",
+  "fecha_revision": "2026-12-20",
+  "veredicto": "SI",
+  "bloqueantes": [],
+  "menores": [
+    "Las insignias '6' de la grilla de copos (31,6-38,4 s) tapan la punta superior de cada copo.",
+    "En los rótulos con caja ('ARTE: 8 PUNTAS', 'CIENCIA: 6 PUNTAS', 'TU ADORNO: ? PUNTAS') el texto no está centrado: queda espacio vacío a la derecha.",
+    "Los rótulos secundarios en gris ('MAL DIBUJADO', 'TODOS DISTINTOS', 'CIENCIA: 6 PUNTAS') tienen poco contraste; se leen a 1080x1920, pero en pantalla chica cuestan más.",
+    "Los puentes de hidrógeno se dibujan como líneas continuas; el guion pedía punteadas, que es la convención habitual. No cambia el sentido.",
+    "Los primeros 0,3 s (relleno inicial) y unos 0,1 s en el corte de 31,6 s muestran solo el fondo. Es un corte limpio, no un cuadro roto.",
+    "Whisper transcribió 'panel de abejas' en vez de 'panal'. Puede ser un error de Whisper o de pronunciación de la voz: confirmarlo al escuchar.",
+    "director/director.json todavía dice video 'v2', fecha 2026-12-18 y rutas de runs/2026-12-18/v2-B3 (se copió de una corrida anterior). Afecta la trazabilidad, no al video.",
+    "'Casi siempre tienen seis puntas' simplifica: PBS menciona columnas y agujas, que no tienen 'puntas'. Está matizado con 'casi' y no es engañoso."
+  ],
+  "chequeos": {
+    "formato": "1080x1920 (9:16), h264 24 fps, AAC 48 kHz estéreo, 46,115 s (<60 s). Decodifica bien.",
+    "sonoridad": "ebur128 propio: -14,1 LUFS integrados, pico real -3,5 dBTP, LRA 2,4 LU. Sin saturación.",
+    "musica": "No hay. Solo voz, 44 efectos CC0 y un ambiente sintetizado (zumbido de 55/110 Hz + soplo, ganancia 0,03), que no es música. Respeta docs/evidencia/usuario-sin-musica.md.",
+    "voz_vs_texto": "words.json (112 palabras) = narracion.txt = texto de subtítulos de preview.srt (37 bloques, una línea, máximo 24 caracteres). La transcripción con Whisper small del audio final coincide con el guion palabra por palabra (salvo 'panel'/'panal').",
+    "sincronia": "La envolvente de la voz en final.mp4 queda alineada con narration.wav + 0,3 s de entrada, con desfase de 0 ms (corr 0,92). Los subtítulos usan el mismo +0,3 s; revisados cuadro a cuadro en 2,2-3,0 / 16,2-17,0 / 31,0-32,0 s, cambian con la palabra hablada.",
+    "legibilidad": "Subtítulos blancos en mayúsculas, a unos 1520 px de alto, dentro del margen seguro y en una línea. Rótulos de escena arriba de y=182, sin chocar con los subtítulos.",
+    "datos": "PBS (descargado): Libbrecht, 'water… like to hook up into a hexagonal lattice… sixfold symmetry'; también ramas según humedad y formas variadas. Smithsonian: la descarga dio 403; su título 'Snowflakes may have different designs but they always have six sides' respalda el gancho y lo de 'dibujo distinto'. Los puentes de hidrógeno como causa de la red hexagonal son física estándar del hielo Ih. 'Semilla' es una simplificación razonable (prisma hexagonal inicial).",
+    "visual_B3": "Hojas de cuadros cada 0,5 s de los 46 s y cuadros sueltos a resolución completa. Fondo oscuro, figuras blancas y grises, tipografía compacta en mayúsculas, acabado TV muy sutil (líneas de barrido visibles en los trazos) y mucho espacio negativo. Coincide con el clip vertical aprobado de la skill (vendor/skill/assets/b3/portrait-approved-2026-11-13.mp4). Cada frase tiene un evento propio: adorno, copo de 8 que se dibuja y se tacha, borrado, copo de 6, gota con flecha causal, moléculas que se enganchan, hexágono, panal, semilla con rótulo, nube con ramas que crecen desde las 6 esquinas, grilla de 4 copos distintos con '6', adorno con puntas numeradas del 1 al 8 y signo de pregunta. Nada cortado por el borde. Las pausas más largas (grilla 36-38 s, pregunta final 44-46 s) tienen algo en movimiento (insignias que laten, '?' que parpadea)."
+  },
+  "no_verificado": [
+    "Escucha y visionado a velocidad 1x: el agente no puede oír ni ver video en tiempo real. Lo hace el usuario en el portal (naturalidad de la voz, 'panal', volumen de los efectos debajo de la voz, fluidez del movimiento).",
+    "La muestra maestra declarada (runs/2026-12-09-muestra-B3/output/preview.mp4) no está en disco. Se comparó con el clip vertical aprobado de la skill.",
+    "El texto de la fuente Smithsonian (403 al descargar). Solo se verificó el título de la URL."
+  ],
+  "metodo": "ffprobe; ffmpeg ebur128; silencedetect; correlación de envolventes entre la voz original y el audio final; Whisper small (es) sobre el audio final; hojas de cuadros cada 0,5 s y tiras a 8-12 fps en los cortes; cuadros completos a 5,2, 36,5 y 41,6 s; descarga de las fuentes.",
+  "resumen_para_el_usuario": "El video de los copos de nieve está bien: lo que dice es correcto, voz y subtítulos coinciden y van sincronizados, se lee bien en vertical, el volumen está en -14 LUFS y no tiene música. Solo hay detalles chicos de dibujo. Falta que lo mires y lo escuches a velocidad normal en el portal antes de publicarlo."
+}

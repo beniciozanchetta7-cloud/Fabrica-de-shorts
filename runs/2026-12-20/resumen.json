@@ -1,0 +1,27 @@
+{
+ "fecha": "2026-12-20",
+ "estilos": ["B3", "B7"],
+ "videos": [
+  {
+   "id": "2026-12-20-B3",
+   "titulo": "Por qué todos los copos de nieve tienen 6 puntas",
+   "estado": "pendiente",
+   "voz": "Will",
+   "duracion_s": 46.12,
+   "revisor": "SI (menores: insignias '6' tapan la punta de los copos, textos de cajas no centrados, rótulos grises con poco contraste)"
+  },
+  {
+   "id": "2026-12-20-B7",
+   "titulo": "La Nochebuena en que la Tierra salió",
+   "estado": "pendiente",
+   "voz": "Gemini (probablemente Zubenelgenubi)",
+   "duracion_s": 52.08,
+   "revisor": "SI (menores: caja final tapa a los astronautas, gesto de Borman poco claro)"
+  }
+ ],
+ "errores": [],
+ "notas": [
+  "B3 salió al tercer intento: validate + preview en serie tardan ~3 h 15 min.",
+  "render.md tiene una ruta mal: desde runs/<fecha>/<video>/ es ../../../vendor/skill/..."
+ ]
+}
