@@ -1,0 +1,11 @@
+{
+  "voz": "Zubenelgenubi",
+  "proveedor": "gemini",
+  "modelo": "gemini-3.1-flash-tts-preview",
+  "id": "Zubenelgenubi",
+  "caracteres": 638,
+  "duracion_s": 46.68,
+  "alineacion": "whisper small (local) alineado al texto exacto",
+  "intentos_fallidos": [],
+  "nota": "voz.py generó el audio (1 sola llamada Gemini, recibo en narracion-original.wav.request.json) pero el proceso se cortó por tiempo durante la alineación local; words.json se completó con tools/alinear.py y este voz.json a mano. El nombre de la voz no quedó registrado por el corte: se identificó por descarte (candidatas Puck/Sadachbia/Zubenelgenubi; f0 mediana 117 Hz vs 142 Puck y 144 Sadachbia) => Zubenelgenubi (inferida, confirmar escuchando)."
+}

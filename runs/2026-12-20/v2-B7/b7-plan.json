@@ -1,0 +1,1932 @@
+{
+ "schema": 1,
+ "style": "B7",
+ "author_id": "fabrica-director-claude",
+ "duration": 52.09,
+ "require_user_acceptance": false,
+ "narration": "En Nochebuena de mil novecientos sesenta y ocho, tres astronautas vieron algo que nadie había visto: la Tierra saliendo. Borman, Lovell y Anders, del Apolo ocho, fueron los primeros en dar vueltas alrededor de la Luna. Su trabajo era fotografiar la Luna. La Tierra ya había salido tres veces, sin que nadie la viera. En la cuarta vuelta, la nave giró y Anders gritó: ¡Miren eso! ¡Ahí sale la Tierra! Pidió un rollo a color, rápido. Revolvieron la cabina buscando uno. La Tierra casi se les escapa, pero Anders llegó a sacar la foto. Fueron a estudiar la Luna, y lo más recordado es una foto de la Tierra. ¿Qué habrías gritado en su lugar?",
+ "beats": [
+  {
+   "id": "hook",
+   "start": 0.0,
+   "end": 3.4,
+   "intent": "Gancho: sello 24/12/1968 y cartel NOCHEBUENA; la nave genérica cruza sobre el horizonte lunar y la Tierra asoma por el borde",
+   "actor_object": "Título, cartel, nave sin marcas, horizonte lunar, Tierra",
+   "before": "Cielo negro con estrellas",
+   "after": "Título y cartel puestos, la nave cruzando",
+   "cue": {
+    "text": "En Nochebuena de mil novecientos sesenta y ocho,",
+    "start": 0.0,
+    "end": 3.4
+   },
+   "anticipation": [
+    0.0,
+    0.3
+   ],
+   "trigger": 0.3,
+   "response": [
+    0.35,
+    3.0
+   ],
+   "settle": 3.3,
+   "principal_action": [
+    [
+     0.3,
+     1.5
+    ],
+    [
+     1.7,
+     2.9
+    ]
+   ],
+   "sfx": [
+    {
+     "id": "sfx-hum",
+     "event_id": "hook",
+     "resource_id": "foley-sfx100v2-loop-machine-02",
+     "offset": -0.3,
+     "time": 0.0,
+     "purpose": "Sonido causal del evento hum"
+    },
+    {
+     "id": "sfx-stamp-date",
+     "event_id": "hook",
+     "resource_id": "foley-impactwood-heavy-000",
+     "offset": 0.0,
+     "time": 0.3,
+     "purpose": "Sonido causal del evento stamp-date"
+    },
+    {
+     "id": "sfx-banner",
+     "event_id": "hook",
+     "resource_id": "foley-glass-002",
+     "offset": 1.0,
+     "time": 1.3,
+     "purpose": "Sonido causal del evento banner"
+    }
+   ]
+  },
+  {
+   "id": "cabin",
+   "start": 3.4,
+   "end": 8.99,
+   "intent": "Los tres astronautas en la cabina se dan vuelta hacia la ventanilla; la Tierra empieza a salir y Anders la señala",
+   "actor_object": "Borman, Lovell, Anders (gorro de comunicaciones), ventanilla principal, Tierra",
+   "before": "Tres mirando hacia atrás",
+   "after": "Los tres mirando la Tierra que asoma",
+   "cue": {
+    "text": "sesenta y ocho, tres astronautas vieron algo que nadie había visto: la Tierra saliendo.",
+    "start": 3.4,
+    "end": 8.99
+   },
+   "anticipation": [
+    4.96,
+    5.16
+   ],
+   "trigger": 5.46,
+   "response": [
+    5.46,
+    8.46
+   ],
+   "settle": 8.99,
+   "principal_action": [
+    [
+     5.16,
+     5.66
+    ],
+    [
+     5.46,
+     8.46
+    ]
+   ],
+   "sfx": [
+    {
+     "id": "sfx-earth-peek",
+     "event_id": "cabin",
+     "resource_id": "foley-question-001",
+     "offset": 0.0,
+     "time": 5.46,
+     "purpose": "Sonido causal del evento earth-peek"
+    }
+   ]
+  },
+  {
+   "id": "names",
+   "start": 8.99,
+   "end": 11.31,
+   "intent": "Cada astronauta saluda al oír su nombre y aparece su cartel",
+   "actor_object": "Carteles BORMAN / LOVELL / ANDERS",
+   "before": "Cabina sin carteles",
+   "after": "Tres carteles puestos",
+   "cue": {
+    "text": "la Tierra saliendo. Borman, Lovell y Anders,",
+    "start": 8.99,
+    "end": 11.31
+   },
+   "anticipation": [
+    9.040000000000001,
+    9.14
+   ],
+   "trigger": 9.14,
+   "response": [
+    9.14,
+    11.72
+   ],
+   "settle": 11.31,
+   "principal_action": [
+    [
+     9.14,
+     10.040000000000001
+    ],
+    [
+     10.12,
+     11.02
+    ],
+    [
+     10.82,
+     11.72
+    ]
+   ],
+   "sfx": [
+    {
+     "id": "sfx-tag-borman",
+     "event_id": "names",
+     "resource_id": "foley-tick-001",
+     "offset": 0.0,
+     "time": 9.14,
+     "purpose": "Sonido causal del evento tag-borman"
+    },
+    {
+     "id": "sfx-tag-lovell",
+     "event_id": "names",
+     "resource_id": "foley-tick-001",
+     "offset": 0.98,
+     "time": 10.12,
+     "purpose": "Sonido causal del evento tag-lovell"
+    },
+    {
+     "id": "sfx-tag-anders",
+     "event_id": "names",
+     "resource_id": "foley-tick-001",
+     "offset": 1.68,
+     "time": 10.82,
+     "purpose": "Sonido causal del evento tag-anders"
+    }
+   ]
+  },
+  {
+   "id": "orbit",
+   "start": 11.31,
+   "end": 15.92,
+   "intent": "APOLO 8: la nave orbita la Luna dejando una estela punteada; rótulo PRIMEROS EN",
+   "actor_object": "Luna, nave genérica, estela, rótulos",
+   "before": "Nave a la izquierda de la Luna",
+   "after": "Nave dio media vuelta por detrás de la Luna",
+   "cue": {
+    "text": "y Anders, del Apolo ocho, fueron los primeros en dar vueltas alrededor de la Luna.",
+    "start": 11.31,
+    "end": 15.92
+   },
+   "anticipation": [
+    11.31,
+    11.56
+   ],
+   "trigger": 11.56,
+   "response": [
+    11.56,
+    15.72
+   ],
+   "settle": 15.92,
+   "principal_action": [
+    [
+     11.51,
+     15.72
+    ]
+   ],
+   "sfx": [
+    {
+     "id": "sfx-label-apolo",
+     "event_id": "orbit",
+     "resource_id": "foley-glass-002",
+     "offset": 0.0,
+     "time": 11.56,
+     "purpose": "Sonido causal del evento label-apolo"
+    },
+    {
+     "id": "sfx-orbit-swish",
+     "event_id": "orbit",
+     "resource_id": "foley-sfx100v2-air-02",
+     "offset": 0.3,
+     "time": 11.860000000000001,
+     "purpose": "Sonido causal del evento orbit-swish"
+    },
+    {
+     "id": "sfx-label-primeros",
+     "event_id": "orbit",
+     "resource_id": "foley-confirmation-001",
+     "offset": 1.44,
+     "time": 13.0,
+     "purpose": "Sonido causal del evento label-primeros"
+    }
+   ]
+  },
+  {
+   "id": "job",
+   "start": 15.92,
+   "end": 17.37,
+   "intent": "Su trabajo: Anders sube la cámara a la ventanilla llena de cráteres y dispara; salen fotos de la Luna",
+   "actor_object": "Anders, cámara sin marca, ventanilla con la Luna, pila de fotos",
+   "before": "Cámara abajo",
+   "after": "Dos fotos de la Luna en la pila",
+   "cue": {
+    "text": "de la Luna. Su trabajo era fotografiar la Luna.",
+    "start": 15.92,
+    "end": 17.37
+   },
+   "anticipation": [
+    16.32,
+    16.76
+   ],
+   "trigger": 17.01,
+   "response": [
+    17.01,
+    17.91
+   ],
+   "settle": 17.37,
+   "principal_action": [
+    [
+     16.12,
+     16.76
+    ],
+    [
+     17.01,
+     17.91
+    ]
+   ],
+   "sfx": [
+    {
+     "id": "sfx-shutter-1",
+     "event_id": "job",
+     "resource_id": "foley-camera-01",
+     "offset": 0.0,
+     "time": 17.01,
+     "purpose": "Sonido causal del evento shutter-1"
+    },
+    {
+     "id": "sfx-shutter-2",
+     "event_id": "job",
+     "resource_id": "foley-camera-01",
+     "offset": 0.7,
+     "time": 17.71,
+     "purpose": "Sonido causal del evento shutter-2"
+    }
+   ]
+  },
+  {
+   "id": "laps",
+   "start": 17.37,
+   "end": 22.55,
+   "intent": "Gag: contador VUELTA 1-2-3; la Tierra sale en el ojo de buey de atrás mientras los tres miran la Luna; Anders sigue fotografiando",
+   "actor_object": "Ojo de buey, Tierra, contador, Borman con libreta, Lovell señalando cráteres, Anders con cámara",
+   "before": "Sin contador",
+   "after": "VUELTA 3, la Tierra volvió a esconderse",
+   "cue": {
+    "text": "fotografiar la Luna. La Tierra ya había salido tres veces, sin que nadie la viera.",
+    "start": 17.37,
+    "end": 22.55
+   },
+   "anticipation": [
+    17.42,
+    17.62
+   ],
+   "trigger": 17.62,
+   "response": [
+    17.62,
+    21.809666666666665
+   ],
+   "settle": 22.55,
+   "principal_action": [
+    [
+     17.42,
+     18.737333333333332
+    ],
+    [
+     18.817,
+     20.13433333333333
+    ],
+    [
+     20.213,
+     21.53033333333333
+    ]
+   ],
+   "sfx": [
+    {
+     "id": "sfx-lap-1",
+     "event_id": "laps",
+     "resource_id": "foley-tick-001",
+     "offset": 0.0,
+     "time": 17.62,
+     "purpose": "Sonido causal del evento lap-1"
+    },
+    {
+     "id": "sfx-lap-2",
+     "event_id": "laps",
+     "resource_id": "foley-tick-001",
+     "offset": 1.397,
+     "time": 19.017,
+     "purpose": "Sonido causal del evento lap-2"
+    },
+    {
+     "id": "sfx-lap-3",
+     "event_id": "laps",
+     "resource_id": "foley-tick-001",
+     "offset": 2.793,
+     "time": 20.413,
+     "purpose": "Sonido causal del evento lap-3"
+    }
+   ]
+  },
+  {
+   "id": "turn",
+   "start": 22.55,
+   "end": 25.24,
+   "intent": "Cuarta vuelta: la nave gira con chorros de los propulsores",
+   "actor_object": "Nave, Luna, contador VUELTA 4, flecha de giro",
+   "before": "Nave orientada hacia la Luna",
+   "after": "Nave dada vuelta",
+   "cue": {
+    "text": "la viera. En la cuarta vuelta, la nave giró y Anders gritó:",
+    "start": 22.55,
+    "end": 25.24
+   },
+   "anticipation": [
+    22.6,
+    24.47
+   ],
+   "trigger": 24.47,
+   "response": [
+    24.47,
+    25.369999999999997
+   ],
+   "settle": 25.24,
+   "principal_action": [
+    [
+     24.47,
+     25.369999999999997
+    ]
+   ],
+   "sfx": [
+    {
+     "id": "sfx-lap-4",
+     "event_id": "turn",
+     "resource_id": "foley-lowthreetone",
+     "offset": -1.57,
+     "time": 22.900000000000002,
+     "purpose": "Sonido causal del evento lap-4"
+    },
+    {
+     "id": "sfx-rcs-1",
+     "event_id": "turn",
+     "resource_id": "foley-sfx100v2-air-03",
+     "offset": 0.0,
+     "time": 24.47,
+     "purpose": "Sonido causal del evento rcs-1"
+    },
+    {
+     "id": "sfx-rcs-2",
+     "event_id": "turn",
+     "resource_id": "foley-sfx100v2-air-01",
+     "offset": 0.45,
+     "time": 24.919999999999998,
+     "purpose": "Sonido causal del evento rcs-2"
+    }
+   ]
+  },
+  {
+   "id": "shout",
+   "start": 25.24,
+   "end": 29.32,
+   "intent": "La Tierra sube en la ventanilla; Anders grita (globo con !!) y la señala; Borman y Lovell se dan vuelta",
+   "actor_object": "Anders, Borman, Lovell, Tierra, globo",
+   "before": "Ventanilla con horizonte vacío",
+   "after": "Los tres frente a la Tierra salida",
+   "cue": {
+    "text": "y Anders gritó: ¡Miren eso! ¡Ahí sale la Tierra!",
+    "start": 25.24,
+    "end": 29.32
+   },
+   "anticipation": [
+    25.24,
+    26.08
+   ],
+   "trigger": 26.08,
+   "response": [
+    26.08,
+    7.84
+   ],
+   "settle": 29.32,
+   "principal_action": [
+    [
+     25.439999999999998,
+     7.84
+    ]
+   ],
+   "sfx": [
+    {
+     "id": "sfx-bubble",
+     "event_id": "shout",
+     "resource_id": "foley-glass-002",
+     "offset": 0.0,
+     "time": 26.08,
+     "purpose": "Sonido causal del evento bubble"
+    },
+    {
+     "id": "sfx-point-earth",
+     "event_id": "shout",
+     "resource_id": "foley-cloth2",
+     "offset": 1.7,
+     "time": 27.78,
+     "purpose": "Sonido causal del evento point-earth"
+    }
+   ]
+  },
+  {
+   "id": "roll",
+   "start": 29.32,
+   "end": 34.67,
+   "intent": "Anders pide con la palma (globo con rollo y ?); Borman y Lovell abren compartimentos, los objetos flotan; Lovell saca el rollo y se lo pasa",
+   "actor_object": "Compartimentos, objetos en gravedad cero, rollo a color sin marca",
+   "before": "Compartimentos cerrados",
+   "after": "Rollo en la mano de Anders",
+   "cue": {
+    "text": "la Tierra! Pidió un rollo a color, rápido. Revolvieron la cabina buscando uno.",
+    "start": 29.32,
+    "end": 34.67
+   },
+   "anticipation": [
+    29.939999999999998,
+    30.04
+   ],
+   "trigger": 32.269999999999996,
+   "response": [
+    32.269999999999996,
+    34.510000000000005
+   ],
+   "settle": 34.67,
+   "principal_action": [
+    [
+     29.939999999999998,
+     30.34
+    ],
+    [
+     31.819999999999997,
+     33.96999999999999
+    ],
+    [
+     34.010000000000005,
+     34.510000000000005
+    ]
+   ],
+   "sfx": [
+    {
+     "id": "sfx-ask-roll",
+     "event_id": "roll",
+     "resource_id": "foley-question-001",
+     "offset": -2.23,
+     "time": 30.04,
+     "purpose": "Sonido causal del evento ask-roll"
+    },
+    {
+     "id": "sfx-latch-borman",
+     "event_id": "roll",
+     "resource_id": "foley-metallatch",
+     "offset": 0.0,
+     "time": 32.269999999999996,
+     "purpose": "Sonido causal del evento latch-borman"
+    },
+    {
+     "id": "sfx-latch-lovell",
+     "event_id": "roll",
+     "resource_id": "foley-metalclick",
+     "offset": 0.3,
+     "time": 32.57,
+     "purpose": "Sonido causal del evento latch-lovell"
+    },
+    {
+     "id": "sfx-float-1",
+     "event_id": "roll",
+     "resource_id": "foley-sfx100v2-items-01",
+     "offset": 0.25,
+     "time": 32.519999999999996,
+     "purpose": "Sonido causal del evento float-1"
+    },
+    {
+     "id": "sfx-float-2",
+     "event_id": "roll",
+     "resource_id": "foley-cloth1",
+     "offset": 0.6,
+     "time": 32.87,
+     "purpose": "Sonido causal del evento float-2"
+    },
+    {
+     "id": "sfx-roll-found",
+     "event_id": "roll",
+     "resource_id": "foley-confirmation-001",
+     "offset": 1.4,
+     "time": 33.669999999999995,
+     "purpose": "Sonido causal del evento roll-found"
+    },
+    {
+     "id": "sfx-roll-handoff",
+     "event_id": "roll",
+     "resource_id": "foley-impactsoft-medium-000",
+     "offset": 2.24,
+     "time": 34.510000000000005,
+     "purpose": "Sonido causal del evento roll-handoff"
+    }
+   ]
+  },
+  {
+   "id": "photo",
+   "start": 34.67,
+   "end": 39.26,
+   "intent": "La Tierra se desliza al borde; Anders carga el rollo, da un paso y saca la foto: destello y cuadro congelado dibujado",
+   "actor_object": "Anders, cámara, Tierra en la ventanilla, foto dibujada",
+   "before": "Tierra en el centro de la ventanilla",
+   "after": "Foto de la Tierra saliendo en pantalla",
+   "cue": {
+    "text": "buscando uno. La Tierra casi se les escapa, pero Anders llegó a sacar la foto.",
+    "start": 34.67,
+    "end": 39.26
+   },
+   "anticipation": [
+    36.5,
+    38.269999999999996
+   ],
+   "trigger": 38.269999999999996,
+   "response": [
+    38.269999999999996,
+    38.72
+   ],
+   "settle": 39.26,
+   "principal_action": [
+    [
+     34.87,
+     35.37
+    ],
+    [
+     36.5,
+     36.9
+    ],
+    [
+     38.269999999999996,
+     38.72
+    ]
+   ],
+   "sfx": [
+    {
+     "id": "sfx-roll-load",
+     "event_id": "photo",
+     "resource_id": "foley-metalclick",
+     "offset": -3.2,
+     "time": 35.07,
+     "purpose": "Sonido causal del evento roll-load"
+    },
+    {
+     "id": "sfx-step-1",
+     "event_id": "photo",
+     "resource_id": "foley-impactsoft-medium-000",
+     "offset": -1.77,
+     "time": 36.5,
+     "purpose": "Sonido causal del evento step-1"
+    },
+    {
+     "id": "sfx-shutter-earth",
+     "event_id": "photo",
+     "resource_id": "foley-camera-02",
+     "offset": 0.0,
+     "time": 38.269999999999996,
+     "purpose": "Sonido causal del evento shutter-earth"
+    }
+   ]
+  },
+  {
+   "id": "legacy",
+   "start": 39.26,
+   "end": 44.690000000000005,
+   "intent": "Borman señala la pila de fotos de la Luna (crece, rótulo LUNA, se apaga); la foto de la Tierra brilla con rótulo TIERRA",
+   "actor_object": "Pila de fotos, foto de la Tierra, tres astronautas",
+   "before": "Una foto de la Tierra",
+   "after": "La foto de la Tierra destacada",
+   "cue": {
+    "text": "la foto. Fueron a estudiar la Luna, y lo más recordado es una foto de la Tierra.",
+    "start": 39.26,
+    "end": 44.690000000000005
+   },
+   "anticipation": [
+    39.9,
+    40.0
+   ],
+   "trigger": 40.0,
+   "response": [
+    40.0,
+    42.19
+   ],
+   "settle": 44.690000000000005,
+   "principal_action": [
+    [
+     39.9,
+     40.8
+    ],
+    [
+     41.79,
+     42.19
+    ]
+   ],
+   "sfx": [
+    {
+     "id": "sfx-stack",
+     "event_id": "legacy",
+     "resource_id": "foley-sfx100v2-items-02",
+     "offset": 0.0,
+     "time": 40.0,
+     "purpose": "Sonido causal del evento stack"
+    },
+    {
+     "id": "sfx-photo-glow",
+     "event_id": "legacy",
+     "resource_id": "foley-confirmation-001",
+     "offset": 1.79,
+     "time": 41.79,
+     "purpose": "Sonido causal del evento photo-glow"
+    }
+   ]
+  },
+  {
+   "id": "question",
+   "start": 44.690000000000005,
+   "end": 46.69,
+   "intent": "Pregunta: Anders se encoge de hombros y aparece un signo de pregunta",
+   "actor_object": "Anders, signo ?",
+   "before": "Los tres mirando la foto",
+   "after": "Signo ? sobre Anders",
+   "cue": {
+    "text": "de la Tierra. ¿Qué habrías gritado en su lugar?",
+    "start": 44.690000000000005,
+    "end": 46.69
+   },
+   "anticipation": [
+    44.89,
+    44.99
+   ],
+   "trigger": 44.99,
+   "response": [
+    44.99,
+    45.440000000000005
+   ],
+   "settle": 46.69,
+   "principal_action": [
+    [
+     44.99,
+     45.440000000000005
+    ]
+   ],
+   "sfx": [
+    {
+     "id": "sfx-q-pop",
+     "event_id": "question",
+     "resource_id": "foley-glass-002",
+     "offset": 0.0,
+     "time": 44.99,
+     "purpose": "Sonido causal del evento q-pop"
+    }
+   ]
+  },
+  {
+   "id": "ending",
+   "start": 46.69,
+   "end": 52.09,
+   "intent": "Reflexión final tipeada después de la última frase sobre la escena atenuada",
+   "actor_object": "Texto pixel, cabina",
+   "before": "Pregunta hecha",
+   "after": "Reflexión completa; fundido a negro",
+   "cue": {
+    "text": "(sin voz: reflexión final tipeada)",
+    "start": 46.69,
+    "end": 52.09
+   },
+   "anticipation": [
+    46.69,
+    46.739999999999995
+   ],
+   "trigger": 46.739999999999995,
+   "response": [
+    46.739999999999995,
+    49.69
+   ],
+   "settle": 50.19,
+   "principal_action": [
+    [
+     46.739999999999995,
+     49.69
+    ]
+   ],
+   "sfx": [],
+   "no_sfx_reason": "El final tipeado lleva su propio tecleo (b7_reflective_ending.key_samples)"
+  }
+ ],
+ "captions": [
+  {
+   "id": "c01",
+   "start": 0.0,
+   "end": 1.1,
+   "text": "En Nochebuena",
+   "line_count": 1,
+   "drawn_width": 456,
+   "safe_width": 696,
+   "bounds": {
+    "left": 312,
+    "top": 1356,
+    "right": 768,
+    "bottom": 1416
+   },
+   "left_margin": 312,
+   "right_margin": 312
+  },
+  {
+   "id": "c02",
+   "start": 1.1,
+   "end": 2.34,
+   "text": "de mil novecientos",
+   "line_count": 1,
+   "drawn_width": 600,
+   "safe_width": 696,
+   "bounds": {
+    "left": 240,
+    "top": 1356,
+    "right": 840,
+    "bottom": 1416
+   },
+   "left_margin": 240,
+   "right_margin": 240
+  },
+  {
+   "id": "c03",
+   "start": 2.34,
+   "end": 3.48,
+   "text": "sesenta y ocho,",
+   "line_count": 1,
+   "drawn_width": 498,
+   "safe_width": 696,
+   "bounds": {
+    "left": 288,
+    "top": 1356,
+    "right": 786,
+    "bottom": 1416
+   },
+   "left_margin": 288,
+   "right_margin": 294
+  },
+  {
+   "id": "c04",
+   "start": 3.48,
+   "end": 4.5,
+   "text": "tres astronautas",
+   "line_count": 1,
+   "drawn_width": 564,
+   "safe_width": 696,
+   "bounds": {
+    "left": 258,
+    "top": 1356,
+    "right": 822,
+    "bottom": 1416
+   },
+   "left_margin": 258,
+   "right_margin": 258
+  },
+  {
+   "id": "c05",
+   "start": 4.5,
+   "end": 5.1,
+   "text": "vieron algo",
+   "line_count": 1,
+   "drawn_width": 372,
+   "safe_width": 696,
+   "bounds": {
+    "left": 354,
+    "top": 1356,
+    "right": 726,
+    "bottom": 1416
+   },
+   "left_margin": 354,
+   "right_margin": 354
+  },
+  {
+   "id": "c06",
+   "start": 5.1,
+   "end": 5.74,
+   "text": "que nadie",
+   "line_count": 1,
+   "drawn_width": 300,
+   "safe_width": 696,
+   "bounds": {
+    "left": 390,
+    "top": 1356,
+    "right": 690,
+    "bottom": 1416
+   },
+   "left_margin": 390,
+   "right_margin": 390
+  },
+  {
+   "id": "c07",
+   "start": 5.74,
+   "end": 7.08,
+   "text": "había visto:",
+   "line_count": 1,
+   "drawn_width": 372,
+   "safe_width": 696,
+   "bounds": {
+    "left": 354,
+    "top": 1356,
+    "right": 726,
+    "bottom": 1416
+   },
+   "left_margin": 354,
+   "right_margin": 354
+  },
+  {
+   "id": "c08",
+   "start": 7.08,
+   "end": 9.14,
+   "text": "la Tierra saliendo.",
+   "line_count": 1,
+   "drawn_width": 612,
+   "safe_width": 696,
+   "bounds": {
+    "left": 234,
+    "top": 1356,
+    "right": 846,
+    "bottom": 1416
+   },
+   "left_margin": 234,
+   "right_margin": 234
+  },
+  {
+   "id": "c09",
+   "start": 9.14,
+   "end": 10.5,
+   "text": "Borman, Lovell",
+   "line_count": 1,
+   "drawn_width": 474,
+   "safe_width": 696,
+   "bounds": {
+    "left": 300,
+    "top": 1356,
+    "right": 774,
+    "bottom": 1416
+   },
+   "left_margin": 300,
+   "right_margin": 306
+  },
+  {
+   "id": "c10",
+   "start": 10.5,
+   "end": 11.48,
+   "text": "y Anders,",
+   "line_count": 1,
+   "drawn_width": 294,
+   "safe_width": 696,
+   "bounds": {
+    "left": 390,
+    "top": 1356,
+    "right": 684,
+    "bottom": 1416
+   },
+   "left_margin": 390,
+   "right_margin": 396
+  },
+  {
+   "id": "c11",
+   "start": 11.48,
+   "end": 12.62,
+   "text": "del Apolo ocho,",
+   "line_count": 1,
+   "drawn_width": 498,
+   "safe_width": 696,
+   "bounds": {
+    "left": 288,
+    "top": 1356,
+    "right": 786,
+    "bottom": 1416
+   },
+   "left_margin": 288,
+   "right_margin": 294
+  },
+  {
+   "id": "c12",
+   "start": 12.62,
+   "end": 13.5,
+   "text": "fueron los primeros",
+   "line_count": 1,
+   "drawn_width": 648,
+   "safe_width": 696,
+   "bounds": {
+    "left": 216,
+    "top": 1356,
+    "right": 864,
+    "bottom": 1416
+   },
+   "left_margin": 216,
+   "right_margin": 216
+  },
+  {
+   "id": "c13",
+   "start": 13.5,
+   "end": 14.24,
+   "text": "en dar vueltas",
+   "line_count": 1,
+   "drawn_width": 480,
+   "safe_width": 696,
+   "bounds": {
+    "left": 300,
+    "top": 1356,
+    "right": 780,
+    "bottom": 1416
+   },
+   "left_margin": 300,
+   "right_margin": 300
+  },
+  {
+   "id": "c14",
+   "start": 14.24,
+   "end": 14.66,
+   "text": "alrededor",
+   "line_count": 1,
+   "drawn_width": 324,
+   "safe_width": 696,
+   "bounds": {
+    "left": 378,
+    "top": 1356,
+    "right": 702,
+    "bottom": 1416
+   },
+   "left_margin": 378,
+   "right_margin": 378
+  },
+  {
+   "id": "c15",
+   "start": 14.66,
+   "end": 16.02,
+   "text": "de la Luna.",
+   "line_count": 1,
+   "drawn_width": 348,
+   "safe_width": 696,
+   "bounds": {
+    "left": 366,
+    "top": 1356,
+    "right": 714,
+    "bottom": 1416
+   },
+   "left_margin": 366,
+   "right_margin": 366
+  },
+  {
+   "id": "c16",
+   "start": 16.02,
+   "end": 16.97,
+   "text": "Su trabajo era",
+   "line_count": 1,
+   "drawn_width": 480,
+   "safe_width": 696,
+   "bounds": {
+    "left": 300,
+    "top": 1356,
+    "right": 780,
+    "bottom": 1416
+   },
+   "left_margin": 300,
+   "right_margin": 300
+  },
+  {
+   "id": "c17",
+   "start": 16.97,
+   "end": 18.48,
+   "text": "fotografiar la Luna.",
+   "line_count": 1,
+   "drawn_width": 660,
+   "safe_width": 696,
+   "bounds": {
+    "left": 210,
+    "top": 1356,
+    "right": 870,
+    "bottom": 1416
+   },
+   "left_margin": 210,
+   "right_margin": 210
+  },
+  {
+   "id": "c18",
+   "start": 18.48,
+   "end": 19.2,
+   "text": "La Tierra ya",
+   "line_count": 1,
+   "drawn_width": 396,
+   "safe_width": 696,
+   "bounds": {
+    "left": 342,
+    "top": 1356,
+    "right": 738,
+    "bottom": 1416
+   },
+   "left_margin": 342,
+   "right_margin": 342
+  },
+  {
+   "id": "c19",
+   "start": 19.2,
+   "end": 19.8,
+   "text": "había salido",
+   "line_count": 1,
+   "drawn_width": 396,
+   "safe_width": 696,
+   "bounds": {
+    "left": 342,
+    "top": 1356,
+    "right": 738,
+    "bottom": 1416
+   },
+   "left_margin": 342,
+   "right_margin": 342
+  },
+  {
+   "id": "c20",
+   "start": 19.8,
+   "end": 20.7,
+   "text": "tres veces,",
+   "line_count": 1,
+   "drawn_width": 366,
+   "safe_width": 696,
+   "bounds": {
+    "left": 354,
+    "top": 1356,
+    "right": 720,
+    "bottom": 1416
+   },
+   "left_margin": 354,
+   "right_margin": 360
+  },
+  {
+   "id": "c21",
+   "start": 20.7,
+   "end": 21.4,
+   "text": "sin que nadie",
+   "line_count": 1,
+   "drawn_width": 420,
+   "safe_width": 696,
+   "bounds": {
+    "left": 330,
+    "top": 1356,
+    "right": 750,
+    "bottom": 1416
+   },
+   "left_margin": 330,
+   "right_margin": 330
+  },
+  {
+   "id": "c22",
+   "start": 21.4,
+   "end": 22.6,
+   "text": "la viera.",
+   "line_count": 1,
+   "drawn_width": 276,
+   "safe_width": 696,
+   "bounds": {
+    "left": 402,
+    "top": 1356,
+    "right": 678,
+    "bottom": 1416
+   },
+   "left_margin": 402,
+   "right_margin": 402
+  },
+  {
+   "id": "c23",
+   "start": 22.6,
+   "end": 24.22,
+   "text": "En la cuarta vuelta,",
+   "line_count": 1,
+   "drawn_width": 666,
+   "safe_width": 696,
+   "bounds": {
+    "left": 204,
+    "top": 1356,
+    "right": 870,
+    "bottom": 1416
+   },
+   "left_margin": 204,
+   "right_margin": 210
+  },
+  {
+   "id": "c24",
+   "start": 24.22,
+   "end": 24.92,
+   "text": "la nave giró",
+   "line_count": 1,
+   "drawn_width": 396,
+   "safe_width": 696,
+   "bounds": {
+    "left": 342,
+    "top": 1356,
+    "right": 738,
+    "bottom": 1416
+   },
+   "left_margin": 342,
+   "right_margin": 342
+  },
+  {
+   "id": "c25",
+   "start": 24.92,
+   "end": 26.51,
+   "text": "y Anders gritó:",
+   "line_count": 1,
+   "drawn_width": 480,
+   "safe_width": 696,
+   "bounds": {
+    "left": 300,
+    "top": 1356,
+    "right": 780,
+    "bottom": 1416
+   },
+   "left_margin": 300,
+   "right_margin": 300
+  },
+  {
+   "id": "c26",
+   "start": 26.51,
+   "end": 27.78,
+   "text": "¡Miren eso!",
+   "line_count": 1,
+   "drawn_width": 324,
+   "safe_width": 696,
+   "bounds": {
+    "left": 378,
+    "top": 1356,
+    "right": 702,
+    "bottom": 1416
+   },
+   "left_margin": 378,
+   "right_margin": 378
+  },
+  {
+   "id": "c27",
+   "start": 27.78,
+   "end": 28.16,
+   "text": "¡Ahí sale",
+   "line_count": 1,
+   "drawn_width": 276,
+   "safe_width": 696,
+   "bounds": {
+    "left": 402,
+    "top": 1356,
+    "right": 678,
+    "bottom": 1416
+   },
+   "left_margin": 402,
+   "right_margin": 402
+  },
+  {
+   "id": "c28",
+   "start": 28.16,
+   "end": 29.53,
+   "text": "la Tierra!",
+   "line_count": 1,
+   "drawn_width": 312,
+   "safe_width": 696,
+   "bounds": {
+    "left": 384,
+    "top": 1356,
+    "right": 696,
+    "bottom": 1416
+   },
+   "left_margin": 384,
+   "right_margin": 384
+  },
+  {
+   "id": "c29",
+   "start": 29.53,
+   "end": 30.44,
+   "text": "Pidió un rollo",
+   "line_count": 1,
+   "drawn_width": 456,
+   "safe_width": 696,
+   "bounds": {
+    "left": 312,
+    "top": 1356,
+    "right": 768,
+    "bottom": 1416
+   },
+   "left_margin": 312,
+   "right_margin": 312
+  },
+  {
+   "id": "c30",
+   "start": 30.44,
+   "end": 32.33,
+   "text": "a color, rápido.",
+   "line_count": 1,
+   "drawn_width": 498,
+   "safe_width": 696,
+   "bounds": {
+    "left": 288,
+    "top": 1356,
+    "right": 786,
+    "bottom": 1416
+   },
+   "left_margin": 288,
+   "right_margin": 294
+  },
+  {
+   "id": "c31",
+   "start": 32.33,
+   "end": 32.78,
+   "text": "Revolvieron",
+   "line_count": 1,
+   "drawn_width": 384,
+   "safe_width": 696,
+   "bounds": {
+    "left": 348,
+    "top": 1356,
+    "right": 732,
+    "bottom": 1416
+   },
+   "left_margin": 348,
+   "right_margin": 348
+  },
+  {
+   "id": "c32",
+   "start": 32.78,
+   "end": 33.34,
+   "text": "la cabina",
+   "line_count": 1,
+   "drawn_width": 300,
+   "safe_width": 696,
+   "bounds": {
+    "left": 390,
+    "top": 1356,
+    "right": 690,
+    "bottom": 1416
+   },
+   "left_margin": 390,
+   "right_margin": 390
+  },
+  {
+   "id": "c33",
+   "start": 33.34,
+   "end": 34.72,
+   "text": "buscando uno.",
+   "line_count": 1,
+   "drawn_width": 432,
+   "safe_width": 696,
+   "bounds": {
+    "left": 324,
+    "top": 1356,
+    "right": 756,
+    "bottom": 1416
+   },
+   "left_margin": 324,
+   "right_margin": 324
+  },
+  {
+   "id": "c34",
+   "start": 34.72,
+   "end": 35.54,
+   "text": "La Tierra casi",
+   "line_count": 1,
+   "drawn_width": 456,
+   "safe_width": 696,
+   "bounds": {
+    "left": 312,
+    "top": 1356,
+    "right": 768,
+    "bottom": 1416
+   },
+   "left_margin": 312,
+   "right_margin": 312
+  },
+  {
+   "id": "c35",
+   "start": 35.54,
+   "end": 36.7,
+   "text": "se les escapa,",
+   "line_count": 1,
+   "drawn_width": 462,
+   "safe_width": 696,
+   "bounds": {
+    "left": 306,
+    "top": 1356,
+    "right": 768,
+    "bottom": 1416
+   },
+   "left_margin": 306,
+   "right_margin": 312
+  },
+  {
+   "id": "c36",
+   "start": 36.7,
+   "end": 37.14,
+   "text": "pero Anders",
+   "line_count": 1,
+   "drawn_width": 384,
+   "safe_width": 696,
+   "bounds": {
+    "left": 348,
+    "top": 1356,
+    "right": 732,
+    "bottom": 1416
+   },
+   "left_margin": 348,
+   "right_margin": 348
+  },
+  {
+   "id": "c37",
+   "start": 37.14,
+   "end": 38.0,
+   "text": "llegó a sacar",
+   "line_count": 1,
+   "drawn_width": 444,
+   "safe_width": 696,
+   "bounds": {
+    "left": 318,
+    "top": 1356,
+    "right": 762,
+    "bottom": 1416
+   },
+   "left_margin": 318,
+   "right_margin": 318
+  },
+  {
+   "id": "c38",
+   "start": 38.0,
+   "end": 39.36,
+   "text": "la foto.",
+   "line_count": 1,
+   "drawn_width": 252,
+   "safe_width": 696,
+   "bounds": {
+    "left": 414,
+    "top": 1356,
+    "right": 666,
+    "bottom": 1416
+   },
+   "left_margin": 414,
+   "right_margin": 414
+  },
+  {
+   "id": "c39",
+   "start": 39.36,
+   "end": 40.26,
+   "text": "Fueron a estudiar",
+   "line_count": 1,
+   "drawn_width": 576,
+   "safe_width": 696,
+   "bounds": {
+    "left": 252,
+    "top": 1356,
+    "right": 828,
+    "bottom": 1416
+   },
+   "left_margin": 252,
+   "right_margin": 252
+  },
+  {
+   "id": "c40",
+   "start": 40.26,
+   "end": 41.06,
+   "text": "la Luna,",
+   "line_count": 1,
+   "drawn_width": 258,
+   "safe_width": 696,
+   "bounds": {
+    "left": 408,
+    "top": 1356,
+    "right": 666,
+    "bottom": 1416
+   },
+   "left_margin": 408,
+   "right_margin": 414
+  },
+  {
+   "id": "c41",
+   "start": 41.06,
+   "end": 42.22,
+   "text": "y lo más recordado",
+   "line_count": 1,
+   "drawn_width": 612,
+   "safe_width": 696,
+   "bounds": {
+    "left": 234,
+    "top": 1356,
+    "right": 846,
+    "bottom": 1416
+   },
+   "left_margin": 234,
+   "right_margin": 234
+  },
+  {
+   "id": "c42",
+   "start": 42.22,
+   "end": 43.14,
+   "text": "es una foto",
+   "line_count": 1,
+   "drawn_width": 372,
+   "safe_width": 696,
+   "bounds": {
+    "left": 354,
+    "top": 1356,
+    "right": 726,
+    "bottom": 1416
+   },
+   "left_margin": 354,
+   "right_margin": 354
+  },
+  {
+   "id": "c43",
+   "start": 43.14,
+   "end": 44.74,
+   "text": "de la Tierra.",
+   "line_count": 1,
+   "drawn_width": 408,
+   "safe_width": 696,
+   "bounds": {
+    "left": 336,
+    "top": 1356,
+    "right": 744,
+    "bottom": 1416
+   },
+   "left_margin": 336,
+   "right_margin": 336
+  },
+  {
+   "id": "c44",
+   "start": 44.74,
+   "end": 45.29,
+   "text": "¿Qué habrías",
+   "line_count": 1,
+   "drawn_width": 408,
+   "safe_width": 696,
+   "bounds": {
+    "left": 336,
+    "top": 1356,
+    "right": 744,
+    "bottom": 1416
+   },
+   "left_margin": 336,
+   "right_margin": 336
+  },
+  {
+   "id": "c45",
+   "start": 45.29,
+   "end": 45.74,
+   "text": "gritado",
+   "line_count": 1,
+   "drawn_width": 240,
+   "safe_width": 696,
+   "bounds": {
+    "left": 420,
+    "top": 1356,
+    "right": 660,
+    "bottom": 1416
+   },
+   "left_margin": 420,
+   "right_margin": 420
+  },
+  {
+   "id": "c46",
+   "start": 45.74,
+   "end": 46.69,
+   "text": "en su lugar?",
+   "line_count": 1,
+   "drawn_width": 408,
+   "safe_width": 696,
+   "bounds": {
+    "left": 336,
+    "top": 1356,
+    "right": 744,
+    "bottom": 1416
+   },
+   "left_margin": 336,
+   "right_margin": 336
+  }
+ ],
+ "assets": [
+  {
+   "id": "asset-render-b7-src",
+   "path": "director/render_b7.py",
+   "role": "renderer/source"
+  },
+  {
+   "id": "asset-mix-b7-src",
+   "path": "director/mix_b7.py",
+   "role": "renderer/source"
+  },
+  {
+   "id": "asset-plan-b7-src",
+   "path": "director/plan_b7.py",
+   "role": "renderer/source"
+  },
+  {
+   "id": "asset-b7-pixel-primitives-src",
+   "path": "director/lib/b7_pixel_primitives.py",
+   "role": "renderer/source"
+  },
+  {
+   "id": "asset-b7-pure-pixel-kit-src",
+   "path": "director/lib/b7_pure_pixel_kit.py",
+   "role": "renderer/source"
+  },
+  {
+   "id": "asset-b7-reflective-ending-src",
+   "path": "director/lib/b7_reflective_ending.py",
+   "role": "renderer/source"
+  },
+  {
+   "id": "asset-narration",
+   "path": "audio/narration.wav",
+   "role": "production input"
+  },
+  {
+   "id": "asset-words",
+   "path": "audio/words.json",
+   "role": "production input"
+  },
+  {
+   "id": "asset-caption-bounds-logical",
+   "path": "qa/caption-bounds-logical.json",
+   "role": "production input"
+  },
+  {
+   "id": "asset-lowthreetone",
+   "path": "sfx/biblioteca/audio/kenney-digital/lowThreeTone.ogg",
+   "role": "production input"
+  },
+  {
+   "id": "asset-impactsoft-medium-000",
+   "path": "sfx/biblioteca/audio/kenney-impact/impactSoft_medium_000.ogg",
+   "role": "production input"
+  },
+  {
+   "id": "asset-impactwood-heavy-000",
+   "path": "sfx/biblioteca/audio/kenney-impact/impactWood_heavy_000.ogg",
+   "role": "production input"
+  },
+  {
+   "id": "asset-confirmation-001",
+   "path": "sfx/biblioteca/audio/kenney-interface/confirmation_001.ogg",
+   "role": "production input"
+  },
+  {
+   "id": "asset-glass-002",
+   "path": "sfx/biblioteca/audio/kenney-interface/glass_002.ogg",
+   "role": "production input"
+  },
+  {
+   "id": "asset-question-001",
+   "path": "sfx/biblioteca/audio/kenney-interface/question_001.ogg",
+   "role": "production input"
+  },
+  {
+   "id": "asset-tick-001",
+   "path": "sfx/biblioteca/audio/kenney-interface/tick_001.ogg",
+   "role": "production input"
+  },
+  {
+   "id": "asset-cloth1",
+   "path": "sfx/biblioteca/audio/kenney-rpg/cloth1.ogg",
+   "role": "production input"
+  },
+  {
+   "id": "asset-cloth2",
+   "path": "sfx/biblioteca/audio/kenney-rpg/cloth2.ogg",
+   "role": "production input"
+  },
+  {
+   "id": "asset-metalclick",
+   "path": "sfx/biblioteca/audio/kenney-rpg/metalClick.ogg",
+   "role": "production input"
+  },
+  {
+   "id": "asset-metallatch",
+   "path": "sfx/biblioteca/audio/kenney-rpg/metalLatch.ogg",
+   "role": "production input"
+  },
+  {
+   "id": "asset-camera-01",
+   "path": "sfx/biblioteca/audio/owlish-home-202/Camera/Camera_01.wav",
+   "role": "production input"
+  },
+  {
+   "id": "asset-camera-02",
+   "path": "sfx/biblioteca/audio/owlish-home-202/Camera/Camera_02.wav",
+   "role": "production input"
+  },
+  {
+   "id": "asset-sfx100v2-air-01",
+   "path": "sfx/biblioteca/audio/rubberduck-general-100-2/sfx100v2_air_01.ogg",
+   "role": "production input"
+  },
+  {
+   "id": "asset-sfx100v2-air-02",
+   "path": "sfx/biblioteca/audio/rubberduck-general-100-2/sfx100v2_air_02.ogg",
+   "role": "production input"
+  },
+  {
+   "id": "asset-sfx100v2-air-03",
+   "path": "sfx/biblioteca/audio/rubberduck-general-100-2/sfx100v2_air_03.ogg",
+   "role": "production input"
+  },
+  {
+   "id": "asset-sfx100v2-items-01",
+   "path": "sfx/biblioteca/audio/rubberduck-general-100-2/sfx100v2_items_01.ogg",
+   "role": "production input"
+  },
+  {
+   "id": "asset-sfx100v2-items-02",
+   "path": "sfx/biblioteca/audio/rubberduck-general-100-2/sfx100v2_items_02.ogg",
+   "role": "production input"
+  },
+  {
+   "id": "asset-sfx100v2-loop-machine-02",
+   "path": "sfx/biblioteca/audio/rubberduck-general-100-2/sfx100v2_loop_machine_02.ogg",
+   "role": "production input"
+  }
+ ],
+ "audio_resources": [
+  {
+   "id": "narrator",
+   "kind": "speech",
+   "provenance": "Gemini TTS (gemini-3.1-flash-tts-preview), voz aprobada Zubenelgenubi (inferida, ver audio/voz.json), generada con tools/voz.py para este video",
+   "asset_id": "asset-narration"
+  },
+  {
+   "id": "ending-keys",
+   "kind": "sfx",
+   "provenance": "Tecleo determinístico de b7_reflective_ending.key_samples",
+   "asset_id": "asset-b7-reflective-ending-src"
+  },
+  {
+   "id": "foley-lowthreetone",
+   "kind": "sfx",
+   "provenance": "Biblioteca de la skill (CC0): kenney-digital/lowThreeTone.ogg",
+   "asset_id": "asset-lowthreetone"
+  },
+  {
+   "id": "foley-impactsoft-medium-000",
+   "kind": "sfx",
+   "provenance": "Biblioteca de la skill (CC0): kenney-impact/impactSoft_medium_000.ogg",
+   "asset_id": "asset-impactsoft-medium-000"
+  },
+  {
+   "id": "foley-impactwood-heavy-000",
+   "kind": "sfx",
+   "provenance": "Biblioteca de la skill (CC0): kenney-impact/impactWood_heavy_000.ogg",
+   "asset_id": "asset-impactwood-heavy-000"
+  },
+  {
+   "id": "foley-confirmation-001",
+   "kind": "sfx",
+   "provenance": "Biblioteca de la skill (CC0): kenney-interface/confirmation_001.ogg",
+   "asset_id": "asset-confirmation-001"
+  },
+  {
+   "id": "foley-glass-002",
+   "kind": "sfx",
+   "provenance": "Biblioteca de la skill (CC0): kenney-interface/glass_002.ogg",
+   "asset_id": "asset-glass-002"
+  },
+  {
+   "id": "foley-question-001",
+   "kind": "sfx",
+   "provenance": "Biblioteca de la skill (CC0): kenney-interface/question_001.ogg",
+   "asset_id": "asset-question-001"
+  },
+  {
+   "id": "foley-tick-001",
+   "kind": "sfx",
+   "provenance": "Biblioteca de la skill (CC0): kenney-interface/tick_001.ogg",
+   "asset_id": "asset-tick-001"
+  },
+  {
+   "id": "foley-cloth1",
+   "kind": "sfx",
+   "provenance": "Biblioteca de la skill (CC0): kenney-rpg/cloth1.ogg",
+   "asset_id": "asset-cloth1"
+  },
+  {
+   "id": "foley-cloth2",
+   "kind": "sfx",
+   "provenance": "Biblioteca de la skill (CC0): kenney-rpg/cloth2.ogg",
+   "asset_id": "asset-cloth2"
+  },
+  {
+   "id": "foley-metalclick",
+   "kind": "sfx",
+   "provenance": "Biblioteca de la skill (CC0): kenney-rpg/metalClick.ogg",
+   "asset_id": "asset-metalclick"
+  },
+  {
+   "id": "foley-metallatch",
+   "kind": "sfx",
+   "provenance": "Biblioteca de la skill (CC0): kenney-rpg/metalLatch.ogg",
+   "asset_id": "asset-metallatch"
+  },
+  {
+   "id": "foley-camera-01",
+   "kind": "sfx",
+   "provenance": "Biblioteca de la skill (CC0): owlish-home-202/Camera/Camera_01.wav",
+   "asset_id": "asset-camera-01"
+  },
+  {
+   "id": "foley-camera-02",
+   "kind": "sfx",
+   "provenance": "Biblioteca de la skill (CC0): owlish-home-202/Camera/Camera_02.wav",
+   "asset_id": "asset-camera-02"
+  },
+  {
+   "id": "foley-sfx100v2-air-01",
+   "kind": "sfx",
+   "provenance": "Biblioteca de la skill (CC0): rubberduck-general-100-2/sfx100v2_air_01.ogg",
+   "asset_id": "asset-sfx100v2-air-01"
+  },
+  {
+   "id": "foley-sfx100v2-air-02",
+   "kind": "sfx",
+   "provenance": "Biblioteca de la skill (CC0): rubberduck-general-100-2/sfx100v2_air_02.ogg",
+   "asset_id": "asset-sfx100v2-air-02"
+  },
+  {
+   "id": "foley-sfx100v2-air-03",
+   "kind": "sfx",
+   "provenance": "Biblioteca de la skill (CC0): rubberduck-general-100-2/sfx100v2_air_03.ogg",
+   "asset_id": "asset-sfx100v2-air-03"
+  },
+  {
+   "id": "foley-sfx100v2-items-01",
+   "kind": "sfx",
+   "provenance": "Biblioteca de la skill (CC0): rubberduck-general-100-2/sfx100v2_items_01.ogg",
+   "asset_id": "asset-sfx100v2-items-01"
+  },
+  {
+   "id": "foley-sfx100v2-items-02",
+   "kind": "sfx",
+   "provenance": "Biblioteca de la skill (CC0): rubberduck-general-100-2/sfx100v2_items_02.ogg",
+   "asset_id": "asset-sfx100v2-items-02"
+  },
+  {
+   "id": "foley-sfx100v2-loop-machine-02",
+   "kind": "sfx",
+   "provenance": "Biblioteca de la skill (CC0): rubberduck-general-100-2/sfx100v2_loop_machine_02.ogg",
+   "asset_id": "asset-sfx100v2-loop-machine-02"
+  }
+ ],
+ "portrait_layout": {
+  "native_recomposition": true,
+  "recomposition_evidence": "director/render_b7.py: escenas compuestas de forma nativa en 180x320 (cabina en corte vertical: ventanillas arriba, actores sobre el piso, carteles con nombres; tomas exteriores con la Luna al centro; banda de subtítulo abajo); actores en capa 2x como la referencia vertical V3",
+  "logical_canvas": {
+   "width": 180,
+   "height": 320
+  },
+  "integer_scale": 6,
+  "resampling": "nearest-neighbor",
+  "caption_safe_area": {
+   "left": 192,
+   "top": 1320,
+   "right": 888,
+   "bottom": 1458
+  },
+  "caption_measurement": {
+   "font": "Alfabeto B7 aprobado (7 filas) a escala 1 + mapa explícito del proyecto con 2 filas de tildes (Á É Í Ó Ú Ñ Ü ¿ ¡)",
+   "method": "Límites reales devueltos por draw_caption de las primitivas (glifo + sombra), por cue, en el render",
+   "includes_shadow": true
+  },
+  "required_action_regions": [
+   {
+    "beat_id": "hook",
+    "bounds": {
+     "left": 0,
+     "top": 120,
+     "right": 1080,
+     "bottom": 1266
+    }
+   },
+   {
+    "beat_id": "cabin",
+    "bounds": {
+     "left": 48,
+     "top": 180,
+     "right": 1032,
+     "bottom": 1314
+    }
+   },
+   {
+    "beat_id": "names",
+    "bounds": {
+     "left": 48,
+     "top": 180,
+     "right": 1032,
+     "bottom": 1314
+    }
+   },
+   {
+    "beat_id": "orbit",
+    "bounds": {
+     "left": 120,
+     "top": 120,
+     "right": 1080,
+     "bottom": 1314
+    }
+   },
+   {
+    "beat_id": "job",
+    "bounds": {
+     "left": 48,
+     "top": 180,
+     "right": 1032,
+     "bottom": 1314
+    }
+   },
+   {
+    "beat_id": "laps",
+    "bounds": {
+     "left": 48,
+     "top": 24,
+     "right": 1032,
+     "bottom": 1314
+    }
+   },
+   {
+    "beat_id": "turn",
+    "bounds": {
+     "left": 120,
+     "top": 24,
+     "right": 1080,
+     "bottom": 1206
+    }
+   },
+   {
+    "beat_id": "shout",
+    "bounds": {
+     "left": 48,
+     "top": 180,
+     "right": 1032,
+     "bottom": 1314
+    }
+   },
+   {
+    "beat_id": "roll",
+    "bounds": {
+     "left": 48,
+     "top": 180,
+     "right": 1032,
+     "bottom": 1314
+    }
+   },
+   {
+    "beat_id": "photo",
+    "bounds": {
+     "left": 48,
+     "top": 180,
+     "right": 1032,
+     "bottom": 1314
+    }
+   },
+   {
+    "beat_id": "legacy",
+    "bounds": {
+     "left": 48,
+     "top": 72,
+     "right": 1032,
+     "bottom": 1314
+    }
+   },
+   {
+    "beat_id": "question",
+    "bounds": {
+     "left": 48,
+     "top": 72,
+     "right": 1032,
+     "bottom": 1314
+    }
+   },
+   {
+    "beat_id": "ending",
+    "bounds": {
+     "left": 120,
+     "top": 180,
+     "right": 1032,
+     "bottom": 1314
+    }
+   }
+  ]
+ }
+}

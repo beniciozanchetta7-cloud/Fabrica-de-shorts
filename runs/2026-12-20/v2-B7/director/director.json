@@ -1,0 +1,456 @@
+{
+ "video": "v2",
+ "fecha": "2026-12-20",
+ "estilo": "B7",
+ "estado": "listo_para_render",
+ "titulo": "La Nochebuena en que la Tierra salió",
+ "por_que_estilo": "Asignado por el orquestador (contexto.json: v2 → B7). Encaja: es teatro puro con tres personajes en un solo escenario (la cápsula en corte), gestos y objetos con causa-efecto (la cámara, el gag de la Tierra que sale tres veces detrás de ellos sin que nadie mire, la cabina revuelta en gravedad cero, el rollo que pasa de mano en mano) y un giro final que el teatro pixel B7 cuenta con actores; las tomas exteriores (órbita, giro de la nave) explican dónde están.",
+ "formato": {
+  "ratio": "9:16",
+  "lienzo_logico": [
+   180,
+   320
+  ],
+  "escala": 6,
+  "salida": [
+   1080,
+   1920
+  ],
+  "fps": 24,
+  "duracion_s": 52.09,
+  "fin_voz_s": 46.24,
+  "inicio_final_tipeado_s": 46.69,
+  "actores": "capa 90x160 ampliada 2x (sin cambios de la plantilla)",
+  "gramatica_visual": "sin cambios: alfabeto B7 aprobado + mapa de tildes del proyecto, banda de subtítulo y=220-242, margen 32 (máx. 116/180; el más ancho mide 111)"
+ },
+ "reparto": {
+  "Borman": "stickman genérico, gorro de comunicaciones + parche turquesa; cartel BORMAN; sostiene una libreta y abre el compartimento de la pared",
+  "Lovell": "stickman genérico, gorro de comunicaciones + parche dorado; cartel LOVELL; abre el compartimento de atrás, saca el rollo y lo pasa",
+  "Anders": "stickman genérico, gorro de comunicaciones + parche rojo; cartel ANDERS; cámara gris sin marca en las manos (o colgada del hombro al final)"
+ },
+ "marcas": "Sin logos ni marcas reales: nave genérica (cono + cilindro, sin banderas ni insignias), cámara y rollo sin marca; la NASA no aparece. \"APOLO 8\" solo como texto.",
+ "escenas": [
+  {
+   "id": "hook",
+   "inicio": 0.0,
+   "fin": 3.4,
+   "voz": "En Nochebuena de mil novecientos sesenta y ocho,",
+   "accion": "Gancho: sello 24/12/1968 y cartel NOCHEBUENA; la nave genérica cruza sobre el horizonte lunar y la Tierra asoma por el borde",
+   "actor_objeto": "Título, cartel, nave sin marcas, horizonte lunar, Tierra",
+   "disparo": 0.3,
+   "eventos_sfx": [
+    "hum",
+    "stamp-date",
+    "banner"
+   ]
+  },
+  {
+   "id": "cabin",
+   "inicio": 3.4,
+   "fin": 8.99,
+   "voz": "sesenta y ocho, tres astronautas vieron algo que nadie había visto: la Tierra saliendo.",
+   "accion": "Los tres astronautas en la cabina se dan vuelta hacia la ventanilla; la Tierra empieza a salir y Anders la señala",
+   "actor_objeto": "Borman, Lovell, Anders (gorro de comunicaciones), ventanilla principal, Tierra",
+   "disparo": 5.46,
+   "eventos_sfx": [
+    "earth-peek"
+   ]
+  },
+  {
+   "id": "names",
+   "inicio": 8.99,
+   "fin": 11.31,
+   "voz": "la Tierra saliendo. Borman, Lovell y Anders,",
+   "accion": "Cada astronauta saluda al oír su nombre y aparece su cartel",
+   "actor_objeto": "Carteles BORMAN / LOVELL / ANDERS",
+   "disparo": 9.14,
+   "eventos_sfx": [
+    "tag-borman",
+    "tag-lovell",
+    "tag-anders"
+   ]
+  },
+  {
+   "id": "orbit",
+   "inicio": 11.31,
+   "fin": 15.92,
+   "voz": "y Anders, del Apolo ocho, fueron los primeros en dar vueltas alrededor de la Luna.",
+   "accion": "APOLO 8: la nave orbita la Luna dejando una estela punteada; rótulo PRIMEROS EN",
+   "actor_objeto": "Luna, nave genérica, estela, rótulos",
+   "disparo": 11.56,
+   "eventos_sfx": [
+    "label-apolo",
+    "orbit-swish",
+    "label-primeros"
+   ]
+  },
+  {
+   "id": "job",
+   "inicio": 15.92,
+   "fin": 17.37,
+   "voz": "de la Luna. Su trabajo era fotografiar la Luna.",
+   "accion": "Su trabajo: Anders sube la cámara a la ventanilla llena de cráteres y dispara; salen fotos de la Luna",
+   "actor_objeto": "Anders, cámara sin marca, ventanilla con la Luna, pila de fotos",
+   "disparo": 17.01,
+   "eventos_sfx": [
+    "shutter-1",
+    "shutter-2"
+   ]
+  },
+  {
+   "id": "laps",
+   "inicio": 17.37,
+   "fin": 22.55,
+   "voz": "fotografiar la Luna. La Tierra ya había salido tres veces, sin que nadie la viera.",
+   "accion": "Gag: contador VUELTA 1-2-3; la Tierra sale en el ojo de buey de atrás mientras los tres miran la Luna; Anders sigue fotografiando",
+   "actor_objeto": "Ojo de buey, Tierra, contador, Borman con libreta, Lovell señalando cráteres, Anders con cámara",
+   "disparo": 17.62,
+   "eventos_sfx": [
+    "lap-1",
+    "lap-2",
+    "lap-3"
+   ]
+  },
+  {
+   "id": "turn",
+   "inicio": 22.55,
+   "fin": 25.24,
+   "voz": "la viera. En la cuarta vuelta, la nave giró y Anders gritó:",
+   "accion": "Cuarta vuelta: la nave gira con chorros de los propulsores",
+   "actor_objeto": "Nave, Luna, contador VUELTA 4, flecha de giro",
+   "disparo": 24.47,
+   "eventos_sfx": [
+    "lap-4",
+    "rcs-1",
+    "rcs-2"
+   ]
+  },
+  {
+   "id": "shout",
+   "inicio": 25.24,
+   "fin": 29.32,
+   "voz": "y Anders gritó: ¡Miren eso! ¡Ahí sale la Tierra!",
+   "accion": "La Tierra sube en la ventanilla; Anders grita (globo con !!) y la señala; Borman y Lovell se dan vuelta",
+   "actor_objeto": "Anders, Borman, Lovell, Tierra, globo",
+   "disparo": 26.08,
+   "eventos_sfx": [
+    "bubble",
+    "point-earth"
+   ]
+  },
+  {
+   "id": "roll",
+   "inicio": 29.32,
+   "fin": 34.67,
+   "voz": "la Tierra! Pidió un rollo a color, rápido. Revolvieron la cabina buscando uno.",
+   "accion": "Anders pide con la palma (globo con rollo y ?); Borman y Lovell abren compartimentos, los objetos flotan; Lovell saca el rollo y se lo pasa",
+   "actor_objeto": "Compartimentos, objetos en gravedad cero, rollo a color sin marca",
+   "disparo": 32.269999999999996,
+   "eventos_sfx": [
+    "ask-roll",
+    "latch-borman",
+    "latch-lovell",
+    "float-1",
+    "float-2",
+    "roll-found",
+    "roll-handoff"
+   ]
+  },
+  {
+   "id": "photo",
+   "inicio": 34.67,
+   "fin": 39.26,
+   "voz": "buscando uno. La Tierra casi se les escapa, pero Anders llegó a sacar la foto.",
+   "accion": "La Tierra se desliza al borde; Anders carga el rollo, da un paso y saca la foto: destello y cuadro congelado dibujado",
+   "actor_objeto": "Anders, cámara, Tierra en la ventanilla, foto dibujada",
+   "disparo": 38.269999999999996,
+   "eventos_sfx": [
+    "roll-load",
+    "step-1",
+    "shutter-earth"
+   ]
+  },
+  {
+   "id": "legacy",
+   "inicio": 39.26,
+   "fin": 44.69,
+   "voz": "la foto. Fueron a estudiar la Luna, y lo más recordado es una foto de la Tierra.",
+   "accion": "Borman señala la pila de fotos de la Luna (crece, rótulo LUNA, se apaga); la foto de la Tierra brilla con rótulo TIERRA",
+   "actor_objeto": "Pila de fotos, foto de la Tierra, tres astronautas",
+   "disparo": 40.0,
+   "eventos_sfx": [
+    "stack",
+    "photo-glow"
+   ]
+  },
+  {
+   "id": "question",
+   "inicio": 44.69,
+   "fin": 46.69,
+   "voz": "de la Tierra. ¿Qué habrías gritado en su lugar?",
+   "accion": "Pregunta: Anders se encoge de hombros y aparece un signo de pregunta",
+   "actor_objeto": "Anders, signo ?",
+   "disparo": 44.99,
+   "eventos_sfx": [
+    "q-pop"
+   ]
+  },
+  {
+   "id": "ending",
+   "inicio": 46.69,
+   "fin": 52.09,
+   "voz": "(sin voz: reflexión final tipeada)",
+   "accion": "Reflexión final tipeada después de la última frase sobre la escena atenuada",
+   "actor_objeto": "Texto pixel, cabina",
+   "disparo": 46.739999999999995,
+   "eventos_sfx": []
+  }
+ ],
+ "subtitulos": {
+  "cantidad": 46,
+  "una_linea": true,
+  "ancho_max_logico": 111,
+  "ancho_max_pct": 61.7,
+  "alineados_a": "audio/words.json (palabras exactas de la voz)",
+  "nota": "Los globos de diálogo no repiten la frase del subtítulo (regla de la skill): \"!!\" en el grito y un ícono de rollo con \"?\" en el pedido."
+ },
+ "final": {
+  "reflexion": [
+   "FUERON POR LA LUNA",
+   "Y VIERON SU CASA."
+  ],
+  "tipeo": "2 cuadros por letra desde 46.69 s, pulso hasta el fundido"
+ },
+ "voz": {
+  "nombre": "Zubenelgenubi",
+  "proveedor": "gemini",
+  "modelo": "gemini-3.1-flash-tts-preview",
+  "duracion_s": 46.68,
+  "archivo": "audio/narration.wav",
+  "alineacion": "whisper small (local) alineado al texto exacto (115/115 palabras emparejadas)",
+  "distinta_a": "Will (v1 de esta noche) y Achird (última del historial). Registrada en runs/historial-voces.json.",
+  "incidencia": "voz.py hizo UNA sola llamada a Gemini (recibo en audio/narracion-original.wav.request.json) y se cortó por tiempo en la alineación local, antes de escribir words.json/voz.json/historial. Se completó sin regenerar: words.json con tools/alinear.py, voz.json y historial a mano. El nombre de la voz no quedó registrado: Zubenelgenubi se infirió por descarte (candidatas Puck/Sadachbia/Zubenelgenubi; tono medio 117 Hz contra 142 de Puck y 144 de Sadachbia en sus grabaciones anteriores). Confirmar escuchando.",
+  "credito": "Narración: voz \"Zubenelgenubi\" de Google Gemini TTS (gemini-3.1-flash-tts-preview), generada para este video; sin atribución obligatoria"
+ },
+ "musica": {
+  "estado": "user_waived",
+  "evidencia": "docs/evidencia/usuario-sin-musica.md",
+  "nota": "mix_b7.py deja la música en cero salvo CON_MUSICA=1"
+ },
+ "ambiente": "zumbido de cabina (loop de máquina rubberduck a -34 dB) bajo toda la voz, con fundidos",
+ "efectos": {
+  "origen": "Biblioteca de la skill exportada con audio-library.mjs export a sfx/biblioteca/ (CREDITS.md, audio-selection.json, evidencia y licencias)",
+  "licencia": "CC0-1.0 todos (atribución no requerida)",
+  "lista": [
+   {
+    "id": "kenney-impact-impact-wood-heavy-000",
+    "titulo": "Impact Wood Heavy 000",
+    "autor": "Kenney",
+    "licencia": "CC0-1.0",
+    "fuente": "https://kenney.nl/assets/impact-sounds",
+    "archivo": "sfx/biblioteca/audio/kenney-impact/impactWood_heavy_000.ogg",
+    "usado": true
+   },
+   {
+    "id": "kenney-impact-impact-soft-medium-000",
+    "titulo": "Impact Soft Medium 000",
+    "autor": "Kenney",
+    "licencia": "CC0-1.0",
+    "fuente": "https://kenney.nl/assets/impact-sounds",
+    "archivo": "sfx/biblioteca/audio/kenney-impact/impactSoft_medium_000.ogg",
+    "usado": true
+   },
+   {
+    "id": "kenney-impact-impact-metal-light-000",
+    "titulo": "Impact Metal Light 000",
+    "autor": "Kenney",
+    "licencia": "CC0-1.0",
+    "fuente": "https://kenney.nl/assets/impact-sounds",
+    "archivo": "sfx/biblioteca/audio/kenney-impact/impactMetal_light_000.ogg",
+    "usado": false
+   },
+   {
+    "id": "kenney-interface-tick-001",
+    "titulo": "Tick 001",
+    "autor": "Kenney",
+    "licencia": "CC0-1.0",
+    "fuente": "https://kenney.nl/assets/interface-sounds",
+    "archivo": "sfx/biblioteca/audio/kenney-interface/tick_001.ogg",
+    "usado": true
+   },
+   {
+    "id": "kenney-interface-glass-002",
+    "titulo": "Glass 002",
+    "autor": "Kenney",
+    "licencia": "CC0-1.0",
+    "fuente": "https://kenney.nl/assets/interface-sounds",
+    "archivo": "sfx/biblioteca/audio/kenney-interface/glass_002.ogg",
+    "usado": true
+   },
+   {
+    "id": "kenney-interface-confirmation-001",
+    "titulo": "Confirmation 001",
+    "autor": "Kenney",
+    "licencia": "CC0-1.0",
+    "fuente": "https://kenney.nl/assets/interface-sounds",
+    "archivo": "sfx/biblioteca/audio/kenney-interface/confirmation_001.ogg",
+    "usado": true
+   },
+   {
+    "id": "kenney-interface-question-001",
+    "titulo": "Question 001",
+    "autor": "Kenney",
+    "licencia": "CC0-1.0",
+    "fuente": "https://kenney.nl/assets/interface-sounds",
+    "archivo": "sfx/biblioteca/audio/kenney-interface/question_001.ogg",
+    "usado": true
+   },
+   {
+    "id": "kenney-rpg-metal-latch",
+    "titulo": "Metal Latch",
+    "autor": "Kenney",
+    "licencia": "CC0-1.0",
+    "fuente": "https://kenney.nl/assets/rpg-audio",
+    "archivo": "sfx/biblioteca/audio/kenney-rpg/metalLatch.ogg",
+    "usado": true
+   },
+   {
+    "id": "kenney-rpg-metal-click",
+    "titulo": "Metal Click",
+    "autor": "Kenney",
+    "licencia": "CC0-1.0",
+    "fuente": "https://kenney.nl/assets/rpg-audio",
+    "archivo": "sfx/biblioteca/audio/kenney-rpg/metalClick.ogg",
+    "usado": true
+   },
+   {
+    "id": "kenney-rpg-cloth1",
+    "titulo": "Cloth1",
+    "autor": "Kenney",
+    "licencia": "CC0-1.0",
+    "fuente": "https://kenney.nl/assets/rpg-audio",
+    "archivo": "sfx/biblioteca/audio/kenney-rpg/cloth1.ogg",
+    "usado": true
+   },
+   {
+    "id": "kenney-rpg-cloth2",
+    "titulo": "Cloth2",
+    "autor": "Kenney",
+    "licencia": "CC0-1.0",
+    "fuente": "https://kenney.nl/assets/rpg-audio",
+    "archivo": "sfx/biblioteca/audio/kenney-rpg/cloth2.ogg",
+    "usado": true
+   },
+   {
+    "id": "owlish-home-202-camera-camera-01",
+    "titulo": "Camera 01",
+    "autor": "OwlishMedia",
+    "licencia": "CC0-1.0",
+    "fuente": "https://opengameart.org/content/202-more-sound-effects",
+    "archivo": "sfx/biblioteca/audio/owlish-home-202/Camera/Camera_01.wav",
+    "usado": true
+   },
+   {
+    "id": "owlish-home-202-camera-camera-02",
+    "titulo": "Camera 02",
+    "autor": "OwlishMedia",
+    "licencia": "CC0-1.0",
+    "fuente": "https://opengameart.org/content/202-more-sound-effects",
+    "archivo": "sfx/biblioteca/audio/owlish-home-202/Camera/Camera_02.wav",
+    "usado": true
+   },
+   {
+    "id": "rubberduck-general-100-2-sfx100v2-air-01",
+    "titulo": "sfx100v2 air 01",
+    "autor": "rubberduck",
+    "licencia": "CC0-1.0",
+    "fuente": "https://opengameart.org/content/100-cc0-sfx-2",
+    "archivo": "sfx/biblioteca/audio/rubberduck-general-100-2/sfx100v2_air_01.ogg",
+    "usado": true
+   },
+   {
+    "id": "rubberduck-general-100-2-sfx100v2-air-02",
+    "titulo": "sfx100v2 air 02",
+    "autor": "rubberduck",
+    "licencia": "CC0-1.0",
+    "fuente": "https://opengameart.org/content/100-cc0-sfx-2",
+    "archivo": "sfx/biblioteca/audio/rubberduck-general-100-2/sfx100v2_air_02.ogg",
+    "usado": true
+   },
+   {
+    "id": "rubberduck-general-100-2-sfx100v2-air-03",
+    "titulo": "sfx100v2 air 03",
+    "autor": "rubberduck",
+    "licencia": "CC0-1.0",
+    "fuente": "https://opengameart.org/content/100-cc0-sfx-2",
+    "archivo": "sfx/biblioteca/audio/rubberduck-general-100-2/sfx100v2_air_03.ogg",
+    "usado": true
+   },
+   {
+    "id": "rubberduck-general-100-2-sfx100v2-loop-machine-02",
+    "titulo": "sfx100v2 loop machine 02",
+    "autor": "rubberduck",
+    "licencia": "CC0-1.0",
+    "fuente": "https://opengameart.org/content/100-cc0-sfx-2",
+    "archivo": "sfx/biblioteca/audio/rubberduck-general-100-2/sfx100v2_loop_machine_02.ogg",
+    "usado": true
+   },
+   {
+    "id": "rubberduck-general-100-2-sfx100v2-items-01",
+    "titulo": "sfx100v2 items 01",
+    "autor": "rubberduck",
+    "licencia": "CC0-1.0",
+    "fuente": "https://opengameart.org/content/100-cc0-sfx-2",
+    "archivo": "sfx/biblioteca/audio/rubberduck-general-100-2/sfx100v2_items_01.ogg",
+    "usado": true
+   },
+   {
+    "id": "rubberduck-general-100-2-sfx100v2-items-02",
+    "titulo": "sfx100v2 items 02",
+    "autor": "rubberduck",
+    "licencia": "CC0-1.0",
+    "fuente": "https://opengameart.org/content/100-cc0-sfx-2",
+    "archivo": "sfx/biblioteca/audio/rubberduck-general-100-2/sfx100v2_items_02.ogg",
+    "usado": true
+   },
+   {
+    "id": "kenney-digital-low-three-tone",
+    "titulo": "Low Three Tone",
+    "autor": "Kenney",
+    "licencia": "CC0-1.0",
+    "fuente": "https://kenney.nl/assets/digital-audio",
+    "archivo": "sfx/biblioteca/audio/kenney-digital/lowThreeTone.ogg",
+    "usado": true
+   }
+  ]
+ },
+ "creditos_texto": "Voz: Zubenelgenubi (Google Gemini TTS). Efectos: Kenney (kenney.nl), rubberduck y OwlishMedia (opengameart.org), CC0.",
+ "fuentes_guion": [
+  "https://science.nasa.gov/resource/the-story-behind-apollo-8s-famous-earthrise-photo/",
+  "https://www.nationalgeographic.com/science/article/earthrise-apollo-8-photo-at-50-how-it-changed-the-world"
+ ],
+ "codigo": {
+  "carpeta": "director/",
+  "copiado_de": "runs/2026-12-19/v1-B7/director (plantilla B7 con mix sin música arreglado)",
+  "cambios": [
+   "render_b7.py: escenas, textos, tiempos (anclados a palabras de audio/words.json), eventos y subtítulos nuevos: cabina en corte con ventanilla principal y ojo de buey, Tierra pixel, horizonte y cráteres lunares, órbita, nave genérica, cámara, rollo, objetos en gravedad cero, fotos; accesorio gorro de comunicaciones + parche",
+   "plan_b7.py: beats, regiones y voz de este video",
+   "mix_b7.py: sin cambios funcionales"
+  ],
+  "lib": "b7_pixel_primitives, b7_pure_pixel_kit, b7_reflective_ending copiadas sin cambios"
+ },
+ "para_render": [
+  "cd runs/2026-12-20/v2-B7",
+  "python3 director/render_b7.py video output/final.mp4   # deja output/final.picture.mp4 y qa/caption-bounds-logical.json",
+  "python3 director/mix_b7.py output/final.picture.mp4 output/final.mp4",
+  "python3 director/plan_b7.py   # reescribe b7-plan.json con los límites medidos",
+  "luego b7-review.mjs init/check y b-delivery-completeness con --style B7 --ratio 9:16"
+ ],
+ "qa_director": "Se recorrieron en memoria los 1250 cuadros sin errores (contactos reach dentro del largo del brazo y los 46 subtítulos dentro del margen); hojas de contacto qa/hoja-1.png y qa/hoja-2.png revisadas a mano. b7-plan.json de prueba generado (se rehace tras el render). No se hizo el render final ni la mezcla.",
+ "pendiente": [
+  "Render final + mezcla y revisión a velocidad real con sonido",
+  "Confirmar de oído que la voz es Zubenelgenubi (y no Puck/Sadachbia)",
+  "Gate b7-review y completitud (creativa pendiente hasta ver el MP4)",
+  "Mirar a 1x: lectura del giro de la nave (toma turn), los objetos flotando y el \"?\" que queda sobre el marco de la ventanilla"
+ ]
+}

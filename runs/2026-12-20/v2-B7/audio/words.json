@@ -1,0 +1,695 @@
+{
+  "words": [
+    {
+      "word": "En",
+      "start": 0.0,
+      "end": 0.48,
+      "matched": true
+    },
+    {
+      "word": "Nochebuena",
+      "start": 0.48,
+      "end": 1.1,
+      "matched": true
+    },
+    {
+      "word": "de",
+      "start": 1.1,
+      "end": 1.3,
+      "matched": true
+    },
+    {
+      "word": "mil",
+      "start": 1.3,
+      "end": 1.56,
+      "matched": true
+    },
+    {
+      "word": "novecientos",
+      "start": 1.56,
+      "end": 2.34,
+      "matched": true
+    },
+    {
+      "word": "sesenta",
+      "start": 2.34,
+      "end": 2.72,
+      "matched": true
+    },
+    {
+      "word": "y",
+      "start": 2.72,
+      "end": 2.86,
+      "matched": true
+    },
+    {
+      "word": "ocho,",
+      "start": 2.86,
+      "end": 3.36,
+      "matched": true
+    },
+    {
+      "word": "tres",
+      "start": 3.48,
+      "end": 3.7,
+      "matched": true
+    },
+    {
+      "word": "astronautas",
+      "start": 3.7,
+      "end": 4.5,
+      "matched": true
+    },
+    {
+      "word": "vieron",
+      "start": 4.5,
+      "end": 4.78,
+      "matched": true
+    },
+    {
+      "word": "algo",
+      "start": 4.78,
+      "end": 5.1,
+      "matched": true
+    },
+    {
+      "word": "que",
+      "start": 5.1,
+      "end": 5.36,
+      "matched": true
+    },
+    {
+      "word": "nadie",
+      "start": 5.36,
+      "end": 5.74,
+      "matched": true
+    },
+    {
+      "word": "había",
+      "start": 5.74,
+      "end": 6.08,
+      "matched": true
+    },
+    {
+      "word": "visto:",
+      "start": 6.08,
+      "end": 6.42,
+      "matched": true
+    },
+    {
+      "word": "la",
+      "start": 7.08,
+      "end": 7.24,
+      "matched": true
+    },
+    {
+      "word": "Tierra",
+      "start": 7.24,
+      "end": 7.66,
+      "matched": true
+    },
+    {
+      "word": "saliendo.",
+      "start": 7.66,
+      "end": 8.34,
+      "matched": true
+    },
+    {
+      "word": "Borman,",
+      "start": 9.14,
+      "end": 9.5,
+      "matched": true
+    },
+    {
+      "word": "Lovell",
+      "start": 10.12,
+      "end": 10.5,
+      "matched": true
+    },
+    {
+      "word": "y",
+      "start": 10.5,
+      "end": 10.82,
+      "matched": true
+    },
+    {
+      "word": "Anders,",
+      "start": 10.82,
+      "end": 11.12,
+      "matched": true
+    },
+    {
+      "word": "del",
+      "start": 11.48,
+      "end": 11.56,
+      "matched": true
+    },
+    {
+      "word": "Apolo",
+      "start": 11.56,
+      "end": 11.84,
+      "matched": true
+    },
+    {
+      "word": "ocho,",
+      "start": 11.84,
+      "end": 12.28,
+      "matched": true
+    },
+    {
+      "word": "fueron",
+      "start": 12.62,
+      "end": 12.8,
+      "matched": true
+    },
+    {
+      "word": "los",
+      "start": 12.8,
+      "end": 13.0,
+      "matched": true
+    },
+    {
+      "word": "primeros",
+      "start": 13.0,
+      "end": 13.5,
+      "matched": true
+    },
+    {
+      "word": "en",
+      "start": 13.5,
+      "end": 13.66,
+      "matched": true
+    },
+    {
+      "word": "dar",
+      "start": 13.66,
+      "end": 13.82,
+      "matched": true
+    },
+    {
+      "word": "vueltas",
+      "start": 13.82,
+      "end": 14.24,
+      "matched": true
+    },
+    {
+      "word": "alrededor",
+      "start": 14.24,
+      "end": 14.66,
+      "matched": true
+    },
+    {
+      "word": "de",
+      "start": 14.66,
+      "end": 15.02,
+      "matched": true
+    },
+    {
+      "word": "la",
+      "start": 15.02,
+      "end": 15.12,
+      "matched": true
+    },
+    {
+      "word": "Luna.",
+      "start": 15.12,
+      "end": 15.34,
+      "matched": true
+    },
+    {
+      "word": "Su",
+      "start": 16.02,
+      "end": 16.2,
+      "matched": true
+    },
+    {
+      "word": "trabajo",
+      "start": 16.2,
+      "end": 16.52,
+      "matched": true
+    },
+    {
+      "word": "era",
+      "start": 16.52,
+      "end": 16.76,
+      "matched": true
+    },
+    {
+      "word": "fotografiar",
+      "start": 16.76,
+      "end": 17.42,
+      "matched": true
+    },
+    {
+      "word": "la",
+      "start": 17.42,
+      "end": 17.6,
+      "matched": true
+    },
+    {
+      "word": "Luna.",
+      "start": 17.6,
+      "end": 17.8,
+      "matched": true
+    },
+    {
+      "word": "La",
+      "start": 18.48,
+      "end": 18.68,
+      "matched": true
+    },
+    {
+      "word": "Tierra",
+      "start": 18.68,
+      "end": 19.0,
+      "matched": true
+    },
+    {
+      "word": "ya",
+      "start": 19.0,
+      "end": 19.2,
+      "matched": true
+    },
+    {
+      "word": "había",
+      "start": 19.2,
+      "end": 19.4,
+      "matched": true
+    },
+    {
+      "word": "salido",
+      "start": 19.4,
+      "end": 19.8,
+      "matched": true
+    },
+    {
+      "word": "tres",
+      "start": 19.8,
+      "end": 20.1,
+      "matched": true
+    },
+    {
+      "word": "veces,",
+      "start": 20.1,
+      "end": 20.5,
+      "matched": true
+    },
+    {
+      "word": "sin",
+      "start": 20.7,
+      "end": 20.9,
+      "matched": true
+    },
+    {
+      "word": "que",
+      "start": 20.9,
+      "end": 21.08,
+      "matched": true
+    },
+    {
+      "word": "nadie",
+      "start": 21.08,
+      "end": 21.4,
+      "matched": true
+    },
+    {
+      "word": "la",
+      "start": 21.4,
+      "end": 21.56,
+      "matched": true
+    },
+    {
+      "word": "viera.",
+      "start": 21.56,
+      "end": 21.8,
+      "matched": true
+    },
+    {
+      "word": "En",
+      "start": 22.6,
+      "end": 22.86,
+      "matched": true
+    },
+    {
+      "word": "la",
+      "start": 22.86,
+      "end": 23.0,
+      "matched": true
+    },
+    {
+      "word": "cuarta",
+      "start": 23.0,
+      "end": 23.4,
+      "matched": true
+    },
+    {
+      "word": "vuelta,",
+      "start": 23.4,
+      "end": 23.72,
+      "matched": true
+    },
+    {
+      "word": "la",
+      "start": 24.22,
+      "end": 24.32,
+      "matched": true
+    },
+    {
+      "word": "nave",
+      "start": 24.32,
+      "end": 24.52,
+      "matched": true
+    },
+    {
+      "word": "giró",
+      "start": 24.52,
+      "end": 24.92,
+      "matched": true
+    },
+    {
+      "word": "y",
+      "start": 24.92,
+      "end": 25.34,
+      "matched": true
+    },
+    {
+      "word": "Anders",
+      "start": 25.34,
+      "end": 25.6,
+      "matched": true
+    },
+    {
+      "word": "gritó:",
+      "start": 25.6,
+      "end": 26.06,
+      "matched": true
+    },
+    {
+      "word": "¡Miren",
+      "start": 26.06,
+      "end": 26.96,
+      "matched": true
+    },
+    {
+      "word": "eso!",
+      "start": 26.96,
+      "end": 27.24,
+      "matched": true
+    },
+    {
+      "word": "¡Ahí",
+      "start": 27.78,
+      "end": 28.02,
+      "matched": true
+    },
+    {
+      "word": "sale",
+      "start": 28.02,
+      "end": 28.16,
+      "matched": true
+    },
+    {
+      "word": "la",
+      "start": 28.16,
+      "end": 28.34,
+      "matched": true
+    },
+    {
+      "word": "Tierra!",
+      "start": 28.34,
+      "end": 28.66,
+      "matched": true
+    },
+    {
+      "word": "Pidió",
+      "start": 29.42,
+      "end": 29.98,
+      "matched": true
+    },
+    {
+      "word": "un",
+      "start": 29.98,
+      "end": 30.14,
+      "matched": true
+    },
+    {
+      "word": "rollo",
+      "start": 30.14,
+      "end": 30.44,
+      "matched": true
+    },
+    {
+      "word": "a",
+      "start": 30.44,
+      "end": 30.54,
+      "matched": true
+    },
+    {
+      "word": "color,",
+      "start": 30.54,
+      "end": 30.86,
+      "matched": true
+    },
+    {
+      "word": "rápido.",
+      "start": 31.04,
+      "end": 31.44,
+      "matched": true
+    },
+    {
+      "word": "Revolvieron",
+      "start": 32.22,
+      "end": 32.78,
+      "matched": true
+    },
+    {
+      "word": "la",
+      "start": 32.78,
+      "end": 32.96,
+      "matched": true
+    },
+    {
+      "word": "cabina",
+      "start": 32.96,
+      "end": 33.34,
+      "matched": true
+    },
+    {
+      "word": "buscando",
+      "start": 33.34,
+      "end": 33.62,
+      "matched": true
+    },
+    {
+      "word": "uno.",
+      "start": 33.62,
+      "end": 34.06,
+      "matched": true
+    },
+    {
+      "word": "La",
+      "start": 34.72,
+      "end": 34.9,
+      "matched": true
+    },
+    {
+      "word": "Tierra",
+      "start": 34.9,
+      "end": 35.2,
+      "matched": true
+    },
+    {
+      "word": "casi",
+      "start": 35.2,
+      "end": 35.54,
+      "matched": true
+    },
+    {
+      "word": "se",
+      "start": 35.54,
+      "end": 35.76,
+      "matched": true
+    },
+    {
+      "word": "les",
+      "start": 35.76,
+      "end": 35.86,
+      "matched": true
+    },
+    {
+      "word": "escapa,",
+      "start": 35.86,
+      "end": 36.3,
+      "matched": true
+    },
+    {
+      "word": "pero",
+      "start": 36.7,
+      "end": 36.88,
+      "matched": true
+    },
+    {
+      "word": "Anders",
+      "start": 36.88,
+      "end": 37.14,
+      "matched": true
+    },
+    {
+      "word": "llegó",
+      "start": 37.14,
+      "end": 37.52,
+      "matched": true
+    },
+    {
+      "word": "a",
+      "start": 37.52,
+      "end": 37.78,
+      "matched": true
+    },
+    {
+      "word": "sacar",
+      "start": 37.78,
+      "end": 38.0,
+      "matched": true
+    },
+    {
+      "word": "la",
+      "start": 38.0,
+      "end": 38.22,
+      "matched": true
+    },
+    {
+      "word": "foto.",
+      "start": 38.22,
+      "end": 38.44,
+      "matched": true
+    },
+    {
+      "word": "Fueron",
+      "start": 39.36,
+      "end": 39.72,
+      "matched": true
+    },
+    {
+      "word": "a",
+      "start": 39.72,
+      "end": 39.8,
+      "matched": true
+    },
+    {
+      "word": "estudiar",
+      "start": 39.8,
+      "end": 40.26,
+      "matched": true
+    },
+    {
+      "word": "la",
+      "start": 40.26,
+      "end": 40.44,
+      "matched": true
+    },
+    {
+      "word": "Luna,",
+      "start": 40.44,
+      "end": 40.66,
+      "matched": true
+    },
+    {
+      "word": "y",
+      "start": 41.06,
+      "end": 41.26,
+      "matched": true
+    },
+    {
+      "word": "lo",
+      "start": 41.26,
+      "end": 41.36,
+      "matched": true
+    },
+    {
+      "word": "más",
+      "start": 41.36,
+      "end": 41.64,
+      "matched": true
+    },
+    {
+      "word": "recordado",
+      "start": 41.64,
+      "end": 42.22,
+      "matched": true
+    },
+    {
+      "word": "es",
+      "start": 42.22,
+      "end": 42.62,
+      "matched": true
+    },
+    {
+      "word": "una",
+      "start": 42.62,
+      "end": 42.8,
+      "matched": true
+    },
+    {
+      "word": "foto",
+      "start": 42.8,
+      "end": 43.14,
+      "matched": true
+    },
+    {
+      "word": "de",
+      "start": 43.14,
+      "end": 43.3,
+      "matched": true
+    },
+    {
+      "word": "la",
+      "start": 43.3,
+      "end": 43.42,
+      "matched": true
+    },
+    {
+      "word": "Tierra.",
+      "start": 43.42,
+      "end": 43.74,
+      "matched": true
+    },
+    {
+      "word": "¿Qué",
+      "start": 44.74,
+      "end": 44.9,
+      "matched": true
+    },
+    {
+      "word": "habrías",
+      "start": 44.9,
+      "end": 45.28,
+      "matched": true
+    },
+    {
+      "word": "gritado",
+      "start": 45.28,
+      "end": 45.74,
+      "matched": true
+    },
+    {
+      "word": "en",
+      "start": 45.74,
+      "end": 45.86,
+      "matched": true
+    },
+    {
+      "word": "su",
+      "start": 45.86,
+      "end": 45.98,
+      "matched": true
+    },
+    {
+      "word": "lugar?",
+      "start": 45.98,
+      "end": 46.24,
+      "matched": true
+    }
+  ],
+  "method": "whisper small (local) alineado al texto exacto"
+}
