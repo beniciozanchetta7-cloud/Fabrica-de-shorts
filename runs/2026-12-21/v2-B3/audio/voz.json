@@ -1,0 +1,10 @@
+{
+  "voz": "Will",
+  "proveedor": "elevenlabs",
+  "modelo": "eleven_multilingual_v2",
+  "id": "bIHbv24MWmeRgasZH58o",
+  "caracteres": 727,
+  "duracion_s": 53.592,
+  "alineacion": "elevenlabs with-timestamps (alineación por caracteres)",
+  "intentos_fallidos": []
+}
