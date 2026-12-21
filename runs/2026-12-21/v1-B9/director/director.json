@@ -1,0 +1,414 @@
+{
+ "video": "v1",
+ "fecha": "2026-12-21",
+ "estilo": "B9",
+ "estado": "listo_para_render",
+ "titulo": "Por qué antes se quemaba un foquito y se apagaba todo el arbolito",
+ "por_que_estilo": "Asignado por el orquestador (contexto.json: v1 → B9). Encaja: es un 'por qué pasa X' de electricidad cotidiana que se explica como circuito dibujado con una sola lapicera (fila en serie, flecha de corriente, filamento cortado, puente). Los borrados acotados cuentan el 'se apaga todo' y el arrastre real (sacar un foquito de la tira) es el giro final.",
+ "formato": {
+  "ratio": "9:16",
+  "lienzo_logico": [
+   360,
+   640
+  ],
+  "escala": 3,
+  "salida": [
+   1080,
+   1920
+  ],
+  "fps": 24,
+  "duracion_s": 47.2,
+  "cuadros": 1132,
+  "fin_voz_s": 45.64,
+  "gramatica_visual": "sin cambios respecto de la plantilla B9 aprobada: una sola lapicera global por lienzo, Hershey futural con tildes propias, tinta negra/rojo/gris, subtítulo gris y=478 cap 13, ancho máx 320, UI de arrastre de la plantilla; cortes limpios, final en lienzo blanco completo sin fundido. Agregado local: borrado acotado (Scene.erase) que saca trazos ya dibujados uno tras otro con la lapicera detenida; no es una segunda lapicera."
+ },
+ "escenas": [
+  {
+   "id": "tira",
+   "inicio": 0.0,
+   "fin": 6.5,
+   "lapicera": [
+    -0.06,
+    5.63
+   ],
+   "ritmo": "x1.00",
+   "borrados": [
+    {
+     "nombre": "apagado",
+     "grupos": [
+      "rayos"
+     ],
+     "t0": 3.56,
+     "t1": 4.01
+    }
+   ],
+   "arrastres": [],
+   "voz": "Antes, si se quemaba un solo foquito del arbolito, se apagaba toda la tira. ¿Por qué ahora no?",
+   "accion": "Tira de 5 foquitos dibujada como un solo camino (cable-poste-filamento-poste), vidrios y rayitos rojos; X roja sobre el foco del medio; borrado acotado de todos los rayitos en 'se apagaba'; '?' gris."
+  },
+  {
+   "id": "serie",
+   "inicio": 6.5,
+   "fin": 17.95,
+   "lapicera": [
+    6.44,
+    16.32
+   ],
+   "ritmo": "x1.00",
+   "borrados": [
+    {
+     "nombre": "corte",
+     "grupos": [
+      "fil-medio",
+      "fila-mid"
+     ],
+     "t0": 14.38,
+     "t1": 14.68
+    },
+    {
+     "nombre": "abre",
+     "grupos": [
+      "cur-b"
+     ],
+     "t0": 15.72,
+     "t1": 16.02
+    },
+    {
+     "nombre": "apagado",
+     "grupos": [
+      "rayos"
+     ],
+     "t0": 16.98,
+     "t1": 17.38
+    }
+   ],
+   "arrastres": [],
+   "voz": "Las tiras viejas estaban conectadas en serie. La corriente tenía un solo camino, que pasaba por cada foco. Si un filamento se cortaba, el camino se abría y se apagaban todos.",
+   "accion": "Enchufe y fila de 4 focos en un único cable; 'en serie'; la flecha roja de la corriente repasa el mismo camino por adentro de cada foco y se prenden los rayitos; zoom gris a un foco grande con el filamento en resorte; en 'cortaba' se borra el tramo medio del filamento (grande y chico) con chispa roja; en 'abría' se borra la corriente después del corte y X roja en el hueco; en 'todos' se apagan los rayitos."
+  },
+  {
+   "id": "puente",
+   "inicio": 17.95,
+   "fin": 29.7,
+   "lapicera": [
+    17.89,
+    29.39
+   ],
+   "ritmo": "x1.00",
+   "borrados": [
+    {
+     "nombre": "quema",
+     "grupos": [
+      "fil-medio"
+     ],
+     "t0": 25.54,
+     "t1": 25.79
+    },
+    {
+     "nombre": "derrite",
+     "grupos": [
+      "capa",
+      "flecha-capa",
+      "lbl-capa"
+     ],
+     "t0": 27.38,
+     "t1": 27.88
+    }
+   ],
+   "arrastres": [],
+   "voz": "La solución: un alambrecito en cada foco, debajo del filamento, cubierto con una capa aislante. Cuando el filamento se quema, el calor derrite esa capa y el alambre hace de puente.",
+   "accion": "Corte de un foco grande: vidrio, rosca, postes y filamento; debajo el alambrecito enrollado con flecha y rótulo; 'filamento'; contorno doble gris = capa aislante con rótulo; en 'quema' se borra el medio del filamento, calor rojo, en 'esa capa' se borra la capa y su rótulo; camino rojo poste-alambrecito-poste y 'puente' en rojo."
+  },
+  {
+   "id": "fila",
+   "inicio": 29.7,
+   "fin": 38.3,
+   "lapicera": [
+    29.64,
+    37.87
+   ],
+   "ritmo": "x1.18",
+   "borrados": [
+    {
+     "nombre": "falla",
+     "grupos": [
+      "luz"
+     ],
+     "t0": 34.37,
+     "t1": 34.67
+    }
+   ],
+   "arrastres": [],
+   "voz": "La corriente lo cruza y el resto sigue prendido. Y los LED, cuando fallan, suelen quedar en cortocircuito: la corriente sigue de largo.",
+   "accion": "Fila de 5 focos con el del medio cortado y su puente rojo; flecha roja de punta a punta y rayitos en los otros 4. Abajo: símbolo de LED con flechitas de luz y 'LED'; al fallar se borran las flechitas; línea roja que lo atraviesa + 'corto'; flecha roja de largo + 'de largo'."
+  },
+  {
+   "id": "cierre",
+   "inicio": 38.3,
+   "fin": 47.2,
+   "lapicera": [
+    38.24,
+    45.04
+   ],
+   "ritmo": "x1.18",
+   "borrados": [
+    {
+     "nombre": "apagado",
+     "grupos": [
+      "rayos",
+      "rayos3"
+     ],
+     "t0": 41.92,
+     "t1": 42.32
+    }
+   ],
+   "arrastres": [
+    {
+     "gid": "foco3",
+     "con": [
+      "rayos3"
+     ],
+     "t0": 40.56,
+     "t1": 41.31,
+     "dx": 0,
+     "dy": -125
+    }
+   ],
+   "voz": "Eso sí: en muchas tiras, si sacás un foquito, se apagan todos igual. ¿Te tocó revisar foco por foco?",
+   "accion": "Fila de 5 focos prendidos; ARRASTRE real del foco del medio (selección, cursor, subida continua 125 px, soltar) que deja un hueco en el cable; se apagan todos los rayitos; óvalo rojo marca el hueco; se escribe '¿foco por foco?'. Final en lienzo blanco completo, sin fundido."
+  }
+ ],
+ "arrastres_editor": "1 arrastre real con significado: el foco del medio de la tira (completo, con sus tramitos de cable y sus rayitos) se selecciona, sube 125 px en movimiento continuo y se suelta sobre 'si sacás un foquito', dejando el hueco en el cable; la lapicera se detiene durante la operación.",
+ "subtitulos": {
+  "cantidad": 28,
+  "una_linea": true,
+  "ancho_max_logico": 286,
+  "limite": 320,
+  "alineados_a": "audio/words.json (palabras exactas de la voz; build_caps verifica igualdad)",
+  "fin_ultimo_s": 46.4
+ },
+ "voz": {
+  "nombre": "Puck",
+  "proveedor": "gemini",
+  "modelo": "gemini-3.1-flash-tts-preview",
+  "voice": "Puck",
+  "duracion_s": 45.64,
+  "archivo": "audio/narration.wav",
+  "alineacion": "whisper small (local) alineado al texto exacto",
+  "eleccion": "Elegida a mano con --voz Puck después de que existiera runs/2026-12-21/v2-B3/audio/voz.json (Will). Distinta de Will y sin uso en las noches recientes: 12-18 Eric/Will, 12-19 Sadachbia/Achird, 12-20 Will/Zubenelgenubi; Puck se usó por última vez el 12-16 (la menos reciente de las aprobadas). Una sola llamada a voz.py, sin fallos; 122/122 palabras alineadas por Whisper. Se corrigió en runs/historial-voces.json la ruta de salida ('audio' → 'runs/2026-12-21/v1-B9/audio').",
+  "credito": "Narración: voz \"Puck\" de Google Gemini TTS (gemini-3.1-flash-tts-preview), generada para este video con el cupo gratis"
+ },
+ "musica": {
+  "estado": "user_waived",
+  "evidencia": "docs/evidencia/usuario-sin-musica.md",
+  "nota": "mix_b9.py ya no acepta pista de música"
+ },
+ "efectos": {
+  "origen": "Biblioteca de la skill ya exportada, copiada de runs/2026-12-19/v2-B9/sfx/biblioteca a sfx/biblioteca/ (CREDITS.md, audio-selection.json, evidencia y licencias)",
+  "licencia": "CC0-1.0 (Kenney Interface Sounds; atribución no requerida)",
+  "eventos": [
+   {
+    "evento": "rayos",
+    "t": 1.814,
+    "archivo": "glass_002.ogg",
+    "db": -19
+   },
+   {
+    "evento": "x1",
+    "t": 3.239,
+    "archivo": "pluck_001.ogg",
+    "db": -16
+   },
+   {
+    "evento": "borra-apagado",
+    "t": 3.56,
+    "archivo": "click_002.ogg",
+    "db": -19
+   },
+   {
+    "evento": "q1",
+    "t": 5.42,
+    "archivo": "glass_002.ogg",
+    "db": -18
+   },
+   {
+    "evento": "cur-a",
+    "t": 9.64,
+    "archivo": "click_002.ogg",
+    "db": -16
+   },
+   {
+    "evento": "rayos",
+    "t": 11.7,
+    "archivo": "glass_002.ogg",
+    "db": -19
+   },
+   {
+    "evento": "borra-corte",
+    "t": 14.38,
+    "archivo": "pluck_001.ogg",
+    "db": -19
+   },
+   {
+    "evento": "chispa",
+    "t": 14.76,
+    "archivo": "pluck_001.ogg",
+    "db": -16
+   },
+   {
+    "evento": "borra-abre",
+    "t": 15.72,
+    "archivo": "click_002.ogg",
+    "db": -19
+   },
+   {
+    "evento": "xgap",
+    "t": 16.1,
+    "archivo": "pluck_001.ogg",
+    "db": -16
+   },
+   {
+    "evento": "borra-apagado",
+    "t": 16.98,
+    "archivo": "click_002.ogg",
+    "db": -19
+   },
+   {
+    "evento": "shunt",
+    "t": 19.826,
+    "archivo": "click_002.ogg",
+    "db": -17
+   },
+   {
+    "evento": "borra-quema",
+    "t": 25.54,
+    "archivo": "pluck_001.ogg",
+    "db": -19
+   },
+   {
+    "evento": "calor",
+    "t": 26.26,
+    "archivo": "glass_002.ogg",
+    "db": -19
+   },
+   {
+    "evento": "borra-derrite",
+    "t": 27.38,
+    "archivo": "click_002.ogg",
+    "db": -19
+   },
+   {
+    "evento": "puente",
+    "t": 28.22,
+    "archivo": "click_002.ogg",
+    "db": -15
+   },
+   {
+    "evento": "lbl-puente",
+    "t": 28.742,
+    "archivo": "confirmation_001.ogg",
+    "db": -18
+   },
+   {
+    "evento": "puente",
+    "t": 31.037,
+    "archivo": "click_002.ogg",
+    "db": -15
+   },
+   {
+    "evento": "cur",
+    "t": 31.13,
+    "archivo": "click_002.ogg",
+    "db": -16
+   },
+   {
+    "evento": "rayos",
+    "t": 31.698,
+    "archivo": "glass_002.ogg",
+    "db": -19
+   },
+   {
+    "evento": "borra-falla",
+    "t": 34.37,
+    "archivo": "click_002.ogg",
+    "db": -19
+   },
+   {
+    "evento": "corto",
+    "t": 35.38,
+    "archivo": "pluck_001.ogg",
+    "db": -16
+   },
+   {
+    "evento": "cur-led",
+    "t": 36.7,
+    "archivo": "click_002.ogg",
+    "db": -16
+   },
+   {
+    "evento": "rayos",
+    "t": 39.572,
+    "archivo": "glass_002.ogg",
+    "db": -19
+   },
+   {
+    "evento": "grab-foco3",
+    "t": 40.56,
+    "archivo": "click_002.ogg",
+    "db": -14
+   },
+   {
+    "evento": "drop-foco3",
+    "t": 41.31,
+    "archivo": "drop_002.ogg",
+    "db": -13
+   },
+   {
+    "evento": "borra-apagado",
+    "t": 41.92,
+    "archivo": "click_002.ogg",
+    "db": -19
+   },
+   {
+    "evento": "hueco",
+    "t": 42.4,
+    "archivo": "pluck_001.ogg",
+    "db": -16
+   },
+   {
+    "evento": "q2",
+    "t": 43.58,
+    "archivo": "glass_002.ogg",
+    "db": -18
+   }
+  ]
+ },
+ "creditos_texto": "Voz: Puck (Google Gemini TTS). Efectos: Kenney (kenney.nl), CC0.",
+ "imagenes_generadas": "ninguna",
+ "fuentes_guion": [
+  "https://www.energy.gov/node/997476",
+  "https://patents.google.com/patent/US6533437",
+  "https://patents.google.com/patent/US7342327"
+ ],
+ "codigo": {
+  "carpeta": "director/",
+  "copiado_de": "plantillas/B9/",
+  "cambios": [
+   "render_b9.py: DUR 47.2, escenas/textos/tiempos y subtítulos nuevos; helpers locales bulb_parts(), rays(), row_circuit(), coil_h() con las mismas primitivas; Scene.erase() (borrado acotado, bloquea la lapicera) y drag(..., also=) para mover el foco con sus rayitos; volcado de horarios con -v; se quitaron tv()/snow_marks() de la muestra",
+   "mix_b9.py: loudnorm de dos pasadas como el B9 del 19/12, eventos de efectos nuevos (incluye borrados con significado), sin entrada de música"
+  ],
+  "lib": "HersheyFonts sin cambios"
+ },
+ "para_render": [
+  "cd /home/user/Fabrica-de-shorts/runs/2026-12-21/v1-B9 && mkdir -p output",
+  "python3 director/render_b9.py strokes qa/strokes.json && python3 ../../../vendor/skill/scripts/b9_check_stroke_schedule.py $PWD/qa/strokes.json --report $PWD/qa/stroke-schedule-review.json",
+  "python3 director/render_b9.py video output/v1-B9.picture.mp4",
+  "python3 director/mix_b9.py output/v1-B9.picture.mp4 output/v1-B9.mp4   # sin música; deja audio/mezcla.wav"
+ ],
+ "qa_director": "Chequeo de una lapicera: pass (0 solapamientos, qa/stroke-schedule-review.json). Todas las escenas dejan lectura antes del corte; aceleración máx x1.18 (fila, cierre). Hojas qa/sheet.png y cuadros del MP4 de prueba (qa/cuadros-mp4.png) revisados a mano: contactos del circuito (cable-poste-filamento-poste), hueco en el cable tras el arrastre, todo dentro de la zona segura. Prueba completa de render+mezcla: qa/preview.mp4 1080x1920, 24 fps, 47.17 s, -14.2 LUFS, true peak -1.3 dBTP. No se hizo escucha a 1x ni revisión del revisor.",
+ "pendiente": [
+  "Render final y mezcla (agente de render); qa/preview.mp4 es solo prueba del director",
+  "Revisión a velocidad real con sonido; revisor B9",
+  "Menores: en la fila de la escena 'fila' el filamento cortado y el puente rojo del foco del medio son chicos a tamaño teléfono; el rótulo 'capa aislante' se borra trazo a trazo (se ve 'te' un instante a 27.8 s); 'filamento' aparece recién a ~21.7 s"
+ ]
+}

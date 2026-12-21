@@ -26,5 +26,13 @@
   {
     "voz": "Zubenelgenubi",
     "salida": "runs/2026-12-20/v2-B7/audio"
+  },
+  {
+    "voz": "Will",
+    "salida": "runs/2026-12-21/v2-B3/audio"
+  },
+  {
+    "voz": "Puck",
+    "salida": "runs/2026-12-21/v1-B9/audio"
   }
 ]
