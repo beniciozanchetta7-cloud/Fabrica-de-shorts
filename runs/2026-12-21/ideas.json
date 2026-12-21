@@ -1,0 +1,242 @@
+{
+ "fecha": "2026-12-21",
+ "ideas": [
+  {
+   "id": "idea-2",
+   "titulo": "Hoy es el día más largo del año… pero el amanecer más temprano ya pasó",
+   "tipo": "explicacion",
+   "gancho": "Hoy, 21 de diciembre, es el día con más luz del año en Argentina… y sin embargo el sol ya no sale tan temprano como hace dos semanas.",
+   "resumen": "En Buenos Aires el día más largo es hoy (14 h 28 min), pero el amanecer más temprano fue entre el 1 y el 11 de diciembre (5:33) y el atardecer más tardío llega recién el 29-31 (20:09). La razón: el mediodía solar se va corriendo más tarde cada día en esta época (la 'ecuación del tiempo'), así que toda la franja de luz se desliza hacia la noche aunque siga siendo la más larga.",
+   "por_que_ahora": "Solsticio de verano hoy 21/12/2026 a las 17:50 (SHN), cubierto por medios argentinos (noticiasnqn 13/12/2026). Formato 'por qué pasa X' que el usuario aprueba. Métricas TikTok: sin dato.",
+   "fuentes_del_dato": [
+    "https://www.timeanddate.com/sun/argentina/buenos-aires?month=12&year=2026",
+    "https://www.timeanddate.com/astronomy/equation-of-time.html"
+   ],
+   "hashtags_sugeridos": [
+    "#solsticio",
+    "#verano",
+    "#sabiasque",
+    "#ciencia",
+    "#curiosidades"
+   ],
+   "estilos_que_le_quedan": [
+    {
+     "estilo": "B9",
+     "motivo": "MEJOR: es un diagrama puro; una barra de luz del día que se alarga y a la vez se corre a la derecha en una línea de horarios, más un reloj vs. el sol."
+    },
+    {
+     "estilo": "B3",
+     "motivo": "Puede funcionar con un stickman madrugador sorprendido, pero pierde el diagrama."
+    }
+   ],
+   "riesgos": "Explicar la ecuación del tiempo sin errores: decir 'el mediodía solar se atrasa unos segundos por día' y no entrar en detalle orbital. Se roza el tema del 13/12 (perihelio en enero): no mencionar distancia al Sol, centrarse en horarios. Usar horarios de Buenos Aires (cambian según ciudad).",
+   "puntaje": {
+    "gancho": 9,
+    "tendencia": 9,
+    "afinidad_usuario": 8,
+    "facilidad_visual": 8,
+    "total": 8.5
+   }
+  },
+  {
+   "id": "idea-3",
+   "titulo": "Por qué antes se quemaba un foquito y se apagaba todo el arbolito",
+   "tipo": "explicacion",
+   "gancho": "Antes, si se quemaba UN solo foquito del arbolito, se apagaba toda la tira. ¿Por qué ahora ya no?",
+   "resumen": "Las tiras viejas estaban conectadas en serie: la corriente tenía un solo camino y un filamento cortado lo interrumpía para todos. Después cada foco incorporó un 'shunt', un alambrecito que se activa cuando el filamento se quema y hace de puente. Los LED, cuando fallan, suelen quedar en cortocircuito y la tira sigue andando (aunque si sacás un foco del zócalo se apaga igual).",
+   "por_que_ahora": "Semana de armar el arbolito; ciencia cotidiana como los pájaros en los cables (subido) y copos (aprobado). Métricas TikTok: sin dato.",
+   "fuentes_del_dato": [
+    "https://www.energy.gov/node/997476",
+    "https://people.howstuffworks.com/culture-traditions/holidays-christmas/christmas-lights.htm/printable"
+   ],
+   "hashtags_sugeridos": [
+    "#navidad",
+    "#arbolito",
+    "#electricidad",
+    "#sabiasque",
+    "#porque"
+   ],
+   "estilos_que_le_quedan": [
+    {
+     "estilo": "B9",
+     "motivo": "MEJOR: circuito en serie dibujado con una línea, un foco que se corta, el camino de la corriente y el shunt como puente; complementa bien lo de los pájaros en los cables."
+    },
+    {
+     "estilo": "B3",
+     "motivo": "Stickman desesperado probando foco por foco: gag visual simple."
+    }
+   ],
+   "riesgos": "Electricidad doméstica: no dar instrucciones de reparación ni mostrar manipular cables enchufados. Aclarar que depende del modelo de tira.",
+   "puntaje": {
+    "gancho": 8,
+    "tendencia": 7,
+    "afinidad_usuario": 9,
+    "facilidad_visual": 9,
+    "total": 8.25
+   }
+  },
+  {
+   "id": "idea-1",
+   "titulo": "La primera tarjeta de Navidad causó escándalo",
+   "tipo": "historia",
+   "gancho": "La primera tarjeta de Navidad de la historia fue criticada por… mostrar a una familia brindando.",
+   "resumen": "En 1843, en Londres, Henry Cole no daba abasto para contestar cartas navideñas y le encargó al pintor John Horsley un diseño para imprimir: unas 1000 copias. En el centro, una familia (niños incluidos) brindando con vino, lo que algunos criticaron por promover la bebida. Giro: hoy se mandan millones por año y una copia original se subastó en 2001 por más de 20.000 libras.",
+   "por_que_ahora": "Plena temporada navideña; el diario de Cole registra el diseño el 17/12/1843. Historia breve con giro de Navidad, como Noche de Paz (aprobada). Métricas: sin dato.",
+   "fuentes_del_dato": [
+    "https://www.vam.ac.uk/articles/the-first-christmas-card",
+    "https://www.smithsonianmag.com/history/history-christmas-card-180957487/"
+   ],
+   "hashtags_sugeridos": [
+    "#navidad",
+    "#historia",
+    "#sabiasque",
+    "#curiosidades",
+    "#tarjetasnavideñas"
+   ],
+   "estilos_que_le_quedan": [
+    {
+     "estilo": "B9",
+     "motivo": "MEJOR: meta y natural: la lapicera 'dibuja' la tarjeta a mano como lo hizo Horsley (familia en el centro, escenas de caridad a los costados)."
+    },
+    {
+     "estilo": "B7",
+     "motivo": "Funciona: Cole agobiado por cartas, el pintor en escena, señores victorianos escandalizados."
+    }
+   ],
+   "riesgos": "Mención de alcohol y niños: contarlo como dato histórico sin celebrarlo; no mostrar niños bebiendo, solo la mesa. El precio de subasta varía según fuente (≈22.250-22.500 £): decir 'más de 20.000 libras'.",
+   "puntaje": {
+    "gancho": 8,
+    "tendencia": 7,
+    "afinidad_usuario": 8,
+    "facilidad_visual": 9,
+    "total": 8.0
+   },
+   "nota": "Arrastrada de 2026-12-20 (no usada)."
+  },
+  {
+   "id": "idea-4",
+   "titulo": "La primera canción en el espacio empezó con un 'OVNI'",
+   "tipo": "historia",
+   "gancho": "En diciembre de 1965 dos astronautas avisaron por radio que veían un objeto desconocido… vestido de rojo.",
+   "resumen": "En la misión Gemini 6A, Wally Schirra y Tom Stafford reportaron a la NASA un 'satélite' con un piloto de traje rojo yendo hacia el norte. Era una broma: enseguida sacaron una armónica y cascabeles que habían subido a escondidas y tocaron Jingle Bells, la primera canción interpretada en el espacio. La armónica hoy está en el museo Smithsonian.",
+   "por_que_ahora": "Aniversario 16/12 (61 años); historia breve con giro navideño como Noche de Paz (subido) y Apolo 8 (aprobado). Métricas TikTok: sin dato.",
+   "fuentes_del_dato": [
+    "https://www.smithsonianmag.com/smithsonian-institution/sixty-years-ago-when-instruments-were-played-in-space-for-the-first-time-it-was-jingle-bells-all-the-way-180987851/",
+    "https://guinnessworldrecords.com/world-records/105444-first-song-played-in-space"
+   ],
+   "hashtags_sugeridos": [
+    "#navidad",
+    "#espacio",
+    "#historia",
+    "#sabiasque",
+    "#astronautas"
+   ],
+   "estilos_que_le_quedan": [
+    {
+     "estilo": "B7",
+     "motivo": "MEJOR: escenas narrativas (cápsula, control de misión nervioso, trineo en órbita)."
+    },
+    {
+     "estilo": "B3",
+     "motivo": "Bueno para el gag del 'OVNI' de traje rojo y el remate musical."
+    },
+    {
+     "estilo": "B9",
+     "motivo": "Posible pero poco diagrama: solo dibujar la cápsula y la armónica."
+    }
+   ],
+   "riesgos": "Fecha varía entre fuentes (15 o 16/12/1965): decir 'mediados de diciembre de 1965'. Es otro tema espacio+Navidad como Apolo 8 (20/12): conviene no publicarlos muy seguidos. Sin marcas como protagonistas (no nombrar la marca de la armónica).",
+   "puntaje": {
+    "gancho": 9,
+    "tendencia": 7,
+    "afinidad_usuario": 8,
+    "facilidad_visual": 8,
+    "total": 8.0
+   }
+  },
+  {
+   "id": "idea-5",
+   "titulo": "Por qué el pino de Navidad no pierde las hojas",
+   "tipo": "explicacion",
+   "gancho": "En invierno casi todos los árboles se quedan pelados. El pino no. ¿Qué tiene de especial?",
+   "resumen": "Las agujas del pino son hojas enrolladas y cubiertas de cera, que pierden muy poca agua cuando el suelo está congelado. Además acumulan sustancias que funcionan como anticongelante dentro de las células. Y como fabricar hojas cuesta caro, el pino las conserva varios años en vez de renovarlas cada otoño (aunque sí se le van cayendo de a poco).",
+   "por_que_ahora": "Temporada de arbolitos; ciencia cotidiana navideña en la línea de los copos (aprobado). Métricas TikTok: sin dato.",
+   "fuentes_del_dato": [
+    "https://earthsky.org/earth/why-dont-evergreen-trees-change-drop-leaves",
+    "https://home.howstuffworks.com/evergreen-trees-dont-shed.htm"
+   ],
+   "hashtags_sugeridos": [
+    "#navidad",
+    "#arbolitodenavidad",
+    "#naturaleza",
+    "#ciencia",
+    "#sabiasque"
+   ],
+   "estilos_que_le_quedan": [
+    {
+     "estilo": "B9",
+     "motivo": "Comparación lado a lado en pizarra: hoja ancha vs. aguja en corte, gota de agua escapando o no."
+    },
+    {
+     "estilo": "B3",
+     "motivo": "Árbol pelado tiritando junto a un pino tranquilo: personificación simple."
+    }
+   ],
+   "riesgos": "Mito a evitar: decir que 'no pierden nunca las hojas' (las renuevan de a poco). En Argentina la Navidad es en verano: plantearlo como 'en invierno' sin fecha.",
+   "puntaje": {
+    "gancho": 7,
+    "tendencia": 7,
+    "afinidad_usuario": 7,
+    "facilidad_visual": 8,
+    "total": 7.25
+   }
+  }
+ ],
+ "fuentes_consultadas": [
+  {
+   "url": "https://ads.tiktok.com/business/creativecenter/inspiration/popular/hashtag/pc/es?countryCode=AR&period=7",
+   "consultado": "2026-12-21",
+   "hallazgo": "No carga datos sin login (solo navegación). Sin métricas de tendencia: 'sin dato'."
+  },
+  {
+   "url": "https://www.noticiasnqn.com.ar/noticias/2026/12/13/364516-el-verano-ya-tiene-fecha-de-llegada-cuando-sera-el-dia-mas-largo-del-ano-en-argentina",
+   "consultado": "2026-12-21",
+   "hallazgo": "Medios argentinos cubren el solsticio de verano: lunes 21/12/2026 a las 17:50 (SHN). Tema del día."
+  },
+  {
+   "url": "https://www.timeanddate.com/sun/argentina/buenos-aires?month=12&year=2026",
+   "consultado": "2026-12-21",
+   "hallazgo": "Buenos Aires: día más largo 21/12 (14 h 28 min 51 s), pero amanecer más temprano 5:33 entre 1 y 11/12 y atardecer más tardío 8:09 pm el 29-31/12."
+  },
+  {
+   "url": "https://www.smithsonianmag.com/smithsonian-institution/sixty-years-ago-when-instruments-were-played-in-space-for-the-first-time-it-was-jingle-bells-all-the-way-180987851/",
+   "consultado": "2026-12-21",
+   "hallazgo": "Gemini 6A, 16/12/1965: Schirra y Stafford tocaron Jingle Bells con armónica y cascabeles tras 'reportar un OVNI' (broma de Papá Noel). Aniversario reciente (60 años en 2025)."
+  },
+  {
+   "url": "https://www.energy.gov/node/997476",
+   "consultado": "2026-12-21",
+   "hallazgo": "Luces navideñas viejas en serie: si un foco se quemaba se apagaba toda la tira; hoy los focos tienen shunt y los LED fallan en cortocircuito."
+  },
+  {
+   "url": "https://earthsky.org/earth/why-dont-evergreen-trees-change-drop-leaves",
+   "consultado": "2026-12-21",
+   "hallazgo": "Por qué los pinos no pierden las hojas: agujas cerosas y enrolladas que conservan agua, crioprotectores, inversión de varios años."
+  }
+ ],
+ "señales_del_usuario": "Sin comentarios escritos. Aprobó los 2 videos del 20/12 (copos de nieve B3, Apolo 8 B7) y descartó una muestra B9 (nieve de la tele/Big Bang). Le gustan ciencia cotidiana e historia breve con giro, con tono navideño en diciembre. Para B9 conviene un diagrama claro y un tema distinto a la muestra descartada.",
+ "descartadas": [
+  {
+   "tema": "Por qué en Navidad hace calor en Argentina y frío en Europa (estaciones/inclinación)",
+   "motivo": "Muy parecido al video del 13/12 (perihelio en enero) y al de copos."
+  },
+  {
+   "tema": "Física de las burbujas de la sidra/champán",
+   "motivo": "Alcohol otra vez (ya lo trae la idea-1); mejor evitar."
+  },
+  {
+   "tema": "Cuántas casas por segundo visita Papá Noel",
+   "motivo": "Formato muy gastado y con números inventables/no verificables."
+  }
+ ]
+}
