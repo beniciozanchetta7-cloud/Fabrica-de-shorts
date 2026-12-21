@@ -1,0 +1,32 @@
+{
+ "video": "v1",
+ "fecha": "2026-12-21",
+ "estilo": "B9",
+ "estado": "listo_para_revision",
+ "salida": "runs/2026-12-21/v1-B9/output/final.mp4",
+ "sha256": "9e2ca0d0604de5c816ef84c7885ee3d89f3862a33ecf1facb1cd55f703c8012e",
+ "duracion_s": 47.167,
+ "duracion_audio_s": 47.146,
+ "cuadros": 1132,
+ "tamano_bytes": 1810572,
+ "video_stream": {"codec": "h264", "perfil": "High", "pix_fmt": "yuv420p", "resolucion": [1080, 1920], "fps": 24},
+ "audio_stream": {"codec": "aac", "sample_rate": 48000, "canales": 2, "bitrate": "192k"},
+ "sonoridad": {"integrada_lufs": -14.2, "true_peak_dbtp": -1.3, "lra_lu": 3.0, "medido_con": "ffmpeg ebur128=peak=true sobre output/final.mp4"},
+ "musica": "ninguna (user_waived; mix_b9.py no acepta pista de música)",
+ "chequeos": [
+  {"paso": "python3 director/render_b9.py sheet <png>", "resultado": "ok", "archivo": "qa/sheet-render.png", "nota": "hoja generada; la revisión visual la hace el revisor, no el agente de render"},
+  {"paso": "python3 director/render_b9.py strokes qa/strokes.json", "resultado": "ok", "nota": "regenerado: 261 trazos; difiere del de qa del director solo en redondeos de milésimas en tiempos"},
+  {"paso": "python3 ../../../vendor/skill/scripts/b9_check_stroke_schedule.py qa/strokes.json --report qa/stroke-schedule-review.json", "resultado": "pass", "detalle": {"stroke_count": 261, "scene_count": 5, "peak_simultaneous_writing": 1, "overlap_interval_count": 0}},
+  {"paso": "python3 director/render_b9.py video output/v1-B9.picture.mp4", "resultado": "ok", "nota": "1132 cuadros, libx264 crf 17"},
+  {"paso": "python3 director/mix_b9.py output/v1-B9.picture.mp4 output/final.mp4", "resultado": "ok", "nota": "loudnorm dos pasadas; deja audio/mezcla.wav"},
+  {"paso": "ffprobe formato/resolución/fps/códecs", "resultado": "pass"},
+  {"paso": "ebur128 sonoridad y true peak (objetivo ~-14 LUFS, <= -1 dBTP)", "resultado": "pass"},
+  {"paso": "duración < 60 s", "resultado": "pass"}
+ ],
+ "vueltas_de_correccion": 0,
+ "cambios_al_trabajo_del_director": "ninguno en código. Único desvío de para_render: el MP4 final se escribió como output/final.mp4 (render.md y el pedido) en vez de output/v1-B9.mp4. La hoja se guardó en qa/sheet-render.png (no se pisó qa/sheet.png del director).",
+ "skill_modificada": false,
+ "revision_visual": "pendiente (otro agente)",
+ "pendientes_del_director": "ver director.json 'pendiente' (menores: puente chico en 'fila', 'te' de 'capa aislante' visible ~27.8 s, 'filamento' recién ~21.7 s)",
+ "terminado_utc": "2026-12-21T06:23:40Z"
+}
