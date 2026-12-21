@@ -1,0 +1,29 @@
+{
+ "fecha": "2026-12-21",
+ "estilos": [
+  "B9",
+  "B3"
+ ],
+ "videos": [
+  {
+   "id": "2026-12-21-B9",
+   "titulo": "Por qué antes se quemaba un foquito y se apagaba todo el arbolito",
+   "estado": "pendiente",
+   "voz": "Puck (Gemini)",
+   "revisor": "SI (menores: puente rojo chico en celular, borrador deja letras a medias 27.4–27.9 s, rótulo 0.9 s tarde)"
+  },
+  {
+   "id": "2026-12-21-B3",
+   "titulo": "La primera tarjeta de Navidad causó escándalo",
+   "estado": "error",
+   "voz": "Will",
+   "revisor": "no se revisó"
+  }
+ ],
+ "errores": [
+  "B3: No se terminó a tiempo: el armado se cortó por el límite de uso y pasó la hora tope (7:25)."
+ ],
+ "notas": [
+  "Prechequeo de pintura de las 12 tomas pasó; faltó validate+preview (~3 h)."
+ ]
+}

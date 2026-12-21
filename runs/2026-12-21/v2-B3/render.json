@@ -1,0 +1,5 @@
+{
+ "estado": "error",
+ "motivo": "No se terminó a tiempo: el armado se cortó por el límite de uso y pasó la hora tope (7:25).",
+ "detalle": "prechequeo de las 12 tomas OK; validate y preview se cortaron sin terminar (límite de uso de la API hasta 11:00 UTC)."
+}
