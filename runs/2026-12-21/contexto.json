@@ -1,0 +1,80 @@
+{
+ "fecha": "2026-12-21",
+ "estilos_noche": [
+  "B9",
+  "B3"
+ ],
+ "estilos_habilitados": [
+  "B3",
+  "B7",
+  "B9"
+ ],
+ "asignacion": {
+  "v1": "B9",
+  "v2": "B3"
+ },
+ "temas_recientes": [
+  {
+   "id": "muestra-b9",
+   "estado": "descartado",
+   "tema": "La nieve de la tele vieja tenía un pedacito del Big Bang"
+  },
+  {
+   "id": "muestra-b7",
+   "estado": "subido",
+   "tema": "La nieve de la tele vieja tenía un pedacito del Big Bang"
+  },
+  {
+   "id": "2026-12-20-B7",
+   "estado": "aprobado",
+   "tema": "La Nochebuena en que la Tierra salió"
+  },
+  {
+   "id": "2026-12-20-B3",
+   "estado": "aprobado",
+   "tema": "Por qué todos los copos de nieve tienen 6 puntas"
+  },
+  {
+   "id": "2026-12-19-B9",
+   "estado": "subido",
+   "tema": "Por qué los pájaros no se electrocutan en los cables"
+  },
+  {
+   "id": "2026-12-19-B7",
+   "estado": "subido",
+   "tema": "El primer vuelo fue más corto que un ala"
+  },
+  {
+   "id": "2026-12-18-B9",
+   "estado": "subido",
+   "tema": "Los 10 días que nunca existieron"
+  },
+  {
+   "id": "2026-12-18-B3",
+   "estado": "error",
+   "tema": "Por qué todos los copos de nieve tienen 6 puntas"
+  },
+  {
+   "id": "2026-12-16-B7",
+   "estado": "subido",
+   "tema": "Noche de Paz se estrenó con una guitarra"
+  },
+  {
+   "id": "2026-12-16-B3",
+   "estado": "error",
+   "tema": "Por qué todos los copos de nieve tienen 6 puntas"
+  },
+  {
+   "id": "2026-12-13-B9",
+   "estado": "subido",
+   "tema": "En enero la Tierra está más cerca del Sol… y en Europa es pleno invierno"
+  },
+  {
+   "id": "2026-12-13-B7",
+   "estado": "subido",
+   "tema": "La Navidad en que dos ejércitos enemigos dejaron de disparar"
+  }
+ ],
+ "comentarios_usuario": [],
+ "senales_estado": "El usuario aprobó los 2 videos del 20/12 (copos B3 y Apolo 8 B7) y subió todo lo anterior salvo una muestra B9 descartada. Le gustan curiosidades de ciencia cotidiana e historia breve con giro, con tono navideño en diciembre."
+}
