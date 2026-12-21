@@ -1,0 +1,44 @@
+{
+ "veredicto": "SI",
+ "video": "runs/2026-12-21/v1-B9/output/final.mp4",
+ "sha256": "9e2ca0d0604de5c816ef84c7885ee3d89f3862a33ecf1facb1cd55f703c8012e",
+ "bloqueantes": [],
+ "menores": [
+  "Fila de focos (29.7–38.3 s): el filamento cortado y el puente rojo del foco del medio son chicos a tamaño teléfono (el puente es una rayita roja de ~45 px de ancho en 1080). Se entiende igual porque ese foco queda sin rayitos y los otros cuatro prendidos. Además la flecha roja va por debajo de la fila, no 'cruza' el foco: 'la corriente lo cruza' queda dicho más por la voz que por el dibujo.",
+  "Borrado de 'capa aislante' (27.38–27.88 s): se borra letra por letra y queda 'slante' (~27.5 s) y 'te' (~27.8 s) unos cuadros. Es corto y en gris, no confunde, pero se ve como resto.",
+  "Rótulo 'capa aislante' se escribe 23.67–24.9 s: la voz dice 'aislante' a 23.6–24.0 y ya está en 'Cuando el filamento se quema' cuando termina (~0,9 s tarde). 'filamento' recién se escribe 21.73–22.74 s (la palabra se dice primero a 21.62), aceptable.",
+  "'puente' rojo termina de escribirse a 29.39 s y la escena corta a 29.7 s: solo ~0,3 s de lectura antes del corte (la voz dice 'puente' a 29.02–29.34, así que coincide, pero queda justo).",
+  "Composición con mucho blanco arriba y abajo en las escenas de fila (dibujo en una franja central). Es coherente con la muestra V30 aprobada, que también es despojada; no es un defecto del estilo.",
+  "Pico real -1.3 dBTP (astats -1.32 dB) contra el techo pedido al loudnorm de -1.5: 0,2 dB arriba. Igual cumple el objetivo de la fábrica (<= -1 dBTP). Mismo detalle que en v2-B9 del 19/12."
+ ],
+ "no_verificado": [
+  "Escucha a velocidad 1x (voz natural, efectos de sonido Kenney que no tapen la voz, sin clics): el agente no puede escuchar. Solo se midió por niveles y se transcribió con whisper.",
+  "Ritmo perceptual a 1x de la lapicera y del arrastre: revisado cuadro por cuadro (hojas cada 0,5 s y todos los cuadros del arrastre 40.0–42.0 s), no visto en tiempo real.",
+  "Muestra maestra del estilo (runs/2026-12-11-muestra-B9/output/b9-v2-sin-musica.mp4) no está en el repo; se comparó con la referencia aprobada de la skill vendor/skill/assets/b9/approved-portrait-v30.mp4."
+ ],
+ "chequeos_hechos": {
+  "tecnica": "ffprobe: h264 1080x1920, 24 fps, 1132 cuadros, 47.167 s (<60 s); AAC 48 kHz estéreo 47.146 s. sha256 coincide con render.json. Sin cuadros negros ni destellos (YAVG mínimo 229.6 en los 1132 cuadros). Último cuadro: dibujo final completo, no negro.",
+  "sonoridad": "ebur128: -14.2 LUFS integrados, LRA 3.0 LU, true peak -1.3 dBTP. astats: sin NaN, flat factor 0 (sin recortes). Silencio final 45.36–47.15 s (voz termina 45.36; el dibujo queda quieto 1,8 s como cierre).",
+  "musica": "Ninguna: mix_b9.py no tiene entrada de música; solo voz + 5 efectos Kenney CC0 (licencia y evidencia en sfx/biblioteca). Decisión del usuario 'user_waived' (docs/evidencia/usuario-sin-musica.md), coherente con config/estilos-habilitados.json B9 'musica: ninguna'.",
+  "voz_y_subtitulos": "guion.json narracion == narracion.txt == audio/narracion.txt (122 palabras). words.json: 122 palabras, todas matched. Transcripción independiente con whisper small sobre el audio del final.mp4: coincide palabra por palabra (solo diferencias de puntuación/ortografía de whisper: 'corto circuito', 'sacas'). Los 28 subtítulos se arman desde words.json con verificación de igualdad; una línea, ancho máx 286/320 lógico, base y=478/640 (≈1434 px), dentro de márgenes; inicio de cada uno ≤0,45 s antes de su primera palabra.",
+  "datos": "Verificado contra fuentes: energy.gov ('when one bulb went out, the entire series would go out'; shunts 'small wires wrapped beneath the filament', 'coated with a substance that makes them an insulator', el calor 'will cause the substance coating the shunt to melt off'; LED 'typically short circuits'). US6533437 ('conducting material with an insulating coating'; 'breaking the series circuit'; al sacar el foco 'the current path to both the shunt and filament are broken'). US7342327 ('when a single bulb fails... the whole string fails to light'). Todo lo dicho coincide; 'suelen' y 'en muchas tiras' suavizan bien. Sin instrucciones de manipular cables enchufados.",
+  "una_lapicera": "b9_check_stroke_schedule: pass, 261 trazos, pico 1, 0 solapamientos. Detector propio de frentes de cambio sobre el MP4 (qa/revisor/fronts.py): 19 cuadros con más de una zona cambiando, todos explicados: cortes de escena (6.5, 17.96, 29.71, 38.33), borrados acotados de rayitos (3.6–3.8, 17.1–17.3, 41.6–42.3), el arrastre (40.58) y fin de un trazo + inicio del siguiente en el mismo cuadro (12.38, 28.75, 44.29). Ningún tramo ≥2 s sin avance hasta 45.04. Duración de trazos (mediana 0,035 s) igual que v1-B9 18/12 y v2-B9 19/12 aprobados; en las hojas se ven palabras a medio escribir ('en se', 'alamb', 'capa aislan', 'de lar', '¿foco p'), o sea escritura secuencial visible.",
+  "arrastre": "cierre 40.56–41.31 s: caja de selección punteada azul + cursor sobre el foco 3, el mismo foco sube por posiciones intermedias continuas (dy -125 lógico) con su caja y cursor pegados, se suelta y la UI desaparece; queda el hueco en el cable, marcado luego con óvalo rojo (42.4 s) y se apagan los rayitos (41.92–42.32). Tiene sentido: 'si sacás un foquito'. La escritura está pausada durante el arrastre.",
+  "sincronia_por_escena": "tira: rayitos 1.8 s, X en 'quemaba/foquito' 3.24, apagado en 'se apagaba' 3.56, '?' en '¿Por qué ahora no?' 5.42. serie: 'en serie' 8.76–9.58 ('serie' 8.76), corriente 9.64 ('corriente' 9.64), zoom a foco 12.5, corte del filamento 14.38 ('cortaba'), X en hueco 16.1 ('abría'), apagado 16.98 ('todos'). puente: alambrecito 19.83 (19.32), capa 22.8 ('cubierto' 22.38), quema 25.54 ('quema'), capa se borra 27.38 ('esa capa'), puente 28.22 ('puente' 29.02). fila: LED 32.9 ('LED' 33.22), corto 35.38, 'de largo' 37.25. cierre: arrastre 40.56 ('sacás' ~40.6), apagado 41.92 ('se apagan'), '¿foco por foco?' 43.58–45.04.",
+  "estandar_B9": "Comparado con approved-portrait-v30 (qa/revisor/v30.png): mismo blanco, lapicera negra fina con acentos rojo/gris, rótulos a mano, subtítulo gris estático de una línea, lienzo que se acumula dentro de cada escena. Sin personajes (no hace falta para el tema). Seis puertas: dibujo pass, voz-imagen pass, composición pass (con menores), forma de lapicera pass, contacto/arrastre pass, técnica pass; escucha y 1x no_checked."
+ },
+ "evidencia": [
+  "runs/2026-12-21/v1-B9/qa/revisor/sheet_0.png (0–12 s cada 0,5 s; marcas de tiempo relativas: sumar 0)",
+  "runs/2026-12-21/v1-B9/qa/revisor/sheet_12.png (sumar 12 s)",
+  "runs/2026-12-21/v1-B9/qa/revisor/sheet_24.png (sumar 24 s)",
+  "runs/2026-12-21/v1-B9/qa/revisor/sheet_36.png (sumar 36 s)",
+  "runs/2026-12-21/v1-B9/qa/revisor/drag.png (40.0–42.0 s, todos los cuadros)",
+  "runs/2026-12-21/v1-B9/qa/revisor/pair.png (27.8 s 'te' / 29.45 s 'puente')",
+  "runs/2026-12-21/v1-B9/qa/revisor/f325_half.png (32.5 s a media resolución: puente chico)",
+  "runs/2026-12-21/v1-B9/qa/revisor/v30.png (referencia aprobada)",
+  "runs/2026-12-21/v1-B9/qa/revisor/last.png (último cuadro)",
+  "runs/2026-12-21/v1-B9/qa/revisor/asr.json (whisper del final)",
+  "runs/2026-12-21/v1-B9/qa/revisor/fronts.py"
+ ],
+ "resumen_para_el_usuario": "El video está bien: los datos están confirmados con las fuentes, la voz y los subtítulos dicen lo mismo, la lapicera dibuja de a un trazo y el arrastre del foquito se entiende. Detalles menores: en la fila de focos el puente rojo se ve chiquito en el celular y a los 27,8 s queda un 'te' un instante al borrar un rótulo. Miralo una vez con sonido a velocidad normal antes de subirlo."
+}
