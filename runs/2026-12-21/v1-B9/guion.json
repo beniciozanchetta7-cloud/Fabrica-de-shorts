@@ -1,0 +1,80 @@
+{
+ "idea_elegida": "idea-3",
+ "por_que": "Es ciencia cotidiana con tono navideño y no envejece: sirve aunque se publique días después, a diferencia de la idea del solsticio ('hoy es el día más largo'). En B9 se arma como un circuito dibujado con una sola lapicera (fila de focos, flecha de corriente, filamento cortado, puente) y complementa el video de los pájaros en los cables. La idea-1 la usa otro video.",
+ "titulo": "Por qué antes se quemaba un foquito y se apagaba todo el arbolito",
+ "narracion": "Antes, si se quemaba un solo foquito del arbolito, se apagaba toda la tira. ¿Por qué ahora no? Las tiras viejas estaban conectadas en serie. La corriente tenía un solo camino, que pasaba por cada foco. Si un filamento se cortaba, el camino se abría y se apagaban todos. La solución: un alambrecito en cada foco, debajo del filamento, cubierto con una capa aislante. Cuando el filamento se quema, el calor derrite esa capa y el alambre hace de puente. La corriente lo cruza y el resto sigue prendido. Y los LED, cuando fallan, suelen quedar en cortocircuito: la corriente sigue de largo. Eso sí: en muchas tiras, si sacás un foquito, se apagan todos igual. ¿Te tocó revisar foco por foco?",
+ "beats": [
+  {
+   "id": "b1",
+   "parte": "gancho",
+   "texto": "Antes, si se quemaba un solo foquito del arbolito, se apagaba toda la tira. ¿Por qué ahora no?",
+   "idea_visual": "Una línea horizontal con cinco focos dibujados en fila, todos con rayitos de luz. La lapicera tacha un foco y borra los rayitos de todos. Signo de pregunta arriba."
+  },
+  {
+   "id": "b2",
+   "parte": "desarrollo",
+   "texto": "Las tiras viejas estaban conectadas en serie.",
+   "idea_visual": "La lapicera traza un único cable que entra y sale de cada foco en fila, de un enchufe simple a la izquierda hasta el final. Rótulo: 'en serie'."
+  },
+  {
+   "id": "b3",
+   "parte": "desarrollo",
+   "texto": "La corriente tenía un solo camino, que pasaba por cada foco.",
+   "idea_visual": "Una flecha recorre el cable y pasa por adentro de cada foco, uno por uno. Zoom a un foco: el filamento como un resorte de trazo simple."
+  },
+  {
+   "id": "b4",
+   "parte": "desarrollo",
+   "texto": "Si un filamento se cortaba, el camino se abría y se apagaban todos.",
+   "idea_visual": "El filamento de un foco se dibuja partido en dos con un huequito; la flecha se frena ahí con una X; los rayitos de todos los focos desaparecen."
+  },
+  {
+   "id": "b5",
+   "parte": "desarrollo",
+   "texto": "La solución: un alambrecito en cada foco, debajo del filamento, cubierto con una capa aislante.",
+   "idea_visual": "Corte de un foco grande: el filamento arriba y, debajo, un alambrecito en espiral dibujado con contorno doble (la capa aislante). Rótulo: 'puente'."
+  },
+  {
+   "id": "b6",
+   "parte": "desarrollo",
+   "texto": "Cuando el filamento se quema, el calor derrite esa capa y el alambre hace de puente.",
+   "idea_visual": "El filamento se parte, el contorno doble se borra y la flecha se desvía por el alambre debajo."
+  },
+  {
+   "id": "b7",
+   "parte": "desarrollo",
+   "texto": "La corriente lo cruza y el resto sigue prendido.",
+   "idea_visual": "Vuelta a la fila de focos: uno queda apagado con su puente marcado, la flecha lo cruza y los demás recuperan sus rayitos."
+  },
+  {
+   "id": "b8",
+   "parte": "desarrollo",
+   "texto": "Y los LED, cuando fallan, suelen quedar en cortocircuito: la corriente sigue de largo.",
+   "idea_visual": "Un foco se transforma en el símbolo de un LED (triángulo con rayita); al fallar, la lapicera traza una línea recta que lo atraviesa y la flecha sigue de largo."
+  },
+  {
+   "id": "b9",
+   "parte": "cierre",
+   "texto": "Eso sí: en muchas tiras, si sacás un foquito, se apagan todos igual. ¿Te tocó revisar foco por foco?",
+   "idea_visual": "La fila completa; un foco se levanta de su lugar y deja un hueco en el cable; los rayitos de todos se apagan. La lapicera escribe '¿foco por foco?'."
+  }
+ ],
+ "palabras": 122,
+ "duracion_estimada_s": 49,
+ "fuentes": [
+  "https://www.energy.gov/node/997476",
+  "https://patents.google.com/patent/US6533437",
+  "https://patents.google.com/patent/US7342327"
+ ],
+ "caption": "Antes se quemaba un foquito y se apagaba todo el arbolito. ¿Por qué ahora no? Un alambrecito escondido. ¿Te tocó revisar foco por foco?",
+ "hashtags": [
+  "#navidad",
+  "#arbolito",
+  "#electricidad",
+  "#porque",
+  "#sabiasque",
+  "#curiosidades"
+ ],
+ "creditos": [],
+ "verificacion": "1) Las tiras viejas estaban en serie y si se quemaba un foco se apagaba toda la tira: energy.gov ('It used to be that when one bulb went out, the entire series would go out'); patente US7342327 ('when a single bulb fails to illuminate... the whole string fails to light'). 2) En serie la corriente tiene un solo camino y el filamento cortado abre el circuito: energy.gov ('creates an open circuit'); US6533437 ('breaking the series circuit'). 3) Shunt: alambrecito enrollado debajo del filamento con una capa aislante: energy.gov ('small wires wrapped beneath the filament'); US6533437 ('conducting material with an insulating coating'). 4) Mientras el filamento está sano la corriente pasa por él; al quemarse, el calor derrite la capa y el shunt conduce, y el resto sigue prendido: energy.gov (heat melts the coating, current flows through the shunt); US6533437 (insulación se quema y el shunt hace bypass). 5) Los LED al fallar suelen quedar en cortocircuito y no usan shunt: energy.gov ('typically short circuits, creating a path of lesser resistance'); dicho con 'suelen'. 6) Sacar un foco de su lugar corta el camino al filamento y al shunt y se apaga la serie: US6533437 ('the current path to both the shunt and filament are broken'); suavizado con 'en muchas tiras' porque depende del modelo. Sin instrucciones de reparación ni manipulación de cables enchufados."
+}
