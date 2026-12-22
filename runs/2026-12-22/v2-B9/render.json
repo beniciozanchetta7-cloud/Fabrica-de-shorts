@@ -1,0 +1,24 @@
+{
+  "video": "v2-B9",
+  "fecha": "2026-12-22",
+  "estilo": "B9",
+  "estado": "ok",
+  "motivo": "Render y mezcla completos; chequeo de lapicera única en pass.",
+  "salida": "output/final.mp4",
+  "duracion_s": 47.5,
+  "cuadros": 1140,
+  "resolucion": "1080x1920",
+  "fps": 24,
+  "codecs": "h264 + aac",
+  "tamano_bytes": 1862492,
+  "sonoridad_lufs": -14.0,
+  "musica": "ninguna (user_waived)",
+  "chequeos": [
+    {"nombre": "render_b9.py sheet qa/sheet-render.png", "resultado": "ok (hoja revisada)"},
+    {"nombre": "b9_check_stroke_schedule.py qa/strokes.json", "resultado": "pass", "trazos": 402, "pico_simultaneo": 1, "solapamientos": 0, "reporte": "qa/stroke-schedule-review.json"},
+    {"nombre": "render_b9.py video", "resultado": "ok", "archivo": "output/v2-B9.picture.mp4"},
+    {"nombre": "mix_b9.py", "resultado": "ok", "lufs": -14.0},
+    {"nombre": "ffprobe", "resultado": "ok 1080x1920 24fps 47.5s"}
+  ],
+  "vueltas_correccion": 0
+}

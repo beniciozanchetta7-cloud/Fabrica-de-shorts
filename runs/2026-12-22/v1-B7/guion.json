@@ -1,0 +1,78 @@
+{
+ "idea_elegida": "idea-1",
+ "por_que": "Es la idea asignada y la mejor puntuada (8,5): historia navideña breve con giro, como Noche de Paz y la tregua de 1914, que el usuario aprueba. Para B7 tiene dos escenarios teatrales claros (trineo del siglo diecinueve y cápsula en órbita) y un remate. Se enfoca en la canción, no en la misión, para no repetir el Apolo 8.",
+ "titulo": "Jingle Bells no era de Navidad… y sonó en el espacio",
+ "narracion": "La canción más navideña del mundo no dice ni una vez la palabra Navidad. Y un día sonó en el espacio. Es de mil ochocientos cincuenta y siete y habla de paseos en trineo, nada más. Con los años quedó pegada a las fiestas. En diciembre de mil novecientos sesenta y cinco, Stafford y Schirra orbitan la Tierra en la Gemini seis. Stafford avisa por radio: veo un satélite que parece hacernos señas. Era una broma: insinuaba que era Papá Noel. Sacan una armónica chiquita y unos cascabeles, y tocan Jingle Bells. Fue la primera vez que se tocaron instrumentos en el espacio. Desde la Tierra les dijeron: ¡son tremendos! Una canción de trineos terminó en órbita. ¿Qué instrumento te llevarías al espacio?",
+ "beats": [
+  {
+   "id": "b1",
+   "parte": "gancho",
+   "texto": "La canción más navideña del mundo no dice ni una vez la palabra Navidad. Y un día sonó en el espacio.",
+   "idea_visual": "Telón pixel que se abre: un cascabel dorado en el centro del escenario; cartel 'NAVIDAD' tachado. El cascabel sube y el fondo pasa a cielo negro con estrellas."
+  },
+  {
+   "id": "b2",
+   "parte": "desarrollo",
+   "texto": "Es de mil ochocientos cincuenta y siete y habla de paseos en trineo, nada más.",
+   "idea_visual": "Escena siglo XIX: nieve pixel, un caballo tirando de un trineo abierto con un stickman de galera. Cartel '1857'."
+  },
+  {
+   "id": "b3",
+   "parte": "desarrollo",
+   "texto": "Con los años quedó pegada a las fiestas.",
+   "idea_visual": "Cartel 'JINGLE BELLS'; aparecen guirnaldas y un arbolito pixel alrededor del trineo."
+  },
+  {
+   "id": "b4",
+   "parte": "desarrollo",
+   "texto": "En diciembre de mil novecientos sesenta y cinco, Stafford y Schirra orbitan la Tierra en la Gemini seis.",
+   "idea_visual": "Cambio de escenario: cápsula cónica genérica orbitando una Tierra pixel. Dos personajes con traje blanco y carteles con sus nombres. Cartel 'Dic. 1965'."
+  },
+  {
+   "id": "b5",
+   "parte": "desarrollo",
+   "texto": "Stafford avisa por radio: veo un satélite que parece hacernos señas.",
+   "idea_visual": "Stafford con el micrófono, globo de diálogo. Por la ventanilla cruza una silueta con trineo; en una mesa de control de misión, un stickman se rasca la cabeza."
+  },
+  {
+   "id": "b6",
+   "parte": "desarrollo",
+   "texto": "Era una broma: insinuaba que era Papá Noel.",
+   "idea_visual": "Zoom a la silueta: un Papá Noel pixel saluda con la mano. Schirra se tapa la risa."
+  },
+  {
+   "id": "b7",
+   "parte": "desarrollo",
+   "texto": "Sacan una armónica chiquita y unos cascabeles, y tocan Jingle Bells.",
+   "idea_visual": "Schirra sopla una armónica genérica (sin marca) y Stafford sacude cascabeles; notas pixel flotando en gravedad cero."
+  },
+  {
+   "id": "b8",
+   "parte": "desarrollo",
+   "texto": "Fue la primera vez que se tocaron instrumentos en el espacio. Desde la Tierra les dijeron: ¡son tremendos!",
+   "idea_visual": "Cartel 'PRIMEROS INSTRUMENTOS EN EL ESPACIO'. En control de misión, el stickman se ríe con el auricular puesto; globo '¡Son tremendos!'."
+  },
+  {
+   "id": "b9",
+   "parte": "cierre",
+   "texto": "Una canción de trineos terminó en órbita. ¿Qué instrumento te llevarías al espacio?",
+   "idea_visual": "Split: el trineo de 1857 a la izquierda y la cápsula a la derecha, los dos con el mismo cascabel. Signo de pregunta pixel con una armónica y una guitarra."
+  }
+ ],
+ "palabras": 123,
+ "duracion_estimada_s": 49,
+ "fuentes": [
+  "https://www.smithsonianmag.com/smithsonian-institution/sixty-years-ago-when-instruments-were-played-in-space-for-the-first-time-it-was-jingle-bells-all-the-way-180987851/",
+  "https://www.history.com/articles/8-things-you-may-not-know-about-jingle-bells"
+ ],
+ "caption": "Jingle Bells no nombra la Navidad… y en 1965 dos astronautas la tocaron en órbita. ¿Qué instrumento te llevarías al espacio?",
+ "hashtags": [
+  "#sabiasque",
+  "#navidad",
+  "#jinglebells",
+  "#espacio",
+  "#historia"
+ ],
+ "creditos": [],
+ "verificacion": "1) La letra no menciona la Navidad ni ninguna fiesta: History.com (y Snopes en ideas.json). 2) Publicada en 1857 (como 'The One Horse Open Sleigh'), sobre paseos en trineo: History.com. 3) 'Quedó pegada a las fiestas' es formulación general, sin fecha. 4) Diciembre de 1965, Gemini 6-A con Tom Stafford y Wally Schirra en órbita (se dice 'Gemini seis' para que se lea bien): Smithsonian. 5) Stafford por radio: 'un objeto, parece un satélite... parece que quiere hacer señas' (parafraseado): Smithsonian. 6) La broma insinuaba un ovni piloteado por Papá Noel: Smithsonian. 7) Una armónica chica y cascabeles, llevados entre sus objetos personales, y tocaron Jingle Bells: Smithsonian (también History.com: Schirra armónica, Stafford cascabeles). No se nombra la marca. 8) 'Primera vez que se tocaron instrumentos en el espacio': título del artículo del Smithsonian (formulación pedida por tendencias). NO se dice 'primera canción en el espacio' (Guinness 404) ni 'escrita para Acción de Gracias' (discutido). 9) Respuesta del capcom Elliot See: 'You're too much', traducido '¡son tremendos!': Smithsonian. No se usa el dato de la donación al museo por largo."
+}

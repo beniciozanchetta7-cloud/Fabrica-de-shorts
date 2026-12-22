@@ -1,0 +1,24 @@
+{
+ "veredicto": "SI",
+ "bloqueantes": [],
+ "menores": [
+  "Gancho (0-2 s): mientras la voz dice 'ojos dorados' el ojo se resalta con un círculo ROJO; el rótulo 'sol + dorado' llega recién a ~2,5 s. Por un instante se puede leer 'ojos rojos'. No confunde una vez que aparecen los rótulos.",
+  "Dorado y azul se distinguen solo por rótulos escritos (sol/copo/luna, 'dorado'/'azul'), por regla de la paleta B9. El cambio se entiende igual gracias al arrastre del marcador 'reflejo' sobre la escala dorado→azul (28,14-28,94 s, justo en 'dorado'-'azul.'), pero en el cierre los dos ojos son idénticos salvo por el rótulo.",
+  "El espejo (tapetum) se dibuja en rojo en la escena de verano ('En verano es dorado'); el rojo es color de énfasis de la plantilla, pero puede chocar con la palabra 'dorado'.",
+  "Subtítulos: trazo fino gris claro, cap ~39 px de 1920; se leen en una línea y dentro de márgenes, pero son delgados para un celular con brillo bajo. El punto final se ve como un punto medio ('noche·', 'azul·').",
+  "Arranques de escena con lienzo casi vacío (p. ej. ~15,5 s solo el copo, ~19,5 s 'espej' a medio escribir) durante ~0,5 s: propio del estilo de trazo único, no es cuadro vacío."
+ ],
+ "no_verificado": [
+  "Escucha a 1× (dicción de la voz Eric, naturalidad, volumen de los efectos frente a la voz): el agente no puede escuchar; lo hace el usuario en el portal.",
+  "Ritmo perceptual de la lapicera a velocidad real: revisado solo por hojas de cuadros cada 0,5 s y cuadros sueltos.",
+  "Lectura directa de las fuentes (PubMed 24174115, National Geographic): no se abrieron en esta revisión; los datos se contrastaron con la verificación de guion.json y con lo conocido del estudio Stokkan et al. 2013 (Proc. R. Soc. B)."
+ ],
+ "chequeos": {
+  "formato": "1080x1920 (9:16), 24 fps, 47,5 s, h264 + aac 48 kHz estéreo",
+  "audio": "pico -1,4 dBFS, sin saturación; silencios < -45 dB entre frases (0,6-0,85 s) y al final (45,7-47,5 s) → sin música de fondo, como se pidió",
+  "sincronia": "retina 8,9 s ↔ rótulo 'retina'; noche 11,0 s ↔ luna; dorado 12,9 s ↔ sol+dorado; rebote ↔ 3 flechas rojas hacia afuera; presión 21,1 s ↔ flechas; juntas 25,9 s ↔ caja apretada; 'dorado a azul' 28,2-29,4 s ↔ arrastre del marcador; atrapa 32,7 s ↔ puntos rojos en retina; penumbra 34,3 s ↔ pino y luna; borroso 37,4 s ↔ contorno doble; nítido/oscuridad 43,9/45,1 s ↔ flechas y rótulos",
+  "datos": "Coinciden con Stokkan et al. 2013: el cambio está en el tapetum lucidum detrás de la retina (no en el iris); dorado en verano refleja la mayor parte de la luz hacia afuera; azul en invierno refleja menos hacia afuera, más sensibilidad y menos nitidez; la presión intraocular que comprime las fibras de colágeno es la explicación propuesta y se dice 'los científicos creen'. Sin cifras. Calendario con 4 meses tachados = 'meses casi sin sol', razonable para el Ártico.",
+  "lapicera_unica": "stroke-schedule-review.json: pass, pico simultáneo 1, sin solapamientos (informe del director, no re-ejecutado)"
+ },
+ "resumen_para_el_usuario": "El video se entiende y está bien sincronizado: el paso de dorado a azul se ve con el marcador 'reflejo' que se arrastra sobre una escala justo cuando la voz lo dice, aunque la tinta sea negra y roja. Los datos coinciden con el estudio y la explicación de la presión aparece como hipótesis. Te queda escucharlo a 1× y fijarte si los subtítulos grises finos se leen bien en tu celular."
+}

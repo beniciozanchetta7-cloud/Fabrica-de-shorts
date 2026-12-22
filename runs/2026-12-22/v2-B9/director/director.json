@@ -1,0 +1,273 @@
+{
+ "video": "v2",
+ "fecha": "2026-12-22",
+ "estilo": "B9",
+ "estado": "listo_para_render",
+ "titulo": "Los renos cambian el color de los ojos en invierno",
+ "por_que_estilo": "Asignado por el orquestador (contexto.json: v2 → B9). Encaja: es un \"por qué pasa X\" que se explica como diagrama dibujado con una sola lapicera (corte del ojo, rayo que entra y rebota, fibras separadas vs. apretadas, calendario del invierno ártico). El arrastre real del marcador \"reflejo\" sobre la escala dorado→azul es el cambio de color del guion.",
+ "formato": {
+  "ratio": "9:16",
+  "lienzo_logico": [
+   360,
+   640
+  ],
+  "escala": 3,
+  "salida": [
+   1080,
+   1920
+  ],
+  "fps": 24,
+  "duracion_s": 47.5,
+  "cuadros": 1140,
+  "fin_voz_s": 46.068,
+  "gramatica_visual": "sin cambios respecto de la plantilla B9 aprobada: una sola lapicera global por lienzo, Hershey futural con tildes propias, tinta negra/rojo/gris, subtítulo gris y=478 cap 13, ancho máx 320, UI de arrastre de la plantilla; cortes limpios, final en lienzo blanco completo sin fundido. El dorado y el azul NO se pintan (la paleta no se cambia): se nombran con rótulos escritos, sol/copo/luna y la escala dorado—azul."
+ },
+ "escenas": [
+  {
+   "id": "reno",
+   "inicio": 0.0,
+   "fin": 7.6,
+   "lapicera": [
+    -0.06,
+    7.19
+   ],
+   "ritmo": "x1.00",
+   "arrastres": [],
+   "voz": "Los renos tienen los ojos dorados en verano y azules en invierno. Y no es un filtro: cambia un espejo escondido en el ojo.",
+   "accion": "Cabeza de reno de perfil en un solo contorno, ojo con brillo rojo; sol + \"dorado\" y copo + \"azul\"; \"filtro\" tachado con X roja; flecha roja del ojo a \"espejo\"."
+  },
+  {
+   "id": "corte",
+   "inicio": 7.6,
+   "fin": 15.4,
+   "lapicera": [
+    7.54,
+    14.82
+   ],
+   "ritmo": "x1.00",
+   "arrastres": [],
+   "voz": "Está detrás de la retina y devuelve la luz para ver de noche. En verano es dorado y rebota mucha luz hacia afuera.",
+   "accion": "Corte del ojo (globo, córnea, lente, nervio); espejo rojo detrás de la retina gris con rótulos y guías; rayo que entra hasta el espejo y vuelve a cruzar; luna (noche); sol + \"dorado\"; tres flechas rojas que rebotan hacia afuera."
+  },
+  {
+   "id": "artico",
+   "inicio": 15.4,
+   "fin": 19.3,
+   "lapicera": [
+    15.34,
+    19.1
+   ],
+   "ritmo": "x1.14",
+   "arrastres": [],
+   "voz": "Pero en el invierno del Ártico hay meses casi sin sol.",
+   "accion": "Copo y \"Ártico\"; calendario 4x3 con 4 meses tachados en rojo; horizonte y medio sol rojo que apenas asoma."
+  },
+  {
+   "id": "fibras",
+   "inicio": 19.3,
+   "fin": 29.6,
+   "lapicera": [
+    19.24,
+    27.85
+   ],
+   "ritmo": "x1.14",
+   "arrastres": [
+    {
+     "gid": "reflejo",
+     "t0": 28.14,
+     "t1": 28.94,
+     "dx": 220,
+     "dy": 0,
+     "also": [
+      "lbl-reflejo"
+     ]
+    }
+   ],
+   "voz": "Los científicos creen que la presión del ojo aprieta las fibras del espejo. Las fibras quedan más juntas y el reflejo cambia de dorado a azul.",
+   "accion": "\"espejo\" de cerca: caja con 6 fibras separadas; flechas rojas de presión arriba y abajo; flecha a una caja con las fibras juntas (\"juntas\"); escala dorado—azul; marcador \"reflejo\" que se ARRASTRA (selección, cursor, movimiento continuo 220 px, suelta) de dorado a azul."
+  },
+  {
+   "id": "penumbra",
+   "inicio": 29.6,
+   "fin": 38.3,
+   "lapicera": [
+    29.54,
+    37.85
+   ],
+   "ritmo": "x1.00",
+   "arrastres": [],
+   "voz": "El azul deja escapar menos luz: el ojo atrapa más y ve mejor en la penumbra. El precio: ve todo un poco más borroso.",
+   "accion": "Corte del ojo con espejo \"azul\"; rayo que entra y uno solo, fino y gris, que sale; 4 puntos rojos sobre la retina (\"atrapa\"); horizonte, luna, pino y ojito con línea de mirada (\"penumbra\"); contorno gris doble del pino y \"borroso\"."
+  },
+  {
+   "id": "cierre",
+   "inicio": 38.3,
+   "fin": 47.5,
+   "lapicera": [
+    38.24,
+    45.92
+   ],
+   "ritmo": "x1.00",
+   "arrastres": [],
+   "voz": "Dorado para el verano, azul para la noche larga. ¿Vos qué elegirías: ver nítido o ver en la oscuridad?",
+   "accion": "Dos ojos de frente: sol + \"dorado\" y luna + \"noche larga\" + \"azul\"; \"?\" rojo entre ambos; flechas a \"nítido\" y \"oscuridad\". Final en lienzo blanco completo, sin fundido."
+  }
+ ],
+ "arrastres_editor": "1 arrastre real con significado (escena fibras): el marcador rojo \"reflejo\" (círculo + rótulo) se selecciona y se mueve 220 px en continuo sobre la escala, de \"dorado\" a \"azul\", en \"de dorado a azul\"; la lapicera se detiene durante la operación.",
+ "subtitulos": {
+  "cantidad": 26,
+  "una_linea": true,
+  "ancho_max_logico": 300,
+  "limite": 320,
+  "alineados_a": "audio/words.json (palabras exactas de la voz; build_caps verifica igualdad)",
+  "fin_ultimo_s": 46.8
+ },
+ "voz": {
+  "nombre": "Eric",
+  "proveedor": "elevenlabs",
+  "modelo": "eleven_multilingual_v2",
+  "voice_id": "cjVigY5qzO86Huf0OWal",
+  "duracion_s": 46.068,
+  "archivo": "audio/narration.wav",
+  "alineacion": "elevenlabs with-timestamps (alineación por caracteres)",
+  "eleccion": "Asignada por el pedido (Eric). Una sola llamada a tools/voz.py --voz Eric, sin fallos (intentos_fallidos vacío); 127/127 palabras. Distinta de la última del historial (Puck, 12-21 v1-B9). Se corrigió en runs/historial-voces.json la ruta de salida (\"audio\" → \"runs/2026-12-22/v2-B9/audio\").",
+  "credito": "Narración: voz \"Eric\" de ElevenLabs (eleven_multilingual_v2), generada para este video con el cupo gratis"
+ },
+ "musica": {
+  "estado": "user_waived",
+  "evidencia": "docs/evidencia/usuario-sin-musica.md",
+  "sha256_evidencia": "6d89135333294aa97e21c9dfb1ba2c2e541a5c072036ac53d276c6eeb9bea3a6",
+  "nota": "mix_b9.py no acepta pista de música"
+ },
+ "efectos": {
+  "origen": "Biblioteca de la skill ya exportada, copiada de runs/2026-12-21/v1-B9/sfx/biblioteca a sfx/biblioteca/ (CREDITS.md, audio-selection.json, evidencia y licencias)",
+  "licencia": "CC0-1.0 (Kenney Interface Sounds; atribución no requerida)",
+  "eventos": [
+   {
+    "evento": "brillo",
+    "t": 1.616,
+    "archivo": "glass_002.ogg",
+    "db": -18
+   },
+   {
+    "evento": "x-filtro",
+    "t": 5.085,
+    "archivo": "pluck_001.ogg",
+    "db": -16
+   },
+   {
+    "evento": "flecha-espejo",
+    "t": 6.037,
+    "archivo": "click_002.ogg",
+    "db": -17
+   },
+   {
+    "evento": "espejo",
+    "t": 8.409,
+    "archivo": "click_002.ogg",
+    "db": -17
+   },
+   {
+    "evento": "rayo-in",
+    "t": 10.312,
+    "archivo": "click_002.ogg",
+    "db": -18
+   },
+   {
+    "evento": "rebote",
+    "t": 13.598,
+    "archivo": "glass_002.ogg",
+    "db": -18
+   },
+   {
+    "evento": "x-meses",
+    "t": 17.936,
+    "archivo": "pluck_001.ogg",
+    "db": -17
+   },
+   {
+    "evento": "sol-bajo",
+    "t": 18.868,
+    "archivo": "glass_002.ogg",
+    "db": -19
+   },
+   {
+    "evento": "presion",
+    "t": 21.155,
+    "archivo": "pluck_001.ogg",
+    "db": -17
+   },
+   {
+    "evento": "fibras-b",
+    "t": 23.115,
+    "archivo": "click_002.ogg",
+    "db": -18
+   },
+   {
+    "evento": "grab-reflejo",
+    "t": 28.139,
+    "archivo": "click_002.ogg",
+    "db": -14
+   },
+   {
+    "evento": "drop-reflejo",
+    "t": 28.939,
+    "archivo": "drop_002.ogg",
+    "db": -13
+   },
+   {
+    "evento": "espejo5",
+    "t": 30.506,
+    "archivo": "click_002.ogg",
+    "db": -17
+   },
+   {
+    "evento": "atrapa",
+    "t": 32.693,
+    "archivo": "glass_002.ogg",
+    "db": -17
+   },
+   {
+    "evento": "pino-doble",
+    "t": 36.671,
+    "archivo": "pluck_001.ogg",
+    "db": -17
+   },
+   {
+    "evento": "lbl-q6",
+    "t": 42.468,
+    "archivo": "glass_002.ogg",
+    "db": -17
+   }
+  ]
+ },
+ "creditos_texto": "Voz: Eric (ElevenLabs). Efectos: Kenney (kenney.nl), CC0.",
+ "imagenes_generadas": "ninguna",
+ "fuentes_guion": [
+  "https://pubmed.ncbi.nlm.nih.gov/24174115/",
+  "https://www.nationalgeographic.com/science/article/why-are-reindeer-eyes-golden-in-summer-but-blue-in-winter"
+ ],
+ "codigo": {
+  "carpeta": "director/",
+  "copiado_de": "plantillas/B9/",
+  "cambios": [
+   "render_b9.py: DUR 47.5, escenas/textos/tiempos y 26 subtítulos nuevos; helpers locales spline(), sun(), flake(), moon(), eye_front(), eye_section(), fibers(), pine(), reindeer_head() con las mismas primitivas; drag(..., also=) para mover el rótulo con su marcador y volcado de horarios con -v (como el B9 del 21/12); se quitaron tv()/snow_marks() de la muestra",
+   "mix_b9.py: loudnorm de dos pasadas como el B9 del 21/12, eventos de efectos nuevos, sin entrada de música"
+  ],
+  "lib": "HersheyFonts sin cambios"
+ },
+ "para_render": [
+  "cd /home/user/Fabrica-de-shorts/runs/2026-12-22/v2-B9 && mkdir -p output",
+  "python3 director/render_b9.py sheet qa/sheet-render.png",
+  "python3 director/render_b9.py strokes qa/strokes.json && python3 ../../../vendor/skill/scripts/b9_check_stroke_schedule.py $PWD/qa/strokes.json --report $PWD/qa/stroke-schedule-review.json",
+  "python3 director/render_b9.py video output/v2-B9.picture.mp4",
+  "python3 director/mix_b9.py output/v2-B9.picture.mp4 output/final.mp4   # sin música; deja audio/mezcla.wav"
+ ],
+ "qa_director": "Chequeo de una lapicera: pass (402 trazos, pico 1, 0 solapamientos; qa/stroke-schedule-review.json). Hoja qa/sheet.png y cuadros del MP4 de prueba (qa/cuadros-mp4.png) revisados a mano: todo dentro de la zona segura, rótulos sin pisarse, arrastre con selección/cursor visibles. Prueba completa de render+mezcla: qa/preview.mp4 1080x1920, 24 fps, 47.5 s, -14.0 LUFS, pico -1.4 dBFS. No se hizo escucha a 1x ni revisión del revisor.",
+ "pendiente": [
+  "Render final y mezcla (agente de render); qa/preview.mp4 es solo prueba del director",
+  "Revisión a velocidad real con sonido; revisor B9",
+  "Riesgo de lectura: el dorado/azul no tiene color propio (paleta B9 fija negro/rojo/gris); el cambio se cuenta con rótulos, escala y arrastre. Que el revisor confirme que se entiende.",
+  "Menores: algunos dibujos llegan 0.4–0.6 s después de su palabra (rayo de \"devuelve\" ~11.1 s, \"?\" del cierre ~42.5 s, ojo azul ~40.1 s); la escena artico y fibras corren a x1.14; el rótulo \"dorado\" de la escala se escribe antes de \"reflejo\" (en \"más juntas\")."
+ ]
+}

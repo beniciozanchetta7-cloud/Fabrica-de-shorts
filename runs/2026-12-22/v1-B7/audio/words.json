@@ -1,0 +1,743 @@
+{
+  "words": [
+    {
+      "word": "La",
+      "start": 0.0,
+      "end": 0.4,
+      "matched": true
+    },
+    {
+      "word": "canción",
+      "start": 0.4,
+      "end": 0.72,
+      "matched": true
+    },
+    {
+      "word": "más",
+      "start": 0.72,
+      "end": 1.28,
+      "matched": true
+    },
+    {
+      "word": "navideña",
+      "start": 1.28,
+      "end": 1.86,
+      "matched": true
+    },
+    {
+      "word": "del",
+      "start": 1.86,
+      "end": 2.04,
+      "matched": true
+    },
+    {
+      "word": "mundo",
+      "start": 2.04,
+      "end": 2.34,
+      "matched": true
+    },
+    {
+      "word": "no",
+      "start": 2.34,
+      "end": 2.7,
+      "matched": true
+    },
+    {
+      "word": "dice",
+      "start": 2.7,
+      "end": 2.98,
+      "matched": true
+    },
+    {
+      "word": "ni",
+      "start": 2.98,
+      "end": 3.3,
+      "matched": true
+    },
+    {
+      "word": "una",
+      "start": 3.3,
+      "end": 3.52,
+      "matched": true
+    },
+    {
+      "word": "vez",
+      "start": 3.52,
+      "end": 3.78,
+      "matched": true
+    },
+    {
+      "word": "la",
+      "start": 3.78,
+      "end": 3.96,
+      "matched": true
+    },
+    {
+      "word": "palabra",
+      "start": 3.96,
+      "end": 4.22,
+      "matched": true
+    },
+    {
+      "word": "Navidad.",
+      "start": 4.22,
+      "end": 4.74,
+      "matched": true
+    },
+    {
+      "word": "Y",
+      "start": 5.1,
+      "end": 5.3,
+      "matched": true
+    },
+    {
+      "word": "un",
+      "start": 5.3,
+      "end": 5.48,
+      "matched": true
+    },
+    {
+      "word": "día",
+      "start": 5.48,
+      "end": 5.76,
+      "matched": true
+    },
+    {
+      "word": "sonó",
+      "start": 5.76,
+      "end": 6.38,
+      "matched": true
+    },
+    {
+      "word": "en",
+      "start": 6.38,
+      "end": 6.52,
+      "matched": true
+    },
+    {
+      "word": "el",
+      "start": 6.52,
+      "end": 6.64,
+      "matched": true
+    },
+    {
+      "word": "espacio.",
+      "start": 6.64,
+      "end": 7.12,
+      "matched": true
+    },
+    {
+      "word": "Es",
+      "start": 7.88,
+      "end": 8.08,
+      "matched": true
+    },
+    {
+      "word": "de",
+      "start": 8.08,
+      "end": 8.22,
+      "matched": true
+    },
+    {
+      "word": "mil",
+      "start": 8.22,
+      "end": 8.44,
+      "matched": true
+    },
+    {
+      "word": "ochocientos",
+      "start": 8.44,
+      "end": 9.1,
+      "matched": true
+    },
+    {
+      "word": "cincuenta",
+      "start": 9.1,
+      "end": 9.46,
+      "matched": true
+    },
+    {
+      "word": "y",
+      "start": 9.46,
+      "end": 9.58,
+      "matched": true
+    },
+    {
+      "word": "siete",
+      "start": 9.58,
+      "end": 9.84,
+      "matched": true
+    },
+    {
+      "word": "y",
+      "start": 9.84,
+      "end": 10.26,
+      "matched": true
+    },
+    {
+      "word": "habla",
+      "start": 10.26,
+      "end": 10.42,
+      "matched": true
+    },
+    {
+      "word": "de",
+      "start": 10.42,
+      "end": 10.58,
+      "matched": true
+    },
+    {
+      "word": "paseos",
+      "start": 10.58,
+      "end": 10.96,
+      "matched": true
+    },
+    {
+      "word": "en",
+      "start": 10.96,
+      "end": 11.14,
+      "matched": true
+    },
+    {
+      "word": "trineo,",
+      "start": 11.14,
+      "end": 11.54,
+      "matched": true
+    },
+    {
+      "word": "nada",
+      "start": 11.78,
+      "end": 11.96,
+      "matched": true
+    },
+    {
+      "word": "más.",
+      "start": 11.96,
+      "end": 12.2,
+      "matched": true
+    },
+    {
+      "word": "Con",
+      "start": 12.7,
+      "end": 12.86,
+      "matched": true
+    },
+    {
+      "word": "los",
+      "start": 12.86,
+      "end": 13.02,
+      "matched": true
+    },
+    {
+      "word": "años",
+      "start": 13.02,
+      "end": 13.32,
+      "matched": true
+    },
+    {
+      "word": "quedó",
+      "start": 13.32,
+      "end": 13.7,
+      "matched": true
+    },
+    {
+      "word": "pegada",
+      "start": 13.7,
+      "end": 14.24,
+      "matched": true
+    },
+    {
+      "word": "a",
+      "start": 14.24,
+      "end": 14.4,
+      "matched": true
+    },
+    {
+      "word": "las",
+      "start": 14.4,
+      "end": 14.54,
+      "matched": true
+    },
+    {
+      "word": "fiestas.",
+      "start": 14.54,
+      "end": 14.94,
+      "matched": true
+    },
+    {
+      "word": "En",
+      "start": 15.62,
+      "end": 15.78,
+      "matched": true
+    },
+    {
+      "word": "diciembre",
+      "start": 15.78,
+      "end": 16.18,
+      "matched": true
+    },
+    {
+      "word": "de",
+      "start": 16.18,
+      "end": 16.34,
+      "matched": true
+    },
+    {
+      "word": "mil",
+      "start": 16.34,
+      "end": 16.56,
+      "matched": true
+    },
+    {
+      "word": "novecientos",
+      "start": 16.56,
+      "end": 17.16,
+      "matched": true
+    },
+    {
+      "word": "sesenta",
+      "start": 17.16,
+      "end": 17.5,
+      "matched": true
+    },
+    {
+      "word": "y",
+      "start": 17.5,
+      "end": 17.58,
+      "matched": true
+    },
+    {
+      "word": "cinco,",
+      "start": 17.58,
+      "end": 17.86,
+      "matched": true
+    },
+    {
+      "word": "Stafford",
+      "start": 18.16,
+      "end": 18.72,
+      "matched": true
+    },
+    {
+      "word": "y",
+      "start": 18.72,
+      "end": 18.96,
+      "matched": true
+    },
+    {
+      "word": "Schirra",
+      "start": 18.96,
+      "end": 19.34,
+      "matched": true
+    },
+    {
+      "word": "orbitan",
+      "start": 19.34,
+      "end": 19.96,
+      "matched": true
+    },
+    {
+      "word": "la",
+      "start": 19.96,
+      "end": 20.1,
+      "matched": true
+    },
+    {
+      "word": "Tierra",
+      "start": 20.1,
+      "end": 20.46,
+      "matched": true
+    },
+    {
+      "word": "en",
+      "start": 20.46,
+      "end": 20.62,
+      "matched": true
+    },
+    {
+      "word": "la",
+      "start": 20.62,
+      "end": 20.74,
+      "matched": true
+    },
+    {
+      "word": "Gemini",
+      "start": 20.74,
+      "end": 21.14,
+      "matched": true
+    },
+    {
+      "word": "seis.",
+      "start": 21.14,
+      "end": 21.4,
+      "matched": true
+    },
+    {
+      "word": "Stafford",
+      "start": 21.96,
+      "end": 22.46,
+      "matched": true
+    },
+    {
+      "word": "avisa",
+      "start": 22.46,
+      "end": 22.74,
+      "matched": true
+    },
+    {
+      "word": "por",
+      "start": 22.74,
+      "end": 22.92,
+      "matched": true
+    },
+    {
+      "word": "radio:",
+      "start": 22.92,
+      "end": 23.2,
+      "matched": true
+    },
+    {
+      "word": "veo",
+      "start": 23.2,
+      "end": 23.8,
+      "matched": false
+    },
+    {
+      "word": "un",
+      "start": 23.8,
+      "end": 24.02,
+      "matched": true
+    },
+    {
+      "word": "satélite",
+      "start": 24.02,
+      "end": 24.56,
+      "matched": true
+    },
+    {
+      "word": "que",
+      "start": 24.56,
+      "end": 24.74,
+      "matched": true
+    },
+    {
+      "word": "parece",
+      "start": 24.74,
+      "end": 25.02,
+      "matched": true
+    },
+    {
+      "word": "hacernos",
+      "start": 25.02,
+      "end": 25.5,
+      "matched": true
+    },
+    {
+      "word": "señas.",
+      "start": 25.5,
+      "end": 25.94,
+      "matched": true
+    },
+    {
+      "word": "Era",
+      "start": 26.5,
+      "end": 26.72,
+      "matched": true
+    },
+    {
+      "word": "una",
+      "start": 26.72,
+      "end": 26.94,
+      "matched": true
+    },
+    {
+      "word": "broma:",
+      "start": 26.94,
+      "end": 27.24,
+      "matched": true
+    },
+    {
+      "word": "insinuaba",
+      "start": 27.62,
+      "end": 28.14,
+      "matched": true
+    },
+    {
+      "word": "que",
+      "start": 28.14,
+      "end": 28.32,
+      "matched": true
+    },
+    {
+      "word": "era",
+      "start": 28.32,
+      "end": 28.48,
+      "matched": true
+    },
+    {
+      "word": "Papá",
+      "start": 28.48,
+      "end": 28.78,
+      "matched": true
+    },
+    {
+      "word": "Noel.",
+      "start": 28.78,
+      "end": 28.96,
+      "matched": true
+    },
+    {
+      "word": "Sacan",
+      "start": 28.96,
+      "end": 30.12,
+      "matched": true
+    },
+    {
+      "word": "una",
+      "start": 30.12,
+      "end": 30.26,
+      "matched": true
+    },
+    {
+      "word": "armónica",
+      "start": 30.26,
+      "end": 30.78,
+      "matched": true
+    },
+    {
+      "word": "chiquita",
+      "start": 30.78,
+      "end": 31.26,
+      "matched": true
+    },
+    {
+      "word": "y",
+      "start": 31.26,
+      "end": 31.4,
+      "matched": true
+    },
+    {
+      "word": "unos",
+      "start": 31.4,
+      "end": 31.54,
+      "matched": true
+    },
+    {
+      "word": "cascabeles,",
+      "start": 31.54,
+      "end": 32.12,
+      "matched": true
+    },
+    {
+      "word": "y",
+      "start": 32.44,
+      "end": 32.48,
+      "matched": true
+    },
+    {
+      "word": "tocan",
+      "start": 32.48,
+      "end": 32.86,
+      "matched": true
+    },
+    {
+      "word": "Jingle",
+      "start": 32.86,
+      "end": 33.48,
+      "matched": true
+    },
+    {
+      "word": "Bells.",
+      "start": 33.48,
+      "end": 34.28,
+      "matched": true
+    },
+    {
+      "word": "Fue",
+      "start": 34.28,
+      "end": 34.52,
+      "matched": true
+    },
+    {
+      "word": "la",
+      "start": 34.52,
+      "end": 34.64,
+      "matched": true
+    },
+    {
+      "word": "primera",
+      "start": 34.64,
+      "end": 35.0,
+      "matched": true
+    },
+    {
+      "word": "vez",
+      "start": 35.0,
+      "end": 35.26,
+      "matched": true
+    },
+    {
+      "word": "que",
+      "start": 35.26,
+      "end": 35.42,
+      "matched": true
+    },
+    {
+      "word": "se",
+      "start": 35.42,
+      "end": 35.54,
+      "matched": true
+    },
+    {
+      "word": "tocaron",
+      "start": 35.54,
+      "end": 35.92,
+      "matched": true
+    },
+    {
+      "word": "instrumentos",
+      "start": 35.92,
+      "end": 36.62,
+      "matched": true
+    },
+    {
+      "word": "en",
+      "start": 36.62,
+      "end": 36.74,
+      "matched": true
+    },
+    {
+      "word": "el",
+      "start": 36.74,
+      "end": 36.84,
+      "matched": true
+    },
+    {
+      "word": "espacio.",
+      "start": 36.84,
+      "end": 37.22,
+      "matched": true
+    },
+    {
+      "word": "Desde",
+      "start": 37.94,
+      "end": 38.1,
+      "matched": true
+    },
+    {
+      "word": "la",
+      "start": 38.1,
+      "end": 38.3,
+      "matched": true
+    },
+    {
+      "word": "Tierra",
+      "start": 38.3,
+      "end": 38.58,
+      "matched": true
+    },
+    {
+      "word": "les",
+      "start": 38.58,
+      "end": 38.76,
+      "matched": true
+    },
+    {
+      "word": "dijeron:",
+      "start": 38.76,
+      "end": 39.14,
+      "matched": true
+    },
+    {
+      "word": "¡son",
+      "start": 39.14,
+      "end": 39.58,
+      "matched": true
+    },
+    {
+      "word": "tremendos!",
+      "start": 39.58,
+      "end": 40.46,
+      "matched": true
+    },
+    {
+      "word": "Una",
+      "start": 41.02,
+      "end": 41.22,
+      "matched": true
+    },
+    {
+      "word": "canción",
+      "start": 41.22,
+      "end": 41.62,
+      "matched": true
+    },
+    {
+      "word": "de",
+      "start": 41.62,
+      "end": 41.8,
+      "matched": true
+    },
+    {
+      "word": "trineos",
+      "start": 41.8,
+      "end": 42.34,
+      "matched": true
+    },
+    {
+      "word": "terminó",
+      "start": 42.34,
+      "end": 43.14,
+      "matched": true
+    },
+    {
+      "word": "en",
+      "start": 43.14,
+      "end": 43.3,
+      "matched": true
+    },
+    {
+      "word": "órbita.",
+      "start": 43.3,
+      "end": 43.76,
+      "matched": true
+    },
+    {
+      "word": "¿Qué",
+      "start": 44.54,
+      "end": 44.64,
+      "matched": true
+    },
+    {
+      "word": "instrumento",
+      "start": 44.64,
+      "end": 45.24,
+      "matched": true
+    },
+    {
+      "word": "te",
+      "start": 45.24,
+      "end": 45.3,
+      "matched": true
+    },
+    {
+      "word": "llevarías",
+      "start": 45.3,
+      "end": 45.7,
+      "matched": true
+    },
+    {
+      "word": "al",
+      "start": 45.7,
+      "end": 45.84,
+      "matched": true
+    },
+    {
+      "word": "espacio?",
+      "start": 45.84,
+      "end": 46.12,
+      "matched": true
+    }
+  ],
+  "method": "whisper small (local) alineado al texto exacto"
+}

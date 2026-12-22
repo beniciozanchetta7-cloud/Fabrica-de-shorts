@@ -1,0 +1,101 @@
+{
+ "fecha": "2026-12-22",
+ "estilos": [
+  "B7",
+  "B9"
+ ],
+ "asignacion": {
+  "v1": "B7",
+  "v2": "B9"
+ },
+ "temas_recientes": [
+  {
+   "id": "2026-12-13-B7",
+   "tema": "En 1914, en el frente occidental, soldados británicos y alemanes hicieron una tregua espontánea: cantaron villancicos, intercambiaron regalos y, según cartas de soldados, hasta jugaron a la pelota. Los altos mandos lo prohibieron y la tregua no se repitió así.",
+   "titulo": "La Navidad en que dos ejércitos enemigos dejaron de disparar",
+   "estado": "subido"
+  },
+  {
+   "id": "2026-12-13-B9",
+   "tema": "Las estaciones no dependen de la distancia al Sol, sino de la inclinación de unos 23,5° del eje terrestre. Por eso en Argentina la Navidad es con calor y el 21 de diciembre de 2026 (17:50 h) empieza el verano, el día más largo del año. Cierre: el perihelio llega a principios de enero y no cambia la estación.",
+   "titulo": "En enero la Tierra está más cerca del Sol… y en Europa es pleno invierno",
+   "estado": "subido"
+  },
+  {
+   "id": "2026-12-16-B3",
+   "tema": "Los copos de nieve casi siempre tienen 6 puntas porque las moléculas de agua se ordenan en anillos hexagonales al congelarse.",
+   "titulo": "Por qué todos los copos de nieve tienen 6 puntas",
+   "estado": "error"
+  },
+  {
+   "id": "2026-12-16-B7",
+   "tema": "El 24 de diciembre de 1818, en Oberndorf (Austria), Joseph Mohr y Franz Gruber estrenaron Noche de Paz con una guitarra y dos voces. Se dice que el órgano estaba roto, pero no hay pruebas.",
+   "titulo": "Noche de Paz se estrenó con una guitarra",
+   "estado": "subido"
+  },
+  {
+   "id": "2026-12-18-B3",
+   "tema": "Los copos de nieve casi siempre tienen 6 puntas porque las moléculas de agua se ordenan en anillos hexagonales al congelarse.",
+   "titulo": "Por qué todos los copos de nieve tienen 6 puntas",
+   "estado": "error"
+  },
+  {
+   "id": "2026-12-18-B9",
+   "tema": "En octubre de 1582, con el calendario gregoriano, al jueves 4 le siguió el viernes 15 en España, Italia y Portugal: diez días que nunca existieron. Gran Bretaña hizo el salto recién en 1752.",
+   "titulo": "Los 10 días que nunca existieron",
+   "estado": "subido"
+  },
+  {
+   "id": "2026-12-19-B7",
+   "tema": "El 17 de diciembre de 1903, en Kitty Hawk, el primer vuelo de los hermanos Wright duró 12 segundos y unos 37 metros, menos que el ala de un avión de pasajeros grande. Ese día hicieron 4 vuelos; el último duró 59 segundos y una ráfaga volcó el avión.",
+   "titulo": "El primer vuelo fue más corto que un ala",
+   "estado": "subido"
+  },
+  {
+   "id": "2026-12-19-B9",
+   "tema": "Un pájaro sobre un solo cable no se electrocuta porque sus dos patas están al mismo voltaje y la corriente no pasa por él; si toca dos cables, o un cable y la tierra, se cierra el circuito.",
+   "titulo": "Por qué los pájaros no se electrocutan en los cables",
+   "estado": "subido"
+  },
+  {
+   "id": "2026-12-20-B3",
+   "tema": "Por qué los copos de nieve casi siempre tienen seis puntas: los puentes de hidrógeno ordenan el hielo en hexágonos y las ramas crecen desde sus seis esquinas.",
+   "titulo": "Por qué todos los copos de nieve tienen 6 puntas",
+   "estado": "subido"
+  },
+  {
+   "id": "2026-12-20-B7",
+   "tema": "El 24 de diciembre de 1968, la tripulación del Apolo 8 (Borman, Lovell y Anders), la primera en orbitar la Luna, vio salir la Tierra en la cuarta vuelta y Anders sacó la famosa foto en color.",
+   "titulo": "La Nochebuena en que la Tierra salió",
+   "estado": "subido"
+  },
+  {
+   "id": "2026-12-21-B3",
+   "tema": "La primera tarjeta de Navidad causó escándalo",
+   "titulo": "La primera tarjeta de Navidad causó escándalo",
+   "estado": "error"
+  },
+  {
+   "id": "2026-12-21-B9",
+   "tema": "Las tiras de luces viejas iban en serie: si un foquito se quemaba, se cortaba el camino y se apagaban todas. Hoy cada foco trae un alambrecito puente con capa aislante que se derrite y deja pasar la corriente.",
+   "titulo": "Por qué antes se quemaba un foquito y se apagaba todo el arbolito",
+   "estado": "subido"
+  },
+  {
+   "id": "muestra-b7",
+   "tema": "La estática de la tele vieja tenía un poco del fondo cósmico de microondas.",
+   "titulo": "La nieve de la tele vieja tenía un pedacito del Big Bang",
+   "estado": "subido"
+  },
+  {
+   "id": "muestra-b9",
+   "tema": "La estática de la tele vieja tenía un poco del fondo cósmico de microondas.",
+   "titulo": "La nieve de la tele vieja tenía un pedacito del Big Bang",
+   "estado": "descartado"
+  }
+ ],
+ "comentarios": [],
+ "notas": [
+  "El 21/12 B3 'primera tarjeta de Navidad' quedó en error por tiempo: se puede retomar otro día en B3, no hoy (no toca B3)."
+ ]
+}

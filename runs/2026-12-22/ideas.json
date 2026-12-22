@@ -1,0 +1,118 @@
+{
+  "fecha": "2026-12-22",
+  "fuentes_consultadas": [
+    {"url": "https://ads.tiktok.com/business/creativecenter/inspiration/popular/hashtag/pc/es?countryCode=AR&period=7", "consultado": "2026-12-22", "hallazgo": "No carga datos sin login (solo navegación). Métricas de tendencia: sin dato."},
+    {"url": "https://www.smithsonianmag.com/smithsonian-institution/sixty-years-ago-when-instruments-were-played-in-space-for-the-first-time-it-was-jingle-bells-all-the-way-180987851/", "consultado": "2026-12-22", "hallazgo": "16/12/1965, Gemini 6-A: Stafford reportó un 'satélite' en órbita polar que 'parece querer hacer señas' (broma de Papá Noel) y con Schirra tocaron Jingle Bells con una armónica y cascabeles; los donaron al Museo Nacional del Aire y el Espacio en 1967. El artículo habla de 'primera vez que se tocaron instrumentos en el espacio', no de 'primera canción'."},
+    {"url": "http://www.guinnessworldrecords.com/world-records/105444-first-song-played-in-space", "consultado": "2026-12-22", "hallazgo": "Página 404: el récord 'primera canción tocada en el espacio' ya no se puede verificar ahí. Usar la formulación del Smithsonian."},
+    {"url": "https://www.history.com/articles/8-things-you-may-not-know-about-jingle-bells", "consultado": "2026-12-22", "hallazgo": "La canción de James Pierpont se registró el 16/09/1857 como 'The One Horse Open Sleigh' y se rebautizó en 1859. Que se haya escrito para el Día de Acción de Gracias está discutido por historiadores."},
+    {"url": "https://www.snopes.com/fact-check/jingle-bells-thanksgiving-carol/", "consultado": "2026-12-22", "hallazgo": "Snopes: el origen 'de Acción de Gracias' no está probado; la letra habla de paseos en trineo y no menciona la Navidad."},
+    {"url": "https://pubmed.ncbi.nlm.nih.gov/24174115/", "consultado": "2026-12-22", "hallazgo": "Estudio (Proc. R. Soc. B, 2013, UCL y Noruega): el tapetum lucidum del reno pasa de dorado en verano a azul en invierno; el azul refleja menos luz hacia afuera y aumenta la sensibilidad de la retina, a costa de nitidez."},
+    {"url": "https://www.nationalgeographic.com/science/article/why-are-reindeer-eyes-golden-in-summer-but-blue-in-winter", "consultado": "2026-12-22", "hallazgo": "Divulgación del mismo estudio: la presión dentro del ojo comprime las fibras de colágeno del tapetum y cambia el color que refleja."},
+    {"url": "https://www.pbs.org/wnet/nature/blog/reindeer-fact-sheet", "consultado": "2026-12-22", "hallazgo": "Machos y hembras de reno tienen astas; los machos las pierden a fines de otoño (hacia principios de diciembre) y las hembras las conservan hasta la primavera, después de parir."},
+    {"url": "https://www.livescience.com/32149-are-santas-reindeer-males.html", "consultado": "2026-12-22", "hallazgo": "Si los renos de Papá Noel tienen astas en Nochebuena, probablemente son hembras (o machos castrados). Snopes aclara que es un juego, no un dato sobre renos 'reales' de Papá Noel."},
+    {"url": "https://news.arizona.edu/news/whats-buzz-10-things-you-probably-didnt-know-about-cicadas", "consultado": "2026-12-22", "hallazgo": "Solo cantan los machos, con el tímbalo (membranas que se doblan con músculos); el cuerpo hueco funciona como caja de resonancia; pueden 'transpirar' savia por poros del tórax y seguir activas con calor extremo, cuando muchos depredadores se esconden."},
+    {"url": "https://earthsky.org/earth/why-dont-evergreen-trees-change-drop-leaves", "consultado": "2026-12-22", "hallazgo": "Los pinos conservan las agujas porque la inversión rinde varias temporadas; acumulan crioprotectores (anticongelante); las agujas duran de 2 años (pino blanco) a casi 50 (pino longevo). La nota no menciona la cera."}
+  ],
+  "señales_del_usuario": "Sin comentarios en el portal para hoy. Señales del historial: suben bien las historias navideñas con giro (Noche de Paz, tregua de 1914, Apolo 8) y la ciencia cotidiana tipo 'por qué pasa X' (pájaros en los cables, foquitos del arbolito, copos). 'Muestra B9' (estática de la tele) quedó descartada: evitar explicaciones demasiado abstractas en B9. Temas a no repetir: estaciones/perihelio, copos, Noche de Paz, Apolo 8, 10 días del calendario, foquitos en serie. 'La primera tarjeta de Navidad' queda reservada para B3.",
+  "ideas": [
+    {
+      "id": "idea-1",
+      "titulo": "Jingle Bells no era de Navidad… y terminó sonando en el espacio",
+      "tipo": "historia",
+      "gancho": "La canción más navideña del mundo no dice ni una vez la palabra Navidad… y un día sonó en órbita.",
+      "resumen": "En 1857 James Pierpont registró 'The One Horse Open Sleigh', una canción sobre carreras en trineo que no menciona la Navidad; con los años quedó pegada a las fiestas. Giro: el 16 de diciembre de 1965, en la Gemini 6-A, Stafford avisó por radio que veía un 'satélite' que parecía hacer señas, y con Schirra sacaron una armónica y cascabeles escondidos y tocaron Jingle Bells: fue la primera vez que se tocaron instrumentos en el espacio. Hoy están en el Museo Nacional del Aire y el Espacio.",
+      "por_que_ahora": "Faltan 2-3 días para Navidad; historia breve con giro como Noche de Paz y la tregua de 1914 (subidos). Métricas TikTok: sin dato (Creative Center no carga).",
+      "fuentes_del_dato": [
+        "https://www.smithsonianmag.com/smithsonian-institution/sixty-years-ago-when-instruments-were-played-in-space-for-the-first-time-it-was-jingle-bells-all-the-way-180987851/",
+        "https://www.history.com/articles/8-things-you-may-not-know-about-jingle-bells"
+      ],
+      "hashtags_sugeridos": ["#navidad", "#jinglebells", "#historia", "#espacio", "#sabiasque"],
+      "estilos_que_le_quedan": [
+        {"estilo": "B7", "motivo": "MEJOR: dos escenas teatrales claras (trineo del siglo XIX y cápsula espacial con control de misión alarmado) y un remate musical; el teatro pixel aguanta bien el cambio de 'escenario'."},
+        {"estilo": "B9", "motivo": "Posible: una línea que va de un trineo a una cápsula, pero es más historia que diagrama."}
+      ],
+      "riesgos": "NO decir 'escrita para Acción de Gracias' (está discutido) ni 'primera canción en el espacio' (Guinness ya no lo muestra): decir 'primera vez que se tocaron instrumentos en el espacio'. Es espacio + Navidad como el Apolo 8 (20/12): enfocarlo en la canción, no en la misión. No nombrar la marca de la armónica.",
+      "puntaje": {"gancho": 9, "tendencia": 8, "afinidad_usuario": 9, "facilidad_visual": 8, "total": 8.5}
+    },
+    {
+      "id": "idea-2",
+      "titulo": "Los ojos de los renos cambian de color en invierno",
+      "tipo": "explicacion",
+      "gancho": "Los renos tienen ojos dorados en verano… y azules en invierno. Y no es un filtro.",
+      "resumen": "Detrás de la retina, el reno tiene un 'espejo' (el tapetum lucidum) que devuelve la luz para ver mejor en la oscuridad. En el invierno ártico, con meses casi sin sol, la presión dentro del ojo aprieta las fibras de ese espejo y cambia el color que refleja: de dorado a azul. Así atrapa más luz y ve mejor en la penumbra, aunque con menos nitidez.",
+      "por_que_ahora": "Los renos son ícono navideño; ciencia de 'por qué pasa X' como los copos y los pájaros en los cables (subidos). Métricas TikTok: sin dato.",
+      "fuentes_del_dato": [
+        "https://pubmed.ncbi.nlm.nih.gov/24174115/",
+        "https://www.nationalgeographic.com/science/article/why-are-reindeer-eyes-golden-in-summer-but-blue-in-winter"
+      ],
+      "hashtags_sugeridos": ["#renos", "#navidad", "#ciencia", "#animales", "#sabiasque"],
+      "estilos_que_le_quedan": [
+        {"estilo": "B9", "motivo": "MEJOR: corte del ojo dibujado con un trazo, rayos de luz que rebotan en el 'espejo', fibras que se aprietan y el color que cambia: diagrama concreto, nada abstracto."},
+        {"estilo": "B7", "motivo": "Funciona como escena de reno en el ártico día/noche, pero se pierde el diagrama interno."}
+      ],
+      "riesgos": "Precisión: el mecanismo de presión es la explicación propuesta por los investigadores; decir 'los científicos creen que'. Mostrar color solo en el reflejo (el iris no cambia). No usar fotos reales de ojos de reno.",
+      "puntaje": {"gancho": 9, "tendencia": 7, "afinidad_usuario": 8, "facilidad_visual": 8, "total": 8.0}
+    },
+    {
+      "id": "idea-3",
+      "titulo": "Los renos de Papá Noel probablemente son hembras",
+      "tipo": "curiosidad",
+      "gancho": "Si los renos de Papá Noel tienen cuernos en Nochebuena… casi seguro son hembras.",
+      "resumen": "En los renos, machos y hembras tienen astas. Los machos las pierden después de la época de celo, a fines de otoño, más o menos a principios de diciembre. Las hembras las conservan todo el invierno, hasta parir en primavera, porque les sirven para defender la comida. Conclusión: un reno con astas el 24 de diciembre probablemente es hembra.",
+      "por_que_ahora": "Nochebuena en 2 días; curiosidad navideña corta y compartible. Métricas TikTok: sin dato.",
+      "fuentes_del_dato": [
+        "https://www.pbs.org/wnet/nature/blog/reindeer-fact-sheet",
+        "https://www.livescience.com/32149-are-santas-reindeer-males.html"
+      ],
+      "hashtags_sugeridos": ["#renos", "#papanoel", "#navidad", "#curiosidades", "#sabiasque"],
+      "estilos_que_le_quedan": [
+        {"estilo": "B7", "motivo": "MEJOR: gag teatral con el trineo, renos que van perdiendo astas en escena y un 'giro' al final."},
+        {"estilo": "B9", "motivo": "Línea de tiempo del año con astas que aparecen y caen por sexo: claro pero menos gracioso."}
+      ],
+      "riesgos": "Es un juego sobre personajes de ficción: aclararlo con humor y usar 'probablemente' (también podrían ser machos castrados, que las conservan más). Las fechas de caída varían (noviembre a mediados de diciembre). No hacerla la misma noche que idea-2 (dos de renos).",
+      "puntaje": {"gancho": 8, "tendencia": 8, "afinidad_usuario": 7, "facilidad_visual": 8, "total": 7.75}
+    },
+    {
+      "id": "idea-4",
+      "titulo": "Por qué las chicharras cantan cuando más calor hace",
+      "tipo": "explicacion",
+      "gancho": "Cuanto más calor hace, más fuerte gritan las chicharras. ¿Por qué justo cuando nadie aguanta?",
+      "resumen": "Solo cantan los machos, para conseguir pareja, con el tímbalo: unas membranas que doblan con músculos cientos de veces por segundo, y el cuerpo hueco funciona como la caja de una guitarra. Son de sangre fría, así que necesitan calor para mover esos músculos. Y tienen un truco: 'transpiran' savia por poros del tórax para refrescarse y seguir activas cuando los pájaros que las cazan se esconden del sol.",
+      "por_que_ahora": "Arrancó el verano austral (21/12) y la chicharra es 'el sonido' de la Navidad con calor en Argentina; tema estacional que no envejece en una semana. Métricas TikTok: sin dato.",
+      "fuentes_del_dato": [
+        "https://news.arizona.edu/news/whats-buzz-10-things-you-probably-didnt-know-about-cicadas"
+      ],
+      "hashtags_sugeridos": ["#chicharras", "#verano", "#ciencia", "#porque", "#sabiasque"],
+      "estilos_que_le_quedan": [
+        {"estilo": "B9", "motivo": "MEJOR: corte del cuerpo con el tímbalo como una lata que se abolla y vuelve, ondas de sonido saliendo de la 'caja de guitarra' y un termómetro."},
+        {"estilo": "B7", "motivo": "Escena de siesta de verano con una chicharra 'en concierto' y un stickman que no puede dormir."}
+      ],
+      "riesgos": "Una sola fuente fuerte: no dar decibeles ni temperaturas exactas (las cifras varían por especie y fuente). Evitar decir que 'cantan para enfriarse'. Mantener 'cientos de veces por segundo' sin número preciso.",
+      "puntaje": {"gancho": 8, "tendencia": 7, "afinidad_usuario": 8, "facilidad_visual": 8, "total": 7.75}
+    },
+    {
+      "id": "idea-5",
+      "titulo": "Por qué el pino de Navidad no pierde las hojas",
+      "tipo": "explicacion",
+      "gancho": "En invierno casi todos los árboles se quedan pelados. El pino no. ¿Qué tiene de especial?",
+      "resumen": "Las agujas del pino son hojas finitas que fabrican su propio anticongelante (crioprotectores) para que el agua de sus células no se congele, y sus ramas flexibles dejan resbalar la nieve. Como hacer hojas cuesta caro, el pino las conserva varios años en vez de renovarlas cada otoño: de 2 años en algunos pinos a casi 50 en el pino longevo. Igual se le caen de a poco.",
+      "por_que_ahora": "Semana de arbolitos; ciencia cotidiana navideña. Sobrante de ayer, reverificado. Métricas TikTok: sin dato.",
+      "fuentes_del_dato": [
+        "https://earthsky.org/earth/why-dont-evergreen-trees-change-drop-leaves"
+      ],
+      "hashtags_sugeridos": ["#navidad", "#arbolitodenavidad", "#naturaleza", "#ciencia", "#sabiasque"],
+      "estilos_que_le_quedan": [
+        {"estilo": "B9", "motivo": "Comparación lado a lado: hoja ancha vs. aguja, gota con 'anticongelante', nieve que resbala por la rama."},
+        {"estilo": "B7", "motivo": "Árbol pelado tiritando junto a un pino tranquilo; funciona pero es menos narrativo."}
+      ],
+      "riesgos": "No decir 'nunca pierde las hojas'. La fuente reverificada no menciona la cera: no usar ese dato. En Argentina la Navidad es en verano: plantearlo 'en invierno', sin fecha. Gancho algo más débil que el resto.",
+      "puntaje": {"gancho": 7, "tendencia": 7, "afinidad_usuario": 7, "facilidad_visual": 8, "total": 7.25}
+    }
+  ],
+  "descartadas": [
+    {"tema": "La primera tarjeta de Navidad", "motivo": "Reservada para B3 (no toca hoy)."},
+    {"tema": "Jingle Bells se escribió para Acción de Gracias", "motivo": "Origen discutido por historiadores (Snopes, History.com); se usa solo lo verificable dentro de idea-1."},
+    {"tema": "Jingle Bells como 'primera canción tocada en el espacio' (formulación de ayer)", "motivo": "La página de Guinness da 404; se reformula como 'primera vez que se tocaron instrumentos en el espacio' (Smithsonian)."},
+    {"tema": "Estaciones / por qué en Navidad hace calor en Argentina", "motivo": "Repite el video del 13/12."}
+  ]
+}

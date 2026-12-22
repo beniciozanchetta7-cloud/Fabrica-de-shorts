@@ -1,0 +1,85 @@
+{
+ "idea_elegida": "idea-2",
+ "por_que": "Asignada para v2-B9 y señalada por tendencias como la mejor para B9: es un diagrama concreto (corte del ojo, rayos que rebotan, fibras que se aprietan, color que cambia), lejos de lo abstracto que hizo fallar la muestra B9. Es ciencia tipo 'por qué pasa X' con ícono navideño, que viene funcionando. La idea-3 también es de renos y no conviene el mismo día.",
+ "titulo": "Los renos cambian el color de los ojos en invierno",
+ "narracion": "Los renos tienen los ojos dorados en verano y azules en invierno. Y no es un filtro: cambia un espejo escondido en el ojo. Está detrás de la retina y devuelve la luz para ver de noche. En verano es dorado y rebota mucha luz hacia afuera. Pero en el invierno del Ártico hay meses casi sin sol. Los científicos creen que la presión del ojo aprieta las fibras del espejo. Las fibras quedan más juntas y el reflejo cambia de dorado a azul. El azul deja escapar menos luz: el ojo atrapa más y ve mejor en la penumbra. El precio: ve todo un poco más borroso. Dorado para el verano, azul para la noche larga. ¿Vos qué elegirías: ver nítido o ver en la oscuridad?",
+ "beats": [
+  {
+   "id": "b1",
+   "parte": "gancho",
+   "texto": "Los renos tienen los ojos dorados en verano y azules en invierno.",
+   "idea_visual": "Cabeza de reno de perfil en un solo trazo; un sol y un copo a los lados; el reflejo del ojo pasa de dorado a azul."
+  },
+  {
+   "id": "b2",
+   "parte": "desarrollo",
+   "texto": "Y no es un filtro: cambia un espejo escondido en el ojo.",
+   "idea_visual": "La línea entra al ojo y dibuja un corte simple: lente, retina y una capa detrás marcada como 'espejo'."
+  },
+  {
+   "id": "b3",
+   "parte": "desarrollo",
+   "texto": "Está detrás de la retina y devuelve la luz para ver de noche.",
+   "idea_visual": "Rayo de luz que entra, cruza la retina, rebota en el espejo y vuelve a cruzarla."
+  },
+  {
+   "id": "b4",
+   "parte": "desarrollo",
+   "texto": "En verano es dorado y rebota mucha luz hacia afuera.",
+   "idea_visual": "Espejo dorado; varias flechas de luz que salen de nuevo del ojo."
+  },
+  {
+   "id": "b5",
+   "parte": "desarrollo",
+   "texto": "Pero en el invierno del Ártico hay meses casi sin sol.",
+   "idea_visual": "Calendario con meses tachados y un sol que apenas asoma sobre el horizonte."
+  },
+  {
+   "id": "b6",
+   "parte": "desarrollo",
+   "texto": "Los científicos creen que la presión del ojo aprieta las fibras del espejo.",
+   "idea_visual": "Zoom al espejo: fibras como líneas paralelas; flechas de presión que las juntan."
+  },
+  {
+   "id": "b7",
+   "parte": "desarrollo",
+   "texto": "Las fibras quedan más juntas y el reflejo cambia de dorado a azul.",
+   "idea_visual": "Las líneas se apretan y el color del reflejo vira a azul."
+  },
+  {
+   "id": "b8",
+   "parte": "desarrollo",
+   "texto": "El azul deja escapar menos luz: el ojo atrapa más y ve mejor en la penumbra.",
+   "idea_visual": "Menos flechas salen; más quedan adentro, sobre la retina; el reno distingue una silueta en la oscuridad."
+  },
+  {
+   "id": "b9",
+   "parte": "desarrollo",
+   "texto": "El precio: ve todo un poco más borroso.",
+   "idea_visual": "La silueta del paisaje se ve con contorno doble o tembloroso."
+  },
+  {
+   "id": "b10",
+   "parte": "cierre",
+   "texto": "Dorado para el verano, azul para la noche larga. ¿Vos qué elegirías: ver nítido o ver en la oscuridad?",
+   "idea_visual": "Dos ojos lado a lado, dorado y azul; signo de pregunta dibujado con la misma línea."
+  }
+ ],
+ "palabras": 127,
+ "duracion_estimada_s": 51,
+ "fuentes": [
+  "https://pubmed.ncbi.nlm.nih.gov/24174115/",
+  "https://www.nationalgeographic.com/science/article/why-are-reindeer-eyes-golden-in-summer-but-blue-in-winter"
+ ],
+ "caption": "Los renos tienen ojos dorados en verano y azules en invierno. ¿Vos qué preferirías: ver nítido o ver en la oscuridad?",
+ "hashtags": [
+  "#renos",
+  "#sabiasque",
+  "#ciencia",
+  "#animales",
+  "#navidad",
+  "#curiosidades"
+ ],
+ "creditos": [],
+ "verificacion": "1) Reflejo dorado en verano y azul en invierno: PubMed 24174115 (Proc. R. Soc. B, 2013) y National Geographic. 2) El cambio está en el tapetum lucidum, capa reflectante detrás de la retina que devuelve la luz para ver en poca luz (no cambia el iris): PubMed 24174115; National Geographic. 3) En verano el dorado refleja mucha luz hacia afuera; el azul refleja menos hacia afuera: PubMed 24174115. 4) Invierno ártico con meses casi sin sol: contexto del estudio (PubMed / National Geographic, resumen de idea-2). 5) Presión dentro del ojo que comprime las fibras de colágeno del tapetum: National Geographic; presentado como 'los científicos creen' por ser la explicación propuesta. 6) Más sensibilidad en penumbra a costa de nitidez: PubMed 24174115. No se usan cifras."
+}
