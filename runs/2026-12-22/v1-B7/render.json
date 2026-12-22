@@ -1,0 +1,49 @@
+{
+ "video": "v1-B7",
+ "fecha": "2026-12-22",
+ "estado": "ok",
+ "motivo": "Técnico OK, init pasa; check pendiente solo por la revisión 1x con sonido, que no se inventa.",
+ "cambio_aplicado": {
+  "musica_quitada": "Se sacó el evento 'tune' (armónica con la melodía de Jingle Bells, 32.6–35.7 s, -20 dB) de EVENTS en director/render_b7.py, por la regla de la fábrica SIN MÚSICA. Como plan_b7.py busca cada evento por id, también se sacó 'tune' de la lista de sfx del beat 'play' (sin eso plan_b7.py falla con KeyError). No se cambió nada más; las notas que se ven y la animación de tocar siguen iguales.",
+  "pista_musica": "ninguna (CON_MUSICA no definido)"
+ },
+ "salida": {
+  "archivo": "output/final.mp4",
+  "sha256": "a7e9ed47c18d839a318b336601ef612ab37af499e4a2de0fe764c5d57279d14f",
+  "duracion_s": 51.958,
+  "tamano_bytes": 4176806,
+  "video": "H.264 1080x1920 24 fps",
+  "audio": "AAC 48 kHz estéreo",
+  "sonoridad_lufs": -14.1,
+  "pico_real_dbtp": -1.8
+ },
+ "chequeos": [
+  {
+   "comando": "python3 director/render_b7.py video output/final.mp4",
+   "resultado": "ok"
+  },
+  {
+   "comando": "python3 director/mix_b7.py output/final.picture.mp4 output/final.mp4",
+   "resultado": "ok, sin música"
+  },
+  {
+   "comando": "python3 director/plan_b7.py",
+   "resultado": "ok"
+  },
+  {
+   "comando": "ffprobe + ebur128",
+   "resultado": "ok: 1080x1920, 24 fps, H.264+AAC, 51.96 s, -14.1 LUFS, pico real -1.8 dBTP"
+  },
+  {
+   "comando": "b7-review.mjs init --out qa/b7-final-v2",
+   "resultado": "ok: technical_status pass (v1 guardado como qa/b7-final-v1-anterior)"
+  },
+  {
+   "comando": "b7-review.mjs check",
+   "resultado": "pendiente: falta revisión real a 1x con sonido (usuario en el portal)"
+  }
+ ],
+ "pendiente": "Revisión a 1x con sonido (usuario en el portal) para completar review.json; el revisor independiente con hojas de cuadros.",
+ "correccion_director": "plan_b7.py: settle, respuesta y acción principal recortados al fin de cada beat, y la anticipación empieza dentro del beat (fallaban hook: settle 5.24 > 5.0, y radio: anticipación antes del corte). La imagen y el sonido no cambiaron; el evento tune sigue fuera.",
+ "correccion_revisor": "Revisor NO (cierre tapaba la cara): recuadro final subido a y=85-116 (cabeza desde y=122), texto crema/dorado con borde dorado; rótulo GEMINI 6 centrado arriba (y=109) y luces abajo, ya no lo tapan las cabezas. Cuadros 47, 48.5, 50 y 51.5 s revisados: la cara se ve entera. Sin tune ni música."
+}

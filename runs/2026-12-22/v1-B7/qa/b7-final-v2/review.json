@@ -1,0 +1,214 @@
+{
+  "schema": 1,
+  "style": "B7",
+  "evidence_sha256": "4ffbdd42c7d4a85a2c068cbfd77d1f11cac5244b6367b8adf75db9fa4249ce5e",
+  "reviewer": {
+    "id": "",
+    "method": "",
+    "independent": false,
+    "limitations": ""
+  },
+  "full_playback": {
+    "status": "pending",
+    "observations": [],
+    "speed": 1,
+    "ranges": []
+  },
+  "full_listening": {
+    "status": "pending",
+    "observations": [],
+    "speed": 1,
+    "ranges": []
+  },
+  "checks": {
+    "reference_match": {
+      "status": "pending",
+      "observations": []
+    },
+    "principal_motion": {
+      "status": "pending",
+      "observations": []
+    },
+    "geometry_contact": {
+      "status": "pending",
+      "observations": []
+    },
+    "continuity_story": {
+      "status": "pending",
+      "observations": []
+    },
+    "captions_semantics_sync": {
+      "status": "pending",
+      "observations": []
+    },
+    "sound_mix_rights": {
+      "status": "pending",
+      "observations": []
+    },
+    "ending": {
+      "status": "pending",
+      "observations": []
+    }
+  },
+  "audio_rights": [
+    {
+      "id": "narrator",
+      "status": "pending",
+      "source": "",
+      "license_or_permission": "",
+      "attribution": "",
+      "reason": ""
+    },
+    {
+      "id": "ending-keys",
+      "status": "pending",
+      "source": "",
+      "license_or_permission": "",
+      "attribution": "",
+      "reason": ""
+    },
+    {
+      "id": "foley-swish-2",
+      "status": "pending",
+      "source": "",
+      "license_or_permission": "",
+      "attribution": "",
+      "reason": ""
+    },
+    {
+      "id": "foley-swish-3",
+      "status": "pending",
+      "source": "",
+      "license_or_permission": "",
+      "attribution": "",
+      "reason": ""
+    },
+    {
+      "id": "foley-trot",
+      "status": "pending",
+      "source": "",
+      "license_or_permission": "",
+      "attribution": "",
+      "reason": ""
+    },
+    {
+      "id": "foley-threetone1",
+      "status": "pending",
+      "source": "",
+      "license_or_permission": "",
+      "attribution": "",
+      "reason": ""
+    },
+    {
+      "id": "foley-impactsoft-heavy-000",
+      "status": "pending",
+      "source": "",
+      "license_or_permission": "",
+      "attribution": "",
+      "reason": ""
+    },
+    {
+      "id": "foley-impactsoft-medium-000",
+      "status": "pending",
+      "source": "",
+      "license_or_permission": "",
+      "attribution": "",
+      "reason": ""
+    },
+    {
+      "id": "foley-impactwood-light-000",
+      "status": "pending",
+      "source": "",
+      "license_or_permission": "",
+      "attribution": "",
+      "reason": ""
+    },
+    {
+      "id": "foley-click-001",
+      "status": "pending",
+      "source": "",
+      "license_or_permission": "",
+      "attribution": "",
+      "reason": ""
+    },
+    {
+      "id": "foley-glass-002",
+      "status": "pending",
+      "source": "",
+      "license_or_permission": "",
+      "attribution": "",
+      "reason": ""
+    },
+    {
+      "id": "foley-glass-004",
+      "status": "pending",
+      "source": "",
+      "license_or_permission": "",
+      "attribution": "",
+      "reason": ""
+    },
+    {
+      "id": "foley-question-001",
+      "status": "pending",
+      "source": "",
+      "license_or_permission": "",
+      "attribution": "",
+      "reason": ""
+    },
+    {
+      "id": "foley-cloth1",
+      "status": "pending",
+      "source": "",
+      "license_or_permission": "",
+      "attribution": "",
+      "reason": ""
+    },
+    {
+      "id": "foley-cloth2",
+      "status": "pending",
+      "source": "",
+      "license_or_permission": "",
+      "attribution": "",
+      "reason": ""
+    },
+    {
+      "id": "propio-cascabeles-trote",
+      "status": "pending",
+      "source": "",
+      "license_or_permission": "",
+      "attribution": "",
+      "reason": ""
+    },
+    {
+      "id": "propio-cascabeles",
+      "status": "pending",
+      "source": "",
+      "license_or_permission": "",
+      "attribution": "",
+      "reason": ""
+    },
+    {
+      "id": "propio-radio-estatica",
+      "status": "pending",
+      "source": "",
+      "license_or_permission": "",
+      "attribution": "",
+      "reason": ""
+    },
+    {
+      "id": "foley-sfx100v2-loop-machine-02",
+      "status": "pending",
+      "source": "",
+      "license_or_permission": "",
+      "attribution": "",
+      "reason": ""
+    }
+  ],
+  "user_acceptance": {
+    "status": "pending",
+    "required": false,
+    "by": "",
+    "evidence": "",
+    "media_sha256": "a7e9ed47c18d839a318b336601ef612ab37af499e4a2de0fe764c5d57279d14f"
+  }
+}

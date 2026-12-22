@@ -1,15 +1,17 @@
 #!/usr/bin/env python3
-"""Renderer local del proyecto para la muestra B7 (pixel theater, 9:16 nativo).
+"""Renderer B7 (pixel theater, 9:16 nativo) — v1 2026-12-22: Jingle Bells en órbita.
 
-Lienzo lógico 180x320, ampliado 6x con vecino más cercano a 1080x1920, 24 fps.
-Los actores se dibujan en una capa 90x160 ampliada 2x (como la referencia vertical
-aprobada); la escenografía y la letra viven en la grilla de 1 px.
-Usa las primitivas B7 de la skill copiadas en ./lib (sin modificar la skill).
-Una sola lista de eventos (EVENTS) alimenta imagen y sonido.
+Copiado de plantillas/B7/render_b7.py: misma gramática (lienzo 180x320 ampliado 6x con vecino
+más cercano, 24 fps, actores en capa 90x160 ampliada 2x, alfabeto B7 + mapa de tildes, banda de
+subtítulo y=220-242, margen 32). Se reescribieron solo escenas, textos y tiempos.
+Una sola lista de eventos (EVENTS) alimenta imagen y sonido; los tiempos salen de
+audio/words.json (voz Achird). La melodía de la armónica (MELODY) también es compartida
+entre los cuadros (notas, sacudidas) y el audio sintetizado (director/sfx_propios.py).
 
 Uso:
   python3 render_b7.py still T out.png
-  python3 render_b7.py sheet out.png
+  python3 render_b7.py sheet out.png [t1,t2,...]
+  python3 render_b7.py check            (recorre todos los cuadros en memoria)
   python3 render_b7.py video out.mp4
 """
 import json
@@ -32,17 +34,15 @@ from b7_reflective_ending import EndingPlan, key_samples  # noqa: E402
 
 FPS = 24
 W, H, SCALE = 180, 320, 6
-DUR = 51.0
-NFRAMES = int(DUR * FPS)
 FLOOR = 206            # suelo lógico
 AFLOOR = FLOOR / 2     # suelo en la capa de actores (2x)
+HIP_Y = AFLOOR - 16.8
 BAND = (0, 220, 179, 242)
 CAP_Y = 226
 CAP_MARGIN = 32        # ancho máximo 116/180 = 64.4 % (tope 65 %)
 
-# ---------------------------------------------------------------- tipografía
-# Mapa de glifos explícito del proyecto: el alfabeto aprobado de 7 filas, sin
-# cambiar tamaño ni forma, con 2 filas libres arriba para tildes del español.
+# ---------------------------------------------------------------- tipografía (sin cambios de la plantilla)
+
 
 def _pad(rows):
     return ['0' * len(rows[0])] * 2 + list(rows)
@@ -64,16 +64,6 @@ G['Ñ'] = _mark('N', ('01101', '10010'))
 G['Ü'] = _mark('U', ('01010', '00000'))
 G['¿'] = _pad(['00100', '00000', '00100', '01000', '10000', '10001', '01110'])
 G['¡'] = _pad(['1', '0', '1', '1', '1', '1', '1'])
-
-# ---------------------------------------------------------------- paleta
-WALL, WALL_L, WALL_D = '#2b2740', '#38324f', '#221e33'
-FLOORC, FLOOR_L = '#2a2836', '#3a3848'
-WOOD, WOOD_D = '#7a5236', '#553823'
-BEZEL = '#1b1e26'
-NAVY = '#141a28'
-GOLD = '#e7b94c'
-RED = '#c45a4a'
-SNOW = [hex_rgb(c) for c in ('#191c23', '#454a54', '#80858e', '#c3c7cd', '#eceef1')]
 
 
 def clamp(v, a=0.0, b=1.0):
@@ -97,89 +87,220 @@ def lerp2(p, q, u):
     return (lerp(p[0], q[0], u), lerp(p[1], q[1], u))
 
 
+# ---------------------------------------------------------------- palabras de la voz (anclas)
+WORDS = json.loads((RUN / 'audio/words.json').read_text())['words']
+
+
+def _norm(w):
+    import unicodedata
+    w = unicodedata.normalize('NFD', w.lower())
+    return ''.join(c for c in w if c.isalnum() and unicodedata.category(c) != 'Mn')
+
+
+def wi(token, occ=1, after=0):
+    n = 0
+    for i in range(after, len(WORDS)):
+        if _norm(WORDS[i]['word']) == _norm(token):
+            n += 1
+            if n == occ:
+                return i
+    raise SystemExit(f'Palabra no encontrada en la voz: {token!r}')
+
+
+def ts(token, occ=1, after=0):
+    return WORDS[wi(token, occ, after)]['start']
+
+
+def te(token, occ=1, after=0):
+    return WORDS[wi(token, occ, after)]['end']
+
+
+LAST_END = WORDS[-1]['end']
+END_SPEECH = round(LAST_END + 0.45, 2)      # empieza el final tipeado
+DUR = round(END_SPEECH + 5.4, 2)
+NFRAMES = int(DUR * FPS)
+
+_iTREM = wi('tremendos!')
+A = dict(
+    navidena=ts('navideña'), dice=ts('dice'), navidad=ts('Navidad.'), y_un=ts('Y'), sono=ts('sonó'),
+    espacio1=ts('espacio.'), es=ts('Es'), mil1=ts('mil'), siete=ts('siete'), paseos=ts('paseos'), trineo=ts('trineo,'),
+    nada=ts('nada'), con=ts('Con'), anos=ts('años'), pegada=ts('pegada'), fiestas=ts('fiestas.'),
+    en_dic=WORDS[wi('diciembre') - 1]['start'], mil2=ts('mil', 2), stafford=ts('Stafford'), schirra=ts('Schirra'),
+    orbitan=ts('orbitan'), gemini=ts('Gemini'), stafford2=ts('Stafford', 2), avisa=ts('avisa'), radio=ts('radio:'),
+    veo=ts('veo'), satelite=ts('satélite'), que_parece=ts('que', 1, wi('satélite')), hacernos=ts('hacernos'),
+    senas_end=te('señas.'), era=ts('Era'), broma=ts('broma:'), insinuaba=ts('insinuaba'), papa=ts('Papá'),
+    noel_end=te('Noel.'), sacan=max(ts('Sacan'), te('Sacan') - 0.45), armonica=ts('armónica'),
+    cascabeles=ts('cascabeles,'), tocan=ts('tocan'), jingle=ts('Jingle'), fue=ts('Fue'), primera=ts('primera'),
+    instrumentos=ts('instrumentos'), espacio2=ts('espacio.', 2), desde=ts('Desde'), dijeron=ts('dijeron:'),
+    son=ts('¡son'), trem_end=te('tremendos!'), una_c=ts('Una', 1, _iTREM), trineos=ts('trineos'),
+    termino=ts('terminó'), orbita=ts('órbita.'), que_q=ts('¿Qué', 1, _iTREM), instrumento=ts('instrumento'),
+    llevarias=ts('llevarías'),
+)
+
+# ---------------------------------------------------------------- paleta
+SPACE, STAR, STAR_D = '#070a14', '#e8e6d8', '#7c8096'
+OCEAN, OCEAN_L, LAND, CLOUDW, NIGHT = '#2f62b8', '#4f86d6', '#6f8f4e', '#f2f2ee', '#0c1730'
+HULL, HULL_L, HULL_D = '#4a5262', '#6a7488', '#2a303c'
+CABIN, CABIN_D = '#3a4250', '#2c3340'
+PANEL = '#232a36'
+NAVY = '#141a28'
+GOLD, GOLD_D = '#e7b94c', '#b8862e'
+RED, RED_D = '#c45a4a', '#8e3b30'
+GREEN = '#6fbf73'
+WOOD, WOOD_D = '#7a5236', '#553823'
+SNOWC, SNOW_S = '#e9eef4', '#b9c6d8'
+CURTAIN, CURTAIN_D, CURTAIN_L = '#8e2f3a', '#5f1d27', '#b2434f'
+SILVER = '#c9ced6'
+
+# ---------------------------------------------------------------- melodía compartida (imagen + audio)
+# "Jingle Bells" (James Lord Pierpont, 1857; dominio público): estribillo corto.
+BEAT = 0.19
+MELODY = [  # (pulso de inicio, pulsos, frecuencia Hz)
+    (0, 1, 659.26), (1, 1, 659.26), (2, 2, 659.26),
+    (4, 1, 659.26), (5, 1, 659.26), (6, 2, 659.26),
+    (8, 1, 659.26), (9, 1, 783.99), (10, 1.5, 523.25), (11.5, 0.5, 587.33), (12, 4, 659.26),
+]
+TUNE_T0 = round(A['jingle'] - 0.30, 3)
+TUNE_LEN = 16 * BEAT
+NOTE_TIMES = [round(TUNE_T0 + b * BEAT, 3) for b, _, _ in MELODY]
+
 # ---------------------------------------------------------------- guion de eventos
-# Cada evento: id, t (disparo), sfx (archivo), gain (dB). Imagen y sonido leen esto.
+# Cada evento: id, t (disparo), sfx (archivo), gain (dB); 'dur' opcional = loop recortado con fundidos.
+# 'propio/...' = sonido sintetizado por el proyecto (director/sfx_propios.py, en sfx/).
+CLOTH1, CLOTH2 = 'kenney-rpg/cloth1.ogg', 'kenney-rpg/cloth2.ogg'
+SOFT, SOFT_H, WOODL = ('kenney-impact/impactSoft_medium_000.ogg', 'kenney-impact/impactSoft_heavy_000.ogg',
+                       'kenney-impact/impactWood_light_000.ogg')
+POP, SHINE, QUEST = 'kenney-interface/glass_002.ogg', 'kenney-interface/glass_004.ogg', 'kenney-interface/question_001.ogg'
+CLICK, SWITCH, SCRATCH = 'kenney-interface/click_001.ogg', 'kenney-interface/switch_001.ogg', 'kenney-interface/scratch_004.ogg'
+SWISH2, SWISH3 = 'artisticdude-swishes/swish-2.wav', 'artisticdude-swishes/swish-3.wav'
+HUM = 'rubberduck-general-100-2/sfx100v2_loop_machine_02.ogg'
+TROT = 'horse-trotting/Trot.ogg'
+TONE = 'kenney-digital/threeTone1.ogg'
+SNOWSTEP = 'kenney-impact/footstep_snow_000.ogg'
+BELLS = 'propio/cascabeles.wav'
+BELLS_LOOP = 'propio/cascabeles-trote.wav'
+RADIO = 'propio/radio-estatica.wav'
+TUNE = 'propio/armonica-jingle-bells.wav'
+
+T = dict(
+    curtain=0.15, shake1=round(A['navidena'] + 0.02, 3), shake2=round(A['navidena'] + 0.45, 3),
+    cord=round(A['navidad'] - 0.05, 3), flap=round(A['navidad'] + 0.22, 3),
+    release=round(A['y_un'] + 0.15, 3), ring=A['sono'], stars=A['espacio1'],
+    sign1857=round(A['mil1'] + 0.30, 3), stop=round(A['con'] - 0.2, 3), jb_sign=round(A['con'] + 0.12, 3),
+    tree=A['anos'], garland=A['pegada'], star_grab=round(A['pegada'] + 0.25, 3), star_place=A['fiestas'],
+    date=round(A['mil2'] + 0.2, 3), tag_st=A['stafford'], tag_sc=A['schirra'], panel=A['gemini'],
+    mic=round(A['stafford2'] + 0.1, 3), static1=A['radio'], bubble=A['satelite'],
+    speaker=round(A['que_parece'] - 0.05, 3), blip=A['hacernos'],
+    cover=A['broma'], reveal=A['insinuaba'], santa_bells=A['papa'],
+    mic_hang=round(A['sacan'] - 0.2, 3), harm_out=A['armonica'], bells_out=A['cascabeles'],
+    bells_shake=round(A['cascabeles'] + 0.35, 3),
+    banner=A['primera'], icons=A['instrumentos'],
+    talk=A['dijeron'], reply=A['son'], slap1=round(A['son'] + 0.45, 3), slap2=round(A['son'] + 0.85, 3),
+    split_bells=round(A['una_c'] + 0.2, 3), fly=A['termino'], arrive=A['orbita'],
+    qmark=A['que_q'], q_icons=round(A['instrumento'] + 0.1, 3),
+)
+
+SHOTS = [  # id, inicio, fin
+    ('hook', 0.0, round(A['y_un'] - 0.1, 2)),
+    ('rise', round(A['y_un'] - 0.1, 2), round(A['es'] - 0.3, 2)),
+    ('sleigh', round(A['es'] - 0.3, 2), round(A['con'] - 0.25, 2)),
+    ('holiday', round(A['con'] - 0.25, 2), round(A['en_dic'] - 0.3, 2)),
+    ('orbit', round(A['en_dic'] - 0.3, 2), round(A['stafford'] - 0.15, 2)),
+    ('crew', round(A['stafford'] - 0.15, 2), round(A['stafford2'] - 0.15, 2)),
+    ('radio', round(A['stafford2'] - 0.15, 2), round(A['que_parece'] - 0.1, 2)),
+    ('control', round(A['que_parece'] - 0.1, 2), round(A['era'] - 0.15, 2)),
+    ('santa', round(A['era'] - 0.15, 2), round(A['sacan'] - 0.25, 2)),
+    ('play', round(A['sacan'] - 0.25, 2), round(A['fue'] - 0.05, 2)),
+    ('first', round(A['fue'] - 0.05, 2), round(A['desde'] - 0.15, 2)),
+    ('tremendos', round(A['desde'] - 0.15, 2), round(A['una_c'] - 0.15, 2)),
+    ('split', round(A['una_c'] - 0.15, 2), round(A['que_q'] - 0.25, 2)),
+    ('question', round(A['que_q'] - 0.25, 2), END_SPEECH),
+    ('ending', END_SPEECH, DUR),
+]
+SH = {sid: (a, b) for sid, a, b in SHOTS}
+
 EVENTS = [
-    dict(id='tv-power', t=0.60, sfx='kenney-interface/switch_001.ogg', gain=-6),
-    dict(id='snow-on', t=0.62, sfx='STATIC', gain=-20, dur=3.8),
-    dict(id='star-rise', t=2.60, sfx='kenney-interface/glass_002.ogg', gain=-12),
-    dict(id='knob-1', t=5.20, sfx='kenney-interface/click_001.ogg', gain=-6),
-    dict(id='knob-2', t=5.70, sfx='kenney-interface/click_001.ogg', gain=-6),
-    dict(id='knob-3', t=6.20, sfx='kenney-interface/click_001.ogg', gain=-6),
-    dict(id='rain', t=6.95, sfx='STATIC', gain=-17, dur=1.6),
-    dict(id='src-blender', t=10.00, sfx='kenney-interface/glitch_002.ogg', gain=-10),
-    dict(id='src-cloud', t=11.60, sfx='kenney-interface/glitch_002.ogg', gain=-11),
-    dict(id='src-tv', t=12.70, sfx='kenney-interface/glitch_002.ogg', gain=-10),
-    dict(id='far-dot-arrive', t=16.90, sfx='kenney-interface/glass_002.ogg', gain=-9),
-    dict(id='big-bang', t=17.40, sfx='kenney-interface/maximize_006.ogg', gain=-7),
-    dict(id='cmb-forms', t=20.10, sfx='kenney-interface/glass_004.ogg', gain=-14),
-    dict(id='horn-signal', t=25.70, sfx='STATIC', gain=-24, dur=1.4),
-    dict(id='rx-knob-1', t=27.90, sfx='kenney-interface/click_001.ogg', gain=-7),
-    dict(id='rx-knob-2', t=28.60, sfx='kenney-interface/click_001.ogg', gain=-7),
-    dict(id='rx-knob-3', t=29.30, sfx='kenney-interface/click_001.ogg', gain=-7),
-    dict(id='rx-hiss', t=27.40, sfx='STATIC', gain=-26, dur=3.0),
-    dict(id='broom-push', t=30.90, sfx='kenney-interface/scratch_004.ogg', gain=-8),
-    dict(id='pigeon-1', t=31.20, sfx='artisticdude-swishes/swish-2.wav', gain=-9),
-    dict(id='pigeon-2', t=31.45, sfx='artisticdude-swishes/swish-3.wav', gain=-10),
-    dict(id='rx-still', t=32.45, sfx='STATIC', gain=-24, dur=1.9),
-    dict(id='echo-arrive', t=35.90, sfx='kenney-interface/glass_004.ogg', gain=-9),
-    dict(id='jump-land', t=36.60, sfx='kenney-impact/footstep_concrete_001.ogg', gain=-8),
-    dict(id='medal-catch', t=37.70, sfx='kenney-jingles/jingles_NES03.ogg', gain=-13),
-    dict(id='home-snow', t=38.50, sfx='STATIC', gain=-25, dur=11.0),
-    dict(id='dot-glow', t=41.50, sfx='kenney-interface/glass_002.ogg', gain=-12),
-    dict(id='mini-bang', t=42.44, sfx='kenney-interface/maximize_006.ogg', gain=-12),
+    dict(id='curtain-open', t=T['curtain'], sfx=CLOTH1, gain=-9),
+    dict(id='bell-shake-1', t=T['shake1'], sfx=BELLS, gain=-11),
+    dict(id='bell-shake-2', t=T['shake2'], sfx=BELLS, gain=-12),
+    dict(id='cord-pull', t=T['cord'], sfx=CLOTH2, gain=-10),
+    dict(id='x-flap', t=T['flap'], sfx=SOFT_H, gain=-10),
+    dict(id='bell-release', t=T['release'], sfx=SWISH2, gain=-13),
+    dict(id='bell-ring', t=T['ring'], sfx=BELLS, gain=-9),
+    dict(id='stars-on', t=T['stars'], sfx=SHINE, gain=-15),
+    dict(id='hooves', t=SH['sleigh'][0], sfx=TROT, gain=-17, dur=round(T['stop'] + 0.35 - SH['sleigh'][0], 3)),
+    dict(id='sleigh-bells', t=SH['sleigh'][0], sfx=BELLS_LOOP, gain=-22, dur=round(T['stop'] + 0.35 - SH['sleigh'][0], 3)),
+    dict(id='sign-1857', t=T['sign1857'], sfx=SOFT, gain=-8),
+    dict(id='jb-sign', t=T['jb_sign'], sfx=SOFT, gain=-9),
+    dict(id='tree-pop', t=T['tree'], sfx=POP, gain=-11),
+    dict(id='garland-drop', t=T['garland'], sfx=CLOTH1, gain=-13),
+    dict(id='star-place', t=T['star_place'], sfx=SHINE, gain=-12),
+    dict(id='date-stamp', t=T['date'], sfx=SOFT_H, gain=-10),
+    dict(id='hum-1', t=SH['crew'][0], sfx=HUM, gain=-33, dur=round(SH['control'][0] - SH['crew'][0], 3)),
+    dict(id='tag-stafford', t=T['tag_st'], sfx=POP, gain=-15),
+    dict(id='tag-schirra', t=T['tag_sc'], sfx=POP, gain=-15),
+    dict(id='panel-press', t=T['panel'], sfx=CLICK, gain=-9),
+    dict(id='panel-tone', t=round(T['panel'] + 0.06, 3), sfx=TONE, gain=-19),
+    dict(id='mic-grab', t=T['mic'], sfx=CLICK, gain=-10),
+    dict(id='radio-static-1', t=T['static1'], sfx=RADIO, gain=-15),
+    dict(id='bubble-pop', t=T['bubble'], sfx=POP, gain=-16),
+    dict(id='speaker-static', t=T['speaker'], sfx=RADIO, gain=-17),
+    dict(id='screen-blip', t=T['blip'], sfx=TONE, gain=-20),
+    dict(id='hum-2', t=SH['santa'][0], sfx=HUM, gain=-33, dur=round(SH['first'][0] - SH['santa'][0], 3)),
+    dict(id='santa-reveal', t=T['reveal'], sfx=SHINE, gain=-13),
+    dict(id='santa-bells', t=T['santa_bells'], sfx=BELLS, gain=-13),
+    dict(id='mic-hang', t=T['mic_hang'], sfx=CLICK, gain=-11),
+    dict(id='harmonica-out', t=T['harm_out'], sfx=CLOTH1, gain=-12),
+    dict(id='bells-out', t=T['bells_out'], sfx=CLOTH2, gain=-12),
+    dict(id='bells-shake', t=T['bells_shake'], sfx=BELLS, gain=-11),
+    dict(id='banner-drop', t=T['banner'], sfx=SOFT_H, gain=-10),
+    dict(id='icons-pop', t=T['icons'], sfx=POP, gain=-13),
+    dict(id='talk-button', t=T['talk'], sfx=CLICK, gain=-9),
+    dict(id='reply-static', t=T['reply'], sfx=RADIO, gain=-21),
+    dict(id='desk-slap-1', t=T['slap1'], sfx=WOODL, gain=-9),
+    dict(id='desk-slap-2', t=T['slap2'], sfx=WOODL, gain=-11),
+    dict(id='split-hooves', t=SH['split'][0], sfx=TROT, gain=-21, dur=1.9),
+    dict(id='split-bells', t=T['split_bells'], sfx=BELLS, gain=-11),
+    dict(id='bell-fly', t=T['fly'], sfx=SWISH3, gain=-13),
+    dict(id='bell-arrive', t=T['arrive'], sfx=SHINE, gain=-12),
+    dict(id='question-pop', t=T['qmark'], sfx=QUEST, gain=-12),
+    dict(id='question-icons', t=T['q_icons'], sfx=POP, gain=-14),
 ]
 EV = {e['id']: e['t'] for e in EVENTS}
 
-WALK_T, WALK_L = 0.30, 8.5
-A_X0, B_X0, A_T0, B_T0 = -8.75, -24.75, 22.80, 22.95
-for _n in range(1, 7):
-    EVENTS.append(dict(id=f'step-a{_n}', t=round(A_T0 + _n * WALK_T, 3),
-                       sfx=f'kenney-impact/footstep_concrete_00{_n % 2}.ogg', gain=-17))
-    EVENTS.append(dict(id=f'step-b{_n}', t=round(B_T0 + _n * WALK_T, 3),
-                       sfx=f'kenney-impact/footstep_concrete_00{(_n + 1) % 2}.ogg', gain=-19))
-for _n in range(1, 3):
-    EVENTS.append(dict(id=f'home-step{_n}', t=round(38.6 + _n * WALK_T, 3),
-                       sfx=f'kenney-impact/footstep_concrete_00{_n % 2}.ogg', gain=-19))
-
-SHOTS = [  # id, inicio, fin
-    ('tv-on', 0.0, 4.4), ('dial', 4.4, 8.6), ('sources', 8.6, 13.5), ('far', 13.5, 17.2),
-    ('cmb', 17.2, 22.6), ('scientists', 22.6, 27.3), ('receiver', 27.3, 30.4),
-    ('pigeons', 30.4, 32.4), ('still-noise', 32.4, 34.4), ('nobel', 34.4, 38.5),
-    ('return', 38.5, 43.8), ('question', 43.8, 46.0), ('ending', 46.0, 51.0),
-]
-
-# ---------------------------------------------------------------- subtítulos
+# ---------------------------------------------------------------- subtítulos (grupos semánticos cortos)
 CAPTION_GROUPS = [
-    'La nieve de la tele', 'vieja tenía', 'un pedacito', 'del Big Bang.',
-    'Cuando la tele', 'no sintonizaba', 'ningún canal,', 'aparecía', 'esa lluvia gris.',
-    'Casi toda venía', 'de aparatos', 'eléctricos,', 'de la atmósfera', 'y de la propia', 'tele.',
-    'Pero una', 'pequeña parte', 'llegaba de', 'mucho más lejos.',
-    'Era el fondo', 'cósmico', 'de microondas:', 'la luz que dejó', 'el universo', 'recién nacido.',
-    'En los años', 'sesenta,', 'dos científicos', 'la encontraron', 'sin buscarla.',
-    'Su antena captaba', 'un ruido', 'que no podían', 'eliminar.',
-    'Hasta sacaron', 'a unas palomas.', 'El ruido', 'seguía ahí.',
-    'Era el eco', 'del Big Bang,', 'y les valió', 'un Premio Nobel.',
-    'Así que,', 'cada vez que', 'mirabas la nieve', 'de la tele,', 'veías un poquito',
-    'del comienzo', 'de todo.', '¿Llegaste a ver', 'esa lluvia', 'en tu casa?',
+    'La canción más', 'navideña del mundo', 'no dice ni una vez', 'la palabra Navidad.',
+    'Y un día sonó', 'en el espacio.',
+    'Es de mil', 'ochocientos', 'cincuenta y siete', 'y habla de paseos', 'en trineo,', 'nada más.',
+    'Con los años', 'quedó pegada', 'a las fiestas.',
+    'En diciembre', 'de mil novecientos', 'sesenta y cinco,', 'Stafford y Schirra', 'orbitan la Tierra',
+    'en la Gemini seis.',
+    'Stafford avisa', 'por radio:', 'veo un satélite', 'que parece', 'hacernos señas.',
+    'Era una broma:', 'insinuaba', 'que era Papá Noel.',
+    'Sacan una armónica', 'chiquita', 'y unos cascabeles,', 'y tocan', 'Jingle Bells.',
+    'Fue la primera vez', 'que se tocaron', 'instrumentos', 'en el espacio.',
+    'Desde la Tierra', 'les dijeron:', '¡son tremendos!',
+    'Una canción', 'de trineos', 'terminó en órbita.',
+    '¿Qué instrumento', 'te llevarías', 'al espacio?',
 ]
 
 
 def build_captions():
-    words = json.loads((RUN / 'audio/words.json').read_text())['words']
     caps, i = [], 0
     for text in CAPTION_GROUPS:
         n = len(text.split())
-        chunk = words[i:i + n]
+        chunk = WORDS[i:i + n]
         if ' '.join(w['word'] for w in chunk) != text:
             raise SystemExit(f'Subtítulo no coincide con la voz: {text!r} vs {[w["word"] for w in chunk]}')
         start = max(chunk[0]['start'], chunk[0]['end'] - 0.45)
         caps.append(dict(text=text, start=round(start, 3), last_end=chunk[-1]['end']))
         i += n
-    if i != len(words):
+    if i != len(WORDS):
         raise SystemExit('Faltan palabras en los subtítulos')
+    caps[0]['start'] = 0.0
     for k, c in enumerate(caps):
-        c['end'] = caps[k + 1]['start'] if k + 1 < len(caps) else 46.0
+        c['end'] = caps[k + 1]['start'] if k + 1 < len(caps) else END_SPEECH
         c['id'] = f'c{k + 1:02d}'
     return caps
 
@@ -187,23 +308,11 @@ def build_captions():
 CAPTIONS = build_captions()
 
 # ---------------------------------------------------------------- dibujo básico
+_cache = {}
 
 
 def rect(d, box, fill, outline=None):
     d.rectangle(box, fill=fill, outline=outline)
-
-
-def snow(img, box, frame, seed=0, rain=0.0, bright=1.0):
-    x0, y0, x1, y1 = box
-    px = img.load()
-    rng = random.Random(frame * 7919 + seed)
-    for y in range(y0, y1 + 1):
-        for x in range(x0, x1 + 1):
-            v = rng.random() * bright
-            if rain:
-                if (y - frame * 4 + (x * 37) % 11) % 9 < 3:
-                    v = min(0.99, v + 0.45 * rain)
-            px[x, y] = SNOW[min(4, int(v * v * 5.2))]
 
 
 def sparkle(img, x, y, r, col=TEAL):
@@ -213,7 +322,16 @@ def sparkle(img, x, y, r, col=TEAL):
     if r >= 3:
         for dx, dy in ((1, 1), (-1, 1), (1, -1), (-1, -1)):
             px_line(img, x + dx, y + dy, x + dx * (r // 2), y + dy * (r // 2), col)
-    img.putpixel((x, y), hex_rgb(WHITE))
+    if 0 <= x < img.width and 0 <= y < img.height:
+        img.putpixel((x, y), hex_rgb(WHITE))
+
+
+def box_label(d, cx, y, txt, scale=2, col=CREAM, bg=NAVY, edge='#232b3d'):
+    w, h = text_size(txt, scale, G)
+    x0 = int(cx - w / 2)
+    rect(d, (x0 - 5, y - 4, x0 + w + 5, y + h + 3), bg, edge)
+    draw_label(d, (x0, y), txt, col, scale, True, G)
+    return x0, w, h
 
 
 def zoom2(stage, cx, cy):
@@ -223,44 +341,135 @@ def zoom2(stage, cx, cy):
     return stage.crop((x0, y0, x0 + cw, y0 + ch)).resize((W, H), Image.Resampling.NEAREST), (x0, y0)
 
 
+def starfield(img, box, seed=3, drift=0.0, dense=1.0, frame=0):
+    d = ImageDraw.Draw(img)
+    x0, y0, x1, y1 = box
+    rng = random.Random(seed)
+    n = int((x1 - x0) * (y1 - y0) / 90 * dense)
+    for i in range(n):
+        x = x0 + int((rng.randrange(x1 - x0 + 40) - drift) % (x1 - x0 + 1))
+        y = rng.randrange(y0, y1 + 1)
+        bright = rng.random() < 0.3
+        if (frame // 6 + i) % 9:
+            d.point((x, y), fill=STAR if bright else STAR_D)
+
+
+def note(img, x, y, col=CREAM):
+    """Nota musical pixel (corchea): cabeza 3x2, plica y banderín."""
+    d = ImageDraw.Draw(img)
+    x, y = round(x), round(y)
+    rect(d, (x, y, x + 2, y + 1), col)
+    d.line((x + 2, y - 5, x + 2, y), fill=col)
+    d.point((x + 3, y - 5), fill=col)
+    d.point((x + 4, y - 4), fill=col)
+    d.point((x + 1, y + 2), fill=INK)
+    d.point((x + 3, y + 1), fill=INK)
+
+
+def jingle_bell(img, x, y, r=4, ring=0.0):
+    """Cascabel dorado: esfera con ranura y argolla; `ring` dibuja vibración."""
+    d = ImageDraw.Draw(img)
+    x, y = round(x), round(y)
+    px_circle(img, x, y, r, fill=GOLD, outline=INK)
+    d.line((x - r + 2, y + 1, x + r - 2, y + 1), fill=INK)
+    d.point((x, y + 2), fill=INK)
+    d.point((x - r // 2, y - r // 2), fill='#fff0cc')
+    px_circle(img, x, y - r - 1, 1, outline=GOLD_D)
+    if ring > 0:
+        for s in (-1, 1):
+            d.line((x + s * (r + 2), y - 2, x + s * (r + 2), y + 1), fill=CREAM)
+            if ring > 0.5:
+                d.line((x + s * (r + 4), y - 3, x + s * (r + 4), y + 2), fill='#9aa0ab')
+
+
+def harmonica(img, x, y):
+    d = ImageDraw.Draw(img)
+    x, y = round(x), round(y)
+    rect(d, (x - 3, y - 1, x + 3, y + 1), SILVER, INK)
+    for k in (-2, 0, 2):
+        d.point((x + k, y), fill='#545a66')
+
+
+def bell_cluster(img, x, y, frame, shake=0.0):
+    """Tira de cascabeles colgando de la mano (x, y): correa y tres cascabeles chicos."""
+    d = ImageDraw.Draw(img)
+    x, y = round(x), round(y)
+    sx = round(2 * shake * (1 if frame % 2 else -1))
+    d.line((x, y, x + sx, y + 4), fill=WOOD_D)
+    for k, (dx, dy) in enumerate(((-2, 5), (2, 6), (0, 8))):
+        bx, by = x + sx + dx, y + dy
+        rect(d, (bx - 1, by - 1, bx + 1, by + 1), GOLD, INK)
+    if shake > 0.3:
+        d.point((x + sx - 4, y + 4), fill=CREAM)
+        d.point((x + sx + 4, y + 5), fill=CREAM)
+
+
+def guitar(img, x, y):
+    d = ImageDraw.Draw(img)
+    x, y = round(x), round(y)
+    px_circle(img, x, y + 4, 4, fill=WOOD, outline=INK)
+    px_circle(img, x, y - 2, 3, fill=WOOD, outline=INK)
+    d.point((x, y + 3), fill=INK)
+    d.line((x, y - 4, x, y - 14), fill=WOOD_D)
+    rect(d, (x - 1, y - 17, x + 1, y - 14), WOOD_D)
+
+
 # ---------------------------------------------------------------- actores (capa 2x)
 
 
 class Cast:
-    def __init__(self):
-        self.layer = Image.new('RGBA', (W // 2, H // 2), (0, 0, 0, 0))
+    def __init__(self, scale2=True):
+        self.scale2 = scale2
+        size = (W // 2, H // 2) if scale2 else (W, H)
+        self.layer = Image.new('RGBA', size, (0, 0, 0, 0))
         self.d = ImageDraw.Draw(self.layer)
 
     def actor(self, hip, look=1, hands=None, feet=None, lean=0.0, expr='neutral', blink=False,
-              acc='beanie', knees=None):
+              acc='bowtie', knees=None, patch=None):
         if feet is None:
             feet = {'left': (hip[0] - 2, AFLOOR), 'right': (hip[0] + 2, AFLOOR)}
-        p = make_pose(hip, mode='idle', look=look, lean=lean, feet=feet, hand_offsets=hands,
-                      knee_bends=knees)
+        p = make_pose(hip, mode='idle', look=look, lean=lean, feet=feet, hand_offsets=hands, knee_bends=knees)
         draw_actor(self.layer, p, look=look, expression=expr, blink=blink)
-        for side in ('left', 'right'):   # punta del pie hacia donde mira (perfil legible)
-            fx, fy = round(p[side + '_foot'][0]), round(p[side + '_foot'][1])
-            self.d.point((fx + 3 * look, fy), fill=WHITE if side == 'left' else '#c7cbd1')
-        hx, hy = round(p['head'][0]), round(p['head'][1])
         d = self.d
-        if acc == 'beanie':      # gorro de lana turquesa con pompón
-            d.rectangle((hx - 4, hy - 5, hx + 4, hy - 4), fill=TEAL)
-            d.line((hx - 4, hy - 3, hx + 4, hy - 3), fill='#4f9c98')
-            d.point((hx, hy - 6), fill=CREAM)
-        elif acc == 'glasses':   # científica A: anteojos
-            for ex in (-2, 2):
-                d.rectangle((hx + ex - 1 + look, hy - 1, hx + ex + 1 + look, hy + 1), outline=INK)
-            d.line((hx - 4, hy - 4, hx + 3, hy - 4), fill='#6b5a4a')
-        elif acc == 'bowtie':    # científico B: moño rojo y pelo
-            sx, sy = round(p['shoulder'][0]), round(p['shoulder'][1])
+        if acc not in ('tophat', 'santa'):   # sentado en un trineo: los pies quedan tapados
+            for side in ('left', 'right'):   # punta del pie hacia donde mira (perfil legible)
+                fx, fy = round(p[side + '_foot'][0]), round(p[side + '_foot'][1])
+                d.point((fx + 3 * look, fy), fill=WHITE if side == 'left' else '#c7cbd1')
+        hx, hy = round(p['head'][0]), round(p['head'][1])
+        sx, sy = round(p['shoulder'][0]), round(p['shoulder'][1])
+        if acc == 'bowtie':      # presentador del teatro: moño rojo y pelo
             d.point((sx - 1, sy), fill=RED)
             d.point((sx + 1, sy), fill=RED)
-            d.point((sx, sy), fill='#8e3b30')
+            d.point((sx, sy), fill=RED_D)
             d.line((hx - 3, hy - 5, hx + 3, hy - 5), fill=INK)
+        elif acc == 'tophat':    # cochero de 1857: galera negra con cinta roja y bufanda
+            d.line((hx - 5, hy - 5, hx + 5, hy - 5), fill='#15151c')
+            d.rectangle((hx - 3, hy - 10, hx + 3, hy - 6), fill='#15151c')
+            d.line((hx - 3, hy - 7, hx + 3, hy - 7), fill=RED)
+            d.line((sx - 2, sy, sx + 2, sy), fill=RED)
+            d.line((sx - 2 * look, sy + 1, sx - 3 * look, sy + 3), fill=RED)
+        elif acc == 'comms':     # astronauta: gorro de comunicaciones con auricular y parche de color
+            d.rectangle((hx - 4, hy - 5, hx + 4, hy - 4), fill='#e6e0cc')
+            d.line((hx - 3, hy - 6, hx + 3, hy - 6), fill='#e6e0cc')
+            d.rectangle((hx - 5 * look, hy - 1, hx - 5 * look, hy + 1), fill='#30343f')
+            cx, cy = round(lerp(sx, hip[0], 0.3)) + look, round(lerp(sy, hip[1], 0.3))
+            d.rectangle((cx, cy, cx + 1, cy + 1), fill=patch or TEAL)
+        elif acc == 'headset':   # controlador en Tierra: vincha con auricular, micrófono y corbata
+            d.line((hx - 4, hy - 5, hx + 4, hy - 5), fill='#30343f')
+            d.rectangle((hx - 5 * look, hy - 1, hx - 5 * look, hy + 1), fill='#30343f')
+            d.line((hx - 5 * look, hy + 1, hx - 1 * look, hy + 3), fill='#30343f')
+            d.line((sx, sy + 1, sx, sy + 4), fill='#2f5fa8')
+        elif acc == 'santa':     # Papá Noel (escala de lejos): gorro rojo con pompón y barba
+            d.polygon([(hx - 4, hy - 3), (hx + 4, hy - 3), (hx - 3 * look, hy - 8)], fill=RED)
+            d.line((hx - 4, hy - 3, hx + 4, hy - 3), fill=WHITE)
+            d.point((hx - 4 * look, hy - 8), fill=WHITE)
+            for bx, by in ((-2, 3), (-1, 4), (0, 4), (1, 4), (2, 3), (0, 5)):
+                d.point((hx + bx * look + look, hy + by), fill=WHITE)
+            d.line((sx, sy + 3, sx + look, sy + 3), fill=RED)
         return p
 
     def paste(self, stage):
-        big = upscale(self.layer, 2)
+        big = upscale(self.layer, 2) if self.scale2 else self.layer
         out = stage.convert('RGBA')
         out.alpha_composite(big)
         return out.convert('RGB')
@@ -289,698 +498,1040 @@ def blend_hand(a, b, u):
     return (lerp(a[0], b[0], u), lerp(a[1], b[1], u))
 
 
-IDLE_L, IDLE_R = (-2, 14.4), (2, 14.4)
-HIP_Y = AFLOOR - 16.8
-
-
-def walk_state(x0, t, steps, look=1):
-    """Caminata de perfil: pie de apoyo fijo en el mundo, pie libre en arco."""
-    u = clamp(t / WALK_T, 0, steps)
-    k = min(int(math.floor(u)), steps - 1)
-    f = u - k
-    p = lambda n: x0 + look * n * WALK_L
-    sw = lerp(p(k - 1), p(k + 1), ease(f))
-    lift = math.sin(math.pi * f) * 3.0 if u < steps else 0.0
-    if k % 2 == 0:
-        feet = {'left': (sw, AFLOOR - lift), 'right': (p(k), AFLOOR)}
-    else:
-        feet = {'right': (sw, AFLOOR - lift), 'left': (p(k), AFLOOR)}
-    hipx = x0 + look * (u - 0.5) * WALK_L
-    hipy = AFLOOR - 16.0 + 0.6 * abs(math.sin(math.pi * f))
-    s = math.sin(math.pi * u) * (1 if u < steps else 0)
-    hands = {'left': (s * 3, 14.1), 'right': (-s * 3, 14.1)}
-    knees = {'left': -look, 'right': -look}
-    return (hipx, hipy), feet, hands, knees
-
-
-# ---------------------------------------------------------------- sala (planos 1, 2, 3, 11, 12, 13)
-TV = dict(x0=24, y0=126, x1=80, y1=172)
-SCREEN = (30, 133, 64, 165)
-KNOB = (72, 141)
-BUTTON = (72, 157)
-CAB = (20, 172, 86, FLOOR)
-HOME_HIP = (46.0, HIP_Y)       # cadera del actor de casa (capa 2x) = x lógico 92
-HOME_FEET = {'left': (44.0, AFLOOR), 'right': (48.0, AFLOOR)}
-
-_cache = {}
-
-
-def room_bg(night_window=True, kitchen=False):
-    key = ('room', night_window, kitchen)
-    if key in _cache:
-        return _cache[key].copy()
-    img = Image.new('RGB', (W, H), WALL)
-    px = img.load()
-    rng = random.Random(4)
-    for y in range(0, FLOOR):
-        for x in range(W):
-            r = rng.random()
-            if r < 0.035:
-                px[x, y] = hex_rgb(WALL_L)
-            elif r < 0.06:
-                px[x, y] = hex_rgb(WALL_D)
-    d = ImageDraw.Draw(img)
-    # zócalo y piso en baldosas
-    rect(d, (0, FLOOR, W - 1, H - 1), FLOORC)
-    d.line((0, FLOOR, W - 1, FLOOR), fill='#8b8796')
-    for y in (FLOOR + 10, 252, 290):
-        d.line((0, y, W - 1, y), fill=FLOOR_L)
-    for i, x in enumerate(range(-20, W + 40, 34)):
-        d.line((x, FLOOR + 1, x - 10 + (i % 2) * 3, H - 1), fill=FLOOR_L)
-    # ventana nocturna
-    wx0, wy0, wx1, wy1 = 112, 54, 168, 122
-    rect(d, (wx0 - 3, wy0 - 3, wx1 + 3, wy1 + 3), '#4a4362')
-    rect(d, (wx0, wy0, wx1, wy1), '#131a2c')
-    for i in range(14):
-        sx, sy = 114 + (i * 23) % 52, 57 + (i * 17) % 30
-        px[sx, sy] = hex_rgb('#8f94b5' if i % 3 else CREAM)
-    for bx, bh in ((114, 26), (124, 38), (138, 20), (148, 32), (160, 24)):
-        rect(d, (bx, wy1 - bh, bx + 9, wy1), '#1e2438')
-        for wy in range(wy1 - bh + 4, wy1 - 2, 6):
-            if (bx + wy) % 3:
-                d.point((bx + 3, wy), fill='#d8c27a')
-    d.line((140, wy0, 140, wy1), fill='#4a4362')
-    d.line((wx0, 88, wx1, 88), fill='#4a4362')
-    # cuadro
-    rect(d, (16, 40, 60, 74), '#4a4362')
-    rect(d, (19, 43, 57, 71), '#1d1a2c')
-    for i, (a, b) in enumerate(((24, 60), (32, 52), (40, 63), (49, 50))):
-        rect(d, (a, b, a + 3, b + 3), '#c7b27a' if i % 2 else '#d6c48e')
-    # mueble y tele de tubo
-    rect(d, CAB, WOOD_D, INK)
-    d.line((CAB[0] + 2, CAB[1] + 16, CAB[2] - 2, CAB[1] + 16), fill='#3f2a1a')
-    rect(d, (TV['x0'], TV['y0'], TV['x1'], TV['y1']), WOOD, INK)
-    d.line((TV['x0'] + 1, TV['y0'] + 1, TV['x1'] - 1, TV['y0'] + 1), fill='#9a6e4a')
-    rect(d, (SCREEN[0] - 3, SCREEN[1] - 3, SCREEN[2] + 3, SCREEN[3] + 3), BEZEL)
-    d.line((52, TV['y0'], 40, 104), fill='#c7cbd2')
-    d.line((54, TV['y0'], 68, 106), fill='#c7cbd2')
-    d.point((40, 104), fill=WHITE)
-    d.point((68, 106), fill=WHITE)
-    rect(d, (69, 150, 76, 152), '#3b2818')  # rejilla
-    if kitchen:
-        rect(d, (132, 178, 176, FLOOR), '#5d6b7a', INK)
-        d.line((133, 179, 175, 179), fill='#8a98a8')
-        rect(d, (134, 184, 174, 204), '#4b5866')
-    _cache[key] = img
-    return img.copy()
-
-
-def draw_tv_dynamic(img, frame, t, on_at, knob_angle=0.0, rain=0.0, channel=None, shake=0,
-                    pressed=False):
-    d = ImageDraw.Draw(img)
-    if shake:
-        off = shake if frame % 2 else -shake
-        region = img.crop((TV['x0'] - 2, TV['y0'] - 24, TV['x1'] + 2, TV['y1']))
-        img.paste(Image.new('RGB', region.size, WALL), (TV['x0'] - 2, TV['y0'] - 24))
-        img.paste(region, (TV['x0'] - 2 + off, TV['y0'] - 24))
-    if t < on_at:
-        rect(d, SCREEN, '#14171d')
-        d.point((SCREEN[0] + 4, SCREEN[1] + 3), fill='#3b4150')
-    else:
-        u = seg(t, on_at, on_at + 0.25)
-        if u < 1:
-            mid = (SCREEN[1] + SCREEN[3]) // 2
-            hh = max(0, int((SCREEN[3] - SCREEN[1]) / 2 * ease(u)))
-            rect(d, SCREEN, '#14171d')
-            rect(d, (SCREEN[0], mid - hh, SCREEN[2], mid + hh + 1), '#c3c7cd')
-            if hh > 2:
-                snow(img, (SCREEN[0], mid - hh + 1, SCREEN[2], mid + hh), frame)
-        else:
-            snow(img, SCREEN, frame, rain=rain)
-        if channel:
-            draw_label(d, (SCREEN[0] + 2, SCREEN[1] + 2), channel, TEAL, 1, True, G)
-    kx, ky = KNOB
-    px_circle(img, kx, ky, 4, fill='#b9b2a2', outline=INK)
-    px_line(img, kx, ky, round(kx + 3 * math.sin(knob_angle)), round(ky - 3 * math.cos(knob_angle)), INK)
-    bx, by = BUTTON
-    rect(d, (bx - 3, by - 1 + (1 if pressed else 0), bx + 3, by + 2), '#d0574a' if t < on_at else TEAL, INK)
-
-
-def home_actor(cast, t, look=-1, hands=None, lean=0.0, expr='neutral', blink=False, hip=HOME_HIP,
-               feet=None):
-    return cast.actor(hip, look=look, hands=hands, feet=feet or HOME_FEET, lean=lean, expr=expr,
-                      blink=blink, acc='beanie')
+def hand_xy(p, side, k=2):
+    return (p[side + '_hand'][0] * k, p[side + '_hand'][1] * k)
 
 
 def blink_at(t, base=0.37):
     return (t * 0.53 + base) % 3.1 < 0.12
 
 
-def shot_tv_on(t, frame):
-    img = room_bg()
-    on = EV['tv-power']
-    btn = reach(HOME_HIP, -1, (BUTTON[0] + 2, BUTTON[1]))
-    u_in, u_out = ease(seg(t, 0.15, 0.6)), ease(seg(t, 0.8, 1.1))
-    right = blend_hand(blend_hand(IDLE_R, btn, u_in), IDLE_R, u_out)
-    lean = lerp(0, 0.12, ease(seg(t, 0.8, 1.1))) - lerp(0, 0.12, ease(seg(t, 1.3, 1.6))) \
-        - lerp(0, 0.13, ease(seg(t, 1.6, 2.4))) + lerp(0, 0.13, ease(seg(t, 3.0, 3.6)))
-    expr = 'shock' if 0.7 <= t < 1.6 else ('happy' if t >= 3.0 else 'neutral')
-    star_from, star_to = (48, 150), (60, 60)
-    su = ease(seg(t, EV['star-rise'], 3.8))
-    sp = lerp2(star_from, star_to, su)
-    point = point_to(HOME_HIP, -1, (60, 60))
-    left = blend_hand(blend_hand(IDLE_L, point, ease(seg(t, 3.0, 3.4))), IDLE_L, ease(seg(t, 3.9, 4.3)))
-    draw_tv_dynamic(img, frame, t, on, pressed=0.55 <= t <= 0.85)
-    if 2.25 <= t < EV['star-rise']:
-        img.putpixel((48, 150), hex_rgb(TEAL if frame % 4 < 2 else WHITE))
-    if t >= EV['star-rise']:
-        sparkle(img, sp[0], sp[1], 2 + int(2 * su) + (frame // 3) % 2)
-    cast = Cast()
-    home_actor(cast, t, hands={'right': right, 'left': left}, lean=lean, expr=expr, blink=blink_at(t))
-    return cast.paste(img)
+IDLE_L, IDLE_R = (-2, 14.4), (2, 14.4)
+SHRUG_L, SHRUG_R = (-9, 4), (9, 4)
+PALM = (10.5, 2.5)
+MOUTH = (4.5, -6.0)          # mano frente a la boca (local al hombro)
+WAVE_A, WAVE_B = (4, -12), (7, -10.5)
+
+# ================================================================ 1-2 · TEATRO (gancho, cascabel que sube)
+LEADER_HIP = (42.0, HIP_Y)               # logical x 84
+CORD = (100, 136)                        # punta de la cuerda que tira el presentador
+SIGN = (104, 62, 160, 84)                # cartel colgante NAVIDAD
+BELL_HAND_R = (7.0, 5.0)
 
 
-def shot_dial(t, frame):
-    img = room_bg()
-    knob = reach(HOME_HIP, -1, (KNOB[0] + 3, KNOB[1]))
-    u_in, u_out = ease(seg(t, 4.5, 4.9)), ease(seg(t, 6.9, 7.3))
-    right = blend_hand(blend_hand(IDLE_R, knob, u_in), IDLE_R, u_out)
-    clicks = sum(t >= EV[k] for k in ('knob-1', 'knob-2', 'knob-3'))
-    ang = clicks * 0.9 + 0.25 * ease(seg(t, 4.9, 5.2))
-    channel = (None, 'CH 02', 'CH 03', 'CH 04')[clicks] if t < 6.9 else None
-    rain = ease(seg(t, EV['rain'], 7.4))
-    draw_tv_dynamic(img, frame, t, 0.0, knob_angle=ang, rain=rain, channel=channel)
-    cast = Cast()
-    home_actor(cast, t, hands={'right': right}, lean=-0.08 * u_in + 0.08 * u_out,
-               expr='sad' if 6.3 <= t < 7.2 else 'neutral', blink=blink_at(t))
-    stage = cast.paste(img)
-    out, _ = zoom2(stage, 64, 177)
-    return out
-
-
-def noise_trail(img, frm, to, u, frame, n=6):
-    for i in range(n):
-        v = clamp(u * 1.4 - i * 0.08)
-        if 0 < v < 1:
-            p = lerp2(frm, to, ease(v))
-            arc = math.sin(math.pi * v) * -14
-            x, y = round(p[0]), round(p[1] + arc)
-            img.putpixel((x, y), SNOW[3 + (frame + i) % 2])
-
-
-def shot_sources(t, frame):
-    img = room_bg(kitchen=True)
-    d = ImageDraw.Draw(img)
-    # licuadora (aparato eléctrico) sobre la mesada
-    sh = (1 if frame % 2 else -1) if EV['src-blender'] <= t < 10.9 else 0
-    bx = 150 + sh
-    rect(d, (bx, 170, bx + 11, 178), '#5a5f6b', INK)
-    rect(d, (bx + 1, 152, bx + 10, 169), '#9fc6cc', INK)
-    rect(d, (bx + 2, 149, bx + 9, 151), '#3d4250')
-    d.point((bx + 5, 174), fill='#e0574a' if sh else '#5d2a26')
-    if sh:
-        for zx, zy in ((bx - 3, 156), (bx + 14, 160)):
-            px_line(img, zx, zy, zx + 2, zy + 2, CREAM)
-            px_line(img, zx + 2, zy + 2, zx, zy + 4, CREAM)
-    # nube con relámpago en la ventana (atmósfera)
-    cx = 128 + int(4 * ease(seg(t, 8.6, 13.5)))
-    for ox, oy, r in ((0, 0, 5), (7, -2, 6), (14, 0, 5)):
-        px_circle(img, cx + ox, 74 + oy, r, fill='#5b6280')
-    if EV['src-cloud'] <= t < 12.2 and frame % 3 != 2:
-        px_line(img, cx + 8, 80, cx + 5, 86, '#f2e6a6')
-        px_line(img, cx + 5, 86, cx + 9, 86, '#f2e6a6')
-        px_line(img, cx + 9, 86, cx + 6, 93, '#f2e6a6')
-    tv_shake = 1 if EV['src-tv'] <= t < 13.2 else 0
-    draw_tv_dynamic(img, frame, t, 0.0, shake=tv_shake)
-    if tv_shake:
-        for k in range(3):
-            img.putpixel((SCREEN[0] + 5 + ((frame * 7 + k * 11) % 24), SCREEN[1] + 4 + k * 9), hex_rgb(WHITE))
-    noise_trail(img, (bx, 158), (60, 140), seg(t, 10.05, 10.95), frame)
-    noise_trail(img, (cx + 6, 92), (62, 136), seg(t, 11.65, 12.5), frame)
-    # actuación: señala licuadora, luego ventana, luego la propia tele
-    if t < 9.7:
-        look, hand = -1, IDLE_R
-    elif t < 12.5:
-        look = 1
-        tgt = point_to(HOME_HIP, 1, (150, 160)) if t < 11.3 else point_to(HOME_HIP, 1, (136, 76))
-        hand = blend_hand(IDLE_R, tgt, ease(seg(t, 9.7, 10.0) if t < 11.3 else 1))
-        if 11.3 <= t < 11.6:
-            hand = blend_hand(point_to(HOME_HIP, 1, (150, 160)), tgt, ease(seg(t, 11.3, 11.6)))
-    else:
-        look = -1
-        hand = blend_hand(IDLE_R, point_to(HOME_HIP, -1, (48, 148)), ease(seg(t, 12.5, 12.75)))
-        hand = blend_hand(hand, IDLE_R, ease(seg(t, 13.2, 13.5)))
-    cast = Cast()
-    home_actor(cast, t, look=look, hands={'right': hand}, expr='shock' if 12.7 <= t < 13.3 else 'neutral',
-               blink=blink_at(t))
-    return cast.paste(img)
-
-
-def sky_stars(img, n, seed, frame, top=0, bottom=200, colors=('#8f94b5', CREAM, '#5d6286')):
-    rng = random.Random(seed)
-    for i in range(n):
-        x, y = rng.randrange(W), rng.randrange(top, bottom)
-        if (frame // 6 + i) % 7:
-            img.putpixel((x, y), hex_rgb(colors[i % len(colors)]))
-
-
-def shot_far(t, frame):
-    img = Image.new('RGB', (W, H), '#0d1222')
-    bayer_gradient(img, 0, 260, hex_rgb('#090d1a'), hex_rgb('#1d2440'))
-    sky_stars(img, 60, 11, frame, 0, 200)
-    d = ImageDraw.Draw(img)
-    tilt = int(round(lerp(40, 0, ease(seg(t, 13.6, 14.9)))))
-    gy = 206 + tilt
-    # casa con techo y antena
-    rect(d, (0, gy, W - 1, H - 1), '#1b2a24')
-    d.line((0, gy, W - 1, gy), fill='#2f4a3c')
-    rect(d, (40, gy - 46, 150, gy), '#2b2740', INK)
-    d.polygon([(32, gy - 46), (95, gy - 78), (158, gy - 46)], fill='#4a3b52', outline=INK)
-    rect(d, (60, gy - 30, 92, gy - 6), '#3c4f6a', INK)
-    rect(d, (62, gy - 28, 90, gy - 8), '#5f86a0')
-    ant = (112, gy - 64)
-    d.line((112, gy - 64, 112, gy - 50), fill='#c7cbd2')
-    for k, wv in enumerate((8, 6, 4)):
-        d.line((112 - wv, gy - 64 + k * 4, 112 + wv, gy - 64 + k * 4), fill='#c7cbd2')
-    star = (36, 24)
-    tw = (frame // 4) % 2
-    sparkle(img, star[0], star[1], 2 + tw, CREAM)
-    u = seg(t, 15.2, EV['far-dot-arrive'])
-    if 15.0 <= t < EV['far-dot-arrive']:
-        p = lerp2(star, ant, ease(u))
-        x = p[0] + 6 * math.sin(u * 9)
-        for k in range(4):
-            q = lerp2(star, ant, ease(max(0, u - k * 0.03)))
-            img.putpixel((round(q[0] + 6 * math.sin(max(0, u - k * 0.03) * 9)), round(q[1])),
-                         hex_rgb(TEAL if k == 0 else '#3f7d7a'))
-        sparkle(img, x, p[1], 2 + (frame // 2) % 2, TEAL)
-    if EV['far-dot-arrive'] <= t < EV['far-dot-arrive'] + 0.35:
-        sparkle(img, ant[0], ant[1], 3, TEAL)
-    return img
-
-
-def shot_cmb(t, frame):
-    img = Image.new('RGB', (W, H), '#05070f')
-    sky_stars(img, 40, 21, frame, 0, 220, ('#3d4266', '#5d6286'))
-    c = (90, 112)
-    b = EV['big-bang']
-    if b <= t < b + 0.5:
-        sparkle(img, c[0], c[1], 2 + int(10 * seg(t, b, b + 0.4)), CREAM)
-    r = 4 + 72 * ease(seg(t, b + 0.2, 19.6))
-    form = ease(seg(t, EV['cmb-forms'] - 0.1, 21.0))
-    rng = random.Random(5)
-    px = img.load()
-    if t >= b + 0.2:
-        warm = ['#f3d28a', '#e79b5a', '#c95d4a', '#7d3b52']
-        cool = ['#2a4f8a', '#3f7fb0', '#71c4c0', '#e7d08a', '#d98a52']
-        for y in range(c[1] - 80, c[1] + 81):
-            for x in range(W):
-                dx, dy = x - c[0], y - c[1]
-                ell = (dx / 78) ** 2 + (dy / 42) ** 2
-                rr = math.hypot(dx, dy)
-                n = rng.random()
-                if form > 0:
-                    th = 1 - form
-                    if ell <= 1 and n > th * 0.98:
-                        v = (math.sin(x * 0.45) + math.cos(y * 0.6) + math.sin((x + y) * 0.21) + n) / 4 + 0.5
-                        px[x, y] = hex_rgb(cool[min(4, int(v * 5))])
-                        continue
-                if rr < r and form < 1:
-                    if abs(rr - r) < 2.2 or (n < 0.18 * (1 - form) * (1 - rr / (r + 1))):
-                        col = warm[min(3, int(rr / (r + 1) * 4))]
-                        if n < 0.6 or abs(rr - r) < 2.2:
-                            px[x, y] = hex_rgb(col)
-        if form >= 1:
-            d = ImageDraw.Draw(img)
-            d.ellipse((c[0] - 79, c[1] - 43, c[0] + 79, c[1] + 43), outline='#c3c7cd')
-    # tierra chiquita y ondas que bajan
-    earth = (90, 196)
-    px_circle(img, earth[0], earth[1], 6, fill='#2f6aa3', outline=INK)
-    ImageDraw.Draw(img).rectangle((86, 193, 89, 195), fill='#4f9a5a')
-    ImageDraw.Draw(img).point((93, 198), fill='#4f9a5a')
-    for k in range(3):
-        v = seg(t, 21.2 + k * 0.3, 22.4 + k * 0.3)
-        if 0 < v < 1:
-            y = round(lerp(c[1] + 44, earth[1] - 9, v))
-            w = round(lerp(30, 10, v))
-            px_line(img, earth[0] - w, y + 2, earth[0], y, TEAL)
-            px_line(img, earth[0], y, earth[0] + w, y + 2, TEAL)
-    return img
-
-
-def field_bg(night=False):
-    key = ('field', night)
+def theater_bg(night=0.0, frame=0):
+    """Escenario: telón de fondo que se vuelve cielo estrellado (trama ordenada) a medida que `night` sube."""
+    key = ('theater', round(night * 8))
     if key in _cache:
-        return _cache[key].copy()
-    img = Image.new('RGB', (W, H), '#8fb5c9')
-    if night:
-        bayer_gradient(img, 0, FLOOR, hex_rgb('#0b1022'), hex_rgb('#232b4e'))
-        sky_stars(img, 50, 33, 0, 0, 150)
+        base = _cache[key].copy()
     else:
-        bayer_gradient(img, 0, FLOOR, hex_rgb('#7fa9c4'), hex_rgb('#c9dbe0'))
+        base = Image.new('RGB', (W, H), '#28406a')
+        bayer_gradient(base, 14, FLOOR, hex_rgb('#1e3358'), hex_rgb('#3a5a86'))
+        px = base.load()
+        k = round(night * 8) / 8
+        if k > 0:
+            for y in range(14, FLOOR):
+                for x in range(W):
+                    th = (((x % 4) * 4 + (y % 4)) * 7 % 16) / 16
+                    if k > th:
+                        px[x, y] = hex_rgb(SPACE)
+        d = ImageDraw.Draw(base)
+        # tablado
+        rect(d, (0, FLOOR, W - 1, H - 1), WOOD_D)
+        d.line((0, FLOOR, W - 1, FLOOR), fill='#a37450')
+        for y in (FLOOR + 8, FLOOR + 18, 248, 270, 296):
+            d.line((0, y, W - 1, y), fill='#3f2a1a')
+        for i, x in enumerate(range(-10, W + 20, 26)):
+            d.line((x, FLOOR + 1, x - 6 + (i % 2) * 3, H - 1), fill='#4a3220')
+        # cenefa
+        rect(d, (0, 0, W - 1, 13), CURTAIN_D)
+        for x in range(0, W, 12):
+            d.polygon([(x, 13), (x + 12, 13), (x + 6, 18)], fill=CURTAIN_D)
+            d.point((x + 6, 17), fill=GOLD_D)
+        d.line((0, 13, W - 1, 13), fill=GOLD_D)
+        _cache[key] = base.copy()
+    if night > 0.05:
+        starfield(base, (0, 19, W - 1, FLOOR - 30), seed=7, dense=night, frame=frame)
+    return base
+
+
+def curtains(img, u):
+    """Telón rojo: u=0 cerrado, u=1 abierto (los paños quedan a los lados)."""
     d = ImageDraw.Draw(img)
-    grass, grass_l = ('#1f3326', '#2b4634') if night else ('#4f7a4a', '#679560')
-    rect(d, (0, FLOOR, W - 1, H - 1), grass)
-    d.line((0, FLOOR, W - 1, FLOOR), fill=grass_l)
-    rng = random.Random(8)
-    for _ in range(140):
-        x, y = rng.randrange(W), rng.randrange(FLOOR + 2, H)
-        d.point((x, y), fill=grass_l)
-    # colinas lejanas
-    for x in range(W):
-        y = int(176 + 6 * math.sin(x * 0.05) + 3 * math.sin(x * 0.13))
-        d.line((x, y, x, FLOOR - 1), fill='#2a3a4a' if night else '#6f9a83')
-    # cartel 1964
-    rect(d, (8, 92, 44, 106), '#5a3e2e' if not night else '#3a2a20', INK)
-    draw_label(d, (14, 94), '1964', CREAM, 1, True, G)
-    d.line((10, 107, 10, FLOOR), fill=INK)
-    # antena de cuerno
-    horn = [(104, 106), (124, 114), (174, 136), (174, 150), (124, 172), (104, 180)]
-    d.polygon(horn, fill='#cfc9b9' if not night else '#8d8a80', outline=INK)
-    d.polygon([(104, 143), (124, 143), (174, 143), (174, 150), (124, 172), (104, 180)],
-              fill='#a9a291' if not night else '#6f6c64', outline=INK)
-    for x in (124, 140, 156):
-        top = 114 + (x - 124) * 22 / 50
-        bot = 172 - (x - 124) * 22 / 50
-        d.line((x, round(top), x, round(bot)), fill=INK)
-    rect(d, (100, 104, 104, 182), '#3a3a3a')
-    for a, b in (((132, 168), (126, FLOOR)), ((160, 154), (166, FLOOR)), ((146, 160), (146, FLOOR))):
-        d.line((a, b), fill='#55555a')
-    d.line((118, FLOOR - 4, 176, FLOOR - 4), fill='#55555a')
-    _cache[key] = img
-    return img.copy()
+    half = round(lerp(90, 18, ease(u)))
+    for side in (-1, 1):
+        x0, x1 = (0, half) if side < 0 else (W - 1 - half, W - 1)
+        rect(d, (x0, 14, x1, FLOOR + 2), CURTAIN)
+        for x in range(x0 + 3, x1, 6):
+            d.line((x, 14, x, FLOOR + 2), fill=CURTAIN_D)
+            d.line((x + 1, 14, x + 1, FLOOR + 2), fill=CURTAIN_L)
+        edge = x1 if side < 0 else x0
+        d.line((edge, 14, edge, FLOOR + 2), fill=CURTAIN_D)
+        if u > 0.9:   # lazo dorado
+            ty = 120
+            d.line((x0, ty, x1, ty + 2), fill=GOLD)
 
 
-MOUTH = (102, 143)
+def navidad_sign(img, t):
+    d = ImageDraw.Draw(img)
+    x0, y0, x1, y1 = SIGN
+    d.line((x0 + 6, 14, x0 + 6, y0), fill='#9aa0ab')
+    d.line((x1 - 6, 14, x1 - 6, y0), fill='#9aa0ab')
+    rect(d, SIGN, CREAM, INK)
+    w, h = text_size('NAVIDAD', 1, G)
+    draw_label(d, ((x0 + x1 - w) // 2, y0 + 6), 'NAVIDAD', '#2a2f3c', 1, False, G)
+    # cuerda: baja del cartel por la izquierda hasta la mano del presentador
+    pull = ease(seg(t, T['cord'] - 0.05, T['cord'] + 0.12)) - ease(seg(t, T['flap'] + 0.1, T['flap'] + 0.4))
+    cy = CORD[1] + round(4 * pull)
+    d.line((CORD[0], y1 // 2 + 40, CORD[0], cy), fill='#d8c8a0')
+    d.line((CORD[0], y1 // 2 + 40, x0 + 2, y0 + 4), fill='#d8c8a0')
+    rect(d, (CORD[0] - 1, cy, CORD[0] + 1, cy + 2), GOLD_D)
+    # la tapa con la X roja cae girando desde arriba del cartel
+    f = ease(seg(t, T['cord'], T['flap']))
+    if f > 0:
+        hh = round((y1 - y0) * f)
+        rect(d, (x0, y0, x1, y0 + hh), '#f3e4c2', INK)
+        if f >= 1:
+            for k in range(3):
+                px_line(img, x0 + 8 + k, y0 + 3, x1 - 10 + k, y1 - 3, RED)
+                px_line(img, x1 - 8 - k, y0 + 3, x0 + 10 - k, y1 - 3, RED)
+            draw_label(d, ((x0 + x1 - w) // 2, y0 + 6), 'NAVIDAD', '#8a8f9c', 1, False, G)
+            for k in range(3):
+                px_line(img, x0 + 8 + k, y0 + 3, x1 - 10 + k, y1 - 3, RED)
+                px_line(img, x1 - 8 - k, y0 + 3, x0 + 10 - k, y1 - 3, RED)
+    return cy
 
 
-def scientists_walk(cast, t):
-    out = {}
-    for who, x0, t0, acc in (('b', B_X0, B_T0, 'bowtie'), ('a', A_X0, A_T0, 'glasses')):
-        hip, feet, hands, knees = walk_state(x0, t - t0, 6)
-        out[who] = (hip, feet, acc)
-    return out
+def bell_path(t):
+    """Posición del cascabel grande después de soltarlo (flota hacia el cielo y se balancea)."""
+    r0 = T['release']
+    u = ease(seg(t, r0, A['espacio1'] + 0.3))
+    p = lerp2((0, 0), (62 - 96, 46 - 160), u)
+    bob = math.sin((t - r0) * 2.4) * 2 * u
+    return p[0], p[1] + bob
 
 
-def shot_scientists(t, frame):
-    img = field_bg()
+def leader_stage(t, frame, phase):
+    night = ease(seg(t, T['ring'], T['stars'] + 0.2)) if phase != 'hook' else 0.0
+    img = theater_bg(night, frame)
+    cord_y = navidad_sign(img, t)
     cast = Cast()
-    st = scientists_walk(cast, t)
-    for who in ('b', 'a'):
-        x0, t0 = (A_X0, A_T0) if who == 'a' else (B_X0, B_T0)
-        hip, feet, hands, knees = walk_state(x0, t - t0, 6)
-        look = 1
-        expr = 'shock' if t >= 26.4 else 'neutral'
-        if who == 'b' and t >= 26.6:
-            look = -1 if t < 27.1 else 1
-        if who == 'a' and t >= 26.6:
-            head = (hip[0] + 4, hip[1] - 22)
-            hands = dict(hands)
-            hands['right'] = blend_hand((2, 14.4), ((head[0] - hip[0]) * look, head[1] - (hip[1] - 12)),
-                                        ease(seg(t, 26.6, 26.9)))
-            hands['right'] = blend_hand(hands['right'], (5, -6 + (frame % 4 < 2)), 0)
-        if t >= A_T0 + 6 * WALK_T:
-            knees = None
-        cast.actor(hip, look=look, hands=hands, feet=feet, expr=expr, acc=st[who][2],
-                   knees=knees, blink=blink_at(t, 0.9 if who == 'a' else 0.2))
-    if t >= EV['horn-signal']:
-        v = seg(t, EV['horn-signal'], 26.9)
-        d = ImageDraw.Draw(img)
-        for k in range(3):
-            x = round(lerp(MOUTH[0] - 2, MOUTH[0] - 22, clamp(v * 1.3 - k * 0.15)))
-            for yy in range(-8 + k * 2, 9 - k * 2):
-                if (yy + frame) % 3 == 0:
-                    d.point((x + (1 if yy % 2 else 0), MOUTH[1] + yy), fill='#3d4250')
-    return cast.paste(img)
-
-
-RX_KNOB = (146, 160)
-A_RX_HIP = (63.0, HIP_Y)
-B_RX_HIP = (18.0, HIP_Y)
-
-
-def receiver_bg():
-    if 'rx' in _cache:
-        return _cache['rx'].copy()
-    img = Image.new('RGB', (W, H), '#34404f')
-    px = img.load()
-    rng = random.Random(14)
-    for y in range(FLOOR):
-        for x in range(W):
-            if rng.random() < 0.04:
-                px[x, y] = hex_rgb('#3e4b5c')
-    d = ImageDraw.Draw(img)
-    rect(d, (0, FLOOR, W - 1, H - 1), '#2a2f38')
-    d.line((0, FLOOR, W - 1, FLOOR), fill='#6a7380')
-    for y in (FLOOR + 12, 256, 294):
-        d.line((0, y, W - 1, y), fill='#353b46')
-    rect(d, (60, 148, 178, FLOOR), '#6b7584', INK)
-    d.line((61, 149, 177, 149), fill='#9aa4b2')
-    rect(d, (66, 156, 100, 182), '#e8e0c6', INK)        # medidor
-    rect(d, (130, 112, 174, 146), '#232a33', INK)       # osciloscopio
-    rect(d, (133, 115, 171, 143), '#0f2a22')
-    for x in range(134, 171, 6):
-        d.point((x, 129), fill='#1f4d3d')
-    rect(d, (108, 186, 172, 200), '#525b68', INK)
-    for x in range(112, 170, 5):
-        d.line((x, 188, x, 198), fill='#3b424d')
-    rect(d, (18, 60, 70, 100), '#28323e', INK)          # ventanita
-    rect(d, (21, 63, 67, 97), '#7fa9c4')
-    _cache['rx'] = img
-    return img.copy()
-
-
-def receiver_dynamic(img, frame, t):
-    d = ImageDraw.Draw(img)
-    rng = random.Random(frame)
-    ang = -0.6 + 0.35 * math.sin(t * 13) + 0.25 * (rng.random() - 0.5)
-    cx, cy = 83, 179
-    px_line(img, cx, cy, round(cx + 18 * math.sin(ang)), round(cy - 18 * math.cos(ang)), '#c0392b')
-    for i, a in enumerate((-0.9, -0.45, 0, 0.45, 0.9)):
-        d.point((round(cx + 21 * math.sin(a)), round(cy - 21 * math.cos(a))), fill=INK)
-    prev = None
-    for x in range(134, 171):
-        y = 129 + int((rng.random() - 0.5) * 18 * (0.6 + 0.4 * math.sin(x * 0.7 + frame)))
-        if prev:
-            px_line(img, prev[0], prev[1], x, y, '#71e0b0')
-        prev = (x, clamp(y, 116, 142))
-    kx, ky = RX_KNOB
-    turns = sum(t >= EV[k] for k in ('rx-knob-1', 'rx-knob-2', 'rx-knob-3'))
-    px_circle(img, kx, ky, 4, fill='#c9c2b2', outline=INK)
-    a = turns * 1.1
-    px_line(img, kx, ky, round(kx + 3 * math.sin(a)), round(ky - 3 * math.cos(a)), INK)
-
-
-def shot_receiver(t, frame):
-    img = receiver_bg()
-    receiver_dynamic(img, frame, t)
-    knob = reach(A_RX_HIP, 1, (RX_KNOB[0] - 3, RX_KNOB[1]))
-    right = blend_hand(blend_hand(IDLE_R, knob, ease(seg(t, 27.4, 27.75))), IDLE_R, ease(seg(t, 29.5, 29.9)))
-    cast = Cast()
-    cast.actor(A_RX_HIP, look=1, hands={'right': right}, expr='sad' if t > 29.4 else 'neutral',
-               acc='glasses', blink=blink_at(t, 0.9))
-    lookb, leanb = 1, 0.0
-    if 29.6 <= t < 30.3:
-        lookb = -1 if int((t - 29.6) / 0.18) % 2 else 1
-        leanb = 0.12 * lookb
-    cast.actor(B_RX_HIP, look=lookb, lean=leanb, acc='bowtie', blink=blink_at(t, 0.2),
-               expr='sad' if t >= 29.6 else 'neutral')
-    return cast.paste(img)
-
-
-def pigeon(img, x, y, frame, look=-1):
-    d = ImageDraw.Draw(img)
-    x, y = round(x), round(y)
-    rect(d, (x - 3, y - 1, x + 3, y + 2), '#9aa0ab', INK)
-    hx = x + 4 * look
-    rect(d, (hx - 1, y - 3, hx + 1, y - 1), '#9aa0ab', INK)
-    d.point((hx + look * 2, y - 2), fill=GOLD)
-    if (frame // 2) % 2:
-        px_line(img, x - 1, y - 1, x - 4, y - 6, '#c7cbd2')
-        px_line(img, x + 1, y - 1, x + 3, y - 6, '#c7cbd2')
+    look, lean, expr = 1, 0.0, 'neutral'
+    held = phase == 'hook' or t < T['release']
+    # mano derecha: sostiene el cascabel (sacudidas en "navideña")
+    shake = 0.0
+    for k in ('shake1', 'shake2'):
+        shake = max(shake, 1 - seg(t, T[k], T[k] + 0.35)) if t >= T[k] else shake
+    rh = (BELL_HAND_R[0], BELL_HAND_R[1] - 3 * ease(seg(t, 0.9, 1.25)))
+    if shake:
+        rh = (rh[0] + (1.2 if frame % 2 else -1.2) * shake, rh[1])
+    if not held:   # suelta: abre la mano y la baja
+        rh = blend_hand(rh, (5, 10), ease(seg(t, T['release'], T['release'] + 0.5)))
+    # mano izquierda: busca la cuerda y tira en "Navidad"
+    cord = reach(LEADER_HIP, 1, (CORD[0], cord_y + 1))
+    lh = blend_hand(IDLE_L, cord, ease(seg(t, A['navidad'] - 0.6, A['navidad'] - 0.2)))
+    lh = blend_hand(lh, IDLE_L, ease(seg(t, T['flap'] + 0.4, T['flap'] + 0.8)))
+    if phase == 'hook':
+        if A['dice'] - 0.1 <= t < A['navidad'] - 0.6:
+            lean = -0.05 * ease(seg(t, A['dice'] - 0.1, A['dice'] + 0.3))
+            expr = 'neutral'
+        if t >= T['flap']:
+            expr = 'happy'
+        if 0.4 < t < 1.0:
+            expr = 'happy'
     else:
-        px_line(img, x - 1, y + 1, x - 5, y + 4, '#c7cbd2')
-        px_line(img, x + 1, y + 1, x + 4, y + 4, '#c7cbd2')
-
-
-B_PIG_HIP = (40.0, HIP_Y)
-
-
-def shot_pigeons(t, frame):
-    img = field_bg()
-    push = ease(seg(t, 30.55, EV['broom-push'])) - 0.6 * ease(seg(t, 31.4, 31.9))
-    hand_target = (lerp(96, 108, push), 156)
-    hands = reach(B_PIG_HIP, 1, hand_target, lean=0.1 * push)
-    left_t = (hand_target[0] - 9, hand_target[1] + 1)
-    hands_l = reach(B_PIG_HIP, 1, left_t, lean=0.1 * push)
-    d = ImageDraw.Draw(img)
-    for k, (t0, dy) in enumerate(((EV['pigeon-1'], -4), (EV['pigeon-2'], 6))):
-        if t >= t0 - 0.05:
-            v = seg(t, t0, t0 + 1.0)
-            x = lerp(112, 50 - k * 10, v)
-            y = lerp(MOUTH[1] + dy, 60 + k * 14, ease(v)) + 2 * math.sin(v * 12)
-            if t < t0:
-                d.point((112, MOUTH[1] + dy), fill='#9aa0ab')
-            else:
-                pigeon(img, x, y, frame)
-    cast = Cast()
-    p = cast.actor(B_PIG_HIP, look=1, hands={'right': hands, 'left': hands_l},
-                   expr='shock' if t >= EV['pigeon-1'] else 'neutral', acc='bowtie',
-                   lean=0.1 * push, blink=blink_at(t, 0.2))
-    # escoba anclada a la mano derecha
-    hx, hy = p['right_hand'][0] * 2, p['right_hand'][1] * 2
-    tip = (hx + 20, hy - 1)
+        lean = -0.10 * ease(seg(t, T['release'] + 0.2, T['release'] + 0.7))
+        expr = 'shock' if t < T['ring'] + 0.5 else 'happy'
+    p = cast.actor(LEADER_HIP, look=look, hands={'right': rh, 'left': lh}, lean=lean, expr=expr,
+                   blink=blink_at(t), acc='bowtie')
     stage = cast.paste(img)
-    px_line(stage, round(hx - 14), round(hy + 2), round(tip[0]), round(tip[1]), '#a5763f')
-    for k in range(-3, 4):
-        px_line(stage, round(tip[0]), round(tip[1]), round(tip[0] + 5), round(tip[1] + k), '#d7b46a')
-    out, _ = zoom2(stage, 104, 177)
-    return out
-
-
-def shot_still_noise(t, frame):
-    img = receiver_bg()
-    receiver_dynamic(img, frame, t)
-    u = ease(seg(t, 32.9, 33.6))
-    cast = Cast()
-    cast.actor(A_RX_HIP, look=1, hands={'right': blend_hand(IDLE_R, (5, 12.5), u)},
-               lean=0.06 * u, expr='sad', acc='glasses', blink=blink_at(t, 0.9))
-    sh = ease(seg(t, 33.2, 33.5)) - ease(seg(t, 33.8, 34.1))
-    cast.actor(B_RX_HIP, look=1, hands={'left': blend_hand(IDLE_L, (-9, 4), sh),
-                                         'right': blend_hand(IDLE_R, (9, 4), sh)},
-               expr='sad' if t > 33.2 else 'neutral', acc='bowtie', blink=blink_at(t, 0.2))
-    return cast.paste(img)
-
-
-A_END = (38.0, AFLOOR - 16.0)
-B_END = (22.0, AFLOOR - 16.0)
-A_FEET = {'left': (33.75, AFLOOR), 'right': (42.25, AFLOOR)}
-B_FEET = {'left': (17.75, AFLOOR), 'right': (26.25, AFLOOR)}
-
-
-def shot_nobel(t, frame):
-    img = field_bg(night=True)
-    src = (40, 40)
-    if t >= 34.8:
-        sparkle(img, src[0], src[1], 2 + int(4 * seg(t, 34.8, 35.1)) + (frame // 3) % 2, TEAL)
-    v = seg(t, 35.0, EV['echo-arrive'])
-    for k in range(3):
-        w = clamp(v * 1.3 - k * 0.15)
-        if 0 < w < 1:
-            p = lerp2(src, MOUTH, w)
-            for s in range(-4, 5):
-                img.putpixel((round(p[0] + s * 0.7), round(p[1] - s)), hex_rgb(TEAL))
-    if EV['echo-arrive'] <= t < 36.4:
-        d = ImageDraw.Draw(img)
-        d.line((104, 106, 104, 180), fill=TEAL)
-        d.line((103, 110, 103, 176), fill='#3f7d7a')
-    jump = 0.0
-    crouch = 1.8 * (ease(seg(t, 35.75, 36.0)) - ease(seg(t, 36.0, 36.08))) \
-        + 1.8 * (ease(seg(t, EV['jump-land'], 36.68)) - ease(seg(t, 36.75, 36.95)))
-    if 36.0 <= t < EV['jump-land']:
-        q = seg(t, 36.0, EV['jump-land'])
-        jump = 4 * 5 * q * (1 - q)
-    happy = t >= EV['echo-arrive']
-    medal_t = seg(t, 36.9, EV['medal-catch'])
-    reach_up = ease(seg(t, 36.8, 37.3))
-    a_hand = blend_hand(IDLE_R, (9.5, -9.5), reach_up)
-    cast = Cast()
-    for who, hip, feet, acc in (('b', B_END, B_FEET, 'bowtie'), ('a', A_END, A_FEET, 'glasses')):
-        h = (hip[0], hip[1] - jump + crouch)
-        f = {k: (x, y - jump) for k, (x, y) in feet.items()}
-        hands = None
-        if who == 'a':
-            hands = {'right': a_hand}
-        elif t >= 37.8:
-            c = 0.5 + 0.5 * math.sin((t - 37.8) * 18)
-            hands = {'left': (lerp(4, 7, c), 4), 'right': (lerp(11, 8, c), 4)}
-        p = cast.actor(h, look=1, hands=hands, feet=f, expr='happy' if happy else 'shock' if t > 35.5 else 'neutral',
-                       acc=acc, blink=blink_at(t, 0.9 if who == 'a' else 0.2))
-        if who == 'a':
-            hand_world = (p['right_hand'][0] * 2, p['right_hand'][1] * 2)
-    stage = cast.paste(img)
-    if t >= 36.9:
-        start = (hand_world[0], -10)
-        hang = (hand_world[0], hand_world[1] + 9)
-        pos = lerp2(start, hang, ease(medal_t))
-        if t >= EV['medal-catch']:
-            pos = hang
-        x, y = round(pos[0]), round(pos[1])
-        px_line(stage, x - 3, y - 9, x, y - 4, RED)       # cinta (arriba queda en la mano)
-        px_line(stage, x + 3, y - 9, x, y - 4, '#2f5fa8')
-        px_circle(stage, x, y + 1, 5, fill=GOLD, outline=INK)
-        px_circle(stage, x, y + 1, 2, outline='#b8862e')
-        if t >= EV['medal-catch'] and (frame // 4) % 2:
-            stage.putpixel((x - 1, y), hex_rgb(WHITE))
+    bx, by = hand_xy(p, 'right')
+    if held:
+        ring = shake
+        jingle_bell(stage, bx + 1, by + 6, 5, ring)
+    else:
+        dx, dy = bell_path(t)
+        ring = 1.0 if T['ring'] <= t < T['ring'] + 0.5 else 0.0
+        jingle_bell(stage, 96 + dx, 160 + dy, 5, ring if frame % 4 < 3 else 0.0)
+        if t >= T['stars']:
+            sparkle(stage, 96 + dx + 9, 160 + dy - 6, 1 + (frame // 4) % 2, CREAM)
+    if phase == 'hook':
+        curtains(stage, seg(t, 0.0, 0.8))
     return stage
 
 
-def shot_return(t, frame):
-    if t < 39.86:
-        img = room_bg()
-        hip, feet, hands, knees = walk_state(59.75, t - 38.6, 2, look=-1)
-        if t < 38.6:
-            hip, feet, hands, knees = walk_state(59.75, 0, 2, look=-1)
-        lean = -0.12 * ease(seg(t, 39.3, 39.8))
-        draw_tv_dynamic(img, frame, t, 0.0)
-        cast = Cast()
-        cast.actor(hip, look=-1, hands=hands, feet=feet, knees=knees if t < 39.2 else None, lean=lean,
-                   acc='beanie', blink=blink_at(t))
-        return cast.paste(img)
-    img = room_bg()
-    draw_tv_dynamic(img, frame, t, 0.0)
-    g = EV['dot-glow']
-    p = (46, 150)
-    if g <= t < EV['mini-bang']:
-        img.putpixel(p, hex_rgb(TEAL if frame % 4 < 2 else WHITE))
-        img.putpixel((p[0] + 1, p[1]), hex_rgb(TEAL))
-    if t >= EV['mini-bang']:
-        v = seg(t, EV['mini-bang'], 43.4)
-        r = 1 + int(9 * ease(v))
-        px_circle(img, p[0], p[1], r, outline=TEAL)
-        if r > 3:
-            px_circle(img, p[0], p[1], r - 3, outline='#e79b5a')
-        sparkle(img, p[0], p[1], 2, CREAM)
+def shot_hook(t, frame):
+    return leader_stage(t, frame, 'hook')
+
+
+def shot_rise(t, frame):
+    return leader_stage(t, frame, 'rise')
+
+
+# ================================================================ 3-4 · 1857: trineo en la nieve
+DRIVER_HIP = (35.0, 92.0)                # sentado (capa 2x): x lógico 70, cadera tapada por el trineo
+DRIVER_FEET = {'left': (41.0, 99.0), 'right': (42.5, 99.5)}
+REINS_TO = (162, 150)
+SEAT_STAR = (58, 176)
+TREE_TOP = (46, 148)
+
+
+def scroll_pos(t):
+    """Desplazamiento del paisaje (px lógicos): avanza a 42 px/s y frena antes de 'Con los años'."""
+    t0 = SH['sleigh'][0]
+    stop, v = T['stop'], 42.0
+    if t <= stop:
+        return v * (t - t0)
+    k = min(t - stop, 0.4)
+    return v * (stop - t0) + v * (k - k * k / 0.8)
+
+
+def horse_moving(t):
+    return SH['sleigh'][0] <= t < T['stop'] + 0.3 or SH['split'][0] <= t
+
+
+def snow_bg(t, frame, scroll):
+    img = Image.new('RGB', (W, H), '#5d6f9a')
+    bayer_gradient(img, 0, 170, hex_rgb('#3f4f7a'), hex_rgb('#a8b8d0'))
+    d = ImageDraw.Draw(img)
+    # pinos lejanos (paralaje lento)
+    for i in range(9):
+        x = int((i * 31 - scroll * 0.3) % 280) - 50
+        h = 18 + (i * 7) % 12
+        d.polygon([(x, 172), (x + 9, 172 - h), (x + 18, 172)], fill='#2c3d55')
+    rect(d, (0, 168, W - 1, FLOOR), '#c9d4e3')
+    for x in range(W):
+        y = 168 + round(2 * math.sin((x + scroll * 0.5) * 0.08))
+        d.line((x, y, x, 172), fill=SNOW_S)
+    rect(d, (0, FLOOR - 26, W - 1, H - 1), SNOWC)
+    # cerco y huellas (se mueven con el piso)
+    for i in range(8):
+        x = int((i * 46 - scroll) % 368) - 40
+        d.line((x, 176, x, 190), fill=WOOD_D)
+        d.line((x + 1, 176, x + 1, 190), fill=WOOD)
+    for x0 in range(-40, W + 40, 46):
+        pass
+    for k in (180, 186):
+        for x in range(W):
+            if int(x + scroll) % 46 < 46 and int(x + scroll) % 2 == 0:
+                d.point((x, k), fill=WOOD_D)
+    rng = random.Random(3)
+    for _ in range(70):
+        x0, y = rng.randrange(400), rng.randrange(FLOOR - 20, H)
+        x = int((x0 - scroll) % 400) - 40
+        if 0 <= x < W:
+            d.point((x, y), fill=SNOW_S)
+    return img
+
+
+def snowfall(img, t, n=46, top=0, bottom=FLOOR):
+    d = ImageDraw.Draw(img)
+    for i in range(n):
+        x = (i * 37 + t * (8 + i % 5) + 6 * math.sin(t * 1.3 + i)) % W
+        y = top + (i * 53 + t * (16 + 6 * (i % 3))) % (bottom - top)
+        d.point((round(x), round(y)), fill='#ffffff' if i % 3 else SNOW_S)
+
+
+def draw_horse(img, t, moving, bells=0.0):
+    d = ImageDraw.Draw(img)
+    ph = (t * 2.2) % 1.0 if moving else 0.0
+    bob = round(math.sin(ph * 4 * math.pi)) if moving else 0
+    by = 158 + bob
+    # patas (pares diagonales del trote): cadera -> rodilla -> casco
+    legs = [(148, 0.0), (126, 0.5), (152, 0.5), (122, 0.0)]
+    for k, (lx, phase) in enumerate(legs):
+        a = math.sin(2 * math.pi * (ph + phase)) if moving else 0.0
+        lift = max(0.0, math.cos(2 * math.pi * (ph + phase))) * 5 if moving else 0.0
+        hip = (lx, by + 14)
+        hoof = (lx + 6 * a, FLOOR - lift)
+        knee = (lx + 3 * a + (2 if k < 2 else -1), by + 24 - lift * 0.5)
+        col = '#5f3f28' if k >= 2 else WOOD
+        for (ax, ay), (bx2, by2) in ((hip, knee), (knee, hoof)):
+            px_line(img, round(ax), round(ay), round(bx2), round(by2), col)
+            px_line(img, round(ax) + 1, round(ay), round(bx2) + 1, round(by2), col)
+        rect(d, (round(hoof[0]) - 1, round(hoof[1]) - 1, round(hoof[0]) + 2, round(hoof[1])), '#2a1c12')
+    # cola
+    sw = round(2 * math.sin(t * 5)) if moving else 0
+    px_line(img, 118, by + 3, 112 + sw, by + 16, '#3b2818')
+    px_line(img, 117, by + 4, 111 + sw, by + 17, '#3b2818')
+    # cuerpo, cuello y cabeza
+    d.ellipse((116, by, 156, by + 18), fill=WOOD, outline=INK)
+    d.polygon([(148, by + 4), (156, by - 2), (164, by - 20), (170, by - 16), (160, by + 10)], fill=WOOD, outline=INK)
+    d.polygon([(160, by - 22), (168, by - 24), (178, by - 14), (176, by - 10), (166, by - 12)], fill=WOOD, outline=INK)
+    d.point((167, by - 19), fill=INK)
+    d.polygon([(161, by - 22), (162, by - 27), (164, by - 22)], fill=WOOD_D)
+    px_line(img, 156, by - 2, 162, by - 20, '#2a1c12')   # crin
+    px_line(img, 157, by - 1, 163, by - 19, '#3b2818')
+    # collera con cascabeles
+    px_line(img, 151, by + 1, 159, by + 9, '#6b2a22')
+    for k, (cx, cy) in enumerate(((152, by + 3), (155, by + 6), (158, by + 9))):
+        jx = cx + (round(1.0 * math.sin(t * 25 + k)) if bells > 0 else 0)
+        rect(d, (jx - 1, cy - 1, jx + 1, cy + 1), GOLD, INK)
+    return (172, by - 17)       # boca (punto de las riendas)
+
+
+def draw_sleigh_back(img):
+    d = ImageDraw.Draw(img)
+    rect(d, (50, 162, 60, 198), '#a83c34', INK)          # respaldo
+    d.line((51, 163, 59, 163), fill=GOLD)
+
+
+def draw_sleigh_front(img, t, moving):
+    d = ImageDraw.Draw(img)
+    d.polygon([(54, 180), (98, 180), (106, 188), (100, 198), (54, 198)], fill='#b8463c', outline=INK)
+    d.line((55, 182, 99, 182), fill=GOLD)
+    d.line((60, 190, 96, 190), fill='#8e3530')
+    for x in (62, 92):
+        d.line((x, 199, x, 203), fill='#3b2818')
+    d.line((48, 204, 104, 204), fill='#2a1c12')
+    d.line((104, 204, 110, 198), fill='#2a1c12')
+    d.line((110, 198, 108, 193), fill='#2a1c12')
+    d.line((112, 192, 150, 172), fill='#3b2818')        # varas hacia la collera
+    if moving:
+        for k in range(3):
+            x = round(44 - k * 4 - (t * 30 + k * 7) % 6)
+            d.point((x, 203 - k), fill=CREAM)
+
+
+def sleigh_stage(t, frame, holiday=False):
+    moving = horse_moving(t)
+    scroll = scroll_pos(t) if t < SH['split'][0] else 42.0 * (t - SH['split'][0])
+    img = snow_bg(t, frame, scroll)
+    d = ImageDraw.Draw(img)
+    if holiday:
+        tree_u = ease(seg(t, T['tree'], T['tree'] + 0.35))
+        if tree_u > 0:
+            h = round(56 * tree_u)
+            for k in range(3):
+                y0 = FLOOR - 6 - h + k * h // 3
+                wv = round((8 + k * 6) * tree_u)
+                d.polygon([(TREE_TOP[0] - wv, y0 + h // 3 + 2), (TREE_TOP[0], y0), (TREE_TOP[0] + wv, y0 + h // 3 + 2)],
+                          fill='#2f6b45', outline='#1e4a2f')
+            rect(d, (TREE_TOP[0] - 2, FLOOR - 6, TREE_TOP[0] + 2, FLOOR), WOOD_D)
+            if tree_u >= 1:
+                for k, (ox, oy) in enumerate(((-6, 14), (5, 22), (-9, 32), (8, 40), (0, 28))):
+                    d.point((TREE_TOP[0] + ox, TREE_TOP[1] + oy), fill=(RED, GOLD, TEAL)[k % 3])
+    draw_sleigh_back(img)
+    mouth = draw_horse(img, t, moving, bells=1.0 if moving else 0.0)
+    # cochero: riendas con la derecha; en 'holiday' toma la estrella del asiento y la pone en el árbol
+    star_in_hand = False
+    look, lean = 1, 0.0
+    rh = (9.0, 3.0)
+    lh = (8.0, 4.5)
+    expr = 'happy' if moving else 'neutral'
+    if not holiday and A['nada'] - 0.1 <= t < A['nada'] + 0.9:
+        u = ease(seg(t, A['nada'] - 0.1, A['nada'] + 0.2)) - ease(seg(t, A['nada'] + 0.55, A['nada'] + 0.85))
+        lh = blend_hand(lh, (-6, 6), u)       # mano libre: "nada más"
+        expr = 'neutral'
+    if holiday:
+        expr = 'happy' if t >= T['tree'] + 0.2 else 'neutral'
+        seat = reach(DRIVER_HIP, -1, SEAT_STAR)
+        top = reach(DRIVER_HIP, -1, (TREE_TOP[0] + 1, TREE_TOP[1] - 2))
+        g0, g1 = T['star_grab'] - 0.35, T['star_grab']
+        if t >= g0 - 0.2:
+            look = -1
+            if t < g1:
+                lh = blend_hand((-8, 4.5), seat, ease(seg(t, g0, g1)))
+            elif t < T['star_place']:
+                lh = blend_hand(seat, top, ease(seg(t, g1 + 0.1, T['star_place'])))
+                star_in_hand = True
+            else:
+                lh = blend_hand(top, (-6, 8), ease(seg(t, T['star_place'] + 0.25, T['star_place'] + 0.6)))
+            rh = (-6, 7)
     cast = Cast()
-    cast.actor((46.0, AFLOOR - 16.2), look=-1, feet={'left': (42.75, AFLOOR), 'right': (51.25, AFLOOR)},
-               lean=-0.12, expr='happy' if t >= EV['mini-bang'] else 'neutral', acc='beanie',
-               blink=blink_at(t))
+    p = cast.actor(DRIVER_HIP, look=look, hands={'right': rh, 'left': lh}, feet=DRIVER_FEET, lean=lean,
+                   expr=expr, blink=blink_at(t, 0.6), acc='tophat', knees={'left': -1, 'right': -1})
     stage = cast.paste(img)
-    out, _ = zoom2(stage, 63, 177)
+    draw_sleigh_front(stage, t, moving)
+    rx, ry = hand_xy(p, 'right')
+    if look == 1:
+        px_line(stage, round(rx), round(ry), mouth[0], mouth[1], '#3b2818')
+        lx, ly = hand_xy(p, 'left')
+        px_line(stage, round(lx), round(ly), mouth[0] - 1, mouth[1] + 1, '#2a1c12')
+    else:
+        px_line(stage, 100, 180, mouth[0], mouth[1], '#3b2818')          # riendas atadas al pescante
+        d2 = ImageDraw.Draw(stage)
+        d2.line((99, 179, 101, 181), fill=INK)
+    # estrella del asiento
+    lx, ly = hand_xy(p, 'left')
+    if holiday and star_in_hand:
+        sparkle(stage, lx, ly - 2, 2, GOLD)
+    elif holiday and t >= T['star_place']:
+        sparkle(stage, TREE_TOP[0], TREE_TOP[1] - 3, 2 + (frame // 4) % 2, GOLD)
+    elif not holiday or t < T['star_grab']:
+        sparkle(stage, SEAT_STAR[0], SEAT_STAR[1], 1, GOLD)
+    snowfall(stage, t)
+    return stage
+
+
+def shot_sleigh(t, frame):
+    img = sleigh_stage(t, frame)
+    d = ImageDraw.Draw(img)
+    s0 = A['mil1']
+    if t >= s0:
+        u = seg(t, s0, T['sign1857'])
+        y = round(lerp(-30, 34, ease(u)))
+        if t > T['sign1857']:
+            y = 34 - round(3 * math.sin(min(1, (t - T['sign1857']) / 0.25) * math.pi))
+        d.line((70, 0, 70, y - 4), fill='#9aa0ab')
+        d.line((110, 0, 110, y - 4), fill='#9aa0ab')
+        box_label(d, 90, y, '1857', 3, CREAM, WOOD_D, INK)
+    return img
+
+
+def garland(img, t):
+    u = ease(seg(t, T['garland'] - 0.05, T['garland'] + 0.35))
+    if u <= 0:
+        return
+    d = ImageDraw.Draw(img)
+    dy = round(lerp(-50, 0, u))
+    pts = []
+    for x in range(0, W, 2):
+        y = 66 + dy + round(10 * math.sin(math.pi * ((x % 60) / 60)))
+        pts.append((x, y))
+    for (a, b) in zip(pts, pts[1:]):
+        d.line((a, b), fill='#2f6b45')
+    for i, (x, y) in enumerate(pts[::5]):
+        on = (i + int(t * 4)) % 3 != 0
+        d.point((x, y + 1), fill=(RED, GOLD, TEAL)[i % 3] if on else '#3a4350')
+
+
+def shot_holiday(t, frame):
+    img = sleigh_stage(t, frame, holiday=True)
+    garland(img, t)
+    d = ImageDraw.Draw(img)
+    u = ease(seg(t, T['jb_sign'] - 0.3, T['jb_sign']))
+    if u > 0:
+        y = round(lerp(-30, 26, u))
+        d.line((40, 0, 40, y - 4), fill='#9aa0ab')
+        d.line((140, 0, 140, y - 4), fill='#9aa0ab')
+        box_label(d, 90, y, 'JINGLE BELLS', 2, CREAM, '#7a2a30', INK)
+    return img
+
+
+# ================================================================ 5 · órbita (cápsula genérica sobre la Tierra)
+
+
+def earth_sprite(r):
+    key = ('earth', r)
+    if key in _cache:
+        return _cache[key]
+    s = Image.new('RGBA', (2 * r + 1, 2 * r + 1), (0, 0, 0, 0))
+    px = s.load()
+    for y in range(-r, r + 1):
+        for x in range(-r, r + 1):
+            if x * x + y * y > r * r + r * 0.6:
+                continue
+            u, v = x / r, y / r
+            land = math.sin(u * 5.1 + 1.3) * math.cos(v * 4.3 - 0.4) + 0.5 * math.sin(u * 9 + v * 7) > 0.55
+            cloud = math.sin(u * 7.3 - v * 3.1 + 2.0) * math.sin(v * 9.7 + u * 2.2) > 0.45
+            col = CLOUDW if cloud else (LAND if land else (OCEAN_L if (x + y) % 5 == 0 else OCEAN))
+            shade = u * 0.9 - v * 0.25
+            if shade > 0.62 or (shade > 0.48 and (x + y) % 2 == 0):
+                col = NIGHT
+            px[x + r, y + r] = hex_rgb(col) + (255,)
+    _cache[key] = s
+    return s
+
+
+def paste_earth(img, cx, cy, r):
+    s = earth_sprite(r)
+    img.paste(s, (round(cx - r), round(cy - r)), s)
+
+
+def capsule(img, x, y, s=1, ang=0.0):
+    """Cápsula genérica de dos plazas: cono oscuro + adaptador claro, sin marcas ni banderas."""
+    d = ImageDraw.Draw(img)
+    ca, sa = math.cos(ang), math.sin(ang)
+
+    def P(a, b):
+        return (round(x + (a * ca - b * sa) * s), round(y + (a * sa + b * ca) * s))
+    d.polygon([P(-20, -9), P(-10, -7), P(-10, 7), P(-20, 9)], fill='#dcdfe4', outline=INK)
+    d.polygon([P(-10, -7), P(6, -4), P(10, -3), P(10, 3), P(6, 4), P(-10, 7)], fill='#2b2f3a', outline=INK)
+    d.line([P(-9, -5), P(5, -3)], fill='#4a5262')
+    d.point(P(-2, -3), fill='#9fc6cc')
+    d.point(P(1, -3), fill='#9fc6cc')
+
+
+def space_bg(frame, drift=0.0, earth=(90, 268, 75)):
+    img = Image.new('RGB', (W, H), SPACE)
+    starfield(img, (0, 0, W - 1, H - 1), seed=5, drift=drift, frame=frame)
+    if earth:
+        paste_earth(img, *earth)
+    return img
+
+
+def cap_pos(t):
+    a, b = SH['orbit']
+    u = seg(t, a, b + 0.6)
+    return lerp(-24, 196, u), 128 - 26 * math.sin(math.pi * u), -0.25 + 0.5 * u
+
+
+def shot_orbit(t, frame):
+    img = space_bg(frame, drift=6 * (t - SH['orbit'][0]))
+    x, y, ang = cap_pos(t)
+    capsule(img, x, y, 1, ang)
+    d = ImageDraw.Draw(img)
+    if t >= A['mil2'] - 0.1:
+        u = ease(seg(t, A['mil2'] - 0.1, T['date']))
+        sc = 2 if u >= 1 else 3
+        box_label(d, 90, 40 if u >= 1 else 36, 'DIC. 1965', sc, CREAM, NAVY, GOLD)
+    return img
+
+
+# ================================================================ 6-7-9-10 · cabina en corte
+MAIN_WIN = (66, 46, 114, 96)
+ST_HIP = (32.0, HIP_Y)    # Stafford (x lógico 64)
+SC_HIP = (58.0, HIP_Y)    # Schirra (x lógico 116)
+PANEL_BOX = (56, 106, 124, 128)
+MIC_HOOK = (70, 127)
+GEM_BTN = (108, 124)
+TAGS = {'stafford': (ST_HIP, TEAL), 'schirra': (SC_HIP, GOLD)}
+
+
+def hull_bg():
+    if 'hull' in _cache:
+        return _cache['hull'].copy()
+    img = Image.new('RGB', (W, H), SPACE)
+    starfield(img, (0, 0, W - 1, H - 1), seed=5)
+    d = ImageDraw.Draw(img)
+    outer = [(2, 214), (177, 214), (132, 22), (48, 22)]
+    inner = [(10, 206), (169, 206), (127, 30), (53, 30)]
+    d.polygon(outer, fill=HULL, outline=INK)
+    d.line((48, 23, 132, 23), fill=HULL_L)
+    d.polygon(inner, fill=CABIN)
+    px = img.load()
+    c_d = hex_rgb(CABIN_D)
+    for y in range(30, 86):
+        k = (86 - y) / 56
+        xl = round(lerp(53, 10, (y - 30) / 176)) + 1
+        xr = round(lerp(127, 169, (y - 30) / 176)) - 1
+        for x in range(xl, xr + 1):
+            if k > ((x % 2) * 2 + (y % 2)) / 4 + 0.1:
+                px[x, y] = c_d
+    for y in (130, 176):
+        xl = round(lerp(53, 10, (y - 30) / 176)) + 1
+        xr = round(lerp(127, 169, (y - 30) / 176)) - 1
+        d.line((xl, y, xr, y), fill=CABIN_D)
+    rect(d, PANEL_BOX, PANEL, INK)
+    rect(d, (10, FLOOR, 169, FLOOR + 2), HULL_D)
+    d.line((10, FLOOR, 169, FLOOR), fill=HULL_L)
+    x0, y0, x1, y1 = MAIN_WIN
+    d.rounded_rectangle((x0 - 3, y0 - 3, x1 + 3, y1 + 3), radius=8, fill=HULL_D, outline=INK)
+    rect(d, (MIC_HOOK[0] - 1, MIC_HOOK[1] - 1, MIC_HOOK[0] + 1, MIC_HOOK[1]), '#8a92a0')
+    _cache['hull'] = img
+    return img.copy()
+
+
+def panel_lights(d, t, gem_on=False):
+    for k in range(6):
+        on = int(t * (1.3 + k * 0.17) + k * 0.7) % 3 != 0
+        col = (GREEN, GOLD, RED, TEAL)[k % 4] if on else '#3a4350'
+        d.rectangle((72 + k * 5, 124, 73 + k * 5, 125), fill=col)
+    rect(d, (GEM_BTN[0] - 2, GEM_BTN[1] - 2, GEM_BTN[0] + 2, GEM_BTN[1]), GOLD if gem_on else '#5a3e2e', INK)
+    w, h = text_size('GEMINI 6', 1, G)
+    draw_label(d, ((W - w) // 2, 109), 'GEMINI 6', CREAM if gem_on else '#55607a', 1, False, G)
+
+
+def santa_far(img, x, y, t, frame, colored=1.0, wave=0.0):
+    """Papá Noel en trineo visto de lejos: mismo actor B7 a escala 1 (la mitad, por distancia)."""
+    d = ImageDraw.Draw(img)
+    if colored < 0.5:
+        sil = '#20263a'
+        d.polygon([(x - 13, y), (x + 9, y), (x + 13, y - 5), (x + 15, y + 2), (x + 9, y + 6), (x - 13, y + 6)], fill=sil)
+        rect(d, (x - 4, y - 14, x + 2, y), sil)
+        px_circle(img, x - 1, y - 17, 3, fill=sil)
+        d.line((x + 15, y + 1, x + 26, y - 2), fill=sil)
+        rect(d, (x + 24, y - 6, x + 32, y - 1), sil)
+        return
+    cast = Cast(scale2=False)
+    hand = blend_hand((8, 4), (WAVE_A if frame % 6 < 3 else WAVE_B), wave)
+    cast.actor((x, y + 1), look=-1, hands={'right': hand, 'left': (-7, 5)},
+               feet={'left': (x - 6, y + 7), 'right': (x - 7, y + 7)}, expr='happy', acc='santa',
+               knees={'left': 1, 'right': 1}, blink=blink_at(t, 0.1))
+    out = cast.paste(img)
+    img.paste(out)
+    d = ImageDraw.Draw(img)
+    d.polygon([(x - 12, y), (x + 8, y), (x + 12, y - 5), (x + 14, y + 2), (x + 8, y + 7), (x - 12, y + 7)],
+              fill='#b8463c', outline=INK)
+    d.line((x - 11, y + 2, x + 9, y + 2), fill=GOLD)
+    d.line((x - 14, y + 9, x + 12, y + 9), fill='#2a1c12')
+    d.line((x + 14, y + 2, x + 24, y - 1), fill='#3b2818')
+    rect(d, (x + 22, y - 6, x + 31, y - 1), WOOD, INK)       # reno chico
+    d.line((x + 30, y - 6, x + 32, y - 10), fill=WOOD_D)
+    d.point((x + 33, y - 10), fill=RED)
+
+
+def window_view(t, frame, mode):
+    x0, y0, x1, y1 = MAIN_WIN
+    w, h = x1 - x0 + 1, y1 - y0 + 1
+    sub = Image.new('RGB', (w, h), SPACE)
+    starfield(sub, (0, 0, w - 1, h - 1), seed=11, drift=8 * t, frame=frame)
+    # la Tierra pasa por abajo de la ventanilla (están en órbita)
+    ex = w - ((t * 5) % (w + 60)) + 30
+    paste_earth(sub, ex, h + 22, 34)
+    if mode == 'sat':
+        u = seg(t, A['veo'] - 0.1, SH['radio'][1] + 0.2)
+        santa_far(sub, round(lerp(-30, w + 20, u)), 24, t, frame, colored=0.0)
+    elif mode == 'santa':
+        rv = ease(seg(t, T['reveal'] - 0.1, T['reveal'] + 0.3))
+        sx = round(lerp(w + 30, w // 2 + 2, ease(seg(t, SH['santa'][0], A['broma'] + 0.2))))
+        santa_far(sub, sx, 30, t, frame, colored=rv,
+                  wave=ease(seg(t, A['papa'] - 0.2, A['papa'] + 0.1)))
+        if T['reveal'] <= t < T['reveal'] + 0.4:
+            sparkle(sub, sx - 1, 14, 3, CREAM)
+    mask = Image.new('L', (w, h), 0)
+    ImageDraw.Draw(mask).rounded_rectangle((0, 0, w - 1, h - 1), radius=6, fill=255)
+    return sub, mask
+
+
+def name_tags(d, t, show=('stafford', 'schirra'), times=None):
+    for who in show:
+        if times and t < times[who]:
+            continue
+        hip, col = TAGS[who]
+        g = ease(seg(t, times[who], times[who] + 0.12)) if times else 1.0
+        cx = round(hip[0] * 2)
+        txt = who.upper()
+        w, h = text_size(txt, 1, G)
+        y = FLOOR + 3 + round(2 * (1 - g))
+        rect(d, (cx - w // 2 - 2, y - 1, cx + w // 2 + 2, y + h), NAVY, col)
+        draw_label(d, (cx - w // 2, y), txt, CREAM, 1, False, G)
+
+
+def cabin_stage(t, frame, mode='earth', gem_on=True):
+    img = hull_bg()
+    sub, mask = window_view(t, frame, mode)
+    img.paste(sub, MAIN_WIN[:2], mask)
+    d = ImageDraw.Draw(img)
+    panel_lights(d, t, gem_on)
+    name_tags(d, t)
+    return img
+
+
+def mic_prop(img, hand, frame, talking=False):
+    d = ImageDraw.Draw(img)
+    hx, hy = round(hand[0]), round(hand[1])
+    # cable en espiral desde el gancho del tablero
+    n = 8
+    for k in range(n):
+        a = lerp2(MIC_HOOK, (hx, hy), k / n)
+        b = lerp2(MIC_HOOK, (hx, hy), (k + 1) / n)
+        off = 1 if k % 2 else -1
+        px_line(img, round(a[0]), round(a[1]) + 2, round(b[0]) + off, round(b[1]) + 2, '#30343f')
+    rect(d, (hx - 1, hy - 2, hx + 1, hy + 1), '#30343f', INK)
+    if talking and frame % 4 < 2:
+        d.point((hx + 2, hy - 3), fill=CREAM)
+
+
+def bubble(img, x, y, content, u=1.0):
+    d = ImageDraw.Draw(img)
+    if u <= 0:
+        return
+    w, h = (22, 15) if content != 'jaja' else (34, 15)
+    y = round(y + 3 * (1 - u))
+    rect(d, (x - w // 2, y - h, x + w // 2, y), CREAM, INK)
+    d.polygon([(x - 3, y), (x + 1, y), (x - 5, y + 4)], fill=CREAM, outline=INK)
+    d.line((x - 3, y, x, y), fill=CREAM)
+    if content == 'sat':    # silueta del "satélite" (trineo) y signo de pregunta
+        rect(d, (x - 9, y - 8, x - 1, y - 5), '#20263a')
+        d.line((x - 1, y - 7, x + 2, y - 9), fill='#20263a')
+        rect(d, (x - 6, y - 11, x - 4, y - 8), '#20263a')
+        draw_label(d, (x + 4, y - h + 4), '?', NAVY, 1, False, G)
+    elif content == 'jaja':
+        draw_label(d, (x - 13, y - h + 4), 'JA JA', RED, 1, False, G)
+
+
+def shot_crew(t, frame):
+    img = cabin_stage(t, frame, 'earth', gem_on=t >= T['panel'])
+    cast = Cast()
+    up = ease(seg(t, A['orbitan'] - 0.1, A['orbitan'] + 0.3))
+    # Stafford saluda al oír su nombre
+    w1 = ease(seg(t, T['tag_st'], T['tag_st'] + 0.2)) - ease(seg(t, T['tag_st'] + 0.8, T['tag_st'] + 1.0))
+    st_r = blend_hand(IDLE_R, WAVE_A if frame % 6 < 3 else WAVE_B, w1)
+    cast.actor(ST_HIP, look=1, hands={'right': st_r}, lean=-0.05 * up, expr='happy' if w1 > 0 else 'neutral',
+               acc='comms', patch=TEAL, blink=blink_at(t, 0.2))
+    # Schirra saluda y después aprieta el botón del tablero en "Gemini seis"
+    w2 = ease(seg(t, T['tag_sc'], T['tag_sc'] + 0.2)) - ease(seg(t, T['tag_sc'] + 0.8, T['tag_sc'] + 1.0))
+    sc_l = blend_hand(IDLE_L, WAVE_A if frame % 6 < 3 else WAVE_B, w2)
+    btn = reach(SC_HIP, -1, GEM_BTN)
+    pr = ease(seg(t, T['panel'] - 0.4, T['panel'])) - ease(seg(t, T['panel'] + 0.35, T['panel'] + 0.7))
+    sc_r = blend_hand(IDLE_R, btn, pr)
+    cast.actor(SC_HIP, look=-1, hands={'left': sc_l, 'right': sc_r}, lean=-0.05 * up * (1 - pr),
+               expr='happy' if (w2 > 0 or t >= T['panel']) else 'neutral', acc='comms', patch=GOLD,
+               blink=blink_at(t, 0.9))
+    out = cast.paste(img)
+    d = ImageDraw.Draw(out)
+    name_tags(d, t, times={'stafford': T['tag_st'], 'schirra': T['tag_sc']})
     return out
 
 
-Q_HIP = (46.0, AFLOOR - 16.2)
-Q_FEET = {'left': (42.75, AFLOOR), 'right': (51.25, AFLOOR)}
-
-
-def question_actor(cast, t, frame):
-    look = -1 if t < 44.0 else 1
-    palm = ease(seg(t, 44.4, 45.0)) - (ease(seg(t, 49.1, 49.5)) if t > 49 else 0)
-    right = blend_hand(IDLE_R, (11, 4), palm)
-    tilt = 0.06 * (ease(seg(t, 45.2, 45.6)))
-    if t >= 47.9:
-        look = -1 if t < 49.0 else 1
-    cast.actor(Q_HIP, look=look, hands={'right': right}, feet=Q_FEET, lean=tilt if look == 1 else -tilt,
-               expr='happy' if t >= 44.0 else 'neutral', acc='beanie', blink=blink_at(t))
-
-
-def shot_question(t, frame):
-    img = room_bg()
-    draw_tv_dynamic(img, frame, t, 0.0)
+def crew_cabin_frame(t, frame, mode):
+    """Base de 'radio' y 'santa': Stafford con el micrófono, Schirra a su lado."""
+    img = cabin_stage(t, frame, mode)
     cast = Cast()
-    question_actor(cast, t, frame)
+    hook = reach(ST_HIP, 1, MIC_HOOK)
+    g = ease(seg(t, T['mic'] - 0.35, T['mic']))
+    st_r = blend_hand(IDLE_R, hook, g)
+    if t >= T['mic']:
+        st_r = blend_hand(hook, MOUTH, ease(seg(t, T['mic'] + 0.05, A['avisa'] + 0.15)))
+    st_l = IDLE_L
+    if mode == 'sat':
+        pt = point_to(ST_HIP, 1, (92, 70))
+        st_l = blend_hand(IDLE_L, pt, ease(seg(t, A['satelite'] - 0.25, A['satelite'] + 0.05)))
+    if mode == 'santa':
+        st_r = MOUTH
+    talking = A['avisa'] <= t < A['senas_end'] if mode == 'sat' else False
+    p_st = cast.actor(ST_HIP, look=1, hands={'right': st_r, 'left': st_l},
+                      expr='shock' if (mode == 'sat' and t >= A['veo']) else ('happy' if mode == 'santa' else 'neutral'),
+                      acc='comms', patch=TEAL, blink=blink_at(t, 0.2))
+    sc_hands, sc_lean, sc_expr = {}, 0.0, 'neutral'
+    if mode == 'sat':
+        sc_lean = -0.06 * ease(seg(t, A['veo'], A['veo'] + 0.4))
+        sc_expr = 'shock' if t >= A['veo'] + 0.2 else 'neutral'
+    if mode == 'santa':
+        cov = ease(seg(t, T['cover'] - 0.3, T['cover']))
+        sc_hands = {'right': blend_hand(IDLE_R, MOUTH, cov),
+                    'left': blend_hand(IDLE_L, (1, 11), cov)}
+        sc_lean = 0.04 * math.sin((t - T['cover']) * 22) * cov if t > T['cover'] else 0.0
+        sc_expr = 'happy' if t >= T['cover'] - 0.1 else 'neutral'
+    cast.actor(SC_HIP, look=-1, hands=sc_hands or None, lean=sc_lean, expr=sc_expr, acc='comms', patch=GOLD,
+               blink=blink_at(t, 0.9))
+    out = cast.paste(img)
+    mic_prop(out, hand_xy(p_st, 'right'), frame, talking)
+    return out, p_st
+
+
+def shot_radio(t, frame):
+    out, p = crew_cabin_frame(t, frame, 'sat')
+    hx, hy = hand_xy(p, 'right')
+    u = ease(seg(t, T['bubble'] - 0.05, T['bubble'] + 0.15))
+    bubble(out, round(hx) - 22, round(hy) - 10, 'sat', u)
+    if T['static1'] <= t < T['static1'] + 0.6:
+        d = ImageDraw.Draw(out)
+        for k in range(4):
+            x = round(hx) + 4 + ((frame * 5 + k * 7) % 9)
+            d.point((x, round(hy) - 4 - k * 2), fill=CREAM)
+    return out
+
+
+def shot_santa(t, frame):
+    out, _ = crew_cabin_frame(t, frame, 'santa')
+    return out   # plano abierto: se lee Papá Noel en la ventanilla y Schirra tapándose la risa
+
+
+def shot_play(t, frame):
+    img = cabin_stage(t, frame, 'earth')
+    cast = Cast()
+    # Stafford cuelga el micrófono, saca los cascabeles del bolsillo del pecho y los sacude
+    hook = reach(ST_HIP, 1, MIC_HOOK)
+    a0 = SH['play'][0]
+    st_r = blend_hand(MOUTH, hook, ease(seg(t, a0, T['mic_hang'])))
+    st_r = blend_hand(st_r, IDLE_R, ease(seg(t, T['mic_hang'] + 0.1, T['mic_hang'] + 0.45)))
+    mic_held = t < T['mic_hang']
+    pocket = (3.0, 4.0)
+    shake_pos = (8.0, -2.0)
+    st_l = blend_hand(IDLE_L, pocket, ease(seg(t, T['bells_out'] - 0.35, T['bells_out'])))
+    st_l = blend_hand(st_l, shake_pos, ease(seg(t, T['bells_out'] + 0.05, T['bells_shake'])))
+    has_bells = t >= T['bells_out']
+    beat_shake = 0.0
+    for nt in NOTE_TIMES:
+        if nt <= t < nt + 0.15:
+            beat_shake = 1.0
+    if T['bells_shake'] <= t < T['bells_shake'] + 0.4:
+        beat_shake = 1.0
+    if beat_shake and has_bells:
+        st_l = (st_l[0], st_l[1] + (1.2 if frame % 2 else -1.2))
+    # Schirra saca la armónica del bolsillo y se la lleva a la boca
+    sc_r = blend_hand(IDLE_R, pocket, ease(seg(t, T['harm_out'] - 0.35, T['harm_out'])))
+    sc_r = blend_hand(sc_r, MOUTH, ease(seg(t, T['harm_out'] + 0.05, T['harm_out'] + 0.55)))
+    sc_l = blend_hand(IDLE_L, (3.5, -5.0), ease(seg(t, T['harm_out'] + 0.3, T['harm_out'] + 0.7)))
+    has_harm = t >= T['harm_out']
+    playing = TUNE_T0 <= t < TUNE_T0 + TUNE_LEN
+    sway = 0.04 * math.sin((t - TUNE_T0) * 2 * math.pi / (4 * BEAT)) if playing else 0.0
+    p_st = cast.actor(ST_HIP, look=1, hands={'right': st_r, 'left': st_l}, lean=sway,
+                      expr='happy' if t >= T['bells_shake'] else 'neutral', acc='comms', patch=TEAL,
+                      blink=blink_at(t, 0.2))
+    p_sc = cast.actor(SC_HIP, look=-1, hands={'right': sc_r, 'left': sc_l}, lean=-sway,
+                      expr='happy' if t >= T['harm_out'] + 0.6 else 'neutral', acc='comms', patch=GOLD,
+                      blink=blink_at(t, 0.9))
+    out = cast.paste(img)
+    if mic_held:
+        mic_prop(out, hand_xy(p_st, 'right'), frame)
+    else:
+        d = ImageDraw.Draw(out)
+        rect(d, (MIC_HOOK[0] - 1, MIC_HOOK[1], MIC_HOOK[0] + 1, MIC_HOOK[1] + 3), '#30343f', INK)
+    if has_harm:
+        hx, hy = hand_xy(p_sc, 'right')
+        harmonica(out, hx - 2, hy)
+    if has_bells:
+        bx, by = hand_xy(p_st, 'left')
+        bell_cluster(out, bx, by, frame, beat_shake)
+    # notas que salen de la armónica y flotan en gravedad cero
+    hx, hy = hand_xy(p_sc, 'right')
+    for k, nt in enumerate(NOTE_TIMES):
+        if t >= nt:
+            age = t - nt
+            if age < 2.6:
+                x = hx - 6 - age * 10 + 4 * math.sin(age * 3 + k)
+                y = hy - 6 - age * 16
+                note(out, x, y, (CREAM, GOLD, TEAL)[k % 3])
+    return out
+
+
+# ================================================================ 8 · control de misión
+CTRL_HIP = (32.0, HIP_Y)                  # x lógico 64
+TALK_BTN = (80, 166)
+DESK_SLAP = (82, 168)
+
+
+def control_bg():
+    if 'ctrl' in _cache:
+        return _cache['ctrl'].copy()
+    img = Image.new('RGB', (W, H), '#2e3646')
+    px = img.load()
+    rng = random.Random(21)
+    for y in range(FLOOR):
+        for x in range(W):
+            if rng.random() < 0.04:
+                px[x, y] = hex_rgb('#36405a')
+    d = ImageDraw.Draw(img)
+    rect(d, (0, FLOOR, W - 1, H - 1), '#23262e')
+    d.line((0, FLOOR, W - 1, FLOOR), fill='#5a6478')
+    for y in (FLOOR + 12, 256, 294):
+        d.line((0, y, W - 1, y), fill='#2c3038')
+    # pantalla grande con mapa
+    rect(d, (14, 34, 166, 110), '#1b1e26', INK)
+    rect(d, (18, 38, 162, 106), '#0f2440')
+    rng = random.Random(4)
+    for _ in range(9):
+        cx, cy, r = rng.randrange(28, 152), rng.randrange(46, 98), rng.randrange(5, 11)
+        d.ellipse((cx - r, cy - r // 2, cx + r, cy + r // 2), fill='#2f5a3a')
+    for x in range(18, 163, 12):
+        d.line((x, 38, x, 106), fill='#16304f')
+    for y in range(38, 107, 12):
+        d.line((18, y, 162, y), fill='#16304f')
+    pts = [(x, 72 + round(18 * math.sin((x - 18) / 144 * 2 * math.pi))) for x in range(18, 163)]
+    for a, b in zip(pts[::3], pts[1::3]):
+        d.point(a, fill='#71c4c0')
+    # consola (a la derecha del controlador)
+    rect(d, (70, 168, 176, 174), '#6b7584', INK)
+    rect(d, (74, 175, 172, FLOOR), '#4b5566', INK)
+    for x in range(96, 168, 14):
+        rect(d, (x, 158, x + 10, 167), '#1b1e26', INK)
+    rect(d, (120, 186, 150, 198), '#3b424d', INK)            # parlante
+    for x in range(123, 149, 3):
+        d.line((x, 188, x, 196), fill='#2a2f38')
+    _cache['ctrl'] = img
+    return img.copy()
+
+
+def control_dynamic(img, t, frame, two_blips=False):
+    d = ImageDraw.Draw(img)
+    u = (t * 0.05) % 1
+    x = 18 + round(144 * u)
+    y = 72 + round(18 * math.sin(u * 2 * math.pi))
+    rect(d, (x - 1, y - 1, x + 1, y + 1), CREAM if frame % 6 < 4 else GOLD)
+    if two_blips:
+        x2 = x + 10
+        y2 = 72 + round(18 * math.sin(((x2 - 18) / 144) * 2 * math.pi)) - 6
+        if frame % 4 < 3:
+            rect(d, (x2 - 1, y2 - 1, x2 + 1, y2 + 1), RED)
+    for k, x0 in enumerate(range(96, 168, 14)):
+        on = (int(t * 3) + k) % 4
+        d.line((x0 + 2, 162, x0 + 2 + on * 2, 162), fill='#71e0b0')
+
+
+def speaker_waves(img, t0, t, frame, dur=0.6):
+    if t0 <= t < t0 + dur:
+        d = ImageDraw.Draw(img)
+        for k in range(3):
+            r = 3 + k * 3 + (frame % 3)
+            d.arc((135 - r, 180 - r, 135 + r, 180 + r), 200, 340, fill=CREAM)
+
+
+def shot_control(t, frame):
+    img = control_bg()
+    control_dynamic(img, t, frame, two_blips=t >= T['blip'])
+    speaker_waves(img, T['speaker'], t, frame)
+    cast = Cast()
+    lean = 0.08 * ease(seg(t, T['speaker'], T['speaker'] + 0.3))
+    sc = ease(seg(t, A['hacernos'] - 0.1, A['hacernos'] + 0.25)) - ease(seg(t, A['senas_end'] + 0.1, A['senas_end'] + 0.35))
+    head = (-3.0 + (1 if frame % 4 < 2 else 0), -10.0)
+    rh = blend_hand(IDLE_R, head, sc)
+    cast.actor(CTRL_HIP, look=1, hands={'right': rh}, lean=lean * (1 - sc), acc='headset',
+               expr='shock' if t >= T['blip'] else 'neutral', blink=blink_at(t, 0.5))
     return cast.paste(img)
 
 
-ENDING = EndingPlan(lines=('HASTA EL RUIDO', 'TIENE HISTORIA.'), start_frame=round(46.0 * FPS),
+def shot_tremendos(t, frame):
+    img = control_bg()
+    control_dynamic(img, t, frame, two_blips=True)
+    speaker_waves(img, SH['tremendos'][0], t, frame, 0.8)
+    cast = Cast()
+    btn = reach(CTRL_HIP, 1, TALK_BTN)
+    slap = reach(CTRL_HIP, 1, DESK_SLAP)
+    rh = blend_hand(IDLE_R, btn, ease(seg(t, T['talk'] - 0.35, T['talk'])))
+    rh = blend_hand(rh, MOUTH, ease(seg(t, T['talk'] + 0.1, T['reply'])))
+    laugh = t >= T['reply']
+    lean = 0.0
+    if laugh:
+        for tt in (T['slap1'], T['slap2']):
+            if tt - 0.2 <= t < tt + 0.25:
+                rh = blend_hand(MOUTH, slap, ease(seg(t, tt - 0.2, tt)) - ease(seg(t, tt + 0.05, tt + 0.25)))
+        if t >= T['slap2'] + 0.25:
+            rh = MOUTH
+        lean = -0.06 + 0.03 * math.sin((t - T['reply']) * 20)
+    lh = IDLE_L if not laugh else (2.0, 8.0)
+    cast.actor(CTRL_HIP, look=1, hands={'right': rh, 'left': lh}, lean=lean, acc='headset',
+               expr='happy' if (laugh or t < T['talk']) else 'neutral', blink=blink_at(t, 0.5))
+    out = cast.paste(img)
+    bubble(out, 86, 116, 'jaja', ease(seg(t, T['reply'] + 0.1, T['reply'] + 0.3)))
+    if t < SH['tremendos'][0] + 1.0:   # las notas todavía salen del parlante
+        for k in range(3):
+            age = t - SH['tremendos'][0] - k * 0.3
+            if 0 <= age < 1.0:
+                note(out, 136 - 4 * k + 6 * age, 182 - 30 * age, (CREAM, GOLD, TEAL)[k])
+    return out
+
+
+# ================================================================ 11 · primeros instrumentos
+BANNER = ('PRIMEROS', 'INSTRUMENTOS', 'EN EL ESPACIO')
+
+
+def orbit_with_notes(t, frame, cx=90, cy=150, ang=0.15, t_notes=None):
+    img = space_bg(frame, drift=6 * t)
+    capsule(img, cx, cy, 2, ang)
+    for k, nt in enumerate(NOTE_TIMES):
+        if t >= nt and t_notes is not None:
+            age = t - nt
+            if age < 4.0:
+                x = cx + 8 + age * 12 + 5 * math.sin(age * 2 + k)
+                y = cy - 14 - age * 14
+                note(img, x, y, (CREAM, GOLD, TEAL)[k % 3])
+    return img
+
+
+def shot_first(t, frame):
+    a, b = SH['first']
+    u = seg(t, a, b)
+    img = orbit_with_notes(t, frame, cx=round(lerp(76, 104, u)), cy=150, ang=lerp(0.1, 0.25, u), t_notes=True)
+    d = ImageDraw.Draw(img)
+    g = ease(seg(t, T['banner'] - 0.3, T['banner']))
+    if g > 0:
+        y0 = round(lerp(-60, 22, g))
+        if t > T['banner']:
+            y0 = 22 - round(3 * math.sin(min(1, (t - T['banner']) / 0.25) * math.pi))
+        rect(d, (12, y0 - 6, 167, y0 + 54), '#7a2a30', INK)
+        d.line((13, y0 - 5, 166, y0 - 5), fill=GOLD)
+        for k, line in enumerate(BANNER):
+            sc = 2
+            w, h = text_size(line, sc, G)
+            draw_label(d, ((W - w) // 2, y0 + k * 17), line, CREAM, sc, True, G)
+    if t >= T['icons']:
+        p = ease(seg(t, T['icons'], T['icons'] + 0.2))
+        harmonica(img, round(lerp(104, 128, p)), 116)
+        bell_cluster(img, round(lerp(80, 56, p)), 106, frame, 0.0)
+        if t < T['icons'] + 0.3:
+            sparkle(img, 128, 110, 2, CREAM)
+            sparkle(img, 56, 102, 2, CREAM)
+    return img
+
+
+# ================================================================ 12 · pantalla dividida (1857 arriba, 1965 abajo)
+
+
+def shot_split(t, frame):
+    out = Image.new('RGB', (W, H), NAVY)
+    top = sleigh_stage(t, frame)
+    out.paste(top.crop((0, 108, W, 208)), (0, 6))        # panel superior: trineo
+    a, b = SH['split']
+    u = seg(t, a, b)
+    sp = space_bg(frame, drift=6 * t, earth=(90, 210, 60))
+    capsule(sp, round(lerp(70, 100, u)), 118, 2, 0.15)
+    out.paste(sp.crop((0, 84, W, 194)), (0, 108))        # panel inferior: cápsula
+    d = ImageDraw.Draw(out)
+    d.line((0, 106, W - 1, 106), fill=GOLD)
+    d.line((0, 107, W - 1, 107), fill=INK)
+    for cx, y, txt in ((22, 10, '1857'), (22, 112, '1965')):
+        w, h = text_size(txt, 1, G)
+        rect(d, (cx - w // 2 - 2, y - 1, cx + w // 2 + 2, y + h), NAVY, GOLD)
+        draw_label(d, (cx - w // 2, y), txt, CREAM, 1, False, G)
+    # el cascabel de la collera (arriba) suena, se suelta y viaja hasta la cápsula (abajo)
+    collar = (155, 158 - 108 + 6 + 6)
+    cap = (round(lerp(70, 100, u)) + 2, 118 - 84 + 108 - 6)
+    ring = 1.0 if T['split_bells'] <= t < T['split_bells'] + 0.4 else 0.0
+    if t < T['fly']:
+        jingle_bell(out, collar[0], collar[1], 3, ring if frame % 4 < 3 else 0)
+    else:
+        v = ease(seg(t, T['fly'], T['arrive']))
+        x = lerp(collar[0], cap[0], v)
+        y = lerp(collar[1], cap[1], v) - 30 * math.sin(math.pi * v)
+        for k in range(1, 4):
+            vv = max(0.0, v - k * 0.05)
+            tx = lerp(collar[0], cap[0], vv)
+            ty = lerp(collar[1], cap[1], vv) - 30 * math.sin(math.pi * vv)
+            out.putpixel((round(tx), round(ty)), hex_rgb(GOLD_D if k > 1 else GOLD))
+        jingle_bell(out, x, y, 3, 0)
+        if t >= T['arrive']:
+            sparkle(out, cap[0] + 6, cap[1] - 6, 2 + (frame // 4) % 2, GOLD)
+    return out
+
+
+# ================================================================ 13-14 · pregunta y final
+
+
+def question_stage(t, frame):
+    img = theater_bg(1.0, frame)
+    navidad_sign(img, DUR + 99)
+    d = ImageDraw.Draw(img)
+    q = ease(seg(t, T['qmark'] - 0.1, T['qmark'] + 0.15))
+    if q > 0:
+        sc = 4 if q >= 1 else 3
+        w, h = text_size('?', sc, G)
+        draw_label(d, (90 - w // 2, 28), '?', GOLD, sc, True, G)
+    if t >= T['q_icons']:
+        p = ease(seg(t, T['q_icons'], T['q_icons'] + 0.25))
+        harmonica(img, round(lerp(90, 60, p)), 46)
+        guitar(img, round(lerp(90, 122, p)), 44)
+    cast = Cast()
+    palm = ease(seg(t, A['llevarias'] - 0.3, A['llevarias'] + 0.1))
+    if t > END_SPEECH + 1.2:
+        palm *= 1 - ease(seg(t, END_SPEECH + 1.2, END_SPEECH + 1.6))
+    look = 1
+    lean = 0.0
+    if t >= END_SPEECH + 2.0:   # gesto final: mira arriba hacia el cascabel y vuelve
+        lean = -0.08 * (ease(seg(t, END_SPEECH + 2.0, END_SPEECH + 2.5)) - ease(seg(t, END_SPEECH + 3.8, END_SPEECH + 4.3)))
+    cast.actor(LEADER_HIP, look=look, hands={'right': blend_hand(IDLE_R, PALM, palm)}, lean=lean,
+               expr='happy', blink=blink_at(t), acc='bowtie')
+    out = cast.paste(img)
+    bx, by = 96 + 62 - 96, 46 + math.sin(t * 2.4) * 2
+    jingle_bell(out, 34, by + 20, 5, 0)
+    return out
+
+
+def shot_question(t, frame):
+    return question_stage(t, frame)
+
+
+ENDING = EndingPlan(lines=('UNA BROMA CHICA', 'HIZO HISTORIA.'), start_frame=round(END_SPEECH * FPS),
                     fps=Fraction(FPS, 1), frames_per_character=2, canvas=(W, H), font_scale=1,
-                    line_y=(40, 54), margin=20)
+                    line_y=(91, 104), margin=20)   # recuadro arriba de la cabeza del presentador (cabeza desde y=122)
 
 
 def shot_ending(t, frame):
-    img = shot_question(t, frame)
+    img = question_stage(t, frame)
     dim = Image.new('RGB', (W, H), '#0b0d16')
-    img = Image.blend(img, dim, 0.35 * ease(seg(t, 46.0, 46.5)))
-    ImageDraw.Draw(img).rectangle((22, 33, 157, 68), fill=NAVY, outline='#232b3d')
-    img = ENDING.draw(img, frame)
-    return Image.blend(img, Image.new('RGB', (W, H), '#000000'), ease(seg(t, 50.3, 51.0)))
+    img = Image.blend(img, dim, 0.35 * ease(seg(t, END_SPEECH, END_SPEECH + 0.5)))
+    ImageDraw.Draw(img).rectangle((26, 85, 153, 116), fill=NAVY, outline=GOLD_D)
+    img = ENDING.draw(img, frame, colors=(CREAM, GOLD))
+    return Image.blend(img, Image.new('RGB', (W, H), '#000000'), ease(seg(t, DUR - 0.7, DUR)))
 
 
 SHOT_FN = {
-    'tv-on': shot_tv_on, 'dial': shot_dial, 'sources': shot_sources, 'far': shot_far, 'cmb': shot_cmb,
-    'scientists': shot_scientists, 'receiver': shot_receiver, 'pigeons': shot_pigeons,
-    'still-noise': shot_still_noise, 'nobel': shot_nobel, 'return': shot_return, 'question': shot_question,
+    'hook': shot_hook, 'rise': shot_rise, 'sleigh': shot_sleigh, 'holiday': shot_holiday, 'orbit': shot_orbit,
+    'crew': shot_crew, 'radio': shot_radio, 'control': shot_control, 'santa': shot_santa, 'play': shot_play,
+    'first': shot_first, 'tremendos': shot_tremendos, 'split': shot_split, 'question': shot_question,
     'ending': shot_ending,
 }
 
@@ -1002,7 +1553,7 @@ def render_frame(frame):
             break
     d = ImageDraw.Draw(img)
     c = caption_at(t)
-    if t < 46.0:
+    if t < END_SPEECH:
         d.rectangle(BAND, fill=NAVY)
         d.line((0, BAND[1], W - 1, BAND[1]), fill='#232b3d')
     if c:
@@ -1026,8 +1577,15 @@ def contact_sheet(path, times):
     sheet.save(path)
 
 
+def measure_captions():
+    for c in CAPTIONS:
+        render_frame(round(((c['start'] + c['end']) / 2) * FPS))
+    return CAP_MEASURE
+
+
 def render_video(path):
     silent = Path(path).with_suffix('.picture.mp4')
+    silent.parent.mkdir(parents=True, exist_ok=True)
     cmd = ['ffmpeg', '-loglevel', 'error', '-y', '-f', 'rawvideo', '-pix_fmt', 'rgb24',
            '-s', f'{W * SCALE}x{H * SCALE}', '-r', str(FPS), '-i', '-', '-c:v', 'libx264',
            '-preset', 'medium', '-crf', '16', '-pix_fmt', 'yuv420p', str(silent)]
@@ -1048,7 +1606,11 @@ if __name__ == '__main__':
         upscale(render_frame(round(float(sys.argv[2]) * FPS)), 2).save(sys.argv[3])
     elif mode == 'sheet':
         times = [float(x) for x in sys.argv[3].split(',')] if len(sys.argv) > 3 else \
-            [round(i * 50 / 48, 2) for i in range(48)]
+            [round(i * DUR / 48, 2) for i in range(48)]
         contact_sheet(sys.argv[2], times)
+    elif mode == 'check':
+        for f in range(NFRAMES):
+            render_frame(f)
+        print('ok', NFRAMES, 'cuadros;', len(CAP_MEASURE), 'subtítulos medidos; dur', DUR)
     elif mode == 'video':
         print(render_video(sys.argv[2]))

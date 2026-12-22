@@ -1,0 +1,30 @@
+{
+ "fecha": "2026-12-22",
+ "estilos": [
+  "B7",
+  "B9"
+ ],
+ "videos": [
+  {
+   "id": "2026-12-22-B7",
+   "titulo": "Jingle Bells no era de Navidad… y sonó en el espacio",
+   "estado": "pendiente",
+   "voz": "Achird (Gemini)",
+   "duracion_s": 51.96,
+   "revisor": "SI en la 2.ª vuelta (1.ª: NO, el cartel final tapaba la cara). Menores: Papá Noel chico en la ventanilla, subtítulos justos, GEMINI 6 con poco contraste"
+  },
+  {
+   "id": "2026-12-22-B9",
+   "titulo": "Los renos cambian el color de los ojos en invierno",
+   "estado": "pendiente",
+   "voz": "Eric (ElevenLabs)",
+   "duracion_s": 47.5,
+   "revisor": "SI (menores: rótulo 'dorado' llega a ~2.5 s, dorado/azul solo por rótulos, subtítulos grises finos)"
+  }
+ ],
+ "errores": [],
+ "notas": [
+  "Se quitó de B7 una armónica que tocaba la melodía de Jingle Bells (regla: sin música).",
+  "B7 necesitó 1 vuelta al director por el cartel final y otra por un tiempo del plan (settle 5.24 > fin del beat 5.0)."
+ ]
+}

@@ -1,0 +1,464 @@
+{
+ "video": "v1",
+ "fecha": "2026-12-22",
+ "estilo": "B7",
+ "estado": "listo_para_render",
+ "titulo": "Jingle Bells no era de Navidad… y sonó en el espacio",
+ "por_que_estilo": "Asignado por el orquestador (contexto.json: v1 → B7). Encaja: es una historia con dos escenarios teatrales muy distintos (trineo de 1857 en la nieve y cápsula en órbita de 1965), con acciones de manos y objetos que el teatro pixel cuenta bien (tirar la cuerda que tacha NAVIDAD, poner la estrella, descolgar el micrófono, sacar armónica y cascabeles, golpear la consola) y un remate que une los dos mundos con el mismo cascabel.",
+ "formato": {
+  "ratio": "9:16",
+  "lienzo_logico": [
+   180,
+   320
+  ],
+  "escala": 6,
+  "salida": [
+   1080,
+   1920
+  ],
+  "fps": 24,
+  "duracion_s": 51.97,
+  "fin_voz_s": 46.12,
+  "inicio_final_tipeado_s": 46.57,
+  "actores": "capa 90x160 ampliada 2x (sin cambios de la plantilla); Papá Noel lejano dibujado con el mismo actor a escala 1 (por distancia)",
+  "gramatica_visual": "sin cambios: alfabeto B7 aprobado + mapa de tildes del proyecto, banda de subtítulo y=220-242, margen 32 (máx. 116/180; el más ancho mide 104)"
+ },
+ "reparto": {
+  "Presentador": "stickman con moño rojo y pelo (teatro: gancho, pregunta y final)",
+  "Cochero 1857": "stickman con galera negra de cinta roja y bufanda roja, sentado en el trineo",
+  "Stafford": "gorro de comunicaciones + parche turquesa; cartel STAFFORD",
+  "Schirra": "gorro de comunicaciones + parche dorado; cartel SCHIRRA",
+  "Controlador": "vincha con auricular y micrófono + corbata azul (control de misión, genérico)",
+  "Papá Noel": "mismo actor a escala lejana: gorro rojo con pompón y barba blanca, en trineo con un reno chico"
+ },
+ "marcas": "Sin logos ni marcas: cápsula genérica sin banderas ni insignias, armónica sin marca, sin NASA. \"GEMINI 6\" solo como texto del tablero.",
+ "subtitulos": {
+  "cantidad": 47,
+  "una_linea": true,
+  "ancho_max_logico": 104,
+  "ancho_max_pct": 57.8,
+  "alineados_a": "audio/words.json (palabras exactas de la voz)",
+  "nota": "Los globos no repiten el subtítulo (regla de la skill): globo con silueta + \"?\" en la radio y \"JA JA\" en la respuesta, en vez del \"¡Son tremendos!\" del guion."
+ },
+ "final": {
+  "reflexion": [
+   "UNA BROMA CHICA",
+   "HIZO HISTORIA."
+  ],
+  "tipeo": "2 cuadros por letra desde 46.57 s, pulso hasta el fundido"
+ },
+ "voz": {
+  "nombre": "Achird",
+  "proveedor": "gemini",
+  "modelo": "gemini-3.1-flash-tts-preview",
+  "duracion_s": 46.64,
+  "archivo": "audio/narration.wav",
+  "alineacion": "whisper small (local) alineado al texto exacto (123/123 palabras); \"Sacan\" quedó con inicio interpolado (28.96–30.12), el subtítulo arranca a 29.67",
+  "distinta_a": "Eric (v2-B9 de esta noche, última del historial). Achird no se usaba desde 2026-12-19. Registrada en runs/historial-voces.json.",
+  "credito": "Narración: voz \"Achird\" de Google Gemini TTS (gemini-3.1-flash-tts-preview), generada para este video; sin atribución obligatoria"
+ },
+ "musica": {
+  "estado": "user_waived",
+  "evidencia": "docs/evidencia/usuario-sin-musica.md",
+  "sha256_evidencia": "6d89135333294aa97e21c9dfb1ba2c2e541a5c072036ac53d276c6eeb9bea3a6",
+  "instruccion": "no le agregues musica, despues la pongo yo por separado",
+  "nota": "mix_b7.py deja la música en cero salvo CON_MUSICA=1 (y no hay pista exportada).",
+  "aclaracion": "La armónica que toca el estribillo de Jingle Bells (32.6–35.7 s, -20 dB, bajo la voz) es sonido diegético de la escena (los astronautas tocando), no música de fondo. Melodía de dominio público (Pierpont, 1857), sintetizada por el proyecto. Si el revisor la considera música, se baja o se quita el evento \"tune\" sin tocar nada más."
+ },
+ "ambiente": "zumbido de cabina (loop de máquina rubberduck a -33 dB) en los planos de cabina; trote y cascabeles en el trineo",
+ "efectos": {
+  "origen": "Biblioteca de la skill exportada con audio-library.mjs export a sfx/biblioteca/ (CREDITS.md, audio-selection.json, evidencia y licencias) + 4 sonidos sintetizados por el proyecto en sfx/",
+  "licencia": "CC0-1.0 (biblioteca) y autoría propia (sintetizados)",
+  "biblioteca": [
+   {
+    "id": "kenney-interface-click-001",
+    "titulo": "Click 001",
+    "autor": "Kenney",
+    "licencia": "CC0-1.0",
+    "fuente": "https://kenney.nl/assets/interface-sounds",
+    "archivo": "sfx/biblioteca/audio/kenney-interface/click_001.ogg",
+    "usado": true
+   },
+   {
+    "id": "kenney-interface-glass-002",
+    "titulo": "Glass 002",
+    "autor": "Kenney",
+    "licencia": "CC0-1.0",
+    "fuente": "https://kenney.nl/assets/interface-sounds",
+    "archivo": "sfx/biblioteca/audio/kenney-interface/glass_002.ogg",
+    "usado": true
+   },
+   {
+    "id": "kenney-interface-glass-004",
+    "titulo": "Glass 004",
+    "autor": "Kenney",
+    "licencia": "CC0-1.0",
+    "fuente": "https://kenney.nl/assets/interface-sounds",
+    "archivo": "sfx/biblioteca/audio/kenney-interface/glass_004.ogg",
+    "usado": true
+   },
+   {
+    "id": "kenney-interface-question-001",
+    "titulo": "Question 001",
+    "autor": "Kenney",
+    "licencia": "CC0-1.0",
+    "fuente": "https://kenney.nl/assets/interface-sounds",
+    "archivo": "sfx/biblioteca/audio/kenney-interface/question_001.ogg",
+    "usado": true
+   },
+   {
+    "id": "kenney-interface-scratch-004",
+    "titulo": "Scratch 004",
+    "autor": "Kenney",
+    "licencia": "CC0-1.0",
+    "fuente": "https://kenney.nl/assets/interface-sounds",
+    "archivo": "sfx/biblioteca/audio/kenney-interface/scratch_004.ogg",
+    "usado": false
+   },
+   {
+    "id": "kenney-interface-switch-001",
+    "titulo": "Switch 001",
+    "autor": "Kenney",
+    "licencia": "CC0-1.0",
+    "fuente": "https://kenney.nl/assets/interface-sounds",
+    "archivo": "sfx/biblioteca/audio/kenney-interface/switch_001.ogg",
+    "usado": false
+   },
+   {
+    "id": "kenney-impact-impact-soft-medium-000",
+    "titulo": "Impact Soft Medium 000",
+    "autor": "Kenney",
+    "licencia": "CC0-1.0",
+    "fuente": "https://kenney.nl/assets/impact-sounds",
+    "archivo": "sfx/biblioteca/audio/kenney-impact/impactSoft_medium_000.ogg",
+    "usado": true
+   },
+   {
+    "id": "kenney-impact-impact-soft-heavy-000",
+    "titulo": "Impact Soft Heavy 000",
+    "autor": "Kenney",
+    "licencia": "CC0-1.0",
+    "fuente": "https://kenney.nl/assets/impact-sounds",
+    "archivo": "sfx/biblioteca/audio/kenney-impact/impactSoft_heavy_000.ogg",
+    "usado": true
+   },
+   {
+    "id": "kenney-impact-impact-wood-light-000",
+    "titulo": "Impact Wood Light 000",
+    "autor": "Kenney",
+    "licencia": "CC0-1.0",
+    "fuente": "https://kenney.nl/assets/impact-sounds",
+    "archivo": "sfx/biblioteca/audio/kenney-impact/impactWood_light_000.ogg",
+    "usado": true
+   },
+   {
+    "id": "kenney-impact-footstep-snow-000",
+    "titulo": "Footstep Snow 000",
+    "autor": "Kenney",
+    "licencia": "CC0-1.0",
+    "fuente": "https://kenney.nl/assets/impact-sounds",
+    "archivo": "sfx/biblioteca/audio/kenney-impact/footstep_snow_000.ogg",
+    "usado": false
+   },
+   {
+    "id": "kenney-rpg-cloth1",
+    "titulo": "Cloth1",
+    "autor": "Kenney",
+    "licencia": "CC0-1.0",
+    "fuente": "https://kenney.nl/assets/rpg-audio",
+    "archivo": "sfx/biblioteca/audio/kenney-rpg/cloth1.ogg",
+    "usado": true
+   },
+   {
+    "id": "kenney-rpg-cloth2",
+    "titulo": "Cloth2",
+    "autor": "Kenney",
+    "licencia": "CC0-1.0",
+    "fuente": "https://kenney.nl/assets/rpg-audio",
+    "archivo": "sfx/biblioteca/audio/kenney-rpg/cloth2.ogg",
+    "usado": true
+   },
+   {
+    "id": "artisticdude-swishes-swish-2",
+    "titulo": "Swish 2",
+    "autor": "artisticdude",
+    "licencia": "CC0-1.0",
+    "fuente": "https://opengameart.org/content/swishes-sound-pack",
+    "archivo": "sfx/biblioteca/audio/artisticdude-swishes/swish-2.wav",
+    "usado": true
+   },
+   {
+    "id": "artisticdude-swishes-swish-3",
+    "titulo": "Swish 3",
+    "autor": "artisticdude",
+    "licencia": "CC0-1.0",
+    "fuente": "https://opengameart.org/content/swishes-sound-pack",
+    "archivo": "sfx/biblioteca/audio/artisticdude-swishes/swish-3.wav",
+    "usado": true
+   },
+   {
+    "id": "rubberduck-general-100-2-sfx100v2-loop-machine-02",
+    "titulo": "sfx100v2 loop machine 02",
+    "autor": "rubberduck",
+    "licencia": "CC0-1.0",
+    "fuente": "https://opengameart.org/content/100-cc0-sfx-2",
+    "archivo": "sfx/biblioteca/audio/rubberduck-general-100-2/sfx100v2_loop_machine_02.ogg",
+    "usado": true
+   },
+   {
+    "id": "horse-trotting-trot",
+    "titulo": "Trot",
+    "autor": "EZduzziteh",
+    "licencia": "CC0-1.0",
+    "fuente": "https://opengameart.org/content/horse-trotting",
+    "archivo": "sfx/biblioteca/audio/horse-trotting/Trot.ogg",
+    "usado": true
+   },
+   {
+    "id": "kenney-digital-three-tone1",
+    "titulo": "Three Tone1",
+    "autor": "Kenney",
+    "licencia": "CC0-1.0",
+    "fuente": "https://kenney.nl/assets/digital-audio",
+    "archivo": "sfx/biblioteca/audio/kenney-digital/threeTone1.ogg",
+    "usado": true
+   }
+  ],
+  "propios": [
+   {
+    "archivo": "sfx/cascabeles.wav",
+    "origen": "sintetizado por el proyecto (director/sfx_propios.py)",
+    "licencia": "autoría propia, sin atribución requerida"
+   },
+   {
+    "archivo": "sfx/cascabeles-trote.wav",
+    "origen": "sintetizado por el proyecto (director/sfx_propios.py)",
+    "licencia": "autoría propia, sin atribución requerida"
+   },
+   {
+    "archivo": "sfx/radio-estatica.wav",
+    "origen": "sintetizado por el proyecto (director/sfx_propios.py)",
+    "licencia": "autoría propia, sin atribución requerida"
+   },
+   {
+    "archivo": "sfx/armonica-jingle-bells.wav",
+    "origen": "sintetizado por el proyecto (director/sfx_propios.py)",
+    "licencia": "autoría propia, sin atribución requerida"
+   }
+  ]
+ },
+ "creditos_texto": "Voz: Achird (Google Gemini TTS). Efectos: Kenney (kenney.nl), artisticdude, rubberduck y EZduzziteh (opengameart.org), CC0; cascabeles, radio y armónica sintetizados por el proyecto. \"Jingle Bells\" (J. L. Pierpont, 1857) es de dominio público.",
+ "fuentes_guion": [
+  "https://www.smithsonianmag.com/smithsonian-institution/sixty-years-ago-when-instruments-were-played-in-space-for-the-first-time-it-was-jingle-bells-all-the-way-180987851/",
+  "https://www.history.com/articles/8-things-you-may-not-know-about-jingle-bells"
+ ],
+ "escenas": [
+  {
+   "id": "hook",
+   "inicio": 0.0,
+   "fin": 5.0,
+   "voz": "La canción más navideña del mundo no dice ni una vez la palabra Navidad.",
+   "eventos_sfx": [
+    "curtain-open",
+    "bell-shake-1",
+    "bell-shake-2",
+    "cord-pull",
+    "x-flap"
+   ],
+   "accion": "Se abre el telón; el presentador (moño rojo) sacude un cascabel dorado en \"navideña\" y en \"Navidad\" tira de una cuerda: cae una tapa con X roja sobre el cartel NAVIDAD"
+  },
+  {
+   "id": "rise",
+   "inicio": 5.0,
+   "fin": 7.58,
+   "voz": "la palabra Navidad. Y un día sonó en el espacio.",
+   "eventos_sfx": [
+    "bell-release",
+    "bell-ring",
+    "stars-on"
+   ],
+   "accion": "Suelta el cascabel, que sube, suena en \"sonó\" y el fondo del teatro se vuelve cielo estrellado en \"espacio\""
+  },
+  {
+   "id": "sleigh",
+   "inicio": 7.58,
+   "fin": 12.45,
+   "voz": "en el espacio. Es de mil ochocientos cincuenta y siete y habla de paseos en trineo, nada más.",
+   "eventos_sfx": [
+    "hooves",
+    "sleigh-bells",
+    "sign-1857"
+   ],
+   "accion": "1857: cochero con galera en trineo abierto tirado por un caballo al trote (paisaje que se desplaza, nieve); cae el cartel 1857; en \"nada más\" suelta una mano"
+  },
+  {
+   "id": "holiday",
+   "inicio": 12.45,
+   "fin": 15.32,
+   "voz": "nada más. Con los años quedó pegada a las fiestas.",
+   "eventos_sfx": [
+    "jb-sign",
+    "tree-pop",
+    "garland-drop",
+    "star-place"
+   ],
+   "accion": "El trineo frena; cartel JINGLE BELLS, crece un arbolito, cae una guirnalda de luces y el cochero toma la estrella del asiento y la pone en la punta del árbol en \"fiestas\""
+  },
+  {
+   "id": "orbit",
+   "inicio": 15.32,
+   "fin": 18.01,
+   "voz": "a las fiestas. En diciembre de mil novecientos sesenta y cinco,",
+   "eventos_sfx": [
+    "date-stamp"
+   ],
+   "accion": "Cápsula genérica (cono oscuro + adaptador claro, sin marcas) cruza sobre la Tierra pixel; sello DIC. 1965"
+  },
+  {
+   "id": "crew",
+   "inicio": 18.01,
+   "fin": 21.81,
+   "voz": "sesenta y cinco, Stafford y Schirra orbitan la Tierra en la Gemini seis.",
+   "eventos_sfx": [
+    "hum-1",
+    "tag-stafford",
+    "tag-schirra",
+    "panel-press",
+    "panel-tone"
+   ],
+   "accion": "Cabina en corte: Stafford (parche turquesa) y Schirra (parche dorado) saludan al oír su nombre (aparece su cartel), miran la ventanilla y Schirra aprieta el botón que enciende GEMINI 6"
+  },
+  {
+   "id": "radio",
+   "inicio": 21.81,
+   "fin": 24.46,
+   "voz": "en la Gemini seis. Stafford avisa por radio: veo un satélite",
+   "eventos_sfx": [
+    "mic-grab",
+    "radio-static-1",
+    "bubble-pop"
+   ],
+   "accion": "Stafford descuelga el micrófono de cable en espiral y habla; ráfaga de radio; por la ventanilla cruza una silueta oscura con algo que remolca; Stafford la señala y aparece un globo con la silueta y \"?\" (no repite el subtítulo)"
+  },
+  {
+   "id": "control",
+   "inicio": 24.46,
+   "fin": 26.35,
+   "voz": "veo un satélite que parece hacernos señas.",
+   "eventos_sfx": [
+    "speaker-static",
+    "screen-blip"
+   ],
+   "accion": "Control de misión: estática por el parlante, aparece un segundo punto rojo en el mapa y el controlador (auricular y corbata) se rasca la cabeza"
+  },
+  {
+   "id": "santa",
+   "inicio": 26.35,
+   "fin": 29.42,
+   "voz": "hacernos señas. Era una broma: insinuaba que era Papá Noel.",
+   "eventos_sfx": [
+    "hum-2",
+    "santa-reveal",
+    "santa-bells"
+   ],
+   "accion": "La silueta en la ventanilla se vuelve un Papá Noel pixel en trineo con reno que saluda; Schirra se tapa la risa"
+  },
+  {
+   "id": "play",
+   "inicio": 29.42,
+   "fin": 34.23,
+   "voz": "que era Papá Noel. Sacan una armónica chiquita y unos cascabeles, y tocan Jingle Bells.",
+   "eventos_sfx": [
+    "mic-hang",
+    "harmonica-out",
+    "bells-out",
+    "bells-shake",
+    "tune"
+   ],
+   "accion": "Stafford cuelga el micrófono; Schirra saca la armónica del bolsillo y la lleva a la boca; Stafford saca los cascabeles y los sacude al ritmo; las notas flotan en gravedad cero (melodía y sacudidas comparten MELODY)"
+  },
+  {
+   "id": "first",
+   "inicio": 34.23,
+   "fin": 37.79,
+   "voz": "Jingle Bells. Fue la primera vez que se tocaron instrumentos en el espacio.",
+   "eventos_sfx": [
+    "banner-drop",
+    "icons-pop"
+   ],
+   "accion": "Exterior: la cápsula suelta notas; cae el cartel PRIMEROS / INSTRUMENTOS / EN EL ESPACIO y aparecen la armónica y los cascabeles a los lados"
+  },
+  {
+   "id": "tremendos",
+   "inicio": 37.79,
+   "fin": 40.87,
+   "voz": "en el espacio. Desde la Tierra les dijeron: ¡son tremendos!",
+   "eventos_sfx": [
+    "talk-button",
+    "reply-static",
+    "desk-slap-1",
+    "desk-slap-2"
+   ],
+   "accion": "Control de misión: el controlador aprieta el botón para hablar, se ríe con globo \"JA JA\" (no repite el subtítulo) y golpea la consola dos veces"
+  },
+  {
+   "id": "split",
+   "inicio": 40.87,
+   "fin": 44.29,
+   "voz": "¡son tremendos! Una canción de trineos terminó en órbita.",
+   "eventos_sfx": [
+    "split-hooves",
+    "split-bells",
+    "bell-fly",
+    "bell-arrive"
+   ],
+   "accion": "Pantalla dividida vertical (1857 arriba, 1965 abajo): el cascabel de la collera suena, se suelta y viaja en arco hasta la cápsula"
+  },
+  {
+   "id": "question",
+   "inicio": 44.29,
+   "fin": 46.57,
+   "voz": "terminó en órbita. ¿Qué instrumento te llevarías al espacio?",
+   "eventos_sfx": [
+    "question-pop",
+    "question-icons"
+   ],
+   "accion": "Teatro estrellado: aparece un \"?\" dorado con una armónica y una guitarra; el presentador ofrece la palma al espectador"
+  },
+  {
+   "id": "ending",
+   "inicio": 46.57,
+   "fin": 51.97,
+   "voz": "(final tipeado)",
+   "eventos_sfx": [],
+   "accion": "Reflexión tipeada UNA BROMA CHICA / HIZO HISTORIA. con pulso; el presentador baja la mano, mira al cascabel y vuelve; fundido"
+  }
+ ],
+ "codigo": {
+  "carpeta": "director/",
+  "copiado_de": "plantillas/B7/ (render_b7.py, plan_b7.py, lib/); mix_b7.py de runs/2026-12-20/v2-B7 (misma plantilla con mezcla sin música y -14 LUFS ya probada)",
+  "cambios": [
+   "render_b7.py: escenas, textos, tiempos (anclados a audio/words.json), eventos, subtítulos y accesorios nuevos; Cast admite actor a escala 1 para Papá Noel lejano",
+   "sfx_propios.py: nuevo, sintetiza cascabeles, radio y la armónica con la misma MELODY/BEAT del render",
+   "mix_b7.py: resuelve \"propio/...\" a sfx/ (sonidos del proyecto); resto sin cambios",
+   "plan_b7.py: beats, regiones y voz de este video"
+  ],
+  "lib": "b7_pixel_primitives, b7_pure_pixel_kit, b7_reflective_ending copiadas sin cambios"
+ },
+ "para_render": [
+  "cd runs/2026-12-22/v1-B7",
+  "python3 director/render_b7.py video output/final.mp4   # deja output/final.picture.mp4 y qa/caption-bounds-logical.json",
+  "python3 director/mix_b7.py output/final.picture.mp4 output/final.mp4",
+  "python3 director/plan_b7.py   # reescribe b7-plan.json con los límites medidos",
+  "node ../../../vendor/skill/scripts/b7-review.mjs init --video $PWD/output/final.mp4 --plan $PWD/b7-plan.json --out $PWD/qa/b7-final-v1 ; luego check",
+  "node ../../../vendor/skill/scripts/b-delivery-completeness.mjs init --style B7 --ratio 9:16 ... (música user_waived con la evidencia)",
+  "(los sonidos de sfx/ ya están generados; solo si faltan: python3 director/sfx_propios.py)"
+ ],
+ "qa_director": "Se recorrieron en memoria los 1247 cuadros sin errores (todos los contactos reach dentro del largo del brazo y los 47 subtítulos dentro del margen, el más ancho 104/180 = 57.8 %, márgenes ≥ 21 %). Hojas de contacto qa/hoja-1.png, qa/hoja-2.png y qa/hoja-3.png revisadas. b7-plan.json de prueba generado: inactividad máxima declarada 1.1 s, orden anticipación→disparo→respuesta→asentado correcto. Mezcla de prueba con imagen negra (descartada): -14.1 LUFS, pico real -1.8 dBFS. No se hizo el render final.",
+ "pendiente": [
+  "Render final + mezcla y revisión a 1x con sonido",
+  "Mirar a 1x: la acción de tapar la risa de Schirra (plano santa, cuerpo chico) y que Papá Noel lejano se lea en la ventanilla; el plano no usa zoom para no tapar las caras con la banda",
+  "Escuchar que la armónica (-20 dB) no tape la voz en \"tocan Jingle Bells / Fue la primera vez\"",
+  "Gate b7-review y completitud (creativa pendiente hasta ver el MP4)"
+ ]
+}

@@ -1,0 +1,24 @@
+{
+  "veredicto": "SI",
+  "bloqueantes": [],
+  "menores": [
+    "Papá Noel en la ventanilla (26,4–29,4 s), sin cambios desde la vuelta anterior: se entiende (gorro rojo, trineo, saluda con la mano), pero la ventanilla ocupa un 30 % del ancho y Papá Noel unos 150 px de alto. Solo se ve claro desde 27,9 s (unos 1,5 s); antes hay una silueta oscura. El guion pedía un zoom y no lo hay. No se ve a Schirra tapándose la risa.",
+    "Legibilidad en celular: el texto de los subtítulos mide unos 30–36 px de alto en 1080×1920, con letra pixel fina; se lee pero está en el límite. Las etiquetas STAFFORD/SCHIRRA y los rótulos '1857/1965' del plano dividido son muy chicos.",
+    "El letrero 'GEMINI 6' ya no queda tapado por las cabezas, pero es gris azulado sobre gris oscuro (poco contraste). Entre 33 y 34 s, las notas que flotan cruzan el letrero un momento.",
+    "Cierre: el recuadro tiene ahora borde dorado y la segunda línea en dorado, y se lee mejor. Igual sigue latiendo y en los momentos más tenues pierde contraste.",
+    "Datos (correctos, con matices): la misión oficial es Gemini 6-A (el Smithsonian la llama así en el texto y 'Gemini 6' en los epígrafes). 'Parece hacernos señas' parafrasea 'It looks like he's trying to signal something'. 'Primera vez que se tocaron instrumentos en el espacio' sale del título del Smithsonian."
+  ],
+  "verificado": [
+    "Nuevo render: sha256 a7e9ed47…, H.264 1080x1920 (9:16), 24 fps, 51,96 s (<60 s), AAC 48 kHz, -14,1 LUFS, pico -1,8 dBFS. blackdetect no encontró cuadros negros de más de 0,3 s, salvo el fundido final.",
+    "Corrección del bloqueante: el recuadro 'UNA BROMA CHICA / HIZO HISTORIA.' va ahora arriba de la cabeza, con aire entre los dos; lo revisé en los cuadros 47,0, 49,5 y 51,0 s. Ningún texto tapa caras en el video.",
+    "Sin música: el evento 'tune' sigue fuera de EVENTS y musica.wav está en silencio (−91 dB). En 30–38 s de final.mp4 no aparecen las bandas sostenidas de la armónica (~900/1650/2200 Hz). La correlación con armonica-jingle-bells.wav da 0,011, igual que la línea base. Explicado como voz + SFX, el residuo queda entre −28 y −36 dB, igual que en el render anterior.",
+    "Revisé de nuevo las hojas de cuadros cada 0,5 s del video completo (104 cuadros): no hay roturas nuevas, y escenas, carteles y subtítulos siguen sincronizados con la narración.",
+    "Datos contra fuentes: 1857 ('The One Horse Open Sleigh') y que la letra no menciona la Navidad (History.com). Diciembre de 1965 (el 15 el rendezvous; el 16 la broma y la canción), Stafford y Schirra, armónica y cascabeles, broma del ovni con Papá Noel, 'You're too much' (Smithsonian)."
+  ],
+  "no_verificado": [
+    "Escucha a 1x con sonido: el revisor no puede escuchar. La hace el usuario en el portal.",
+    "Visionado a 1x de la fluidez del movimiento: solo vi cuadros sueltos.",
+    "Comparación con la muestra maestra de B7: runs/2026-12-11-muestra-B7/output/b7-v4-sin-musica.mp4 no está en el repo."
+  ],
+  "resumen_para_el_usuario": "Corregido: el cartel final ya no tapa la cara del personaje y el video sigue sin música (entre 32 y 36 s solo hay voz y cascabeles). Los datos coinciden con las fuentes. Quedan detalles menores: el Papá Noel de la ventanilla se ve chico y los subtítulos están en el límite de tamaño para celular. Falta tu escucha a 1x en el portal."
+}

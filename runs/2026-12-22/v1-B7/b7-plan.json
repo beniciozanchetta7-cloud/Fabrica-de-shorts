@@ -1,0 +1,2110 @@
+{
+ "schema": 1,
+ "style": "B7",
+ "author_id": "fabrica-director-claude",
+ "duration": 51.97,
+ "require_user_acceptance": false,
+ "narration": "La canción más navideña del mundo no dice ni una vez la palabra Navidad. Y un día sonó en el espacio. Es de mil ochocientos cincuenta y siete y habla de paseos en trineo, nada más. Con los años quedó pegada a las fiestas. En diciembre de mil novecientos sesenta y cinco, Stafford y Schirra orbitan la Tierra en la Gemini seis. Stafford avisa por radio: veo un satélite que parece hacernos señas. Era una broma: insinuaba que era Papá Noel. Sacan una armónica chiquita y unos cascabeles, y tocan Jingle Bells. Fue la primera vez que se tocaron instrumentos en el espacio. Desde la Tierra les dijeron: ¡son tremendos! Una canción de trineos terminó en órbita. ¿Qué instrumento te llevarías al espacio?",
+ "beats": [
+  {
+   "id": "hook",
+   "start": 0.0,
+   "end": 5.0,
+   "intent": "Gancho: se abre el telón, el presentador sacude el cascabel y tacha con una tapa la palabra NAVIDAD",
+   "actor_object": "Presentador (moño rojo), cascabel dorado en su mano derecha, cuerda y cartel NAVIDAD",
+   "before": "Telón cerrado",
+   "after": "Cartel NAVIDAD tapado con una X roja; presentador contento con el cascabel",
+   "cue": {
+    "text": "La canción más navideña del mundo no dice ni una vez la palabra Navidad.",
+    "start": 0.0,
+    "end": 5.0
+   },
+   "anticipation": [
+    3.62,
+    4.12
+   ],
+   "trigger": 4.17,
+   "response": [
+    4.17,
+    4.84
+   ],
+   "settle": 5.0,
+   "principal_action": [
+    [
+     0.0,
+     0.8
+    ],
+    [
+     1.0,
+     2.13
+    ],
+    [
+     2.6,
+     3.0
+    ],
+    [
+     3.62,
+     5.0
+    ]
+   ],
+   "sfx": [
+    {
+     "id": "sfx-curtain-open",
+     "event_id": "hook",
+     "resource_id": "foley-cloth1",
+     "offset": -4.02,
+     "time": 0.15,
+     "purpose": "Sonido causal del evento curtain-open"
+    },
+    {
+     "id": "sfx-bell-shake-1",
+     "event_id": "hook",
+     "resource_id": "propio-cascabeles",
+     "offset": -2.87,
+     "time": 1.3,
+     "purpose": "Sonido causal del evento bell-shake-1"
+    },
+    {
+     "id": "sfx-bell-shake-2",
+     "event_id": "hook",
+     "resource_id": "propio-cascabeles",
+     "offset": -2.44,
+     "time": 1.73,
+     "purpose": "Sonido causal del evento bell-shake-2"
+    },
+    {
+     "id": "sfx-cord-pull",
+     "event_id": "hook",
+     "resource_id": "foley-cloth2",
+     "offset": 0.0,
+     "time": 4.17,
+     "purpose": "Sonido causal del evento cord-pull"
+    },
+    {
+     "id": "sfx-x-flap",
+     "event_id": "hook",
+     "resource_id": "foley-impactsoft-heavy-000",
+     "offset": 0.27,
+     "time": 4.44,
+     "purpose": "Sonido causal del evento x-flap"
+    }
+   ]
+  },
+  {
+   "id": "rise",
+   "start": 5.0,
+   "end": 7.58,
+   "intent": "Y un día sonó en el espacio: suelta el cascabel, sube, suena y el fondo se vuelve cielo estrellado",
+   "actor_object": "Presentador, cascabel, telón de fondo",
+   "before": "Cascabel en la mano, fondo azul de teatro",
+   "after": "Cascabel arriba entre estrellas; presentador mira hacia arriba",
+   "cue": {
+    "text": "la palabra Navidad. Y un día sonó en el espacio.",
+    "start": 5.0,
+    "end": 7.58
+   },
+   "anticipation": [
+    5.0,
+    5.25
+   ],
+   "trigger": 5.25,
+   "response": [
+    5.25,
+    6.94
+   ],
+   "settle": 7.24,
+   "principal_action": [
+    [
+     5.0,
+     7.24
+    ],
+    [
+     7.24,
+     7.58
+    ]
+   ],
+   "sfx": [
+    {
+     "id": "sfx-bell-release",
+     "event_id": "rise",
+     "resource_id": "foley-swish-2",
+     "offset": 0.0,
+     "time": 5.25,
+     "purpose": "Sonido causal del evento bell-release"
+    },
+    {
+     "id": "sfx-bell-ring",
+     "event_id": "rise",
+     "resource_id": "propio-cascabeles",
+     "offset": 0.51,
+     "time": 5.76,
+     "purpose": "Sonido causal del evento bell-ring"
+    },
+    {
+     "id": "sfx-stars-on",
+     "event_id": "rise",
+     "resource_id": "foley-glass-004",
+     "offset": 1.39,
+     "time": 6.64,
+     "purpose": "Sonido causal del evento stars-on"
+    }
+   ]
+  },
+  {
+   "id": "sleigh",
+   "start": 7.58,
+   "end": 12.45,
+   "intent": "1857: un cochero de galera va en trineo tirado por un caballo; cae el cartel 1857",
+   "actor_object": "Cochero (galera y bufanda), caballo al trote, trineo, cartel 1857",
+   "before": "Cambio de escena: paisaje nevado",
+   "after": "Trineo avanzando; cochero se encoge en \"nada más\"",
+   "cue": {
+    "text": "en el espacio. Es de mil ochocientos cincuenta y siete y habla de paseos en trineo, nada más.",
+    "start": 7.58,
+    "end": 12.45
+   },
+   "anticipation": [
+    8.22,
+    8.47
+   ],
+   "trigger": 8.52,
+   "response": [
+    8.52,
+    8.82
+   ],
+   "settle": 8.92,
+   "principal_action": [
+    [
+     7.58,
+     12.45
+    ]
+   ],
+   "sfx": [
+    {
+     "id": "sfx-hooves",
+     "event_id": "sleigh",
+     "resource_id": "foley-trot",
+     "offset": -0.94,
+     "time": 7.58,
+     "purpose": "Sonido causal del evento hooves"
+    },
+    {
+     "id": "sfx-sleigh-bells",
+     "event_id": "sleigh",
+     "resource_id": "propio-cascabeles-trote",
+     "offset": -0.94,
+     "time": 7.58,
+     "purpose": "Sonido causal del evento sleigh-bells"
+    },
+    {
+     "id": "sfx-sign-1857",
+     "event_id": "sleigh",
+     "resource_id": "foley-impactsoft-medium-000",
+     "offset": 0.0,
+     "time": 8.52,
+     "purpose": "Sonido causal del evento sign-1857"
+    }
+   ]
+  },
+  {
+   "id": "holiday",
+   "start": 12.45,
+   "end": 15.32,
+   "intent": "Con los años quedó pegada a las fiestas: frena el trineo, cartel JINGLE BELLS, crece un arbolito, cae la guirnalda y el cochero pone la estrella",
+   "actor_object": "Cochero, estrella del asiento, arbolito, guirnalda, cartel",
+   "before": "Trineo andando, estrella en el asiento",
+   "after": "Árbol con estrella y guirnalda alrededor del trineo",
+   "cue": {
+    "text": "nada más. Con los años quedó pegada a las fiestas.",
+    "start": 12.45,
+    "end": 15.32
+   },
+   "anticipation": [
+    13.6,
+    13.95
+   ],
+   "trigger": 14.54,
+   "response": [
+    14.54,
+    15.14
+   ],
+   "settle": 15.24,
+   "principal_action": [
+    [
+     12.45,
+     13.02
+    ],
+    [
+     12.97,
+     13.42
+    ],
+    [
+     13.65,
+     15.32
+    ]
+   ],
+   "sfx": [
+    {
+     "id": "sfx-jb-sign",
+     "event_id": "holiday",
+     "resource_id": "foley-impactsoft-medium-000",
+     "offset": -1.72,
+     "time": 12.82,
+     "purpose": "Sonido causal del evento jb-sign"
+    },
+    {
+     "id": "sfx-tree-pop",
+     "event_id": "holiday",
+     "resource_id": "foley-glass-002",
+     "offset": -1.52,
+     "time": 13.02,
+     "purpose": "Sonido causal del evento tree-pop"
+    },
+    {
+     "id": "sfx-garland-drop",
+     "event_id": "holiday",
+     "resource_id": "foley-cloth1",
+     "offset": -0.84,
+     "time": 13.7,
+     "purpose": "Sonido causal del evento garland-drop"
+    },
+    {
+     "id": "sfx-star-place",
+     "event_id": "holiday",
+     "resource_id": "foley-glass-004",
+     "offset": 0.0,
+     "time": 14.54,
+     "purpose": "Sonido causal del evento star-place"
+    }
+   ]
+  },
+  {
+   "id": "orbit",
+   "start": 15.32,
+   "end": 18.01,
+   "intent": "Diciembre de 1965: una cápsula genérica cruza sobre la Tierra; sello DIC. 1965",
+   "actor_object": "Cápsula sin marcas, Tierra pixel, rótulo",
+   "before": "Espacio",
+   "after": "Cápsula pasando, rótulo DIC. 1965",
+   "cue": {
+    "text": "a las fiestas. En diciembre de mil novecientos sesenta y cinco,",
+    "start": 15.32,
+    "end": 18.01
+   },
+   "anticipation": [
+    16.24,
+    16.49
+   ],
+   "trigger": 16.54,
+   "response": [
+    16.54,
+    16.84
+   ],
+   "settle": 16.94,
+   "principal_action": [
+    [
+     15.32,
+     18.01
+    ]
+   ],
+   "sfx": [
+    {
+     "id": "sfx-date-stamp",
+     "event_id": "orbit",
+     "resource_id": "foley-impactsoft-heavy-000",
+     "offset": 0.0,
+     "time": 16.54,
+     "purpose": "Sonido causal del evento date-stamp"
+    }
+   ]
+  },
+  {
+   "id": "crew",
+   "start": 18.01,
+   "end": 21.81,
+   "intent": "Stafford y Schirra en la cabina: cada uno saluda con su nombre, miran la Tierra y Schirra aprieta GEMINI 6",
+   "actor_object": "Stafford (parche turquesa), Schirra (parche dorado), botón y rótulo GEMINI 6, ventanilla",
+   "before": "Cabina con rótulo apagado",
+   "after": "Rótulo GEMINI 6 encendido; los dos contentos",
+   "cue": {
+    "text": "sesenta y cinco, Stafford y Schirra orbitan la Tierra en la Gemini seis.",
+    "start": 18.01,
+    "end": 21.81
+   },
+   "anticipation": [
+    20.34,
+    20.74
+   ],
+   "trigger": 20.74,
+   "response": [
+    20.74,
+    21.44
+   ],
+   "settle": 21.54,
+   "principal_action": [
+    [
+     18.01,
+     19.96
+    ],
+    [
+     19.24,
+     19.74
+    ],
+    [
+     20.34,
+     21.81
+    ]
+   ],
+   "sfx": [
+    {
+     "id": "sfx-hum-1",
+     "event_id": "crew",
+     "resource_id": "foley-sfx100v2-loop-machine-02",
+     "offset": -2.73,
+     "time": 18.01,
+     "purpose": "Sonido causal del evento hum-1"
+    },
+    {
+     "id": "sfx-tag-stafford",
+     "event_id": "crew",
+     "resource_id": "foley-glass-002",
+     "offset": -2.58,
+     "time": 18.16,
+     "purpose": "Sonido causal del evento tag-stafford"
+    },
+    {
+     "id": "sfx-tag-schirra",
+     "event_id": "crew",
+     "resource_id": "foley-glass-002",
+     "offset": -1.78,
+     "time": 18.96,
+     "purpose": "Sonido causal del evento tag-schirra"
+    },
+    {
+     "id": "sfx-panel-press",
+     "event_id": "crew",
+     "resource_id": "foley-click-001",
+     "offset": 0.0,
+     "time": 20.74,
+     "purpose": "Sonido causal del evento panel-press"
+    },
+    {
+     "id": "sfx-panel-tone",
+     "event_id": "crew",
+     "resource_id": "foley-threetone1",
+     "offset": 0.06,
+     "time": 20.8,
+     "purpose": "Sonido causal del evento panel-tone"
+    }
+   ]
+  },
+  {
+   "id": "radio",
+   "start": 21.81,
+   "end": 24.46,
+   "intent": "Stafford toma el micrófono y avisa por radio; por la ventanilla cruza una silueta y la señala",
+   "actor_object": "Mano de Stafford, micrófono con cable, ventanilla, silueta, globo",
+   "before": "Micrófono colgado",
+   "after": "Stafford con el micrófono señalando la silueta; Schirra sorprendido",
+   "cue": {
+    "text": "en la Gemini seis. Stafford avisa por radio: veo un satélite",
+    "start": 21.81,
+    "end": 24.46
+   },
+   "anticipation": [
+    21.81,
+    22.06
+   ],
+   "trigger": 22.06,
+   "response": [
+    22.06,
+    24.32
+   ],
+   "settle": 24.42,
+   "principal_action": [
+    [
+     21.81,
+     22.66
+    ],
+    [
+     22.66,
+     23.6
+    ],
+    [
+     23.2,
+     24.46
+    ]
+   ],
+   "sfx": [
+    {
+     "id": "sfx-mic-grab",
+     "event_id": "radio",
+     "resource_id": "foley-click-001",
+     "offset": 0.0,
+     "time": 22.06,
+     "purpose": "Sonido causal del evento mic-grab"
+    },
+    {
+     "id": "sfx-radio-static-1",
+     "event_id": "radio",
+     "resource_id": "propio-radio-estatica",
+     "offset": 0.86,
+     "time": 22.92,
+     "purpose": "Sonido causal del evento radio-static-1"
+    },
+    {
+     "id": "sfx-bubble-pop",
+     "event_id": "radio",
+     "resource_id": "foley-glass-002",
+     "offset": 1.96,
+     "time": 24.02,
+     "purpose": "Sonido causal del evento bubble-pop"
+    }
+   ]
+  },
+  {
+   "id": "control",
+   "start": 24.46,
+   "end": 26.35,
+   "intent": "En el control de misión el controlador escucha la radio, aparece otro punto en la pantalla y se rasca la cabeza",
+   "actor_object": "Controlador (auricular y corbata), parlante, pantalla con dos puntos",
+   "before": "Un solo punto en el mapa",
+   "after": "Dos puntos en el mapa; controlador confundido",
+   "cue": {
+    "text": "veo un satélite que parece hacernos señas.",
+    "start": 24.46,
+    "end": 26.35
+   },
+   "anticipation": [
+    24.46,
+    24.51
+   ],
+   "trigger": 24.51,
+   "response": [
+    24.51,
+    25.94
+   ],
+   "settle": 26.29,
+   "principal_action": [
+    [
+     24.46,
+     26.35
+    ]
+   ],
+   "sfx": [
+    {
+     "id": "sfx-speaker-static",
+     "event_id": "control",
+     "resource_id": "propio-radio-estatica",
+     "offset": 0.0,
+     "time": 24.51,
+     "purpose": "Sonido causal del evento speaker-static"
+    },
+    {
+     "id": "sfx-screen-blip",
+     "event_id": "control",
+     "resource_id": "foley-threetone1",
+     "offset": 0.51,
+     "time": 25.02,
+     "purpose": "Sonido causal del evento screen-blip"
+    }
+   ]
+  },
+  {
+   "id": "santa",
+   "start": 26.35,
+   "end": 29.42,
+   "intent": "Era una broma: por la ventanilla la silueta resulta ser Papá Noel que saluda; Schirra se tapa la risa",
+   "actor_object": "Papá Noel pixel en trineo, Schirra, Stafford con micrófono",
+   "before": "Silueta oscura",
+   "after": "Papá Noel a color saludando; Schirra riéndose tapándose la boca",
+   "cue": {
+    "text": "hacernos señas. Era una broma: insinuaba que era Papá Noel.",
+    "start": 26.35,
+    "end": 29.42
+   },
+   "anticipation": [
+    26.64,
+    26.94
+   ],
+   "trigger": 27.62,
+   "response": [
+    27.62,
+    28.96
+   ],
+   "settle": 29.16,
+   "principal_action": [
+    [
+     26.35,
+     29.42
+    ]
+   ],
+   "sfx": [
+    {
+     "id": "sfx-hum-2",
+     "event_id": "santa",
+     "resource_id": "foley-sfx100v2-loop-machine-02",
+     "offset": -1.27,
+     "time": 26.35,
+     "purpose": "Sonido causal del evento hum-2"
+    },
+    {
+     "id": "sfx-santa-reveal",
+     "event_id": "santa",
+     "resource_id": "foley-glass-004",
+     "offset": 0.0,
+     "time": 27.62,
+     "purpose": "Sonido causal del evento santa-reveal"
+    },
+    {
+     "id": "sfx-santa-bells",
+     "event_id": "santa",
+     "resource_id": "propio-cascabeles",
+     "offset": 0.86,
+     "time": 28.48,
+     "purpose": "Sonido causal del evento santa-bells"
+    }
+   ]
+  },
+  {
+   "id": "play",
+   "start": 29.42,
+   "end": 34.23,
+   "intent": "Sacan una armónica y cascabeles y tocan Jingle Bells; las notas flotan en gravedad cero",
+   "actor_object": "Schirra y armónica, Stafford y tira de cascabeles, notas",
+   "before": "Manos vacías, micrófono en la mano",
+   "after": "Los dos tocando, notas flotando",
+   "cue": {
+    "text": "que era Papá Noel. Sacan una armónica chiquita y unos cascabeles, y tocan Jingle Bells.",
+    "start": 29.42,
+    "end": 34.23
+   },
+   "anticipation": [
+    29.91,
+    30.26
+   ],
+   "trigger": 32.56,
+   "response": [
+    32.56,
+    34.23
+   ],
+   "settle": 34.23,
+   "principal_action": [
+    [
+     29.42,
+     34.23
+    ]
+   ],
+   "sfx": [
+    {
+     "id": "sfx-mic-hang",
+     "event_id": "play",
+     "resource_id": "foley-click-001",
+     "offset": -3.09,
+     "time": 29.47,
+     "purpose": "Sonido causal del evento mic-hang"
+    },
+    {
+     "id": "sfx-harmonica-out",
+     "event_id": "play",
+     "resource_id": "foley-cloth1",
+     "offset": -2.3,
+     "time": 30.26,
+     "purpose": "Sonido causal del evento harmonica-out"
+    },
+    {
+     "id": "sfx-bells-out",
+     "event_id": "play",
+     "resource_id": "foley-cloth2",
+     "offset": -1.02,
+     "time": 31.54,
+     "purpose": "Sonido causal del evento bells-out"
+    },
+    {
+     "id": "sfx-bells-shake",
+     "event_id": "play",
+     "resource_id": "propio-cascabeles",
+     "offset": -0.67,
+     "time": 31.89,
+     "purpose": "Sonido causal del evento bells-shake"
+    }
+   ]
+  },
+  {
+   "id": "first",
+   "start": 34.23,
+   "end": 37.79,
+   "intent": "Primera vez que se tocaron instrumentos en el espacio: cae el cartel y aparecen la armónica y los cascabeles junto a la cápsula",
+   "actor_object": "Cartel rojo, cápsula, notas, íconos de los instrumentos",
+   "before": "Cápsula con notas saliendo",
+   "after": "Cartel PRIMEROS INSTRUMENTOS EN EL ESPACIO con los dos instrumentos",
+   "cue": {
+    "text": "Jingle Bells. Fue la primera vez que se tocaron instrumentos en el espacio.",
+    "start": 34.23,
+    "end": 37.79
+   },
+   "anticipation": [
+    34.34,
+    34.64
+   ],
+   "trigger": 34.64,
+   "response": [
+    34.64,
+    36.22
+   ],
+   "settle": 36.32,
+   "principal_action": [
+    [
+     34.23,
+     37.79
+    ]
+   ],
+   "sfx": [
+    {
+     "id": "sfx-banner-drop",
+     "event_id": "first",
+     "resource_id": "foley-impactsoft-heavy-000",
+     "offset": 0.0,
+     "time": 34.64,
+     "purpose": "Sonido causal del evento banner-drop"
+    },
+    {
+     "id": "sfx-icons-pop",
+     "event_id": "first",
+     "resource_id": "foley-glass-002",
+     "offset": 1.28,
+     "time": 35.92,
+     "purpose": "Sonido causal del evento icons-pop"
+    }
+   ]
+  },
+  {
+   "id": "tremendos",
+   "start": 37.79,
+   "end": 40.87,
+   "intent": "Desde la Tierra responden: el controlador aprieta el botón para hablar, se ríe y golpea la consola",
+   "actor_object": "Controlador, botón, consola, globo JA JA",
+   "before": "Controlador escuchando",
+   "after": "Controlador riéndose",
+   "cue": {
+    "text": "en el espacio. Desde la Tierra les dijeron: ¡son tremendos!",
+    "start": 37.79,
+    "end": 40.87
+   },
+   "anticipation": [
+    38.41,
+    38.76
+   ],
+   "trigger": 38.76,
+   "response": [
+    39.14,
+    40.24
+   ],
+   "settle": 40.39,
+   "principal_action": [
+    [
+     37.79,
+     38.79
+    ],
+    [
+     38.41,
+     40.87
+    ]
+   ],
+   "sfx": [
+    {
+     "id": "sfx-talk-button",
+     "event_id": "tremendos",
+     "resource_id": "foley-click-001",
+     "offset": 0.0,
+     "time": 38.76,
+     "purpose": "Sonido causal del evento talk-button"
+    },
+    {
+     "id": "sfx-reply-static",
+     "event_id": "tremendos",
+     "resource_id": "propio-radio-estatica",
+     "offset": 0.38,
+     "time": 39.14,
+     "purpose": "Sonido causal del evento reply-static"
+    },
+    {
+     "id": "sfx-desk-slap-1",
+     "event_id": "tremendos",
+     "resource_id": "foley-impactwood-light-000",
+     "offset": 0.83,
+     "time": 39.59,
+     "purpose": "Sonido causal del evento desk-slap-1"
+    },
+    {
+     "id": "sfx-desk-slap-2",
+     "event_id": "tremendos",
+     "resource_id": "foley-impactwood-light-000",
+     "offset": 1.23,
+     "time": 39.99,
+     "purpose": "Sonido causal del evento desk-slap-2"
+    }
+   ]
+  },
+  {
+   "id": "split",
+   "start": 40.87,
+   "end": 44.29,
+   "intent": "Pantalla dividida 1857 / 1965: el cascabel del caballo suena, se suelta y viaja hasta la cápsula en órbita",
+   "actor_object": "Trineo y caballo (arriba), cápsula (abajo), cascabel",
+   "before": "Cascabel en la collera",
+   "after": "Cascabel junto a la cápsula",
+   "cue": {
+    "text": "¡son tremendos! Una canción de trineos terminó en órbita.",
+    "start": 40.87,
+    "end": 44.29
+   },
+   "anticipation": [
+    42.04,
+    42.34
+   ],
+   "trigger": 42.34,
+   "response": [
+    42.34,
+    43.6
+   ],
+   "settle": 43.8,
+   "principal_action": [
+    [
+     40.87,
+     44.29
+    ]
+   ],
+   "sfx": [
+    {
+     "id": "sfx-split-hooves",
+     "event_id": "split",
+     "resource_id": "foley-trot",
+     "offset": -1.47,
+     "time": 40.87,
+     "purpose": "Sonido causal del evento split-hooves"
+    },
+    {
+     "id": "sfx-split-bells",
+     "event_id": "split",
+     "resource_id": "propio-cascabeles",
+     "offset": -1.12,
+     "time": 41.22,
+     "purpose": "Sonido causal del evento split-bells"
+    },
+    {
+     "id": "sfx-bell-fly",
+     "event_id": "split",
+     "resource_id": "foley-swish-3",
+     "offset": 0.0,
+     "time": 42.34,
+     "purpose": "Sonido causal del evento bell-fly"
+    },
+    {
+     "id": "sfx-bell-arrive",
+     "event_id": "split",
+     "resource_id": "foley-glass-004",
+     "offset": 0.96,
+     "time": 43.3,
+     "purpose": "Sonido causal del evento bell-arrive"
+    }
+   ]
+  },
+  {
+   "id": "question",
+   "start": 44.29,
+   "end": 46.57,
+   "intent": "Pregunta al espectador: aparece un signo de pregunta con una armónica y una guitarra; el presentador ofrece la palma",
+   "actor_object": "Presentador, signo ?, armónica, guitarra",
+   "before": "Escenario estrellado",
+   "after": "Palma abierta al espectador",
+   "cue": {
+    "text": "terminó en órbita. ¿Qué instrumento te llevarías al espacio?",
+    "start": 44.29,
+    "end": 46.57
+   },
+   "anticipation": [
+    44.44,
+    44.54
+   ],
+   "trigger": 44.54,
+   "response": [
+    44.54,
+    45.4
+   ],
+   "settle": 45.5,
+   "principal_action": [
+    [
+     44.29,
+     46.57
+    ]
+   ],
+   "sfx": [
+    {
+     "id": "sfx-question-pop",
+     "event_id": "question",
+     "resource_id": "foley-question-001",
+     "offset": 0.0,
+     "time": 44.54,
+     "purpose": "Sonido causal del evento question-pop"
+    },
+    {
+     "id": "sfx-question-icons",
+     "event_id": "question",
+     "resource_id": "foley-glass-002",
+     "offset": 0.2,
+     "time": 44.74,
+     "purpose": "Sonido causal del evento question-icons"
+    }
+   ]
+  },
+  {
+   "id": "ending",
+   "start": 46.57,
+   "end": 51.97,
+   "intent": "Reflexión final tipeada después de la última frase",
+   "actor_object": "Texto pixel, presentador, cascabel",
+   "before": "Pregunta hecha",
+   "after": "Reflexión completa pulsando; presentador baja la mano, mira al cascabel y vuelve",
+   "cue": {
+    "text": "(sin voz: reflexión final tipeada)",
+    "start": 46.57,
+    "end": 51.97
+   },
+   "anticipation": [
+    46.57,
+    46.62
+   ],
+   "trigger": 46.62,
+   "response": [
+    46.62,
+    48.97
+   ],
+   "settle": 50.87,
+   "principal_action": [
+    [
+     46.62,
+     49.07
+    ],
+    [
+     48.57,
+     50.87
+    ]
+   ],
+   "sfx": [],
+   "no_sfx_reason": "El final tipeado lleva su propio tecleo (b7_reflective_ending.key_samples)"
+  }
+ ],
+ "captions": [
+  {
+   "id": "c01",
+   "start": 0.0,
+   "end": 1.41,
+   "text": "La canción más",
+   "line_count": 1,
+   "drawn_width": 468,
+   "safe_width": 696,
+   "bounds": {
+    "left": 306,
+    "top": 1356,
+    "right": 774,
+    "bottom": 1416
+   },
+   "left_margin": 306,
+   "right_margin": 306
+  },
+  {
+   "id": "c02",
+   "start": 1.41,
+   "end": 2.34,
+   "text": "navideña del mundo",
+   "line_count": 1,
+   "drawn_width": 612,
+   "safe_width": 696,
+   "bounds": {
+    "left": 234,
+    "top": 1356,
+    "right": 846,
+    "bottom": 1416
+   },
+   "left_margin": 234,
+   "right_margin": 234
+  },
+  {
+   "id": "c03",
+   "start": 2.34,
+   "end": 3.78,
+   "text": "no dice ni una vez",
+   "line_count": 1,
+   "drawn_width": 576,
+   "safe_width": 696,
+   "bounds": {
+    "left": 252,
+    "top": 1356,
+    "right": 828,
+    "bottom": 1416
+   },
+   "left_margin": 252,
+   "right_margin": 252
+  },
+  {
+   "id": "c04",
+   "start": 3.78,
+   "end": 5.1,
+   "text": "la palabra Navidad.",
+   "line_count": 1,
+   "drawn_width": 624,
+   "safe_width": 696,
+   "bounds": {
+    "left": 228,
+    "top": 1356,
+    "right": 852,
+    "bottom": 1416
+   },
+   "left_margin": 228,
+   "right_margin": 228
+  },
+  {
+   "id": "c05",
+   "start": 5.1,
+   "end": 6.38,
+   "text": "Y un día sonó",
+   "line_count": 1,
+   "drawn_width": 420,
+   "safe_width": 696,
+   "bounds": {
+    "left": 330,
+    "top": 1356,
+    "right": 750,
+    "bottom": 1416
+   },
+   "left_margin": 330,
+   "right_margin": 330
+  },
+  {
+   "id": "c06",
+   "start": 6.38,
+   "end": 7.88,
+   "text": "en el espacio.",
+   "line_count": 1,
+   "drawn_width": 444,
+   "safe_width": 696,
+   "bounds": {
+    "left": 318,
+    "top": 1356,
+    "right": 762,
+    "bottom": 1416
+   },
+   "left_margin": 318,
+   "right_margin": 318
+  },
+  {
+   "id": "c07",
+   "start": 7.88,
+   "end": 8.65,
+   "text": "Es de mil",
+   "line_count": 1,
+   "drawn_width": 288,
+   "safe_width": 696,
+   "bounds": {
+    "left": 396,
+    "top": 1356,
+    "right": 684,
+    "bottom": 1416
+   },
+   "left_margin": 396,
+   "right_margin": 396
+  },
+  {
+   "id": "c08",
+   "start": 8.65,
+   "end": 9.1,
+   "text": "ochocientos",
+   "line_count": 1,
+   "drawn_width": 384,
+   "safe_width": 696,
+   "bounds": {
+    "left": 348,
+    "top": 1356,
+    "right": 732,
+    "bottom": 1416
+   },
+   "left_margin": 348,
+   "right_margin": 348
+  },
+  {
+   "id": "c09",
+   "start": 9.1,
+   "end": 9.84,
+   "text": "cincuenta y siete",
+   "line_count": 1,
+   "drawn_width": 564,
+   "safe_width": 696,
+   "bounds": {
+    "left": 258,
+    "top": 1356,
+    "right": 822,
+    "bottom": 1416
+   },
+   "left_margin": 258,
+   "right_margin": 258
+  },
+  {
+   "id": "c10",
+   "start": 9.84,
+   "end": 10.96,
+   "text": "y habla de paseos",
+   "line_count": 1,
+   "drawn_width": 576,
+   "safe_width": 696,
+   "bounds": {
+    "left": 252,
+    "top": 1356,
+    "right": 828,
+    "bottom": 1416
+   },
+   "left_margin": 252,
+   "right_margin": 252
+  },
+  {
+   "id": "c11",
+   "start": 10.96,
+   "end": 11.78,
+   "text": "en trineo,",
+   "line_count": 1,
+   "drawn_width": 318,
+   "safe_width": 696,
+   "bounds": {
+    "left": 378,
+    "top": 1356,
+    "right": 696,
+    "bottom": 1416
+   },
+   "left_margin": 378,
+   "right_margin": 384
+  },
+  {
+   "id": "c12",
+   "start": 11.78,
+   "end": 12.7,
+   "text": "nada más.",
+   "line_count": 1,
+   "drawn_width": 288,
+   "safe_width": 696,
+   "bounds": {
+    "left": 396,
+    "top": 1356,
+    "right": 684,
+    "bottom": 1416
+   },
+   "left_margin": 396,
+   "right_margin": 396
+  },
+  {
+   "id": "c13",
+   "start": 12.7,
+   "end": 13.32,
+   "text": "Con los años",
+   "line_count": 1,
+   "drawn_width": 408,
+   "safe_width": 696,
+   "bounds": {
+    "left": 336,
+    "top": 1356,
+    "right": 744,
+    "bottom": 1416
+   },
+   "left_margin": 336,
+   "right_margin": 336
+  },
+  {
+   "id": "c14",
+   "start": 13.32,
+   "end": 14.24,
+   "text": "quedó pegada",
+   "line_count": 1,
+   "drawn_width": 420,
+   "safe_width": 696,
+   "bounds": {
+    "left": 330,
+    "top": 1356,
+    "right": 750,
+    "bottom": 1416
+   },
+   "left_margin": 330,
+   "right_margin": 330
+  },
+  {
+   "id": "c15",
+   "start": 14.24,
+   "end": 15.62,
+   "text": "a las fiestas.",
+   "line_count": 1,
+   "drawn_width": 444,
+   "safe_width": 696,
+   "bounds": {
+    "left": 318,
+    "top": 1356,
+    "right": 762,
+    "bottom": 1416
+   },
+   "left_margin": 318,
+   "right_margin": 318
+  },
+  {
+   "id": "c16",
+   "start": 15.62,
+   "end": 16.18,
+   "text": "En diciembre",
+   "line_count": 1,
+   "drawn_width": 396,
+   "safe_width": 696,
+   "bounds": {
+    "left": 342,
+    "top": 1356,
+    "right": 738,
+    "bottom": 1416
+   },
+   "left_margin": 342,
+   "right_margin": 342
+  },
+  {
+   "id": "c17",
+   "start": 16.18,
+   "end": 17.16,
+   "text": "de mil novecientos",
+   "line_count": 1,
+   "drawn_width": 600,
+   "safe_width": 696,
+   "bounds": {
+    "left": 240,
+    "top": 1356,
+    "right": 840,
+    "bottom": 1416
+   },
+   "left_margin": 240,
+   "right_margin": 240
+  },
+  {
+   "id": "c18",
+   "start": 17.16,
+   "end": 18.27,
+   "text": "sesenta y cinco,",
+   "line_count": 1,
+   "drawn_width": 522,
+   "safe_width": 696,
+   "bounds": {
+    "left": 276,
+    "top": 1356,
+    "right": 798,
+    "bottom": 1416
+   },
+   "left_margin": 276,
+   "right_margin": 282
+  },
+  {
+   "id": "c19",
+   "start": 18.27,
+   "end": 19.51,
+   "text": "Stafford y Schirra",
+   "line_count": 1,
+   "drawn_width": 612,
+   "safe_width": 696,
+   "bounds": {
+    "left": 234,
+    "top": 1356,
+    "right": 846,
+    "bottom": 1416
+   },
+   "left_margin": 234,
+   "right_margin": 234
+  },
+  {
+   "id": "c20",
+   "start": 19.51,
+   "end": 20.46,
+   "text": "orbitan la Tierra",
+   "line_count": 1,
+   "drawn_width": 564,
+   "safe_width": 696,
+   "bounds": {
+    "left": 258,
+    "top": 1356,
+    "right": 822,
+    "bottom": 1416
+   },
+   "left_margin": 258,
+   "right_margin": 258
+  },
+  {
+   "id": "c21",
+   "start": 20.46,
+   "end": 22.01,
+   "text": "en la Gemini seis.",
+   "line_count": 1,
+   "drawn_width": 552,
+   "safe_width": 696,
+   "bounds": {
+    "left": 264,
+    "top": 1356,
+    "right": 816,
+    "bottom": 1416
+   },
+   "left_margin": 264,
+   "right_margin": 264
+  },
+  {
+   "id": "c22",
+   "start": 22.01,
+   "end": 22.74,
+   "text": "Stafford avisa",
+   "line_count": 1,
+   "drawn_width": 480,
+   "safe_width": 696,
+   "bounds": {
+    "left": 300,
+    "top": 1356,
+    "right": 780,
+    "bottom": 1416
+   },
+   "left_margin": 300,
+   "right_margin": 300
+  },
+  {
+   "id": "c23",
+   "start": 22.74,
+   "end": 23.35,
+   "text": "por radio:",
+   "line_count": 1,
+   "drawn_width": 312,
+   "safe_width": 696,
+   "bounds": {
+    "left": 384,
+    "top": 1356,
+    "right": 696,
+    "bottom": 1416
+   },
+   "left_margin": 384,
+   "right_margin": 384
+  },
+  {
+   "id": "c24",
+   "start": 23.35,
+   "end": 24.56,
+   "text": "veo un satélite",
+   "line_count": 1,
+   "drawn_width": 504,
+   "safe_width": 696,
+   "bounds": {
+    "left": 288,
+    "top": 1356,
+    "right": 792,
+    "bottom": 1416
+   },
+   "left_margin": 288,
+   "right_margin": 288
+  },
+  {
+   "id": "c25",
+   "start": 24.56,
+   "end": 25.05,
+   "text": "que parece",
+   "line_count": 1,
+   "drawn_width": 348,
+   "safe_width": 696,
+   "bounds": {
+    "left": 366,
+    "top": 1356,
+    "right": 714,
+    "bottom": 1416
+   },
+   "left_margin": 366,
+   "right_margin": 366
+  },
+  {
+   "id": "c26",
+   "start": 25.05,
+   "end": 26.5,
+   "text": "hacernos señas.",
+   "line_count": 1,
+   "drawn_width": 504,
+   "safe_width": 696,
+   "bounds": {
+    "left": 288,
+    "top": 1356,
+    "right": 792,
+    "bottom": 1416
+   },
+   "left_margin": 288,
+   "right_margin": 288
+  },
+  {
+   "id": "c27",
+   "start": 26.5,
+   "end": 27.69,
+   "text": "Era una broma:",
+   "line_count": 1,
+   "drawn_width": 456,
+   "safe_width": 696,
+   "bounds": {
+    "left": 312,
+    "top": 1356,
+    "right": 768,
+    "bottom": 1416
+   },
+   "left_margin": 312,
+   "right_margin": 312
+  },
+  {
+   "id": "c28",
+   "start": 27.69,
+   "end": 28.14,
+   "text": "insinuaba",
+   "line_count": 1,
+   "drawn_width": 300,
+   "safe_width": 696,
+   "bounds": {
+    "left": 390,
+    "top": 1356,
+    "right": 690,
+    "bottom": 1416
+   },
+   "left_margin": 390,
+   "right_margin": 390
+  },
+  {
+   "id": "c29",
+   "start": 28.14,
+   "end": 29.67,
+   "text": "que era Papá Noel.",
+   "line_count": 1,
+   "drawn_width": 588,
+   "safe_width": 696,
+   "bounds": {
+    "left": 246,
+    "top": 1356,
+    "right": 834,
+    "bottom": 1416
+   },
+   "left_margin": 246,
+   "right_margin": 246
+  },
+  {
+   "id": "c30",
+   "start": 29.67,
+   "end": 30.81,
+   "text": "Sacan una armónica",
+   "line_count": 1,
+   "drawn_width": 612,
+   "safe_width": 696,
+   "bounds": {
+    "left": 234,
+    "top": 1356,
+    "right": 846,
+    "bottom": 1416
+   },
+   "left_margin": 234,
+   "right_margin": 234
+  },
+  {
+   "id": "c31",
+   "start": 30.81,
+   "end": 31.26,
+   "text": "chiquita",
+   "line_count": 1,
+   "drawn_width": 264,
+   "safe_width": 696,
+   "bounds": {
+    "left": 408,
+    "top": 1356,
+    "right": 672,
+    "bottom": 1416
+   },
+   "left_margin": 408,
+   "right_margin": 408
+  },
+  {
+   "id": "c32",
+   "start": 31.26,
+   "end": 32.44,
+   "text": "y unos cascabeles,",
+   "line_count": 1,
+   "drawn_width": 606,
+   "safe_width": 696,
+   "bounds": {
+    "left": 234,
+    "top": 1356,
+    "right": 840,
+    "bottom": 1416
+   },
+   "left_margin": 234,
+   "right_margin": 240
+  },
+  {
+   "id": "c33",
+   "start": 32.44,
+   "end": 33.03,
+   "text": "y tocan",
+   "line_count": 1,
+   "drawn_width": 240,
+   "safe_width": 696,
+   "bounds": {
+    "left": 420,
+    "top": 1356,
+    "right": 660,
+    "bottom": 1416
+   },
+   "left_margin": 420,
+   "right_margin": 420
+  },
+  {
+   "id": "c34",
+   "start": 33.03,
+   "end": 34.28,
+   "text": "Jingle Bells.",
+   "line_count": 1,
+   "drawn_width": 420,
+   "safe_width": 696,
+   "bounds": {
+    "left": 330,
+    "top": 1356,
+    "right": 750,
+    "bottom": 1416
+   },
+   "left_margin": 330,
+   "right_margin": 330
+  },
+  {
+   "id": "c35",
+   "start": 34.28,
+   "end": 35.26,
+   "text": "Fue la primera vez",
+   "line_count": 1,
+   "drawn_width": 600,
+   "safe_width": 696,
+   "bounds": {
+    "left": 240,
+    "top": 1356,
+    "right": 840,
+    "bottom": 1416
+   },
+   "left_margin": 240,
+   "right_margin": 240
+  },
+  {
+   "id": "c36",
+   "start": 35.26,
+   "end": 36.17,
+   "text": "que se tocaron",
+   "line_count": 1,
+   "drawn_width": 480,
+   "safe_width": 696,
+   "bounds": {
+    "left": 300,
+    "top": 1356,
+    "right": 780,
+    "bottom": 1416
+   },
+   "left_margin": 300,
+   "right_margin": 300
+  },
+  {
+   "id": "c37",
+   "start": 36.17,
+   "end": 36.62,
+   "text": "instrumentos",
+   "line_count": 1,
+   "drawn_width": 420,
+   "safe_width": 696,
+   "bounds": {
+    "left": 330,
+    "top": 1356,
+    "right": 750,
+    "bottom": 1416
+   },
+   "left_margin": 330,
+   "right_margin": 330
+  },
+  {
+   "id": "c38",
+   "start": 36.62,
+   "end": 37.94,
+   "text": "en el espacio.",
+   "line_count": 1,
+   "drawn_width": 444,
+   "safe_width": 696,
+   "bounds": {
+    "left": 318,
+    "top": 1356,
+    "right": 762,
+    "bottom": 1416
+   },
+   "left_margin": 318,
+   "right_margin": 318
+  },
+  {
+   "id": "c39",
+   "start": 37.94,
+   "end": 38.58,
+   "text": "Desde la Tierra",
+   "line_count": 1,
+   "drawn_width": 504,
+   "safe_width": 696,
+   "bounds": {
+    "left": 288,
+    "top": 1356,
+    "right": 792,
+    "bottom": 1416
+   },
+   "left_margin": 288,
+   "right_margin": 288
+  },
+  {
+   "id": "c40",
+   "start": 38.58,
+   "end": 39.14,
+   "text": "les dijeron:",
+   "line_count": 1,
+   "drawn_width": 384,
+   "safe_width": 696,
+   "bounds": {
+    "left": 348,
+    "top": 1356,
+    "right": 732,
+    "bottom": 1416
+   },
+   "left_margin": 348,
+   "right_margin": 348
+  },
+  {
+   "id": "c41",
+   "start": 39.14,
+   "end": 41.02,
+   "text": "¡son tremendos!",
+   "line_count": 1,
+   "drawn_width": 480,
+   "safe_width": 696,
+   "bounds": {
+    "left": 300,
+    "top": 1356,
+    "right": 780,
+    "bottom": 1416
+   },
+   "left_margin": 300,
+   "right_margin": 300
+  },
+  {
+   "id": "c42",
+   "start": 41.02,
+   "end": 41.62,
+   "text": "Una canción",
+   "line_count": 1,
+   "drawn_width": 372,
+   "safe_width": 696,
+   "bounds": {
+    "left": 354,
+    "top": 1356,
+    "right": 726,
+    "bottom": 1416
+   },
+   "left_margin": 354,
+   "right_margin": 354
+  },
+  {
+   "id": "c43",
+   "start": 41.62,
+   "end": 42.69,
+   "text": "de trineos",
+   "line_count": 1,
+   "drawn_width": 336,
+   "safe_width": 696,
+   "bounds": {
+    "left": 372,
+    "top": 1356,
+    "right": 708,
+    "bottom": 1416
+   },
+   "left_margin": 372,
+   "right_margin": 372
+  },
+  {
+   "id": "c44",
+   "start": 42.69,
+   "end": 44.54,
+   "text": "terminó en órbita.",
+   "line_count": 1,
+   "drawn_width": 576,
+   "safe_width": 696,
+   "bounds": {
+    "left": 252,
+    "top": 1356,
+    "right": 828,
+    "bottom": 1416
+   },
+   "left_margin": 252,
+   "right_margin": 252
+  },
+  {
+   "id": "c45",
+   "start": 44.54,
+   "end": 45.24,
+   "text": "¿Qué instrumento",
+   "line_count": 1,
+   "drawn_width": 552,
+   "safe_width": 696,
+   "bounds": {
+    "left": 264,
+    "top": 1356,
+    "right": 816,
+    "bottom": 1416
+   },
+   "left_margin": 264,
+   "right_margin": 264
+  },
+  {
+   "id": "c46",
+   "start": 45.24,
+   "end": 45.7,
+   "text": "te llevarías",
+   "line_count": 1,
+   "drawn_width": 408,
+   "safe_width": 696,
+   "bounds": {
+    "left": 336,
+    "top": 1356,
+    "right": 744,
+    "bottom": 1416
+   },
+   "left_margin": 336,
+   "right_margin": 336
+  },
+  {
+   "id": "c47",
+   "start": 45.7,
+   "end": 46.57,
+   "text": "al espacio?",
+   "line_count": 1,
+   "drawn_width": 372,
+   "safe_width": 696,
+   "bounds": {
+    "left": 354,
+    "top": 1356,
+    "right": 726,
+    "bottom": 1416
+   },
+   "left_margin": 354,
+   "right_margin": 354
+  }
+ ],
+ "assets": [
+  {
+   "id": "asset-render-b7-src",
+   "path": "director/render_b7.py",
+   "role": "renderer/source"
+  },
+  {
+   "id": "asset-mix-b7-src",
+   "path": "director/mix_b7.py",
+   "role": "renderer/source"
+  },
+  {
+   "id": "asset-plan-b7-src",
+   "path": "director/plan_b7.py",
+   "role": "renderer/source"
+  },
+  {
+   "id": "asset-sfx-propios-src",
+   "path": "director/sfx_propios.py",
+   "role": "renderer/source"
+  },
+  {
+   "id": "asset-b7-pixel-primitives-src",
+   "path": "director/lib/b7_pixel_primitives.py",
+   "role": "renderer/source"
+  },
+  {
+   "id": "asset-b7-pure-pixel-kit-src",
+   "path": "director/lib/b7_pure_pixel_kit.py",
+   "role": "renderer/source"
+  },
+  {
+   "id": "asset-b7-reflective-ending-src",
+   "path": "director/lib/b7_reflective_ending.py",
+   "role": "renderer/source"
+  },
+  {
+   "id": "asset-narration",
+   "path": "audio/narration.wav",
+   "role": "production input"
+  },
+  {
+   "id": "asset-words",
+   "path": "audio/words.json",
+   "role": "production input"
+  },
+  {
+   "id": "asset-caption-bounds-logical",
+   "path": "qa/caption-bounds-logical.json",
+   "role": "production input"
+  },
+  {
+   "id": "asset-swish-2",
+   "path": "sfx/biblioteca/audio/artisticdude-swishes/swish-2.wav",
+   "role": "production input"
+  },
+  {
+   "id": "asset-swish-3",
+   "path": "sfx/biblioteca/audio/artisticdude-swishes/swish-3.wav",
+   "role": "production input"
+  },
+  {
+   "id": "asset-trot",
+   "path": "sfx/biblioteca/audio/horse-trotting/Trot.ogg",
+   "role": "production input"
+  },
+  {
+   "id": "asset-threetone1",
+   "path": "sfx/biblioteca/audio/kenney-digital/threeTone1.ogg",
+   "role": "production input"
+  },
+  {
+   "id": "asset-impactsoft-heavy-000",
+   "path": "sfx/biblioteca/audio/kenney-impact/impactSoft_heavy_000.ogg",
+   "role": "production input"
+  },
+  {
+   "id": "asset-impactsoft-medium-000",
+   "path": "sfx/biblioteca/audio/kenney-impact/impactSoft_medium_000.ogg",
+   "role": "production input"
+  },
+  {
+   "id": "asset-impactwood-light-000",
+   "path": "sfx/biblioteca/audio/kenney-impact/impactWood_light_000.ogg",
+   "role": "production input"
+  },
+  {
+   "id": "asset-click-001",
+   "path": "sfx/biblioteca/audio/kenney-interface/click_001.ogg",
+   "role": "production input"
+  },
+  {
+   "id": "asset-glass-002",
+   "path": "sfx/biblioteca/audio/kenney-interface/glass_002.ogg",
+   "role": "production input"
+  },
+  {
+   "id": "asset-glass-004",
+   "path": "sfx/biblioteca/audio/kenney-interface/glass_004.ogg",
+   "role": "production input"
+  },
+  {
+   "id": "asset-question-001",
+   "path": "sfx/biblioteca/audio/kenney-interface/question_001.ogg",
+   "role": "production input"
+  },
+  {
+   "id": "asset-cloth1",
+   "path": "sfx/biblioteca/audio/kenney-rpg/cloth1.ogg",
+   "role": "production input"
+  },
+  {
+   "id": "asset-cloth2",
+   "path": "sfx/biblioteca/audio/kenney-rpg/cloth2.ogg",
+   "role": "production input"
+  },
+  {
+   "id": "asset-sfx100v2-loop-machine-02",
+   "path": "sfx/biblioteca/audio/rubberduck-general-100-2/sfx100v2_loop_machine_02.ogg",
+   "role": "production input"
+  },
+  {
+   "id": "asset-cascabeles-trote",
+   "path": "sfx/cascabeles-trote.wav",
+   "role": "production input"
+  },
+  {
+   "id": "asset-cascabeles",
+   "path": "sfx/cascabeles.wav",
+   "role": "production input"
+  },
+  {
+   "id": "asset-radio-estatica",
+   "path": "sfx/radio-estatica.wav",
+   "role": "production input"
+  }
+ ],
+ "audio_resources": [
+  {
+   "id": "narrator",
+   "kind": "speech",
+   "provenance": "Gemini TTS (gemini-3.1-flash-tts-preview), voz aprobada Achird, generada con tools/voz.py para este video",
+   "asset_id": "asset-narration"
+  },
+  {
+   "id": "ending-keys",
+   "kind": "sfx",
+   "provenance": "Tecleo determinístico de b7_reflective_ending.key_samples",
+   "asset_id": "asset-b7-reflective-ending-src"
+  },
+  {
+   "id": "foley-swish-2",
+   "kind": "sfx",
+   "provenance": "Biblioteca de la skill (CC0): artisticdude-swishes/swish-2.wav",
+   "asset_id": "asset-swish-2"
+  },
+  {
+   "id": "foley-swish-3",
+   "kind": "sfx",
+   "provenance": "Biblioteca de la skill (CC0): artisticdude-swishes/swish-3.wav",
+   "asset_id": "asset-swish-3"
+  },
+  {
+   "id": "foley-trot",
+   "kind": "sfx",
+   "provenance": "Biblioteca de la skill (CC0): horse-trotting/Trot.ogg",
+   "asset_id": "asset-trot"
+  },
+  {
+   "id": "foley-threetone1",
+   "kind": "sfx",
+   "provenance": "Biblioteca de la skill (CC0): kenney-digital/threeTone1.ogg",
+   "asset_id": "asset-threetone1"
+  },
+  {
+   "id": "foley-impactsoft-heavy-000",
+   "kind": "sfx",
+   "provenance": "Biblioteca de la skill (CC0): kenney-impact/impactSoft_heavy_000.ogg",
+   "asset_id": "asset-impactsoft-heavy-000"
+  },
+  {
+   "id": "foley-impactsoft-medium-000",
+   "kind": "sfx",
+   "provenance": "Biblioteca de la skill (CC0): kenney-impact/impactSoft_medium_000.ogg",
+   "asset_id": "asset-impactsoft-medium-000"
+  },
+  {
+   "id": "foley-impactwood-light-000",
+   "kind": "sfx",
+   "provenance": "Biblioteca de la skill (CC0): kenney-impact/impactWood_light_000.ogg",
+   "asset_id": "asset-impactwood-light-000"
+  },
+  {
+   "id": "foley-click-001",
+   "kind": "sfx",
+   "provenance": "Biblioteca de la skill (CC0): kenney-interface/click_001.ogg",
+   "asset_id": "asset-click-001"
+  },
+  {
+   "id": "foley-glass-002",
+   "kind": "sfx",
+   "provenance": "Biblioteca de la skill (CC0): kenney-interface/glass_002.ogg",
+   "asset_id": "asset-glass-002"
+  },
+  {
+   "id": "foley-glass-004",
+   "kind": "sfx",
+   "provenance": "Biblioteca de la skill (CC0): kenney-interface/glass_004.ogg",
+   "asset_id": "asset-glass-004"
+  },
+  {
+   "id": "foley-question-001",
+   "kind": "sfx",
+   "provenance": "Biblioteca de la skill (CC0): kenney-interface/question_001.ogg",
+   "asset_id": "asset-question-001"
+  },
+  {
+   "id": "foley-cloth1",
+   "kind": "sfx",
+   "provenance": "Biblioteca de la skill (CC0): kenney-rpg/cloth1.ogg",
+   "asset_id": "asset-cloth1"
+  },
+  {
+   "id": "foley-cloth2",
+   "kind": "sfx",
+   "provenance": "Biblioteca de la skill (CC0): kenney-rpg/cloth2.ogg",
+   "asset_id": "asset-cloth2"
+  },
+  {
+   "id": "propio-cascabeles-trote",
+   "kind": "sfx",
+   "provenance": "Sintetizado por el proyecto con director/sfx_propios.py: propio/cascabeles-trote.wav",
+   "asset_id": "asset-cascabeles-trote"
+  },
+  {
+   "id": "propio-cascabeles",
+   "kind": "sfx",
+   "provenance": "Sintetizado por el proyecto con director/sfx_propios.py: propio/cascabeles.wav",
+   "asset_id": "asset-cascabeles"
+  },
+  {
+   "id": "propio-radio-estatica",
+   "kind": "sfx",
+   "provenance": "Sintetizado por el proyecto con director/sfx_propios.py: propio/radio-estatica.wav",
+   "asset_id": "asset-radio-estatica"
+  },
+  {
+   "id": "foley-sfx100v2-loop-machine-02",
+   "kind": "sfx",
+   "provenance": "Biblioteca de la skill (CC0): rubberduck-general-100-2/sfx100v2_loop_machine_02.ogg",
+   "asset_id": "asset-sfx100v2-loop-machine-02"
+  }
+ ],
+ "portrait_layout": {
+  "native_recomposition": true,
+  "recomposition_evidence": "director/render_b7.py: escenas compuestas de forma nativa en 180x320 (escenario de teatro con cartel colgante y cuerda; trineo y caballo sobre la nieve con carteles arriba; cabina en corte vertical con ventanilla arriba y actores sobre el piso; control de misión con pantalla arriba y consola; pantalla dividida 1857 arriba / 1965 abajo); actores en capa 2x como la referencia vertical V3",
+  "logical_canvas": {
+   "width": 180,
+   "height": 320
+  },
+  "integer_scale": 6,
+  "resampling": "nearest-neighbor",
+  "caption_safe_area": {
+   "left": 192,
+   "top": 1320,
+   "right": 888,
+   "bottom": 1458
+  },
+  "caption_measurement": {
+   "font": "Alfabeto B7 aprobado (7 filas) a escala 1 + mapa explícito del proyecto con 2 filas de tildes (Á É Í Ó Ú Ñ Ü ¿ ¡)",
+   "method": "Límites reales devueltos por draw_caption de las primitivas (glifo + sombra), por cue, en el render",
+   "includes_shadow": true
+  },
+  "required_action_regions": [
+   {
+    "beat_id": "hook",
+    "bounds": {
+     "left": 0,
+     "top": 84,
+     "right": 1080,
+     "bottom": 1314
+    }
+   },
+   {
+    "beat_id": "rise",
+    "bounds": {
+     "left": 120,
+     "top": 84,
+     "right": 1080,
+     "bottom": 1314
+    }
+   },
+   {
+    "beat_id": "sleigh",
+    "bounds": {
+     "left": 0,
+     "top": 120,
+     "right": 1080,
+     "bottom": 1314
+    }
+   },
+   {
+    "beat_id": "holiday",
+    "bounds": {
+     "left": 0,
+     "top": 84,
+     "right": 1080,
+     "bottom": 1314
+    }
+   },
+   {
+    "beat_id": "orbit",
+    "bounds": {
+     "left": 0,
+     "top": 120,
+     "right": 1080,
+     "bottom": 1314
+    }
+   },
+   {
+    "beat_id": "crew",
+    "bounds": {
+     "left": 48,
+     "top": 132,
+     "right": 1032,
+     "bottom": 1314
+    }
+   },
+   {
+    "beat_id": "radio",
+    "bounds": {
+     "left": 48,
+     "top": 132,
+     "right": 1032,
+     "bottom": 1314
+    }
+   },
+   {
+    "beat_id": "control",
+    "bounds": {
+     "left": 60,
+     "top": 180,
+     "right": 1080,
+     "bottom": 1314
+    }
+   },
+   {
+    "beat_id": "santa",
+    "bounds": {
+     "left": 48,
+     "top": 132,
+     "right": 1032,
+     "bottom": 1314
+    }
+   },
+   {
+    "beat_id": "play",
+    "bounds": {
+     "left": 48,
+     "top": 132,
+     "right": 1032,
+     "bottom": 1314
+    }
+   },
+   {
+    "beat_id": "first",
+    "bounds": {
+     "left": 48,
+     "top": 84,
+     "right": 1032,
+     "bottom": 1314
+    }
+   },
+   {
+    "beat_id": "tremendos",
+    "bounds": {
+     "left": 60,
+     "top": 180,
+     "right": 1080,
+     "bottom": 1314
+    }
+   },
+   {
+    "beat_id": "split",
+    "bounds": {
+     "left": 0,
+     "top": 84,
+     "right": 1080,
+     "bottom": 1314
+    }
+   },
+   {
+    "beat_id": "question",
+    "bounds": {
+     "left": 120,
+     "top": 84,
+     "right": 1032,
+     "bottom": 1314
+    }
+   },
+   {
+    "beat_id": "ending",
+    "bounds": {
+     "left": 120,
+     "top": 84,
+     "right": 1032,
+     "bottom": 1314
+    }
+   }
+  ]
+ }
+}

@@ -1,8 +1,8 @@
-import os
 #!/usr/bin/env python3
-"""Mezcla B7 (v2 2026-12-20, heredada del v1-B7 2026-12-19): voz + SFX de la lista EVENTS + tecleo del final. Sin música (decisión 2026-12-13).
+"""Mezcla B7 (v1 2026-12-22, heredada de la plantilla vía v2-B7 2026-12-20): voz + SFX de la lista EVENTS + tecleo del final. Sin música (decisión 2026-12-13).
 Uso: python3 mix_b7.py picture.mp4 final.mp4
 """
+import os
 import subprocess
 import sys
 from pathlib import Path
@@ -24,6 +24,11 @@ def load(path):
     raw = subprocess.run(['ffmpeg', '-loglevel', 'error', '-i', str(path), '-f', 'f32le', '-ac', '1', '-ar', str(SR), '-'],
                          check=True, capture_output=True).stdout
     return np.frombuffer(raw, dtype=np.float32).copy()
+
+
+def src(name):
+    """'propio/x.wav' = sonido sintetizado por el proyecto (sfx/); lo demás, biblioteca exportada."""
+    return RUN / 'sfx' / name[len('propio/'):] if name.startswith('propio/') else LIB / name
 
 
 def db(x):
@@ -77,11 +82,11 @@ def main(picture, out):
             place(sfx, clip * fade, e['t'], db(e['gain']))
         elif 'dur' in e:   # loop recortado (motor): se repite si hace falta y cierra con fundidos
             n = int(e['dur'] * SR)
-            clip = np.resize(load(LIB / e['sfx']), n)
+            clip = np.resize(load(src(e['sfx'])), n)
             fade = np.minimum(1, np.minimum(np.arange(n), n - np.arange(n)) / (0.2 * SR))
             place(sfx, clip * fade, e['t'], db(e['gain']))
         else:
-            place(sfx, load(LIB / e['sfx']), e['t'], db(e['gain']))
+            place(sfx, load(src(e['sfx'])), e['t'], db(e['gain']))
     for ev in R.ENDING.events(SR):
         place(sfx, np.array(R.key_samples(ev['glyph_index'], SR, 0.10), np.float32), ev['sample'] / SR, 1.0)
 
