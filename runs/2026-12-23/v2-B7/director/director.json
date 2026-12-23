@@ -1,0 +1,565 @@
+{
+ "video": "v2",
+ "fecha": "2026-12-23",
+ "estilo": "B7",
+ "estado": "listo_para_render",
+ "titulo": "Un nene llamó a Papá Noel… y lo atendió un coronel",
+ "por_que_estilo": "Asignado por el orquestador (contexto.json: v2 → B7). Encaja: es una historia de personajes y objetos con contacto (descolgar, discar, abrir el diario, atender el teléfono rojo, dibujar con lápiz graso en la placa) y un giro gracioso (el coronel serio que hace de Papá Noel) que el teatro pixel cuenta con gestos y cambios de estado; la pantalla dividida casa/base explica la llamada equivocada.",
+ "formato": {
+  "ratio": "9:16",
+  "lienzo_logico": [
+   180,
+   320
+  ],
+  "escala": 6,
+  "salida": [
+   1080,
+   1920
+  ],
+  "fps": 24,
+  "duracion_s": 52.83,
+  "fin_voz_s": 46.98,
+  "inicio_final_tipeado_s": 47.43,
+  "actores": "capa 90x160 ampliada 2x (sin cambios de la plantilla), huesos fijos, contactos con reach() que falla si no llega",
+  "gramatica_visual": "sin cambios: alfabeto B7 aprobado + mapa de tildes del proyecto (más '…'), banda de subtítulo y=220-242, margen 32 (máx. 116/180; el más ancho mide 116)"
+ },
+ "reparto": {
+  "Nene": "stickman con gorro tejido rojo con pompón y bufanda turquesa (casa, 1955)",
+  "Coronel Harry Shoup": "gorra de oficial verde oliva con visera y barra de condecoraciones; ceño fruncido mientras está serio; cartel CNEL. HARRY SHOUP",
+  "Soldados": "gorro cuartelero verde oliva + auricular (equipo de teléfonos y el que dibuja en la placa)",
+  "Operador de hoy": "vincha con auricular y micrófono (pantalla moderna)"
+ },
+ "marcas": "Sin logos ni marcas: el aviso no nombra la tienda, el diario es genérico (DIARIO / COLORADO), la base no lleva siglas (cartel RADARES), Norad solo en la voz. El número del aviso (3-1225 → 3-1228) es ilustrativo, no el real.",
+ "reglas_fabrica": {
+  "sin_musica": "mix_b7.py deja la pista de música en cero (CON_MUSICA no definido) y no hay melodías: los únicos sonidos propios son timbre de teléfono, disco, ping de radar y lápiz graso (efectos, no música). Prueba de mezcla con imagen negra: stem musica.wav = 0.0, -14.1 LUFS.",
+  "caras_libres": "render_b7.py registra la caja de cada cara y de cada cartel/globo/diario/subtítulo/recuadro final en cada cuadro y falla si se tocan ('check' y 'video'). check: 1267 cuadros, caras despejadas. Recuadro final en y=36-68 (cabeza del nene desde y=122); el '?' se va antes del final.",
+  "acciones_dentro_del_beat": "plan_b7.py conserva el recorte de seguridad, pero los valores crudos ya cumplen: anticipación ≥ inicio, disparo ≤ respuesta ≤ asentado ≤ fin y acción principal dentro de cada beat (validado en los 13 beats); inactividad máxima declarada 1.87 s."
+ },
+ "subtitulos": {
+  "cantidad": 47,
+  "una_linea": true,
+  "ancho_max_logico": 116.0,
+  "ancho_max_pct": 64.4,
+  "alineados_a": "audio/words.json (palabras exactas de la voz)",
+  "nota": "Los globos no repiten el subtítulo: globo de la vocecita con gorrito + '?', globo 'JO JO JO' (risa, no está en la voz)."
+ },
+ "final": {
+  "reflexion": [
+   "A VECES EL ERROR",
+   "ES EL REGALO."
+  ],
+  "tipeo": "2 cuadros por letra desde 47.43 s, pulso hasta el fundido; el nene vuelve el tubo a la oreja, mira la nieve por la ventana y vuelve"
+ },
+ "voz": {
+  "nombre": "Sadachbia",
+  "proveedor": "gemini",
+  "modelo": "gemini-3.1-flash-tts-preview",
+  "duracion_s": 47.44,
+  "archivo": "audio/narration.wav",
+  "alineacion": "whisper small (local) alineado al texto exacto: 119/126 palabras con pareja. El tramo inicial 'A fines de mil novecientos cincuenta y cinco, un nene' (sin pareja: Whisper lo escribe con cifras) se ajustó a los silencios medidos (voz 0.52–2.73 s y retoma en 3.07 s) repartiendo por sílabas; original en audio/words-whisper-original.json, cada palabra ajustada lleva el campo 'ajuste'.",
+  "distinta_a": "Achird (v1-B7 del 22/12, última del historial). Sadachbia no se usaba desde 2026-12-19. Registrada en runs/historial-voces.json (solo esta entrada).",
+  "credito": "Narración: voz \"Sadachbia\" de Google Gemini TTS (gemini-3.1-flash-tts-preview), generada para este video; sin atribución obligatoria"
+ },
+ "musica": {
+  "estado": "user_waived",
+  "evidencia": "docs/evidencia/usuario-sin-musica.md",
+  "sha256_evidencia": "6d89135333294aa97e21c9dfb1ba2c2e541a5c072036ac53d276c6eeb9bea3a6",
+  "instruccion": "no le agregues musica, despues la pongo yo por separado",
+  "nota": "Sin música ni melodías diegéticas."
+ },
+ "ambiente": "zumbido de sala (loop de máquina rubberduck a -34 dB) en los planos de la base; nieve y luces del arbolito en la casa",
+ "efectos": {
+  "origen": "Biblioteca de la skill exportada con audio-library.mjs export a sfx/biblioteca/ (CREDITS.md, audio-selection.json, evidencia y licencias) + 4 sonidos sintetizados por el proyecto en sfx/ (director/sfx_propios.py)",
+  "licencia": "CC0-1.0 (biblioteca) y autoría propia (sintetizados)",
+  "biblioteca": [
+   {
+    "id": "kenney-interface-click-001",
+    "titulo": "Click 001",
+    "autor": "Kenney",
+    "licencia": "CC0-1.0",
+    "fuente": "https://kenney.nl/assets/interface-sounds",
+    "archivo": "sfx/biblioteca/audio/kenney-interface/click_001.ogg",
+    "usado": true
+   },
+   {
+    "id": "kenney-interface-glass-002",
+    "titulo": "Glass 002",
+    "autor": "Kenney",
+    "licencia": "CC0-1.0",
+    "fuente": "https://kenney.nl/assets/interface-sounds",
+    "archivo": "sfx/biblioteca/audio/kenney-interface/glass_002.ogg",
+    "usado": true
+   },
+   {
+    "id": "kenney-interface-glass-004",
+    "titulo": "Glass 004",
+    "autor": "Kenney",
+    "licencia": "CC0-1.0",
+    "fuente": "https://kenney.nl/assets/interface-sounds",
+    "archivo": "sfx/biblioteca/audio/kenney-interface/glass_004.ogg",
+    "usado": true
+   },
+   {
+    "id": "kenney-interface-question-001",
+    "titulo": "Question 001",
+    "autor": "Kenney",
+    "licencia": "CC0-1.0",
+    "fuente": "https://kenney.nl/assets/interface-sounds",
+    "archivo": "sfx/biblioteca/audio/kenney-interface/question_001.ogg",
+    "usado": true
+   },
+   {
+    "id": "kenney-impact-impact-soft-medium-000",
+    "titulo": "Impact Soft Medium 000",
+    "autor": "Kenney",
+    "licencia": "CC0-1.0",
+    "fuente": "https://kenney.nl/assets/impact-sounds",
+    "archivo": "sfx/biblioteca/audio/kenney-impact/impactSoft_medium_000.ogg",
+    "usado": true
+   },
+   {
+    "id": "kenney-impact-impact-soft-heavy-000",
+    "titulo": "Impact Soft Heavy 000",
+    "autor": "Kenney",
+    "licencia": "CC0-1.0",
+    "fuente": "https://kenney.nl/assets/impact-sounds",
+    "archivo": "sfx/biblioteca/audio/kenney-impact/impactSoft_heavy_000.ogg",
+    "usado": true
+   },
+   {
+    "id": "kenney-impact-impact-wood-light-000",
+    "titulo": "Impact Wood Light 000",
+    "autor": "Kenney",
+    "licencia": "CC0-1.0",
+    "fuente": "https://kenney.nl/assets/impact-sounds",
+    "archivo": "sfx/biblioteca/audio/kenney-impact/impactWood_light_000.ogg",
+    "usado": false
+   },
+   {
+    "id": "kenney-rpg-cloth1",
+    "titulo": "Cloth1",
+    "autor": "Kenney",
+    "licencia": "CC0-1.0",
+    "fuente": "https://kenney.nl/assets/rpg-audio",
+    "archivo": "sfx/biblioteca/audio/kenney-rpg/cloth1.ogg",
+    "usado": true
+   },
+   {
+    "id": "kenney-rpg-cloth2",
+    "titulo": "Cloth2",
+    "autor": "Kenney",
+    "licencia": "CC0-1.0",
+    "fuente": "https://kenney.nl/assets/rpg-audio",
+    "archivo": "sfx/biblioteca/audio/kenney-rpg/cloth2.ogg",
+    "usado": true
+   },
+   {
+    "id": "kenney-rpg-book-flip1",
+    "titulo": "Book Flip1",
+    "autor": "Kenney",
+    "licencia": "CC0-1.0",
+    "fuente": "https://kenney.nl/assets/rpg-audio",
+    "archivo": "sfx/biblioteca/audio/kenney-rpg/bookFlip1.ogg",
+    "usado": false
+   },
+   {
+    "id": "kenney-rpg-book-open",
+    "titulo": "Book Open",
+    "autor": "Kenney",
+    "licencia": "CC0-1.0",
+    "fuente": "https://kenney.nl/assets/rpg-audio",
+    "archivo": "sfx/biblioteca/audio/kenney-rpg/bookOpen.ogg",
+    "usado": true
+   },
+   {
+    "id": "artisticdude-swishes-swish-2",
+    "titulo": "Swish 2",
+    "autor": "artisticdude",
+    "licencia": "CC0-1.0",
+    "fuente": "https://opengameart.org/content/swishes-sound-pack",
+    "archivo": "sfx/biblioteca/audio/artisticdude-swishes/swish-2.wav",
+    "usado": true
+   },
+   {
+    "id": "kenney-interface-scratch-004",
+    "titulo": "Scratch 004",
+    "autor": "Kenney",
+    "licencia": "CC0-1.0",
+    "fuente": "https://kenney.nl/assets/interface-sounds",
+    "archivo": "sfx/biblioteca/audio/kenney-interface/scratch_004.ogg",
+    "usado": true
+   },
+   {
+    "id": "kenney-digital-three-tone1",
+    "titulo": "Three Tone1",
+    "autor": "Kenney",
+    "licencia": "CC0-1.0",
+    "fuente": "https://kenney.nl/assets/digital-audio",
+    "archivo": "sfx/biblioteca/audio/kenney-digital/threeTone1.ogg",
+    "usado": true
+   },
+   {
+    "id": "rubberduck-general-100-2-sfx100v2-loop-machine-02",
+    "titulo": "sfx100v2 loop machine 02",
+    "autor": "rubberduck",
+    "licencia": "CC0-1.0",
+    "fuente": "https://opengameart.org/content/100-cc0-sfx-2",
+    "archivo": "sfx/biblioteca/audio/rubberduck-general-100-2/sfx100v2_loop_machine_02.ogg",
+    "usado": true
+   }
+  ],
+  "propios": [
+   {
+    "archivo": "sfx/timbre-telefono.wav",
+    "origen": "sintetizado por el proyecto (director/sfx_propios.py)",
+    "licencia": "autoría propia, sin atribución requerida"
+   },
+   {
+    "archivo": "sfx/disco-telefono.wav",
+    "origen": "sintetizado por el proyecto (director/sfx_propios.py)",
+    "licencia": "autoría propia, sin atribución requerida"
+   },
+   {
+    "archivo": "sfx/radar-ping.wav",
+    "origen": "sintetizado por el proyecto (director/sfx_propios.py)",
+    "licencia": "autoría propia, sin atribución requerida"
+   },
+   {
+    "archivo": "sfx/marcador.wav",
+    "origen": "sintetizado por el proyecto (director/sfx_propios.py)",
+    "licencia": "autoría propia, sin atribución requerida"
+   }
+  ]
+ },
+ "creditos_texto": "Voz: Sadachbia (Google Gemini TTS). Efectos: Kenney (kenney.nl), artisticdude y rubberduck (opengameart.org), CC0; timbre, disco, ping de radar y lápiz graso sintetizados por el proyecto.",
+ "fuentes_guion": [
+  "https://www.npr.org/2014/12/19/371647099/norads-santa-tracker-began-with-a-typo-and-a-good-sport",
+  "https://www.militarytimes.com/news/your-air-force/2018/12/24/is-this-santa-claus-how-a-misprinted-ad-and-a-good-hearted-colonel-sparked-norads-christmas-tradition/",
+  "https://www.smithsonianmag.com/blogs/air-space-museum/2020/12/21/why-norad-tracks-santa-claus/",
+  "https://news.va.gov/98635/harry-shoup-the-santa-colonel/"
+ ],
+ "escenas": [
+  {
+   "id": "hook",
+   "inicio": 0.0,
+   "fin": 7.59,
+   "voz": "A fines de mil novecientos cincuenta y cinco, un nene llamó a Papá Noel… y lo atendió un coronel.",
+   "eventos_sfx": [
+    "receiver-pick",
+    "dial-1",
+    "dial-2",
+    "dial-3",
+    "sign-1955",
+    "hum-1",
+    "ring-1",
+    "colonel-pick-1"
+   ],
+   "accion": "Gancho: 1955, el nene descuelga y disca a Papá Noel; pantalla dividida y en la base el coronel atiende el teléfono rojo",
+   "anticipacion": [
+    0.932,
+    1.112
+   ],
+   "disparo": 4.93,
+   "respuesta": [
+    4.93,
+    6.1
+   ],
+   "asentado": 6.25
+  },
+  {
+   "id": "ad",
+   "inicio": 7.59,
+   "fin": 12.83,
+   "voz": "un coronel. Una tienda había puesto un aviso en un diario de Colorado, con el teléfono de Papá Noel.",
+   "eventos_sfx": [
+    "paper-open",
+    "ad-glow",
+    "zoom-ad"
+   ],
+   "accion": "Una tienda puso un aviso en un diario de Colorado con el teléfono de Papá Noel: el nene levanta y abre el diario; se enciende el aviso",
+   "anticipacion": [
+    7.59,
+    8.18
+   ],
+   "disparo": 8.23,
+   "respuesta": [
+    8.23,
+    9.62
+   ],
+   "asentado": 11.44
+  },
+  {
+   "id": "misprint",
+   "inicio": 12.83,
+   "fin": 15.29,
+   "voz": "de Papá Noel. Pero el número salió mal impreso.",
+   "eventos_sfx": [
+    "number-glow",
+    "digit-wobble",
+    "digit-flip"
+   ],
+   "accion": "El número salió mal impreso: se resalta, el último dígito tiembla y cambia a un 8 rojo con mancha de tinta",
+   "anticipacion": [
+    13.38,
+    14.18
+   ],
+   "disparo": 14.18,
+   "respuesta": [
+    14.18,
+    14.87
+   ],
+   "asentado": 14.97
+  },
+  {
+   "id": "line",
+   "inicio": 15.29,
+   "fin": 18.55,
+   "voz": "salió mal impreso. Era la línea directa de un centro militar de radares.",
+   "eventos_sfx": [
+    "pulse-run",
+    "pulse-arrive",
+    "radar-ping-1"
+   ],
+   "accion": "Era la línea directa de un centro militar de radares: el pulso de la llamada viaja por el cable desde la casa hasta la base; gira la antena",
+   "anticipacion": [
+    15.29,
+    15.83
+   ],
+   "disparo": 15.83,
+   "respuesta": [
+    15.83,
+    17.5
+   ],
+   "asentado": 18.44
+  },
+  {
+   "id": "answer",
+   "inicio": 18.55,
+   "fin": 23.73,
+   "voz": "de radares. Atendió el coronel Harry Shoup, serio, como ante una emergencia.",
+   "eventos_sfx": [
+    "hum-2",
+    "ring-2",
+    "colonel-pick-2",
+    "name-tag",
+    "alarm-lamp"
+   ],
+   "accion": "Atiende el coronel Harry Shoup, serio, como ante una emergencia: suena el teléfono rojo, lo levanta, se cuadra y se enciende la alarma",
+   "anticipacion": [
+    18.85,
+    19.2
+   ],
+   "disparo": 19.2,
+   "respuesta": [
+    19.2,
+    23.14
+   ],
+   "asentado": 23.24
+  },
+  {
+   "id": "voice",
+   "inicio": 23.73,
+   "fin": 27.71,
+   "voz": "una emergencia. Una vocecita le preguntó, más o menos, si era Papá Noel.",
+   "eventos_sfx": [
+    "voice-bubble",
+    "kid-hop"
+   ],
+   "accion": "Una vocecita pregunta si es Papá Noel: pantalla dividida, la onda baja del nene a la base, globo con gorrito y signo de pregunta; el nene salta",
+   "anticipacion": [
+    24.16,
+    24.82
+   ],
+   "disparo": 24.82,
+   "respuesta": [
+    24.82,
+    26.97
+   ],
+   "asentado": 27.15
+  },
+  {
+   "id": "smile",
+   "inicio": 27.71,
+   "fin": 31.37,
+   "voz": "si era Papá Noel. El coronel entendió el error… y le siguió el juego.",
+   "eventos_sfx": [
+    "receiver-away",
+    "receiver-back",
+    "jo-bubble",
+    "belly-pat-1",
+    "belly-pat-2"
+   ],
+   "accion": "El coronel entiende el error y le sigue el juego: aleja el tubo, lo mira, lo vuelve a la oreja, sonríe, se palmea la panza y JO JO JO",
+   "anticipacion": [
+    28.32,
+    28.42
+   ],
+   "disparo": 28.42,
+   "respuesta": [
+    28.42,
+    30.23
+   ],
+   "asentado": 30.95
+  },
+  {
+   "id": "team",
+   "inicio": 31.37,
+   "fin": 36.57,
+   "voz": "el juego. Después pidió a su equipo contarle a cada chico que llamara dónde andaba Papá Noel.",
+   "eventos_sfx": [
+    "point-team",
+    "ring-a",
+    "pick-a",
+    "ring-b",
+    "pick-b",
+    "ring-c",
+    "route-dots"
+   ],
+   "accion": "Pide a su equipo contarle a cada chico dónde anda Papá Noel: señala, suenan los teléfonos y dos soldados atienden y señalan el cielo",
+   "anticipacion": [
+    31.5,
+    31.7
+   ],
+   "disparo": 32.72,
+   "respuesta": [
+    32.72,
+    34.08
+   ],
+   "asentado": 36.52
+  },
+  {
+   "id": "map",
+   "inicio": 36.57,
+   "fin": 39.35,
+   "voz": "Papá Noel. Hasta lo dibujaron con su trineo en el mapa.",
+   "eventos_sfx": [
+    "marker-1",
+    "marker-2",
+    "marker-3",
+    "marker-4",
+    "marker-5",
+    "marker-6",
+    "marker-7"
+   ],
+   "accion": "Lo dibujaron con su trineo en el mapa: detrás de la placa transparente un soldado traza con lápiz graso el trineo y el reno",
+   "anticipacion": [
+    36.57,
+    36.92
+   ],
+   "disparo": 36.92,
+   "respuesta": [
+    36.92,
+    38.51
+   ],
+   "asentado": 38.91
+  },
+  {
+   "id": "today",
+   "inicio": 39.35,
+   "fin": 42.53,
+   "voz": "en el mapa. Hoy Norad lo sigue haciendo cada Nochebuena.",
+   "eventos_sfx": [
+    "hoy-label",
+    "radar-ping-2",
+    "radar-ping-3",
+    "date-label"
+   ],
+   "accion": "Hoy Norad lo sigue haciendo cada Nochebuena: en una pantalla moderna el trineo cruza el mapa y el operador lo señala",
+   "anticipacion": [
+    39.35,
+    39.68
+   ],
+   "disparo": 39.68,
+   "respuesta": [
+    39.68,
+    41.68
+   ],
+   "asentado": 41.88
+  },
+  {
+   "id": "typo",
+   "inicio": 42.53,
+   "fin": 45.06,
+   "voz": "cada Nochebuena. Todo por un número equivocado.",
+   "eventos_sfx": [
+    "circle-mark"
+   ],
+   "accion": "Todo por un número equivocado: vuelve el aviso y un círculo rojo rodea el 8",
+   "anticipacion": [
+    42.53,
+    43.48
+   ],
+   "disparo": 43.48,
+   "respuesta": [
+    43.48,
+    44.11
+   ],
+   "asentado": 44.31
+  },
+  {
+   "id": "question",
+   "inicio": 45.06,
+   "fin": 47.43,
+   "voz": "equivocado. ¿Qué le preguntarías vos a Papá Noel?",
+   "eventos_sfx": [
+    "question-pop",
+    "offer-phone"
+   ],
+   "accion": "Pregunta al espectador: aparece un ? dorado con gorrito y el nene le ofrece el tubo al espectador",
+   "anticipacion": [
+    45.16,
+    45.26
+   ],
+   "disparo": 45.26,
+   "respuesta": [
+    45.26,
+    45.61
+   ],
+   "asentado": 45.76
+  },
+  {
+   "id": "ending",
+   "inicio": 47.43,
+   "fin": 52.83,
+   "voz": "(sin voz: reflexión final tipeada)",
+   "eventos_sfx": [],
+   "accion": "Reflexión final tipeada después de la última frase",
+   "anticipacion": [
+    47.43,
+    47.48
+   ],
+   "disparo": 47.48,
+   "respuesta": [
+    47.48,
+    49.763
+   ],
+   "asentado": 49.963
+  }
+ ],
+ "codigo": {
+  "carpeta": "director/",
+  "copiado_de": "plantillas/B7/ (lib/ sin cambios; render_b7.py, plan_b7.py y mix_b7.py en la versión de la plantilla ya corregida y aprobada en runs/2026-12-22/v1-B7: mezcla sin música a -14 LUFS, recorte de beats en el plan)",
+  "cambios": [
+   "render_b7.py: escenas, textos, tiempos (anclados a audio/words.json), eventos, subtítulos y accesorios nuevos; control automático de caras libres de texto",
+   "sfx_propios.py: nuevo para este video (timbre, disco, ping, lápiz graso; sin melodías)",
+   "mix_b7.py: igual al de v1-B7 del 22/12 (solo cambia el docstring)",
+   "plan_b7.py: beats, regiones y voz de este video"
+  ]
+ },
+ "para_render": [
+  "cd runs/2026-12-23/v2-B7",
+  "python3 director/render_b7.py video output/final.mp4   # deja output/final.picture.mp4 y qa/caption-bounds-logical.json; falla si un texto toca una cara",
+  "python3 director/mix_b7.py output/final.picture.mp4 output/final.mp4",
+  "python3 director/plan_b7.py   # reescribe b7-plan.json con los límites medidos",
+  "node ../../../vendor/skill/scripts/b7-review.mjs init --video $PWD/output/final.mp4 --plan $PWD/b7-plan.json --out $PWD/qa/b7-final-v1 ; luego check",
+  "node ../../../vendor/skill/scripts/b-delivery-completeness.mjs init --style B7 --ratio 9:16 ... (música user_waived con la evidencia)",
+  "(los sonidos de sfx/ ya están generados; solo si faltan: python3 director/sfx_propios.py)"
+ ],
+ "qa_director": "render_b7.py check: 1267 cuadros sin errores (todos los contactos reach dentro del largo del brazo, 47 subtítulos dentro del margen, caras despejadas). Hojas qa/hoja-1.png, hoja-2.png, hoja-3.png revisadas (se corrigió: diario que tapaba la cara del nene, zoom que cortaba su cara, dibujo del trineo sobre la cara del soldado, cartel RADARES cortado, '?' bajo el recuadro final). b7-plan.json de prueba generado y validado (beats sin desbordes, inactividad máx. 1.87 s). Mezcla de prueba con imagen negra (descartada): -14.1 LUFS, música 0. No se hizo el render final. Corrección 2026-12-23: se agregó el modo 'video' al __main__ de render_b7.py (faltaba); probado en el scratchpad: video → final.picture.mp4 1080x1920 24 fps 52.79 s, mix → H.264+AAC, plan_b7.py ok (prueba descartada, no está en output/). Corrección por revisor (NO por trineo ilegible): trineo redibujado (patín curvado, respaldo, Papá Noel con gorro y barba, reno con astas), plano detalle 4x sin mano ni cara de 38.30 s al corte 39.35 s; efecto digit-flip a -16 dB; subtítulos sin cambio de tamaño (escala entera de la letra pixel).",
+ "pendiente": [
+  "Render final + mezcla y revisión a 1x con sonido",
+  "Mirar a 1x: el dibujo del trineo es rápido (7 trazos en ~1.6 s) y chico; el primer plano posterior lo agranda",
+  "Escuchar que el timbre del teléfono (-12/-13 dB) en 'y lo atendió' y 'Atendió' no tape la voz",
+  "Gate b7-review y completitud (creativa pendiente hasta ver el MP4)"
+ ]
+}

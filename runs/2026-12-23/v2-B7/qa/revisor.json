@@ -1,0 +1,25 @@
+{
+  "veredicto": "SI",
+  "revision": 3,
+  "bloqueantes": [],
+  "menores": [
+    "Subtítulos legibles pero chicos para celular: letra pixel de ~40 px de alto en 1080×1920, banda y≈1320–1450 (fuera de la interfaz de TikTok), una línea, ancho máx. 64 %. La skill fija ese tamaño (x2 pasa el ancho máximo).",
+    "En los primeros planos (coronel 'jo jo jo', soldado que dibuja) la banda del subtítulo cruza las piernas y los pies asoman debajo. No tapa caras.",
+    "El número del aviso (3-1225/3-1228) es ilustrativo. Está bien mientras no se lo presente como el real."
+  ],
+  "verificado": [
+    "Plano detalle del trineo (38,3–39,35 s), corregido: la placa y el escritorio llenan todo el ancho (no queda ninguna columna plana; desvío por columna ≥16 en todo el cuadro) y el trineo entra entero, con aire a los lados.",
+    "Trineo legible: patín curvado, respaldo, figura adentro y reno con astas. Se ve en el primer plano (36,7–38,1 s) y en el detalle sin mano ni caras.",
+    "Sin música: stem musica.wav = 0 absoluto. La pista del final.mp4 es 2,107 × mezcla.wav con residuo de −41 dB.",
+    "Timbre vs voz: en 'y lo atendió' (5,34–6,04 s) voz −18,4 dB y efectos −32,2 dB; en 'Atendió' (19,1–19,68 s) voz −18,8 dB y efectos −30,5 dB. El efecto del dígito en 'impreso' queda en voz −24,5 dB y efectos −31,0 dB.",
+    "Video completo revisado con hojas cada 0,5 s (0–52,8 s): escenas, sincronía y subtítulos iguales que en la revisión anterior. No se rompió nada y ningún cartel, globo, subtítulo ni recuadro final toca una cara.",
+    "Exactitud: 'a fines de 1955', coronel Harry Shoup, la pregunta del nene va con 'más o menos' y sin cita textual, y no se nombra la tienda (aviso genérico 'DIARIO COLORADO').",
+    "Técnica: 1080×1920, 24 fps, 52,8 s, −14,1 LUFS, true peak −1,8 dBFS."
+  ],
+  "no_verificado": [
+    "Escucha y visionado a velocidad 1x (el agente no puede): lo hace el usuario en el portal.",
+    "Comparación con la muestra maestra: runs/2026-12-11-muestra-B7/output/b7-v4-sin-musica.mp4 no está en el repo.",
+    "Las fuentes web no se volvieron a abrir; los datos coinciden con la nota de verificación de guion.json."
+  ],
+  "resumen_para_el_usuario": "El video está listo: los datos están bien, no tiene música, el timbre no tapa la voz y ningún texto tapa caras. El trineo ahora se reconoce y el plano de cerca quedó bien encuadrado. Falta solo que lo mires y escuches a velocidad normal; los subtítulos podrían ser algo más grandes, pero se leen."
+}

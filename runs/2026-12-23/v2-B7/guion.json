@@ -1,0 +1,68 @@
+{
+  "idea_elegida": "idea-1",
+  "por_que": "Es la mejor puntuada y la más oportuna: mañana es Nochebuena, el día en que NORAD 'sigue' a Papá Noel. Tiene personajes y un giro gracioso (un coronel de radar que hace de Papá Noel), ideal para el teatro pixel de B7. No repite temas recientes.",
+  "titulo": "Un nene llamó a Papá Noel… y lo atendió un coronel",
+  "narracion": "A fines de mil novecientos cincuenta y cinco, un nene llamó a Papá Noel… y lo atendió un coronel. Una tienda había puesto un aviso en un diario de Colorado, con el teléfono de Papá Noel. Pero el número salió mal impreso. Era la línea directa de un centro militar de radares. Atendió el coronel Harry Shoup, serio, como ante una emergencia. Una vocecita le preguntó, más o menos, si era Papá Noel. El coronel entendió el error… y le siguió el juego. Después pidió a su equipo contarle a cada chico que llamara dónde andaba Papá Noel. Hasta lo dibujaron con su trineo en el mapa. Hoy Norad lo sigue haciendo cada Nochebuena. Todo por un número equivocado. ¿Qué le preguntarías vos a Papá Noel?",
+  "beats": [
+    {
+      "id": "b1",
+      "parte": "gancho",
+      "texto": "A fines de mil novecientos cincuenta y cinco, un nene llamó a Papá Noel… y lo atendió un coronel.",
+      "idea_visual": "El nene pixelado con un teléfono enorme; corte a un coronel serio, con uniforme, que levanta el tubo en una base militar."
+    },
+    {
+      "id": "b2",
+      "parte": "desarrollo",
+      "texto": "Una tienda había puesto un aviso en un diario de Colorado, con el teléfono de Papá Noel.",
+      "idea_visual": "Un diario de Colorado que se abre con un aviso genérico: un Papá Noel dibujado y un número grande. Sin marcas ni nombres de tienda."
+    },
+    {
+      "id": "b3",
+      "parte": "desarrollo",
+      "texto": "Pero el número salió mal impreso. Era la línea directa de un centro militar de radares.",
+      "idea_visual": "Un dígito del número que se tuerce o cambia. Un cable que va hasta una sala oscura con pantallas de radar que giran."
+    },
+    {
+      "id": "b4",
+      "parte": "desarrollo",
+      "texto": "Atendió el coronel Harry Shoup, serio, como ante una emergencia. Una vocecita le preguntó, más o menos, si era Papá Noel.",
+      "idea_visual": "El coronel firme y ceñudo; globo de diálogo con signos de pregunta y un gorrito de Papá Noel (sin texto citado). El nene en puntas de pie."
+    },
+    {
+      "id": "b5",
+      "parte": "desarrollo",
+      "texto": "El coronel entendió el error… y le siguió el juego.",
+      "idea_visual": "Pausa; el coronel suaviza la cara, sonríe y hace 'jo jo jo' con el uniforme puesto."
+    },
+    {
+      "id": "b6",
+      "parte": "desarrollo",
+      "texto": "Después pidió a su equipo contarle a cada chico que llamara dónde andaba Papá Noel. Hasta lo dibujaron con su trineo en el mapa.",
+      "idea_visual": "Soldados con varios teléfonos sonando a la vez; uno dibuja un trineo con renos en un mapa transparente grande."
+    },
+    {
+      "id": "b7",
+      "parte": "cierre",
+      "texto": "Hoy Norad lo sigue haciendo cada Nochebuena. Todo por un número equivocado. ¿Qué le preguntarías vos a Papá Noel?",
+      "idea_visual": "Pantalla de radar moderna con un puntito-trineo que cruza el mapa; vuelta al nene sonriendo con el teléfono. Texto final con la pregunta."
+    }
+  ],
+  "palabras": 126,
+  "duracion_estimada_s": 50,
+  "fuentes": [
+    "https://www.npr.org/2014/12/19/371647099/norads-santa-tracker-began-with-a-typo-and-a-good-sport",
+    "https://www.militarytimes.com/news/your-air-force/2018/12/24/is-this-santa-claus-how-a-misprinted-ad-and-a-good-hearted-colonel-sparked-norads-christmas-tradition/",
+    "https://www.smithsonianmag.com/blogs/air-space-museum/2020/12/21/why-norad-tracks-santa-claus/",
+    "https://news.va.gov/98635/harry-shoup-the-santa-colonel/"
+  ],
+  "caption": "Un nene marcó el teléfono de Papá Noel y lo atendió un coronel de una base de radares. ¿Qué le preguntarías vos?",
+  "hashtags": [
+    "#sabiasque",
+    "#Navidad",
+    "#PapaNoel",
+    "#Nochebuena",
+    "#historia"
+  ],
+  "creditos": [],
+  "verificacion": "- Fecha: 'a fines de 1955'. Las fuentes no coinciden en el día (Smithsonian: 30/11/1955; NPR: primeras semanas de diciembre; Military Times: diciembre de 1955), por eso no se da un día exacto. - Aviso de una tienda en un diario de Colorado con el teléfono de Papá Noel, mal impreso: NPR, Military Times (titular: 'misprinted ad'). No se nombra la tienda. - El número era la línea directa de un centro militar de defensa aérea (CONAD) (un centro de radares): NPR, Military Times ('hotline'), resumen de ideas.json. Se dice 'centro militar de radares' sin sigla. - Atendió el coronel Harry Shoup: Military Times (descripción: 'Col. Harry Shoup answered the hotline... in December 1955, a small boy asked for Santa Claus'), VA News, NPR. - 'Serio, como ante una emergencia': suavizado de la versión de NPR (atendió con tono duro porque esa línea era para emergencias). - El nene preguntó si hablaba con Papá Noel: Military Times ('Is this Santa Claus?'). Se dice 'más o menos' porque los diálogos que circulan están dramatizados; no se cita textual. - Le siguió el juego y pidió a su equipo informar a los chicos dónde estaba Papá Noel: NPR, Military Times ('good-hearted colonel'), resumen de ideas.json. - En la semana de Navidad dibujaron a Papá Noel y el trineo en el mapa (de plexiglás) del centro: Smithsonian (solo resumen de búsqueda; el fetch dio 403). - NORAD continuó la tradición (reemplazó a CONAD en 1958) y la mantiene cada Nochebuena: Military Times, ideas.json. Se dice 'hoy Norad lo sigue haciendo' sin dar el año del cambio. - Nota: en esta sesión NPR dio 403 y Military Times solo dejó leer titular y descripción (el cuerpo se carga con JS); el resto se apoya en los hallazgos de tendencias."
+}

@@ -42,5 +42,9 @@
   {
     "voz": "Achird",
     "salida": "runs/2026-12-22/v1-B7/audio"
+  },
+  {
+    "voz": "Sadachbia",
+    "salida": "runs/2026-12-23/v2-B7/audio"
   }
 ]

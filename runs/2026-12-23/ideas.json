@@ -1,0 +1,103 @@
+{
+  "fecha": "2026-12-23",
+  "fuentes_consultadas": [
+    {"url": "https://ads.tiktok.com/business/creativecenter/inspiration/popular/hashtag/pc/es?countryCode=AR&period=7", "consultado": "2026-12-23", "hallazgo": "Igual que ayer: sin login solo muestra el menú, no hay hashtags ni métricas. Tendencia: sin dato."},
+    {"url": "https://www.npr.org/2014/12/19/371647099/norads-santa-tracker-began-with-a-typo-and-a-good-sport", "consultado": "2026-12-23", "hallazgo": "Aparece en la búsqueda: el rastreador de Papá Noel de NORAD nació en 1955 por un aviso de diario con un teléfono mal impreso (al fetch, la página dio 503). NPR ubica la llamada en las primeras semanas de diciembre de 1955."},
+    {"url": "https://www.smithsonianmag.com/blogs/air-space-museum/2020/12/21/why-norad-tracks-santa-claus/", "consultado": "2026-12-23", "hallazgo": "Según el resumen de la búsqueda (al fetch dio 403): ubica la llamada el 30/11/1955; en la semana de Navidad el equipo de Shoup dibujó a Papá Noel y el trineo en el mapa de plexiglás de CONAD."},
+    {"url": "https://news.va.gov/98635/harry-shoup-the-santa-colonel/", "consultado": "2026-12-23", "hallazgo": "Nota oficial (Asuntos de Veteranos de EE. UU.) sobre Harry Shoup, 'el coronel de Papá Noel'. La página no cargó el texto completo; el resumen de la búsqueda coincide con NPR y Military Times."},
+    {"url": "https://www.militarytimes.com/news/your-air-force/2018/12/24/is-this-santa-claus-how-a-misprinted-ad-and-a-good-hearted-colonel-sparked-norads-christmas-tradition/", "consultado": "2026-12-23", "hallazgo": "Confirma el aviso mal impreso y al coronel que siguió el juego. La tradición continuó cuando NORAD reemplazó a CONAD en 1958."},
+    {"url": "https://www.arts.gov/stories/blog/2020/ten-things-know-about-charles-dickens-christmas-carol", "consultado": "2026-12-23", "hallazgo": "Dickens escribió 'Cuento de Navidad' en 6 semanas y con apuro económico; salió el 19/12/1843; la primera edición se agotó para Nochebuena y en 1844 ya iba por 13 impresiones; los materiales de lujo se comieron gran parte de la ganancia."},
+    {"url": "https://www.nam.ac.uk/explore/war-christmas", "consultado": "2026-12-23", "hallazgo": "Museo Nacional del Ejército (Reino Unido): una ordenanza del Parlamento de junio de 1647 dejó de reconocer la Navidad como fiesta; mandaron soldados a cortar los festejos."},
+    {"url": "https://www.history.co.uk/articles/why-did-the-puritans-cancel-christmas", "consultado": "2026-12-23", "hallazgo": "Los puritanos cancelaron la Navidad; volvió con la Restauración de 1660."},
+    {"url": "https://news.arizona.edu/news/whats-buzz-10-things-you-probably-didnt-know-about-cicadas", "consultado": "2026-12-23", "hallazgo": "Verificado (idea sobrante): las chicharras cantan en la hora más calurosa, cuando muchos depredadores se refugian; se enfrían liberando agua y siguen activas a más de 43 °C. Solo canta el macho (llamado de apareamiento) con el tímbalo y el cuerpo hueco hace de caja de resonancia."},
+    {"url": "https://earthsky.org/earth/why-dont-evergreen-trees-change-drop-leaves", "consultado": "2026-12-23", "hallazgo": "Verificado (idea sobrante), con un matiz: el pino SÍ pierde hojas, pero de a poco. Cada aguja dura varias temporadas (el pino blanco, 2; el pino bristlecone, casi 50; el alerce las pierde todas en otoño). Tiene crioprotectores, como un anticongelante, y agujas finas por las que resbala la nieve. La nota no menciona la cera."}
+  ],
+  "señales_del_usuario": "Sin comentarios todavía (la lista de comentarios del contexto está vacía). Hay que evitar lo reciente: la tregua de Navidad, Noche de Paz, la salida de la Tierra en el Apolo 8, los copos de nieve, las luces del arbolito, Jingle Bells, los renos y la primera tarjeta de Navidad (que hoy hace B3).",
+  "ideas": [
+    {
+      "id": "idea-1",
+      "titulo": "Un nene llamó a Papá Noel… y lo atendió un coronel del radar",
+      "tipo": "historia",
+      "gancho": "En 1955 un nene llamó a Papá Noel… y lo atendió un coronel en una base militar.",
+      "resumen": "En 1955 una tienda publicó en un diario de Colorado un aviso con el teléfono de Papá Noel, pero el número salió mal impreso y era la línea secreta del centro de defensa aérea (CONAD). El coronel Harry Shoup atendió con cara de pocos amigos, escuchó que un nene preguntaba '¿Sos Papá Noel?' y le siguió el juego. Ordenó a su equipo informar dónde estaba Papá Noel a cada chico que llamara, y así nació la tradición que NORAD mantiene cada Nochebuena.",
+      "por_que_ahora": "El 24/12 NORAD 'rastrea' a Papá Noel en vivo y es noticia todos los años. Es la víspera exacta. Tendencia en TikTok: sin dato.",
+      "fuentes_del_dato": ["https://www.npr.org/2014/12/19/371647099/norads-santa-tracker-began-with-a-typo-and-a-good-sport", "https://www.militarytimes.com/news/your-air-force/2018/12/24/is-this-santa-claus-how-a-misprinted-ad-and-a-good-hearted-colonel-sparked-norads-christmas-tradition/"],
+      "hashtags_sugeridos": ["#Navidad", "#PapaNoel", "#Nochebuena", "#historia", "#sabiasque"],
+      "estilos_que_le_quedan": [
+        {"estilo": "B7", "motivo": "Teatro pixel ideal: escenas con personajes (el nene en el teléfono, el coronel serio en la sala de radar, el mapa con un trineo). El momento gracioso, el coronel 'jo jo jo' con uniforme, sale solo."},
+        {"estilo": "B3", "motivo": "También sirve, pero hoy B3 ya tiene tema."}
+      ],
+      "riesgos": "Las fuentes no coinciden en la fecha de la llamada (30/11, primeras semanas de diciembre o 24/12): decir 'en diciembre de 1955' o 'a fines de 1955'. Los diálogos que circulan están dramatizados: no presentarlos como cita textual. No nombrar la marca de la tienda: decir 'una tienda'. Hay un menor, pero no está en riesgo.",
+      "puntaje": {"gancho": 9, "tendencia": 9, "afinidad_usuario": 9, "facilidad_visual": 9, "total": 9.0}
+    },
+    {
+      "id": "idea-2",
+      "titulo": "Dickens escribió Cuento de Navidad en 6 semanas… y casi no ganó plata",
+      "tipo": "historia",
+      "gancho": "El libro que inventó la Navidad moderna se escribió en seis semanas… por deudas.",
+      "resumen": "En 1843, con apuro económico, Dickens escribió 'Cuento de Navidad' en seis semanas, caminando de noche por Londres. Pidió tapas y materiales de lujo. La primera edición se agotó para Nochebuena, pero los costos se comieron casi toda la ganancia.",
+      "por_que_ahora": "Fiestas, y el Scrooge es un clásico de diciembre. Tendencia: sin dato.",
+      "fuentes_del_dato": ["https://www.arts.gov/stories/blog/2020/ten-things-know-about-charles-dickens-christmas-carol"],
+      "hashtags_sugeridos": ["#Navidad", "#Dickens", "#libros", "#historia", "#sabiasque"],
+      "estilos_que_le_quedan": [
+        {"estilo": "B7", "motivo": "Personajes en escena (Dickens caminando de noche, la imprenta, la fila para comprar). El remate gracioso es la cuenta final que da casi cero."}
+      ],
+      "riesgos": "Las cifras de ganancia no coinciden entre fuentes (£137, £230): no dar un número exacto, decir 'ganó mucho menos de lo esperado'. No decir 'autopublicado' a secas.",
+      "puntaje": {"gancho": 7, "tendencia": 7, "afinidad_usuario": 8, "facilidad_visual": 8, "total": 7.5}
+    },
+    {
+      "id": "idea-3",
+      "titulo": "El año en que Inglaterra prohibió la Navidad",
+      "tipo": "historia",
+      "gancho": "Durante 13 años, en Inglaterra festejar Navidad estaba prohibido.",
+      "resumen": "En 1647 el Parlamento inglés, dominado por los puritanos, dejó de reconocer la Navidad como fiesta: había soldados para cortar los festejos y los negocios tenían que abrir. Hubo motines, como el 'de los budines' en Canterbury. La Navidad volvió en 1660.",
+      "por_que_ahora": "Víspera de Navidad; formato de 'dato prohibido' con contraste fuerte. Tendencia: sin dato.",
+      "fuentes_del_dato": ["https://www.nam.ac.uk/explore/war-christmas", "https://www.history.co.uk/articles/why-did-the-puritans-cancel-christmas"],
+      "hashtags_sugeridos": ["#Navidad", "#historia", "#sabiasque", "#Inglaterra"],
+      "estilos_que_le_quedan": [
+        {"estilo": "B7", "motivo": "Escenas con soldados que confiscan un budín y vecinos que esconden el arbolito: comedia visual fácil."}
+      ],
+      "riesgos": "Es tema religioso e histórico, no partidario actual, pero conviene tratarlo con un tono neutral. Las fuentes dan entre 13 y 16 años de duración, según desde cuándo se cuente: decir 'más de una década'. Muestra los motines sin violencia gráfica. El 'motín de los budines' tiene una sola fuente (Country Life): verificar antes del guion o no nombrarlo.",
+      "puntaje": {"gancho": 8, "tendencia": 7, "afinidad_usuario": 7, "facilidad_visual": 8, "total": 7.5}
+    },
+    {
+      "id": "idea-4",
+      "titulo": "Por qué las chicharras cantan cuando más calor hace",
+      "tipo": "explicacion",
+      "gancho": "Si escuchás a la chicharra, ya sabés que hace un calor de locos… y tiene un motivo.",
+      "resumen": "Solo canta el macho, para buscar pareja: hace vibrar unas membranas (el tímbalo) y su cuerpo hueco amplifica el sonido como una guitarra. Canta en la hora más calurosa porque muchos de sus depredadores se esconden, y aguanta el calor 'transpirando' agua para enfriarse.",
+      "por_que_ahora": "Diciembre es pleno verano en Argentina: el sonido de las chicharras es de estos días. Es una idea sobrante de ayer. Tendencia: sin dato.",
+      "fuentes_del_dato": ["https://news.arizona.edu/news/whats-buzz-10-things-you-probably-didnt-know-about-cicadas"],
+      "hashtags_sugeridos": ["#chicharras", "#verano", "#sabiasque", "#ciencia"],
+      "estilos_que_le_quedan": [
+        {"estilo": "B7", "motivo": "Funciona con la chicharra como personaje y un pájaro que se va a dormir la siesta, aunque es más explicación que historia."},
+        {"estilo": "B3", "motivo": "Diagrama simple del tímbalo y la caja de resonancia."}
+      ],
+      "riesgos": "Es una sola fuente (universidad, confiable). No es navideño. Las especies de la fuente son de EE. UU.: hablar en general.",
+      "puntaje": {"gancho": 7, "tendencia": 7, "afinidad_usuario": 6, "facilidad_visual": 8, "total": 7.0}
+    },
+    {
+      "id": "idea-5",
+      "titulo": "El pino de Navidad sí pierde las hojas… pero en cámara lenta",
+      "tipo": "explicacion",
+      "gancho": "El pino no es 'siempre verde': pierde sus hojas, solo que no te das cuenta.",
+      "resumen": "Cada aguja del pino dura varios años (hay pinos con agujas de casi 50 años) y se cae de a poco, así que el árbol nunca queda pelado. Además, tiene un 'anticongelante' en las células y unas agujas finas por las que resbala la nieve.",
+      "por_que_ahora": "Es el árbol de Navidad, en la víspera. Es una idea sobrante de ayer, con el gancho corregido según la fuente. Tendencia: sin dato.",
+      "fuentes_del_dato": ["https://earthsky.org/earth/why-dont-evergreen-trees-change-drop-leaves"],
+      "hashtags_sugeridos": ["#Navidad", "#arbolito", "#sabiasque", "#naturaleza"],
+      "estilos_que_le_quedan": [
+        {"estilo": "B3", "motivo": "Explicación con diagramas (aguja, nieve que resbala)."},
+        {"estilo": "B7", "motivo": "Posible, con un pino y un árbol de hojas como personajes que discuten, pero tiene poca historia."}
+      ],
+      "riesgos": "El gancho viejo ('no pierde las hojas') era inexacto: usar la versión corregida. La fuente no habla de cera: no mencionarla. Es una sola fuente. En Argentina muchos arbolitos son de plástico (puede ser el chiste final).",
+      "puntaje": {"gancho": 7, "tendencia": 7, "afinidad_usuario": 6, "facilidad_visual": 7, "total": 6.75}
+    }
+  ],
+  "descartadas": [
+    {"tema": "La primera tarjeta de Navidad", "motivo": "Hoy la hace B3."},
+    {"tema": "Renos y Jingle Bells", "motivo": "Son temas recientes (22/12)."},
+    {"tema": "El pollo frito de Navidad en Japón", "motivo": "Una marca registrada sería la protagonista."},
+    {"tema": "Las leyendas del bastón de caramelo y de la araña del arbolito", "motivo": "Son leyendas sin historia verificable."},
+    {"tema": "La tregua, Noche de Paz y la salida de la Tierra en el Apolo 8", "motivo": "Ya están hechos en diciembre."}
+  ]
+}

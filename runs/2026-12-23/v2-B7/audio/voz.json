@@ -1,0 +1,10 @@
+{
+  "voz": "Sadachbia",
+  "proveedor": "gemini",
+  "modelo": "gemini-3.1-flash-tts-preview",
+  "id": "Sadachbia",
+  "caracteres": 691,
+  "duracion_s": 47.44,
+  "alineacion": "whisper small (local) alineado al texto exacto",
+  "intentos_fallidos": []
+}

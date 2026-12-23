@@ -1,0 +1,771 @@
+{
+  "words": [
+    {
+      "word": "A",
+      "start": 0.523,
+      "end": 0.67,
+      "matched": true,
+      "ajuste": "silencio+sílabas (sin pareja en Whisper)"
+    },
+    {
+      "word": "fines",
+      "start": 0.67,
+      "end": 0.965,
+      "matched": false,
+      "ajuste": "silencio+sílabas (sin pareja en Whisper)"
+    },
+    {
+      "word": "de",
+      "start": 0.965,
+      "end": 1.112,
+      "matched": true,
+      "ajuste": "silencio+sílabas (sin pareja en Whisper)"
+    },
+    {
+      "word": "mil",
+      "start": 1.112,
+      "end": 1.259,
+      "matched": false,
+      "ajuste": "silencio+sílabas (sin pareja en Whisper)"
+    },
+    {
+      "word": "novecientos",
+      "start": 1.259,
+      "end": 1.848,
+      "matched": false,
+      "ajuste": "silencio+sílabas (sin pareja en Whisper)"
+    },
+    {
+      "word": "cincuenta",
+      "start": 1.848,
+      "end": 2.29,
+      "matched": false,
+      "ajuste": "silencio+sílabas (sin pareja en Whisper)"
+    },
+    {
+      "word": "y",
+      "start": 2.29,
+      "end": 2.437,
+      "matched": false,
+      "ajuste": "silencio+sílabas (sin pareja en Whisper)"
+    },
+    {
+      "word": "cinco,",
+      "start": 2.437,
+      "end": 2.732,
+      "matched": false,
+      "ajuste": "silencio+sílabas (sin pareja en Whisper)"
+    },
+    {
+      "word": "un",
+      "start": 3.074,
+      "end": 3.25,
+      "matched": true,
+      "ajuste": "silencio+sílabas"
+    },
+    {
+      "word": "nene",
+      "start": 3.25,
+      "end": 3.78,
+      "matched": false,
+      "ajuste": "interpolado entre \"un\" y \"llamó\""
+    },
+    {
+      "word": "llamó",
+      "start": 3.78,
+      "end": 3.96,
+      "matched": true
+    },
+    {
+      "word": "a",
+      "start": 3.96,
+      "end": 4.1,
+      "matched": true
+    },
+    {
+      "word": "Papá",
+      "start": 4.1,
+      "end": 4.36,
+      "matched": true
+    },
+    {
+      "word": "Noel…",
+      "start": 4.36,
+      "end": 4.66,
+      "matched": true
+    },
+    {
+      "word": "y",
+      "start": 4.98,
+      "end": 5.34,
+      "matched": true
+    },
+    {
+      "word": "lo",
+      "start": 5.34,
+      "end": 5.5,
+      "matched": true
+    },
+    {
+      "word": "atendió",
+      "start": 5.5,
+      "end": 6.04,
+      "matched": true
+    },
+    {
+      "word": "un",
+      "start": 6.04,
+      "end": 6.5,
+      "matched": true
+    },
+    {
+      "word": "coronel.",
+      "start": 6.5,
+      "end": 7.3,
+      "matched": true
+    },
+    {
+      "word": "Una",
+      "start": 7.74,
+      "end": 8.18,
+      "matched": true
+    },
+    {
+      "word": "tienda",
+      "start": 8.18,
+      "end": 8.46,
+      "matched": true
+    },
+    {
+      "word": "había",
+      "start": 8.46,
+      "end": 8.78,
+      "matched": true
+    },
+    {
+      "word": "puesto",
+      "start": 8.78,
+      "end": 9.06,
+      "matched": true
+    },
+    {
+      "word": "un",
+      "start": 9.06,
+      "end": 9.32,
+      "matched": true
+    },
+    {
+      "word": "aviso",
+      "start": 9.32,
+      "end": 9.64,
+      "matched": true
+    },
+    {
+      "word": "en",
+      "start": 9.64,
+      "end": 9.84,
+      "matched": true
+    },
+    {
+      "word": "un",
+      "start": 9.84,
+      "end": 9.96,
+      "matched": true
+    },
+    {
+      "word": "diario",
+      "start": 9.96,
+      "end": 10.22,
+      "matched": true
+    },
+    {
+      "word": "de",
+      "start": 10.22,
+      "end": 10.4,
+      "matched": true
+    },
+    {
+      "word": "Colorado,",
+      "start": 10.4,
+      "end": 10.82,
+      "matched": true
+    },
+    {
+      "word": "con",
+      "start": 11.06,
+      "end": 11.22,
+      "matched": true
+    },
+    {
+      "word": "el",
+      "start": 11.22,
+      "end": 11.34,
+      "matched": true
+    },
+    {
+      "word": "teléfono",
+      "start": 11.34,
+      "end": 11.82,
+      "matched": true
+    },
+    {
+      "word": "de",
+      "start": 11.82,
+      "end": 12.0,
+      "matched": true
+    },
+    {
+      "word": "Papá",
+      "start": 12.0,
+      "end": 12.3,
+      "matched": true
+    },
+    {
+      "word": "Noel.",
+      "start": 12.3,
+      "end": 12.54,
+      "matched": true
+    },
+    {
+      "word": "Pero",
+      "start": 12.98,
+      "end": 13.24,
+      "matched": true
+    },
+    {
+      "word": "el",
+      "start": 13.24,
+      "end": 13.38,
+      "matched": true
+    },
+    {
+      "word": "número",
+      "start": 13.38,
+      "end": 13.7,
+      "matched": true
+    },
+    {
+      "word": "salió",
+      "start": 13.7,
+      "end": 14.18,
+      "matched": true
+    },
+    {
+      "word": "mal",
+      "start": 14.18,
+      "end": 14.52,
+      "matched": true
+    },
+    {
+      "word": "impreso.",
+      "start": 14.52,
+      "end": 15.08,
+      "matched": true
+    },
+    {
+      "word": "Era",
+      "start": 15.44,
+      "end": 15.72,
+      "matched": true
+    },
+    {
+      "word": "la",
+      "start": 15.72,
+      "end": 15.88,
+      "matched": true
+    },
+    {
+      "word": "línea",
+      "start": 15.88,
+      "end": 16.18,
+      "matched": true
+    },
+    {
+      "word": "directa",
+      "start": 16.18,
+      "end": 16.74,
+      "matched": true
+    },
+    {
+      "word": "de",
+      "start": 16.74,
+      "end": 16.86,
+      "matched": true
+    },
+    {
+      "word": "un",
+      "start": 16.86,
+      "end": 17.0,
+      "matched": true
+    },
+    {
+      "word": "centro",
+      "start": 17.0,
+      "end": 17.34,
+      "matched": true
+    },
+    {
+      "word": "militar",
+      "start": 17.34,
+      "end": 17.86,
+      "matched": true
+    },
+    {
+      "word": "de",
+      "start": 17.86,
+      "end": 18.04,
+      "matched": true
+    },
+    {
+      "word": "radares.",
+      "start": 18.04,
+      "end": 18.56,
+      "matched": true
+    },
+    {
+      "word": "Atendió",
+      "start": 19.1,
+      "end": 19.68,
+      "matched": true
+    },
+    {
+      "word": "el",
+      "start": 19.68,
+      "end": 19.8,
+      "matched": true
+    },
+    {
+      "word": "coronel",
+      "start": 19.8,
+      "end": 20.26,
+      "matched": true
+    },
+    {
+      "word": "Harry",
+      "start": 20.26,
+      "end": 20.66,
+      "matched": true
+    },
+    {
+      "word": "Shoup,",
+      "start": 20.66,
+      "end": 21.06,
+      "matched": true
+    },
+    {
+      "word": "serio,",
+      "start": 21.38,
+      "end": 21.76,
+      "matched": true
+    },
+    {
+      "word": "como",
+      "start": 22.14,
+      "end": 22.18,
+      "matched": true
+    },
+    {
+      "word": "ante",
+      "start": 22.18,
+      "end": 22.46,
+      "matched": true
+    },
+    {
+      "word": "una",
+      "start": 22.46,
+      "end": 22.64,
+      "matched": true
+    },
+    {
+      "word": "emergencia.",
+      "start": 22.64,
+      "end": 23.24,
+      "matched": true
+    },
+    {
+      "word": "Una",
+      "start": 23.88,
+      "end": 24.16,
+      "matched": true
+    },
+    {
+      "word": "vocecita",
+      "start": 24.16,
+      "end": 24.7,
+      "matched": true
+    },
+    {
+      "word": "le",
+      "start": 24.7,
+      "end": 24.82,
+      "matched": true
+    },
+    {
+      "word": "preguntó,",
+      "start": 24.82,
+      "end": 25.3,
+      "matched": true
+    },
+    {
+      "word": "más",
+      "start": 25.48,
+      "end": 25.56,
+      "matched": true
+    },
+    {
+      "word": "o",
+      "start": 25.56,
+      "end": 25.76,
+      "matched": true
+    },
+    {
+      "word": "menos,",
+      "start": 25.76,
+      "end": 26.04,
+      "matched": true
+    },
+    {
+      "word": "si",
+      "start": 26.2,
+      "end": 26.42,
+      "matched": true
+    },
+    {
+      "word": "era",
+      "start": 26.42,
+      "end": 26.6,
+      "matched": true
+    },
+    {
+      "word": "Papá",
+      "start": 26.6,
+      "end": 26.9,
+      "matched": true
+    },
+    {
+      "word": "Noel.",
+      "start": 26.9,
+      "end": 27.06,
+      "matched": true
+    },
+    {
+      "word": "El",
+      "start": 27.86,
+      "end": 28.0,
+      "matched": true
+    },
+    {
+      "word": "coronel",
+      "start": 28.0,
+      "end": 28.42,
+      "matched": true
+    },
+    {
+      "word": "entendió",
+      "start": 28.42,
+      "end": 28.98,
+      "matched": true
+    },
+    {
+      "word": "el",
+      "start": 28.98,
+      "end": 29.08,
+      "matched": true
+    },
+    {
+      "word": "error…",
+      "start": 29.08,
+      "end": 29.78,
+      "matched": true
+    },
+    {
+      "word": "y",
+      "start": 29.78,
+      "end": 29.86,
+      "matched": true
+    },
+    {
+      "word": "le",
+      "start": 29.86,
+      "end": 29.98,
+      "matched": true
+    },
+    {
+      "word": "siguió",
+      "start": 29.98,
+      "end": 30.4,
+      "matched": true
+    },
+    {
+      "word": "el",
+      "start": 30.4,
+      "end": 30.5,
+      "matched": true
+    },
+    {
+      "word": "juego.",
+      "start": 30.5,
+      "end": 30.74,
+      "matched": true
+    },
+    {
+      "word": "Después",
+      "start": 31.52,
+      "end": 31.7,
+      "matched": true
+    },
+    {
+      "word": "pidió",
+      "start": 31.7,
+      "end": 32.26,
+      "matched": true
+    },
+    {
+      "word": "a",
+      "start": 32.26,
+      "end": 32.36,
+      "matched": true
+    },
+    {
+      "word": "su",
+      "start": 32.36,
+      "end": 32.46,
+      "matched": true
+    },
+    {
+      "word": "equipo",
+      "start": 32.46,
+      "end": 32.72,
+      "matched": true
+    },
+    {
+      "word": "contarle",
+      "start": 32.72,
+      "end": 33.32,
+      "matched": true
+    },
+    {
+      "word": "a",
+      "start": 33.32,
+      "end": 33.42,
+      "matched": true
+    },
+    {
+      "word": "cada",
+      "start": 33.42,
+      "end": 33.68,
+      "matched": true
+    },
+    {
+      "word": "chico",
+      "start": 33.68,
+      "end": 34.06,
+      "matched": true
+    },
+    {
+      "word": "que",
+      "start": 34.06,
+      "end": 34.2,
+      "matched": true
+    },
+    {
+      "word": "llamara",
+      "start": 34.2,
+      "end": 34.6,
+      "matched": true
+    },
+    {
+      "word": "dónde",
+      "start": 34.6,
+      "end": 35.02,
+      "matched": true
+    },
+    {
+      "word": "andaba",
+      "start": 35.02,
+      "end": 35.54,
+      "matched": true
+    },
+    {
+      "word": "Papá",
+      "start": 35.54,
+      "end": 35.88,
+      "matched": true
+    },
+    {
+      "word": "Noel.",
+      "start": 35.88,
+      "end": 36.12,
+      "matched": true
+    },
+    {
+      "word": "Hasta",
+      "start": 36.72,
+      "end": 36.9,
+      "matched": true
+    },
+    {
+      "word": "lo",
+      "start": 36.9,
+      "end": 37.04,
+      "matched": true
+    },
+    {
+      "word": "dibujaron",
+      "start": 37.04,
+      "end": 37.5,
+      "matched": true
+    },
+    {
+      "word": "con",
+      "start": 37.5,
+      "end": 37.66,
+      "matched": true
+    },
+    {
+      "word": "su",
+      "start": 37.66,
+      "end": 37.82,
+      "matched": true
+    },
+    {
+      "word": "trineo",
+      "start": 37.82,
+      "end": 38.24,
+      "matched": true
+    },
+    {
+      "word": "en",
+      "start": 38.24,
+      "end": 38.36,
+      "matched": true
+    },
+    {
+      "word": "el",
+      "start": 38.36,
+      "end": 38.46,
+      "matched": true
+    },
+    {
+      "word": "mapa.",
+      "start": 38.46,
+      "end": 38.64,
+      "matched": true
+    },
+    {
+      "word": "Hoy",
+      "start": 39.5,
+      "end": 39.68,
+      "matched": true
+    },
+    {
+      "word": "Norad",
+      "start": 39.68,
+      "end": 40.1,
+      "matched": true
+    },
+    {
+      "word": "lo",
+      "start": 40.1,
+      "end": 40.4,
+      "matched": true
+    },
+    {
+      "word": "sigue",
+      "start": 40.4,
+      "end": 40.64,
+      "matched": true
+    },
+    {
+      "word": "haciendo",
+      "start": 40.64,
+      "end": 41.12,
+      "matched": true
+    },
+    {
+      "word": "cada",
+      "start": 41.12,
+      "end": 41.48,
+      "matched": true
+    },
+    {
+      "word": "Nochebuena.",
+      "start": 41.48,
+      "end": 42.16,
+      "matched": true
+    },
+    {
+      "word": "Todo",
+      "start": 42.68,
+      "end": 42.94,
+      "matched": true
+    },
+    {
+      "word": "por",
+      "start": 42.94,
+      "end": 43.34,
+      "matched": true
+    },
+    {
+      "word": "un",
+      "start": 43.34,
+      "end": 43.48,
+      "matched": true
+    },
+    {
+      "word": "número",
+      "start": 43.48,
+      "end": 43.86,
+      "matched": true
+    },
+    {
+      "word": "equivocado.",
+      "start": 43.86,
+      "end": 44.44,
+      "matched": true
+    },
+    {
+      "word": "¿Qué",
+      "start": 45.26,
+      "end": 45.46,
+      "matched": true
+    },
+    {
+      "word": "le",
+      "start": 45.46,
+      "end": 45.56,
+      "matched": true
+    },
+    {
+      "word": "preguntarías",
+      "start": 45.56,
+      "end": 46.14,
+      "matched": true
+    },
+    {
+      "word": "vos",
+      "start": 46.14,
+      "end": 46.38,
+      "matched": true
+    },
+    {
+      "word": "a",
+      "start": 46.38,
+      "end": 46.56,
+      "matched": true
+    },
+    {
+      "word": "Papá",
+      "start": 46.56,
+      "end": 46.8,
+      "matched": true
+    },
+    {
+      "word": "Noel?",
+      "start": 46.8,
+      "end": 46.98,
+      "matched": true
+    }
+  ],
+  "method": "whisper small (local) alineado al texto exacto; tramo inicial sin pareja ajustado a silencios medidos (ver campo ajuste)"
+}

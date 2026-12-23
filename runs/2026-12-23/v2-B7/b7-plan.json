@@ -1,0 +1,2136 @@
+{
+ "schema": 1,
+ "style": "B7",
+ "author_id": "fabrica-director-claude",
+ "duration": 52.83,
+ "require_user_acceptance": false,
+ "narration": "A fines de mil novecientos cincuenta y cinco, un nene llamó a Papá Noel… y lo atendió un coronel. Una tienda había puesto un aviso en un diario de Colorado, con el teléfono de Papá Noel. Pero el número salió mal impreso. Era la línea directa de un centro militar de radares. Atendió el coronel Harry Shoup, serio, como ante una emergencia. Una vocecita le preguntó, más o menos, si era Papá Noel. El coronel entendió el error… y le siguió el juego. Después pidió a su equipo contarle a cada chico que llamara dónde andaba Papá Noel. Hasta lo dibujaron con su trineo en el mapa. Hoy Norad lo sigue haciendo cada Nochebuena. Todo por un número equivocado. ¿Qué le preguntarías vos a Papá Noel?",
+ "beats": [
+  {
+   "id": "hook",
+   "start": 0.0,
+   "end": 7.59,
+   "intent": "Gancho: 1955, el nene descuelga y disca a Papá Noel; pantalla dividida y en la base el coronel atiende el teléfono rojo",
+   "actor_object": "Nene (gorro rojo y bufanda), teléfono de disco; coronel (gorra de oficial), teléfono rojo",
+   "before": "Teléfono colgado, nene quieto",
+   "after": "Nene con el tubo en la oreja, ilusionado; coronel serio con el tubo rojo en la oreja",
+   "cue": {
+    "text": "A fines de mil novecientos cincuenta y cinco, un nene llamó a Papá Noel… y lo atendió un coronel.",
+    "start": 0.0,
+    "end": 7.59
+   },
+   "anticipation": [
+    0.932,
+    1.112
+   ],
+   "trigger": 4.93,
+   "response": [
+    4.93,
+    6.1
+   ],
+   "settle": 6.25,
+   "principal_action": [
+    [
+     0.07,
+     0.87
+    ],
+    [
+     0.932,
+     3.049
+    ],
+    [
+     0.912,
+     1.612
+    ],
+    [
+     3.8,
+     4.1
+    ],
+    [
+     4.88,
+     6.1
+    ]
+   ],
+   "sfx": [
+    {
+     "id": "sfx-receiver-pick",
+     "event_id": "hook",
+     "resource_id": "foley-click-001",
+     "offset": -4.51,
+     "time": 0.42,
+     "purpose": "Sonido causal del evento receiver-pick"
+    },
+    {
+     "id": "sfx-dial-1",
+     "event_id": "hook",
+     "resource_id": "propio-disco-telefono",
+     "offset": -3.498,
+     "time": 1.432,
+     "purpose": "Sonido causal del evento dial-1"
+    },
+    {
+     "id": "sfx-dial-2",
+     "event_id": "hook",
+     "resource_id": "propio-disco-telefono",
+     "offset": -2.94,
+     "time": 1.99,
+     "purpose": "Sonido causal del evento dial-2"
+    },
+    {
+     "id": "sfx-dial-3",
+     "event_id": "hook",
+     "resource_id": "propio-disco-telefono",
+     "offset": -2.381,
+     "time": 2.549,
+     "purpose": "Sonido causal del evento dial-3"
+    },
+    {
+     "id": "sfx-sign-1955",
+     "event_id": "hook",
+     "resource_id": "foley-impactsoft-medium-000",
+     "offset": -3.568,
+     "time": 1.362,
+     "purpose": "Sonido causal del evento sign-1955"
+    },
+    {
+     "id": "sfx-hum-1",
+     "event_id": "hook",
+     "resource_id": "foley-sfx100v2-loop-machine-02",
+     "offset": -0.05,
+     "time": 4.88,
+     "purpose": "Sonido causal del evento hum-1"
+    },
+    {
+     "id": "sfx-ring-1",
+     "event_id": "hook",
+     "resource_id": "propio-timbre-telefono",
+     "offset": 0.0,
+     "time": 4.93,
+     "purpose": "Sonido causal del evento ring-1"
+    },
+    {
+     "id": "sfx-colonel-pick-1",
+     "event_id": "hook",
+     "resource_id": "foley-click-001",
+     "offset": 0.72,
+     "time": 5.65,
+     "purpose": "Sonido causal del evento colonel-pick-1"
+    }
+   ]
+  },
+  {
+   "id": "ad",
+   "start": 7.59,
+   "end": 12.83,
+   "intent": "Una tienda puso un aviso en un diario de Colorado con el teléfono de Papá Noel: el nene levanta y abre el diario; se enciende el aviso",
+   "actor_object": "Nene, diario (DIARIO / COLORADO), aviso con dibujo de Papá Noel y número",
+   "before": "Diario doblado abajo",
+   "after": "Diario abierto, aviso resaltado en primer plano",
+   "cue": {
+    "text": "un coronel. Una tienda había puesto un aviso en un diario de Colorado, con el teléfono de Papá Noel.",
+    "start": 7.59,
+    "end": 12.83
+   },
+   "anticipation": [
+    7.59,
+    8.18
+   ],
+   "trigger": 8.23,
+   "response": [
+    8.23,
+    9.62
+   ],
+   "settle": 11.44,
+   "principal_action": [
+    [
+     7.59,
+     8.58
+    ],
+    [
+     9.27,
+     9.62
+    ],
+    [
+     11.19,
+     11.44
+    ],
+    [
+     11.9,
+     12.2
+    ]
+   ],
+   "sfx": [
+    {
+     "id": "sfx-paper-open",
+     "event_id": "ad",
+     "resource_id": "foley-bookopen",
+     "offset": 0.0,
+     "time": 8.23,
+     "purpose": "Sonido causal del evento paper-open"
+    },
+    {
+     "id": "sfx-ad-glow",
+     "event_id": "ad",
+     "resource_id": "foley-glass-002",
+     "offset": 1.09,
+     "time": 9.32,
+     "purpose": "Sonido causal del evento ad-glow"
+    },
+    {
+     "id": "sfx-zoom-ad",
+     "event_id": "ad",
+     "resource_id": "foley-swish-2",
+     "offset": 2.96,
+     "time": 11.19,
+     "purpose": "Sonido causal del evento zoom-ad"
+    }
+   ]
+  },
+  {
+   "id": "misprint",
+   "start": 12.83,
+   "end": 15.29,
+   "intent": "El número salió mal impreso: se resalta, el último dígito tiembla y cambia a un 8 rojo con mancha de tinta",
+   "actor_object": "Número del aviso, último dígito",
+   "before": "Número 3-1225",
+   "after": "Número 3-1228 con el 8 en rojo",
+   "cue": {
+    "text": "de Papá Noel. Pero el número salió mal impreso.",
+    "start": 12.83,
+    "end": 15.29
+   },
+   "anticipation": [
+    13.38,
+    14.18
+   ],
+   "trigger": 14.18,
+   "response": [
+    14.18,
+    14.87
+   ],
+   "settle": 14.97,
+   "principal_action": [
+    [
+     13.38,
+     14.97
+    ]
+   ],
+   "sfx": [
+    {
+     "id": "sfx-number-glow",
+     "event_id": "misprint",
+     "resource_id": "foley-glass-002",
+     "offset": -0.8,
+     "time": 13.38,
+     "purpose": "Sonido causal del evento number-glow"
+    },
+    {
+     "id": "sfx-digit-wobble",
+     "event_id": "misprint",
+     "resource_id": "foley-scratch-004",
+     "offset": 0.0,
+     "time": 14.18,
+     "purpose": "Sonido causal del evento digit-wobble"
+    },
+    {
+     "id": "sfx-digit-flip",
+     "event_id": "misprint",
+     "resource_id": "foley-impactsoft-heavy-000",
+     "offset": 0.49,
+     "time": 14.67,
+     "purpose": "Sonido causal del evento digit-flip"
+    }
+   ]
+  },
+  {
+   "id": "line",
+   "start": 15.29,
+   "end": 18.55,
+   "intent": "Era la línea directa de un centro militar de radares: el pulso de la llamada viaja por el cable desde la casa hasta la base; gira la antena",
+   "actor_object": "Número equivocado, cable entre postes, pulso dorado, base con antena de radar",
+   "before": "Cable quieto",
+   "after": "El pulso llegó a la base; la antena emite su onda",
+   "cue": {
+    "text": "salió mal impreso. Era la línea directa de un centro militar de radares.",
+    "start": 15.29,
+    "end": 18.55
+   },
+   "anticipation": [
+    15.29,
+    15.83
+   ],
+   "trigger": 15.83,
+   "response": [
+    15.83,
+    17.5
+   ],
+   "settle": 18.44,
+   "principal_action": [
+    [
+     15.83,
+     17.5
+    ],
+    [
+     17.14,
+     17.54
+    ],
+    [
+     16.9,
+     17.15
+    ],
+    [
+     18.04,
+     18.54
+    ]
+   ],
+   "sfx": [
+    {
+     "id": "sfx-pulse-run",
+     "event_id": "line",
+     "resource_id": "foley-swish-2",
+     "offset": 0.0,
+     "time": 15.83,
+     "purpose": "Sonido causal del evento pulse-run"
+    },
+    {
+     "id": "sfx-pulse-arrive",
+     "event_id": "line",
+     "resource_id": "foley-threetone1",
+     "offset": 1.27,
+     "time": 17.1,
+     "purpose": "Sonido causal del evento pulse-arrive"
+    },
+    {
+     "id": "sfx-radar-ping-1",
+     "event_id": "line",
+     "resource_id": "propio-radar-ping",
+     "offset": 2.21,
+     "time": 18.04,
+     "purpose": "Sonido causal del evento radar-ping-1"
+    }
+   ]
+  },
+  {
+   "id": "answer",
+   "start": 18.55,
+   "end": 23.73,
+   "intent": "Atiende el coronel Harry Shoup, serio, como ante una emergencia: suena el teléfono rojo, lo levanta, se cuadra y se enciende la alarma",
+   "actor_object": "Coronel, teléfono rojo, cartel CNEL. HARRY SHOUP, lámpara de alarma",
+   "before": "Teléfono rojo sonando",
+   "after": "Coronel cuadrado con el tubo en la oreja; lámpara roja encendida",
+   "cue": {
+    "text": "de radares. Atendió el coronel Harry Shoup, serio, como ante una emergencia.",
+    "start": 18.55,
+    "end": 23.73
+   },
+   "anticipation": [
+    18.85,
+    19.2
+   ],
+   "trigger": 19.2,
+   "response": [
+    19.2,
+    23.14
+   ],
+   "settle": 23.24,
+   "principal_action": [
+    [
+     18.55,
+     19.65
+    ],
+    [
+     20.26,
+     20.38
+    ],
+    [
+     22.04,
+     22.64
+    ],
+    [
+     22.59,
+     23.73
+    ]
+   ],
+   "sfx": [
+    {
+     "id": "sfx-hum-2",
+     "event_id": "answer",
+     "resource_id": "foley-sfx100v2-loop-machine-02",
+     "offset": -0.65,
+     "time": 18.55,
+     "purpose": "Sonido causal del evento hum-2"
+    },
+    {
+     "id": "sfx-ring-2",
+     "event_id": "answer",
+     "resource_id": "propio-timbre-telefono",
+     "offset": -0.55,
+     "time": 18.65,
+     "purpose": "Sonido causal del evento ring-2"
+    },
+    {
+     "id": "sfx-colonel-pick-2",
+     "event_id": "answer",
+     "resource_id": "foley-click-001",
+     "offset": 0.0,
+     "time": 19.2,
+     "purpose": "Sonido causal del evento colonel-pick-2"
+    },
+    {
+     "id": "sfx-name-tag",
+     "event_id": "answer",
+     "resource_id": "foley-glass-002",
+     "offset": 1.06,
+     "time": 20.26,
+     "purpose": "Sonido causal del evento name-tag"
+    },
+    {
+     "id": "sfx-alarm-lamp",
+     "event_id": "answer",
+     "resource_id": "foley-threetone1",
+     "offset": 3.44,
+     "time": 22.64,
+     "purpose": "Sonido causal del evento alarm-lamp"
+    }
+   ]
+  },
+  {
+   "id": "voice",
+   "start": 23.73,
+   "end": 27.71,
+   "intent": "Una vocecita pregunta si es Papá Noel: pantalla dividida, la onda baja del nene a la base, globo con gorrito y signo de pregunta; el nene salta",
+   "actor_object": "Nene con el tubo, coronel con el tubo, globo (ícono, sin texto citado)",
+   "before": "Coronel cuadrado escuchando",
+   "after": "Globo con gorrito y ?; nene aterriza del saltito",
+   "cue": {
+    "text": "una emergencia. Una vocecita le preguntó, más o menos, si era Papá Noel.",
+    "start": 23.73,
+    "end": 27.71
+   },
+   "anticipation": [
+    24.16,
+    24.82
+   ],
+   "trigger": 24.82,
+   "response": [
+    24.82,
+    26.97
+   ],
+   "settle": 27.15,
+   "principal_action": [
+    [
+     24.16,
+     25.12
+    ],
+    [
+     25.43,
+     26.15
+    ],
+    [
+     26.65,
+     26.97
+    ]
+   ],
+   "sfx": [
+    {
+     "id": "sfx-voice-bubble",
+     "event_id": "voice",
+     "resource_id": "foley-question-001",
+     "offset": 0.0,
+     "time": 24.82,
+     "purpose": "Sonido causal del evento voice-bubble"
+    },
+    {
+     "id": "sfx-kid-hop",
+     "event_id": "voice",
+     "resource_id": "foley-impactsoft-medium-000",
+     "offset": 2.15,
+     "time": 26.97,
+     "purpose": "Sonido causal del evento kid-hop"
+    }
+   ]
+  },
+  {
+   "id": "smile",
+   "start": 27.71,
+   "end": 31.37,
+   "intent": "El coronel entiende el error y le sigue el juego: aleja el tubo, lo mira, lo vuelve a la oreja, sonríe, se palmea la panza y JO JO JO",
+   "actor_object": "Coronel (primer plano), tubo rojo, globo JO JO JO",
+   "before": "Coronel serio",
+   "after": "Coronel sonriente con la mano en la panza",
+   "cue": {
+    "text": "si era Papá Noel. El coronel entendió el error… y le siguió el juego.",
+    "start": 27.71,
+    "end": 31.37
+   },
+   "anticipation": [
+    28.32,
+    28.42
+   ],
+   "trigger": 28.42,
+   "response": [
+    28.42,
+    30.23
+   ],
+   "settle": 30.95,
+   "principal_action": [
+    [
+     28.32,
+     29.43
+    ],
+    [
+     29.98,
+     30.28
+    ],
+    [
+     30.03,
+     30.23
+    ],
+    [
+     30.3,
+     30.95
+    ]
+   ],
+   "sfx": [
+    {
+     "id": "sfx-receiver-away",
+     "event_id": "smile",
+     "resource_id": "foley-cloth1",
+     "offset": 0.0,
+     "time": 28.42,
+     "purpose": "Sonido causal del evento receiver-away"
+    },
+    {
+     "id": "sfx-receiver-back",
+     "event_id": "smile",
+     "resource_id": "foley-cloth2",
+     "offset": 0.91,
+     "time": 29.33,
+     "purpose": "Sonido causal del evento receiver-back"
+    },
+    {
+     "id": "sfx-jo-bubble",
+     "event_id": "smile",
+     "resource_id": "foley-glass-004",
+     "offset": 1.66,
+     "time": 30.08,
+     "purpose": "Sonido causal del evento jo-bubble"
+    },
+    {
+     "id": "sfx-belly-pat-1",
+     "event_id": "smile",
+     "resource_id": "foley-cloth2",
+     "offset": 2.03,
+     "time": 30.45,
+     "purpose": "Sonido causal del evento belly-pat-1"
+    },
+    {
+     "id": "sfx-belly-pat-2",
+     "event_id": "smile",
+     "resource_id": "foley-cloth2",
+     "offset": 2.33,
+     "time": 30.75,
+     "purpose": "Sonido causal del evento belly-pat-2"
+    }
+   ]
+  },
+  {
+   "id": "team",
+   "start": 31.37,
+   "end": 36.57,
+   "intent": "Pide a su equipo contarle a cada chico dónde anda Papá Noel: señala, suenan los teléfonos y dos soldados atienden y señalan el cielo",
+   "actor_object": "Coronel, dos soldados (gorro cuartelero), tres teléfonos, ruta dorada en el radar",
+   "before": "Teléfonos colgados",
+   "after": "Dos soldados hablando, tercer teléfono sonando, ruta marcada en el radar",
+   "cue": {
+    "text": "el juego. Después pidió a su equipo contarle a cada chico que llamara dónde andaba Papá Noel.",
+    "start": 31.37,
+    "end": 36.57
+   },
+   "anticipation": [
+    31.5,
+    31.7
+   ],
+   "trigger": 32.72,
+   "response": [
+    32.72,
+    34.08
+   ],
+   "settle": 36.52,
+   "principal_action": [
+    [
+     31.5,
+     33.22
+    ],
+    [
+     32.36,
+     33.12
+    ],
+    [
+     33.37,
+     34.08
+    ],
+    [
+     34.2,
+     36.57
+    ],
+    [
+     34.5,
+     36.52
+    ]
+   ],
+   "sfx": [
+    {
+     "id": "sfx-point-team",
+     "event_id": "team",
+     "resource_id": "foley-cloth1",
+     "offset": -1.02,
+     "time": 31.7,
+     "purpose": "Sonido causal del evento point-team"
+    },
+    {
+     "id": "sfx-ring-a",
+     "event_id": "team",
+     "resource_id": "propio-timbre-telefono",
+     "offset": -0.36,
+     "time": 32.36,
+     "purpose": "Sonido causal del evento ring-a"
+    },
+    {
+     "id": "sfx-pick-a",
+     "event_id": "team",
+     "resource_id": "foley-click-001",
+     "offset": 0.0,
+     "time": 32.72,
+     "purpose": "Sonido causal del evento pick-a"
+    },
+    {
+     "id": "sfx-ring-b",
+     "event_id": "team",
+     "resource_id": "propio-timbre-telefono",
+     "offset": 0.65,
+     "time": 33.37,
+     "purpose": "Sonido causal del evento ring-b"
+    },
+    {
+     "id": "sfx-pick-b",
+     "event_id": "team",
+     "resource_id": "foley-click-001",
+     "offset": 0.96,
+     "time": 33.68,
+     "purpose": "Sonido causal del evento pick-b"
+    },
+    {
+     "id": "sfx-ring-c",
+     "event_id": "team",
+     "resource_id": "propio-timbre-telefono",
+     "offset": 1.48,
+     "time": 34.2,
+     "purpose": "Sonido causal del evento ring-c"
+    },
+    {
+     "id": "sfx-route-dots",
+     "event_id": "team",
+     "resource_id": "foley-glass-002",
+     "offset": 1.88,
+     "time": 34.6,
+     "purpose": "Sonido causal del evento route-dots"
+    }
+   ]
+  },
+  {
+   "id": "map",
+   "start": 36.57,
+   "end": 39.35,
+   "intent": "Lo dibujaron con su trineo en el mapa: detrás de la placa transparente un soldado traza con lápiz graso el trineo y el reno",
+   "actor_object": "Soldado, lápiz graso, placa de plexiglás con mapa",
+   "before": "Placa sin dibujo",
+   "after": "Trineo (patín curvado, respaldo, Papá Noel con gorro) y reno dibujados en rojo; plano detalle 4x sin mano ni cara, ~1 s antes del corte",
+   "cue": {
+    "text": "Papá Noel. Hasta lo dibujaron con su trineo en el mapa.",
+    "start": 36.57,
+    "end": 39.35
+   },
+   "anticipation": [
+    36.57,
+    36.72
+   ],
+   "trigger": 36.72,
+   "response": [
+    36.72,
+    38.1
+   ],
+   "settle": 38.5,
+   "principal_action": [
+    [
+     36.57,
+     38.5
+    ],
+    [
+     37.17,
+     37.27
+    ],
+    [
+     38.3,
+     38.4
+    ]
+   ],
+   "sfx": [
+    {
+     "id": "sfx-marker-1",
+     "event_id": "map",
+     "resource_id": "propio-marcador",
+     "offset": 0.0,
+     "time": 36.72,
+     "purpose": "Sonido causal del evento marker-1"
+    },
+    {
+     "id": "sfx-marker-4",
+     "event_id": "map",
+     "resource_id": "propio-marcador",
+     "offset": 0.274,
+     "time": 36.994,
+     "purpose": "Sonido causal del evento marker-4"
+    },
+    {
+     "id": "sfx-marker-6",
+     "event_id": "map",
+     "resource_id": "propio-marcador",
+     "offset": 0.571,
+     "time": 37.291,
+     "purpose": "Sonido causal del evento marker-6"
+    },
+    {
+     "id": "sfx-marker-7",
+     "event_id": "map",
+     "resource_id": "propio-marcador",
+     "offset": 0.686,
+     "time": 37.406,
+     "purpose": "Sonido causal del evento marker-7"
+    },
+    {
+     "id": "sfx-marker-9",
+     "event_id": "map",
+     "resource_id": "propio-marcador",
+     "offset": 0.849,
+     "time": 37.569,
+     "purpose": "Sonido causal del evento marker-9"
+    },
+    {
+     "id": "sfx-marker-10",
+     "event_id": "map",
+     "resource_id": "propio-marcador",
+     "offset": 0.927,
+     "time": 37.647,
+     "purpose": "Sonido causal del evento marker-10"
+    },
+    {
+     "id": "sfx-marker-11",
+     "event_id": "map",
+     "resource_id": "propio-marcador",
+     "offset": 0.992,
+     "time": 37.712,
+     "purpose": "Sonido causal del evento marker-11"
+    }
+   ]
+  },
+  {
+   "id": "today",
+   "start": 39.35,
+   "end": 42.53,
+   "intent": "Hoy Norad lo sigue haciendo cada Nochebuena: en una pantalla moderna el trineo cruza el mapa y el operador lo señala",
+   "actor_object": "Pantalla moderna, ícono de trineo, operador con auricular, carteles HOY y 24 DIC.",
+   "before": "Mapa vacío",
+   "after": "Trineo cruzando con su ruta; 24 DIC.",
+   "cue": {
+    "text": "en el mapa. Hoy Norad lo sigue haciendo cada Nochebuena.",
+    "start": 39.35,
+    "end": 42.53
+   },
+   "anticipation": [
+    39.35,
+    39.68
+   ],
+   "trigger": 39.68,
+   "response": [
+    39.68,
+    41.68
+   ],
+   "settle": 41.88,
+   "principal_action": [
+    [
+     39.5,
+     39.7
+    ],
+    [
+     39.58,
+     42.53
+    ]
+   ],
+   "sfx": [
+    {
+     "id": "sfx-hoy-label",
+     "event_id": "today",
+     "resource_id": "foley-impactsoft-medium-000",
+     "offset": -0.18,
+     "time": 39.5,
+     "purpose": "Sonido causal del evento hoy-label"
+    },
+    {
+     "id": "sfx-radar-ping-2",
+     "event_id": "today",
+     "resource_id": "propio-radar-ping",
+     "offset": 0.0,
+     "time": 39.68,
+     "purpose": "Sonido causal del evento radar-ping-2"
+    },
+    {
+     "id": "sfx-radar-ping-3",
+     "event_id": "today",
+     "resource_id": "propio-radar-ping",
+     "offset": 1.1,
+     "time": 40.78,
+     "purpose": "Sonido causal del evento radar-ping-3"
+    },
+    {
+     "id": "sfx-date-label",
+     "event_id": "today",
+     "resource_id": "foley-glass-004",
+     "offset": 1.8,
+     "time": 41.48,
+     "purpose": "Sonido causal del evento date-label"
+    }
+   ]
+  },
+  {
+   "id": "typo",
+   "start": 42.53,
+   "end": 45.06,
+   "intent": "Todo por un número equivocado: vuelve el aviso y un círculo rojo rodea el 8",
+   "actor_object": "Número del aviso, círculo rojo",
+   "before": "Número con el 8 rojo",
+   "after": "8 rodeado en rojo",
+   "cue": {
+    "text": "cada Nochebuena. Todo por un número equivocado.",
+    "start": 42.53,
+    "end": 45.06
+   },
+   "anticipation": [
+    42.53,
+    43.48
+   ],
+   "trigger": 43.48,
+   "response": [
+    43.48,
+    44.11
+   ],
+   "settle": 44.31,
+   "principal_action": [
+    [
+     43.48,
+     44.11
+    ]
+   ],
+   "sfx": [
+    {
+     "id": "sfx-circle-mark",
+     "event_id": "typo",
+     "resource_id": "foley-scratch-004",
+     "offset": 0.0,
+     "time": 43.48,
+     "purpose": "Sonido causal del evento circle-mark"
+    }
+   ]
+  },
+  {
+   "id": "question",
+   "start": 45.06,
+   "end": 47.43,
+   "intent": "Pregunta al espectador: aparece un ? dorado con gorrito y el nene le ofrece el tubo al espectador",
+   "actor_object": "Nene, tubo, signo ? con gorrito",
+   "before": "Nene con el tubo en la oreja",
+   "after": "Nene ofreciendo el tubo",
+   "cue": {
+    "text": "equivocado. ¿Qué le preguntarías vos a Papá Noel?",
+    "start": 45.06,
+    "end": 47.43
+   },
+   "anticipation": [
+    45.16,
+    45.26
+   ],
+   "trigger": 45.26,
+   "response": [
+    45.26,
+    45.61
+   ],
+   "settle": 45.76,
+   "principal_action": [
+    [
+     45.16,
+     45.41
+    ],
+    [
+     45.21,
+     45.61
+    ]
+   ],
+   "sfx": [
+    {
+     "id": "sfx-question-pop",
+     "event_id": "question",
+     "resource_id": "foley-question-001",
+     "offset": 0.0,
+     "time": 45.26,
+     "purpose": "Sonido causal del evento question-pop"
+    },
+    {
+     "id": "sfx-offer-phone",
+     "event_id": "question",
+     "resource_id": "foley-cloth1",
+     "offset": 0.2,
+     "time": 45.46,
+     "purpose": "Sonido causal del evento offer-phone"
+    }
+   ]
+  },
+  {
+   "id": "ending",
+   "start": 47.43,
+   "end": 52.83,
+   "intent": "Reflexión final tipeada después de la última frase",
+   "actor_object": "Texto pixel arriba, nene con el tubo",
+   "before": "Pregunta hecha",
+   "after": "Reflexión completa pulsando; el nene vuelve el tubo a la oreja, mira la nieve y vuelve",
+   "cue": {
+    "text": "(sin voz: reflexión final tipeada)",
+    "start": 47.43,
+    "end": 52.83
+   },
+   "anticipation": [
+    47.43,
+    47.48
+   ],
+   "trigger": 47.48,
+   "response": [
+    47.48,
+    49.763
+   ],
+   "settle": 49.963,
+   "principal_action": [
+    [
+     47.48,
+     49.763
+    ],
+    [
+     48.43,
+     48.93
+    ],
+    [
+     49.78,
+     49.93
+    ],
+    [
+     51.58,
+     51.73
+    ]
+   ],
+   "sfx": [],
+   "no_sfx_reason": "El final tipeado lleva su propio tecleo (b7_reflective_ending.key_samples)"
+  }
+ ],
+ "captions": [
+  {
+   "id": "c01",
+   "start": 0.0,
+   "end": 1.112,
+   "text": "A fines de",
+   "line_count": 1,
+   "drawn_width": 324,
+   "safe_width": 696,
+   "bounds": {
+    "left": 378,
+    "top": 1356,
+    "right": 702,
+    "bottom": 1416
+   },
+   "left_margin": 378,
+   "right_margin": 378
+  },
+  {
+   "id": "c02",
+   "start": 1.112,
+   "end": 1.848,
+   "text": "mil novecientos",
+   "line_count": 1,
+   "drawn_width": 504,
+   "safe_width": 696,
+   "bounds": {
+    "left": 288,
+    "top": 1356,
+    "right": 792,
+    "bottom": 1416
+   },
+   "left_margin": 288,
+   "right_margin": 288
+  },
+  {
+   "id": "c03",
+   "start": 1.848,
+   "end": 3.074,
+   "text": "cincuenta y cinco,",
+   "line_count": 1,
+   "drawn_width": 582,
+   "safe_width": 696,
+   "bounds": {
+    "left": 246,
+    "top": 1356,
+    "right": 828,
+    "bottom": 1416
+   },
+   "left_margin": 246,
+   "right_margin": 252
+  },
+  {
+   "id": "c04",
+   "start": 3.074,
+   "end": 3.96,
+   "text": "un nene llamó",
+   "line_count": 1,
+   "drawn_width": 444,
+   "safe_width": 696,
+   "bounds": {
+    "left": 318,
+    "top": 1356,
+    "right": 762,
+    "bottom": 1416
+   },
+   "left_margin": 318,
+   "right_margin": 318
+  },
+  {
+   "id": "c05",
+   "start": 3.96,
+   "end": 4.98,
+   "text": "a Papá Noel…",
+   "line_count": 1,
+   "drawn_width": 408,
+   "safe_width": 696,
+   "bounds": {
+    "left": 336,
+    "top": 1356,
+    "right": 744,
+    "bottom": 1416
+   },
+   "left_margin": 336,
+   "right_margin": 336
+  },
+  {
+   "id": "c06",
+   "start": 4.98,
+   "end": 6.05,
+   "text": "y lo atendió",
+   "line_count": 1,
+   "drawn_width": 396,
+   "safe_width": 696,
+   "bounds": {
+    "left": 342,
+    "top": 1356,
+    "right": 738,
+    "bottom": 1416
+   },
+   "left_margin": 342,
+   "right_margin": 342
+  },
+  {
+   "id": "c07",
+   "start": 6.05,
+   "end": 7.74,
+   "text": "un coronel.",
+   "line_count": 1,
+   "drawn_width": 360,
+   "safe_width": 696,
+   "bounds": {
+    "left": 360,
+    "top": 1356,
+    "right": 720,
+    "bottom": 1416
+   },
+   "left_margin": 360,
+   "right_margin": 360
+  },
+  {
+   "id": "c08",
+   "start": 7.74,
+   "end": 8.46,
+   "text": "Una tienda",
+   "line_count": 1,
+   "drawn_width": 336,
+   "safe_width": 696,
+   "bounds": {
+    "left": 372,
+    "top": 1356,
+    "right": 708,
+    "bottom": 1416
+   },
+   "left_margin": 372,
+   "right_margin": 372
+  },
+  {
+   "id": "c09",
+   "start": 8.46,
+   "end": 9.64,
+   "text": "había puesto un aviso",
+   "line_count": 1,
+   "drawn_width": 696,
+   "safe_width": 696,
+   "bounds": {
+    "left": 192,
+    "top": 1356,
+    "right": 888,
+    "bottom": 1416
+   },
+   "left_margin": 192,
+   "right_margin": 192
+  },
+  {
+   "id": "c10",
+   "start": 9.64,
+   "end": 10.22,
+   "text": "en un diario",
+   "line_count": 1,
+   "drawn_width": 384,
+   "safe_width": 696,
+   "bounds": {
+    "left": 348,
+    "top": 1356,
+    "right": 732,
+    "bottom": 1416
+   },
+   "left_margin": 348,
+   "right_margin": 348
+  },
+  {
+   "id": "c11",
+   "start": 10.22,
+   "end": 11.06,
+   "text": "de Colorado,",
+   "line_count": 1,
+   "drawn_width": 402,
+   "safe_width": 696,
+   "bounds": {
+    "left": 336,
+    "top": 1356,
+    "right": 738,
+    "bottom": 1416
+   },
+   "left_margin": 336,
+   "right_margin": 342
+  },
+  {
+   "id": "c12",
+   "start": 11.06,
+   "end": 11.82,
+   "text": "con el teléfono",
+   "line_count": 1,
+   "drawn_width": 516,
+   "safe_width": 696,
+   "bounds": {
+    "left": 282,
+    "top": 1356,
+    "right": 798,
+    "bottom": 1416
+   },
+   "left_margin": 282,
+   "right_margin": 282
+  },
+  {
+   "id": "c13",
+   "start": 11.82,
+   "end": 12.98,
+   "text": "de Papá Noel.",
+   "line_count": 1,
+   "drawn_width": 420,
+   "safe_width": 696,
+   "bounds": {
+    "left": 330,
+    "top": 1356,
+    "right": 750,
+    "bottom": 1416
+   },
+   "left_margin": 330,
+   "right_margin": 330
+  },
+  {
+   "id": "c14",
+   "start": 12.98,
+   "end": 13.73,
+   "text": "Pero el número",
+   "line_count": 1,
+   "drawn_width": 480,
+   "safe_width": 696,
+   "bounds": {
+    "left": 300,
+    "top": 1356,
+    "right": 780,
+    "bottom": 1416
+   },
+   "left_margin": 300,
+   "right_margin": 300
+  },
+  {
+   "id": "c15",
+   "start": 13.73,
+   "end": 15.44,
+   "text": "salió mal impreso.",
+   "line_count": 1,
+   "drawn_width": 576,
+   "safe_width": 696,
+   "bounds": {
+    "left": 252,
+    "top": 1356,
+    "right": 828,
+    "bottom": 1416
+   },
+   "left_margin": 252,
+   "right_margin": 252
+  },
+  {
+   "id": "c16",
+   "start": 15.44,
+   "end": 16.74,
+   "text": "Era la línea directa",
+   "line_count": 1,
+   "drawn_width": 660,
+   "safe_width": 696,
+   "bounds": {
+    "left": 210,
+    "top": 1356,
+    "right": 870,
+    "bottom": 1416
+   },
+   "left_margin": 210,
+   "right_margin": 210
+  },
+  {
+   "id": "c17",
+   "start": 16.74,
+   "end": 17.86,
+   "text": "de un centro militar",
+   "line_count": 1,
+   "drawn_width": 660,
+   "safe_width": 696,
+   "bounds": {
+    "left": 210,
+    "top": 1356,
+    "right": 870,
+    "bottom": 1416
+   },
+   "left_margin": 210,
+   "right_margin": 210
+  },
+  {
+   "id": "c18",
+   "start": 17.86,
+   "end": 19.23,
+   "text": "de radares.",
+   "line_count": 1,
+   "drawn_width": 360,
+   "safe_width": 696,
+   "bounds": {
+    "left": 360,
+    "top": 1356,
+    "right": 720,
+    "bottom": 1416
+   },
+   "left_margin": 360,
+   "right_margin": 360
+  },
+  {
+   "id": "c19",
+   "start": 19.23,
+   "end": 20.26,
+   "text": "Atendió el coronel",
+   "line_count": 1,
+   "drawn_width": 612,
+   "safe_width": 696,
+   "bounds": {
+    "left": 234,
+    "top": 1356,
+    "right": 846,
+    "bottom": 1416
+   },
+   "left_margin": 234,
+   "right_margin": 234
+  },
+  {
+   "id": "c20",
+   "start": 20.26,
+   "end": 21.38,
+   "text": "Harry Shoup,",
+   "line_count": 1,
+   "drawn_width": 402,
+   "safe_width": 696,
+   "bounds": {
+    "left": 336,
+    "top": 1356,
+    "right": 738,
+    "bottom": 1416
+   },
+   "left_margin": 336,
+   "right_margin": 342
+  },
+  {
+   "id": "c21",
+   "start": 21.38,
+   "end": 22.14,
+   "text": "serio,",
+   "line_count": 1,
+   "drawn_width": 186,
+   "safe_width": 696,
+   "bounds": {
+    "left": 444,
+    "top": 1356,
+    "right": 630,
+    "bottom": 1416
+   },
+   "left_margin": 444,
+   "right_margin": 450
+  },
+  {
+   "id": "c22",
+   "start": 22.14,
+   "end": 22.46,
+   "text": "como ante",
+   "line_count": 1,
+   "drawn_width": 312,
+   "safe_width": 696,
+   "bounds": {
+    "left": 384,
+    "top": 1356,
+    "right": 696,
+    "bottom": 1416
+   },
+   "left_margin": 384,
+   "right_margin": 384
+  },
+  {
+   "id": "c23",
+   "start": 22.46,
+   "end": 23.88,
+   "text": "una emergencia.",
+   "line_count": 1,
+   "drawn_width": 492,
+   "safe_width": 696,
+   "bounds": {
+    "left": 294,
+    "top": 1356,
+    "right": 786,
+    "bottom": 1416
+   },
+   "left_margin": 294,
+   "right_margin": 294
+  },
+  {
+   "id": "c24",
+   "start": 23.88,
+   "end": 24.7,
+   "text": "Una vocecita",
+   "line_count": 1,
+   "drawn_width": 408,
+   "safe_width": 696,
+   "bounds": {
+    "left": 336,
+    "top": 1356,
+    "right": 744,
+    "bottom": 1416
+   },
+   "left_margin": 336,
+   "right_margin": 336
+  },
+  {
+   "id": "c25",
+   "start": 24.7,
+   "end": 25.48,
+   "text": "le preguntó,",
+   "line_count": 1,
+   "drawn_width": 402,
+   "safe_width": 696,
+   "bounds": {
+    "left": 336,
+    "top": 1356,
+    "right": 738,
+    "bottom": 1416
+   },
+   "left_margin": 336,
+   "right_margin": 342
+  },
+  {
+   "id": "c26",
+   "start": 25.48,
+   "end": 26.2,
+   "text": "más o menos,",
+   "line_count": 1,
+   "drawn_width": 390,
+   "safe_width": 696,
+   "bounds": {
+    "left": 342,
+    "top": 1356,
+    "right": 732,
+    "bottom": 1416
+   },
+   "left_margin": 342,
+   "right_margin": 348
+  },
+  {
+   "id": "c27",
+   "start": 26.2,
+   "end": 27.86,
+   "text": "si era Papá Noel.",
+   "line_count": 1,
+   "drawn_width": 540,
+   "safe_width": 696,
+   "bounds": {
+    "left": 270,
+    "top": 1356,
+    "right": 810,
+    "bottom": 1416
+   },
+   "left_margin": 270,
+   "right_margin": 270
+  },
+  {
+   "id": "c28",
+   "start": 27.86,
+   "end": 28.53,
+   "text": "El coronel",
+   "line_count": 1,
+   "drawn_width": 348,
+   "safe_width": 696,
+   "bounds": {
+    "left": 366,
+    "top": 1356,
+    "right": 714,
+    "bottom": 1416
+   },
+   "left_margin": 366,
+   "right_margin": 366
+  },
+  {
+   "id": "c29",
+   "start": 28.53,
+   "end": 29.78,
+   "text": "entendió el error…",
+   "line_count": 1,
+   "drawn_width": 612,
+   "safe_width": 696,
+   "bounds": {
+    "left": 234,
+    "top": 1356,
+    "right": 846,
+    "bottom": 1416
+   },
+   "left_margin": 234,
+   "right_margin": 234
+  },
+  {
+   "id": "c30",
+   "start": 29.78,
+   "end": 30.4,
+   "text": "y le siguió",
+   "line_count": 1,
+   "drawn_width": 348,
+   "safe_width": 696,
+   "bounds": {
+    "left": 366,
+    "top": 1356,
+    "right": 714,
+    "bottom": 1416
+   },
+   "left_margin": 366,
+   "right_margin": 366
+  },
+  {
+   "id": "c31",
+   "start": 30.4,
+   "end": 31.52,
+   "text": "el juego.",
+   "line_count": 1,
+   "drawn_width": 288,
+   "safe_width": 696,
+   "bounds": {
+    "left": 396,
+    "top": 1356,
+    "right": 684,
+    "bottom": 1416
+   },
+   "left_margin": 396,
+   "right_margin": 396
+  },
+  {
+   "id": "c32",
+   "start": 31.52,
+   "end": 32.26,
+   "text": "Después pidió",
+   "line_count": 1,
+   "drawn_width": 432,
+   "safe_width": 696,
+   "bounds": {
+    "left": 324,
+    "top": 1356,
+    "right": 756,
+    "bottom": 1416
+   },
+   "left_margin": 324,
+   "right_margin": 324
+  },
+  {
+   "id": "c33",
+   "start": 32.26,
+   "end": 33.32,
+   "text": "a su equipo contarle",
+   "line_count": 1,
+   "drawn_width": 672,
+   "safe_width": 696,
+   "bounds": {
+    "left": 204,
+    "top": 1356,
+    "right": 876,
+    "bottom": 1416
+   },
+   "left_margin": 204,
+   "right_margin": 204
+  },
+  {
+   "id": "c34",
+   "start": 33.32,
+   "end": 34.06,
+   "text": "a cada chico",
+   "line_count": 1,
+   "drawn_width": 396,
+   "safe_width": 696,
+   "bounds": {
+    "left": 342,
+    "top": 1356,
+    "right": 738,
+    "bottom": 1416
+   },
+   "left_margin": 342,
+   "right_margin": 342
+  },
+  {
+   "id": "c35",
+   "start": 34.06,
+   "end": 34.6,
+   "text": "que llamara",
+   "line_count": 1,
+   "drawn_width": 384,
+   "safe_width": 696,
+   "bounds": {
+    "left": 348,
+    "top": 1356,
+    "right": 732,
+    "bottom": 1416
+   },
+   "left_margin": 348,
+   "right_margin": 348
+  },
+  {
+   "id": "c36",
+   "start": 34.6,
+   "end": 35.54,
+   "text": "dónde andaba",
+   "line_count": 1,
+   "drawn_width": 420,
+   "safe_width": 696,
+   "bounds": {
+    "left": 330,
+    "top": 1356,
+    "right": 750,
+    "bottom": 1416
+   },
+   "left_margin": 330,
+   "right_margin": 330
+  },
+  {
+   "id": "c37",
+   "start": 35.54,
+   "end": 36.72,
+   "text": "Papá Noel.",
+   "line_count": 1,
+   "drawn_width": 324,
+   "safe_width": 696,
+   "bounds": {
+    "left": 378,
+    "top": 1356,
+    "right": 702,
+    "bottom": 1416
+   },
+   "left_margin": 378,
+   "right_margin": 378
+  },
+  {
+   "id": "c38",
+   "start": 36.72,
+   "end": 37.5,
+   "text": "Hasta lo dibujaron",
+   "line_count": 1,
+   "drawn_width": 612,
+   "safe_width": 696,
+   "bounds": {
+    "left": 234,
+    "top": 1356,
+    "right": 846,
+    "bottom": 1416
+   },
+   "left_margin": 234,
+   "right_margin": 234
+  },
+  {
+   "id": "c39",
+   "start": 37.5,
+   "end": 38.24,
+   "text": "con su trineo",
+   "line_count": 1,
+   "drawn_width": 432,
+   "safe_width": 696,
+   "bounds": {
+    "left": 324,
+    "top": 1356,
+    "right": 756,
+    "bottom": 1416
+   },
+   "left_margin": 324,
+   "right_margin": 324
+  },
+  {
+   "id": "c40",
+   "start": 38.24,
+   "end": 39.5,
+   "text": "en el mapa.",
+   "line_count": 1,
+   "drawn_width": 348,
+   "safe_width": 696,
+   "bounds": {
+    "left": 366,
+    "top": 1356,
+    "right": 714,
+    "bottom": 1416
+   },
+   "left_margin": 366,
+   "right_margin": 366
+  },
+  {
+   "id": "c41",
+   "start": 39.5,
+   "end": 40.1,
+   "text": "Hoy Norad",
+   "line_count": 1,
+   "drawn_width": 312,
+   "safe_width": 696,
+   "bounds": {
+    "left": 384,
+    "top": 1356,
+    "right": 696,
+    "bottom": 1416
+   },
+   "left_margin": 384,
+   "right_margin": 384
+  },
+  {
+   "id": "c42",
+   "start": 40.1,
+   "end": 41.12,
+   "text": "lo sigue haciendo",
+   "line_count": 1,
+   "drawn_width": 564,
+   "safe_width": 696,
+   "bounds": {
+    "left": 258,
+    "top": 1356,
+    "right": 822,
+    "bottom": 1416
+   },
+   "left_margin": 258,
+   "right_margin": 258
+  },
+  {
+   "id": "c43",
+   "start": 41.12,
+   "end": 42.68,
+   "text": "cada Nochebuena.",
+   "line_count": 1,
+   "drawn_width": 540,
+   "safe_width": 696,
+   "bounds": {
+    "left": 270,
+    "top": 1356,
+    "right": 810,
+    "bottom": 1416
+   },
+   "left_margin": 270,
+   "right_margin": 270
+  },
+  {
+   "id": "c44",
+   "start": 42.68,
+   "end": 43.99,
+   "text": "Todo por un número",
+   "line_count": 1,
+   "drawn_width": 612,
+   "safe_width": 696,
+   "bounds": {
+    "left": 234,
+    "top": 1356,
+    "right": 846,
+    "bottom": 1416
+   },
+   "left_margin": 234,
+   "right_margin": 234
+  },
+  {
+   "id": "c45",
+   "start": 43.99,
+   "end": 45.26,
+   "text": "equivocado.",
+   "line_count": 1,
+   "drawn_width": 360,
+   "safe_width": 696,
+   "bounds": {
+    "left": 360,
+    "top": 1356,
+    "right": 720,
+    "bottom": 1416
+   },
+   "left_margin": 360,
+   "right_margin": 360
+  },
+  {
+   "id": "c46",
+   "start": 45.26,
+   "end": 46.14,
+   "text": "¿Qué le preguntarías",
+   "line_count": 1,
+   "drawn_width": 684,
+   "safe_width": 696,
+   "bounds": {
+    "left": 198,
+    "top": 1356,
+    "right": 882,
+    "bottom": 1416
+   },
+   "left_margin": 198,
+   "right_margin": 198
+  },
+  {
+   "id": "c47",
+   "start": 46.14,
+   "end": 47.43,
+   "text": "vos a Papá Noel?",
+   "line_count": 1,
+   "drawn_width": 540,
+   "safe_width": 696,
+   "bounds": {
+    "left": 270,
+    "top": 1356,
+    "right": 810,
+    "bottom": 1416
+   },
+   "left_margin": 270,
+   "right_margin": 270
+  }
+ ],
+ "assets": [
+  {
+   "id": "asset-render-b7-src",
+   "path": "director/render_b7.py",
+   "role": "renderer/source"
+  },
+  {
+   "id": "asset-mix-b7-src",
+   "path": "director/mix_b7.py",
+   "role": "renderer/source"
+  },
+  {
+   "id": "asset-plan-b7-src",
+   "path": "director/plan_b7.py",
+   "role": "renderer/source"
+  },
+  {
+   "id": "asset-sfx-propios-src",
+   "path": "director/sfx_propios.py",
+   "role": "renderer/source"
+  },
+  {
+   "id": "asset-b7-pixel-primitives-src",
+   "path": "director/lib/b7_pixel_primitives.py",
+   "role": "renderer/source"
+  },
+  {
+   "id": "asset-b7-pure-pixel-kit-src",
+   "path": "director/lib/b7_pure_pixel_kit.py",
+   "role": "renderer/source"
+  },
+  {
+   "id": "asset-b7-reflective-ending-src",
+   "path": "director/lib/b7_reflective_ending.py",
+   "role": "renderer/source"
+  },
+  {
+   "id": "asset-narration",
+   "path": "audio/narration.wav",
+   "role": "production input"
+  },
+  {
+   "id": "asset-words",
+   "path": "audio/words.json",
+   "role": "production input"
+  },
+  {
+   "id": "asset-caption-bounds-logical",
+   "path": "qa/caption-bounds-logical.json",
+   "role": "production input"
+  },
+  {
+   "id": "asset-swish-2",
+   "path": "sfx/biblioteca/audio/artisticdude-swishes/swish-2.wav",
+   "role": "production input"
+  },
+  {
+   "id": "asset-threetone1",
+   "path": "sfx/biblioteca/audio/kenney-digital/threeTone1.ogg",
+   "role": "production input"
+  },
+  {
+   "id": "asset-impactsoft-heavy-000",
+   "path": "sfx/biblioteca/audio/kenney-impact/impactSoft_heavy_000.ogg",
+   "role": "production input"
+  },
+  {
+   "id": "asset-impactsoft-medium-000",
+   "path": "sfx/biblioteca/audio/kenney-impact/impactSoft_medium_000.ogg",
+   "role": "production input"
+  },
+  {
+   "id": "asset-click-001",
+   "path": "sfx/biblioteca/audio/kenney-interface/click_001.ogg",
+   "role": "production input"
+  },
+  {
+   "id": "asset-glass-002",
+   "path": "sfx/biblioteca/audio/kenney-interface/glass_002.ogg",
+   "role": "production input"
+  },
+  {
+   "id": "asset-glass-004",
+   "path": "sfx/biblioteca/audio/kenney-interface/glass_004.ogg",
+   "role": "production input"
+  },
+  {
+   "id": "asset-question-001",
+   "path": "sfx/biblioteca/audio/kenney-interface/question_001.ogg",
+   "role": "production input"
+  },
+  {
+   "id": "asset-scratch-004",
+   "path": "sfx/biblioteca/audio/kenney-interface/scratch_004.ogg",
+   "role": "production input"
+  },
+  {
+   "id": "asset-bookopen",
+   "path": "sfx/biblioteca/audio/kenney-rpg/bookOpen.ogg",
+   "role": "production input"
+  },
+  {
+   "id": "asset-cloth1",
+   "path": "sfx/biblioteca/audio/kenney-rpg/cloth1.ogg",
+   "role": "production input"
+  },
+  {
+   "id": "asset-cloth2",
+   "path": "sfx/biblioteca/audio/kenney-rpg/cloth2.ogg",
+   "role": "production input"
+  },
+  {
+   "id": "asset-sfx100v2-loop-machine-02",
+   "path": "sfx/biblioteca/audio/rubberduck-general-100-2/sfx100v2_loop_machine_02.ogg",
+   "role": "production input"
+  },
+  {
+   "id": "asset-disco-telefono",
+   "path": "sfx/disco-telefono.wav",
+   "role": "production input"
+  },
+  {
+   "id": "asset-marcador",
+   "path": "sfx/marcador.wav",
+   "role": "production input"
+  },
+  {
+   "id": "asset-radar-ping",
+   "path": "sfx/radar-ping.wav",
+   "role": "production input"
+  },
+  {
+   "id": "asset-timbre-telefono",
+   "path": "sfx/timbre-telefono.wav",
+   "role": "production input"
+  }
+ ],
+ "audio_resources": [
+  {
+   "id": "narrator",
+   "kind": "speech",
+   "provenance": "Gemini TTS (gemini-3.1-flash-tts-preview), voz aprobada Sadachbia, generada con tools/voz.py para este video (tiempos: Whisper local + ajuste por silencios del tramo inicial)",
+   "asset_id": "asset-narration"
+  },
+  {
+   "id": "ending-keys",
+   "kind": "sfx",
+   "provenance": "Tecleo determinístico de b7_reflective_ending.key_samples",
+   "asset_id": "asset-b7-reflective-ending-src"
+  },
+  {
+   "id": "foley-swish-2",
+   "kind": "sfx",
+   "provenance": "Biblioteca de la skill (CC0): artisticdude-swishes/swish-2.wav",
+   "asset_id": "asset-swish-2"
+  },
+  {
+   "id": "foley-threetone1",
+   "kind": "sfx",
+   "provenance": "Biblioteca de la skill (CC0): kenney-digital/threeTone1.ogg",
+   "asset_id": "asset-threetone1"
+  },
+  {
+   "id": "foley-impactsoft-heavy-000",
+   "kind": "sfx",
+   "provenance": "Biblioteca de la skill (CC0): kenney-impact/impactSoft_heavy_000.ogg",
+   "asset_id": "asset-impactsoft-heavy-000"
+  },
+  {
+   "id": "foley-impactsoft-medium-000",
+   "kind": "sfx",
+   "provenance": "Biblioteca de la skill (CC0): kenney-impact/impactSoft_medium_000.ogg",
+   "asset_id": "asset-impactsoft-medium-000"
+  },
+  {
+   "id": "foley-click-001",
+   "kind": "sfx",
+   "provenance": "Biblioteca de la skill (CC0): kenney-interface/click_001.ogg",
+   "asset_id": "asset-click-001"
+  },
+  {
+   "id": "foley-glass-002",
+   "kind": "sfx",
+   "provenance": "Biblioteca de la skill (CC0): kenney-interface/glass_002.ogg",
+   "asset_id": "asset-glass-002"
+  },
+  {
+   "id": "foley-glass-004",
+   "kind": "sfx",
+   "provenance": "Biblioteca de la skill (CC0): kenney-interface/glass_004.ogg",
+   "asset_id": "asset-glass-004"
+  },
+  {
+   "id": "foley-question-001",
+   "kind": "sfx",
+   "provenance": "Biblioteca de la skill (CC0): kenney-interface/question_001.ogg",
+   "asset_id": "asset-question-001"
+  },
+  {
+   "id": "foley-scratch-004",
+   "kind": "sfx",
+   "provenance": "Biblioteca de la skill (CC0): kenney-interface/scratch_004.ogg",
+   "asset_id": "asset-scratch-004"
+  },
+  {
+   "id": "foley-bookopen",
+   "kind": "sfx",
+   "provenance": "Biblioteca de la skill (CC0): kenney-rpg/bookOpen.ogg",
+   "asset_id": "asset-bookopen"
+  },
+  {
+   "id": "foley-cloth1",
+   "kind": "sfx",
+   "provenance": "Biblioteca de la skill (CC0): kenney-rpg/cloth1.ogg",
+   "asset_id": "asset-cloth1"
+  },
+  {
+   "id": "foley-cloth2",
+   "kind": "sfx",
+   "provenance": "Biblioteca de la skill (CC0): kenney-rpg/cloth2.ogg",
+   "asset_id": "asset-cloth2"
+  },
+  {
+   "id": "propio-disco-telefono",
+   "kind": "sfx",
+   "provenance": "Sintetizado por el proyecto con director/sfx_propios.py: propio/disco-telefono.wav",
+   "asset_id": "asset-disco-telefono"
+  },
+  {
+   "id": "propio-marcador",
+   "kind": "sfx",
+   "provenance": "Sintetizado por el proyecto con director/sfx_propios.py: propio/marcador.wav",
+   "asset_id": "asset-marcador"
+  },
+  {
+   "id": "propio-radar-ping",
+   "kind": "sfx",
+   "provenance": "Sintetizado por el proyecto con director/sfx_propios.py: propio/radar-ping.wav",
+   "asset_id": "asset-radar-ping"
+  },
+  {
+   "id": "propio-timbre-telefono",
+   "kind": "sfx",
+   "provenance": "Sintetizado por el proyecto con director/sfx_propios.py: propio/timbre-telefono.wav",
+   "asset_id": "asset-timbre-telefono"
+  },
+  {
+   "id": "foley-sfx100v2-loop-machine-02",
+   "kind": "sfx",
+   "provenance": "Biblioteca de la skill (CC0): rubberduck-general-100-2/sfx100v2_loop_machine_02.ogg",
+   "asset_id": "asset-sfx100v2-loop-machine-02"
+  }
+ ],
+ "portrait_layout": {
+  "native_recomposition": true,
+  "recomposition_evidence": "director/render_b7.py: escenas compuestas de forma nativa en 180x320 (casa con ventana alta, mesita y teléfono; pantalla dividida casa arriba / base abajo; diario sostenido a la derecha de la cara con primer plano del aviso; línea de postes de la casa a la base; sala de radares con consola arriba y escritorio; placa transparente con el soldado detrás; pantalla moderna arriba y operador abajo); actores en capa 2x como la referencia vertical V3",
+  "logical_canvas": {
+   "width": 180,
+   "height": 320
+  },
+  "integer_scale": 6,
+  "resampling": "nearest-neighbor",
+  "caption_safe_area": {
+   "left": 192,
+   "top": 1320,
+   "right": 888,
+   "bottom": 1458
+  },
+  "caption_measurement": {
+   "font": "Alfabeto B7 aprobado (7 filas) a escala 1 + mapa explícito del proyecto con 2 filas de tildes (Á É Í Ó Ú Ñ Ü ¿ ¡)",
+   "method": "Límites reales devueltos por draw_caption de las primitivas (glifo + sombra), por cue, en el render",
+   "includes_shadow": true
+  },
+  "required_action_regions": [
+   {
+    "beat_id": "hook",
+    "bounds": {
+     "left": 0,
+     "top": 36,
+     "right": 1080,
+     "bottom": 1278
+    }
+   },
+   {
+    "beat_id": "ad",
+    "bounds": {
+     "left": 360,
+     "top": 120,
+     "right": 1080,
+     "bottom": 1278
+    }
+   },
+   {
+    "beat_id": "misprint",
+    "bounds": {
+     "left": 0,
+     "top": 120,
+     "right": 1080,
+     "bottom": 1278
+    }
+   },
+   {
+    "beat_id": "line",
+    "bounds": {
+     "left": 0,
+     "top": 120,
+     "right": 1080,
+     "bottom": 1278
+    }
+   },
+   {
+    "beat_id": "answer",
+    "bounds": {
+     "left": 240,
+     "top": 180,
+     "right": 1080,
+     "bottom": 1278
+    }
+   },
+   {
+    "beat_id": "voice",
+    "bounds": {
+     "left": 360,
+     "top": 36,
+     "right": 1080,
+     "bottom": 1278
+    }
+   },
+   {
+    "beat_id": "smile",
+    "bounds": {
+     "left": 0,
+     "top": 120,
+     "right": 1080,
+     "bottom": 1278
+    }
+   },
+   {
+    "beat_id": "team",
+    "bounds": {
+     "left": 120,
+     "top": 240,
+     "right": 1080,
+     "bottom": 1278
+    }
+   },
+   {
+    "beat_id": "map",
+    "bounds": {
+     "left": 0,
+     "top": 180,
+     "right": 1080,
+     "bottom": 1278
+    }
+   },
+   {
+    "beat_id": "today",
+    "bounds": {
+     "left": 0,
+     "top": 36,
+     "right": 1080,
+     "bottom": 1278
+    }
+   },
+   {
+    "beat_id": "typo",
+    "bounds": {
+     "left": 0,
+     "top": 120,
+     "right": 1080,
+     "bottom": 1278
+    }
+   },
+   {
+    "beat_id": "question",
+    "bounds": {
+     "left": 360,
+     "top": 240,
+     "right": 1080,
+     "bottom": 1278
+    }
+   },
+   {
+    "beat_id": "ending",
+    "bounds": {
+     "left": 120,
+     "top": 180,
+     "right": 1080,
+     "bottom": 1278
+    }
+   }
+  ]
+ }
+}
