@@ -1,0 +1,31 @@
+{
+ "fecha": "2026-12-23",
+ "estilos": [
+  "B3",
+  "B7"
+ ],
+ "videos": [
+  {
+   "id": "2026-12-23-B3",
+   "titulo": "La primera tarjeta de Navidad causó escándalo",
+   "estado": "pendiente",
+   "voz": "Will (ElevenLabs, grabada el 21/12)",
+   "duracion_s": 55.08,
+   "revisor": "SI (menores: arranque de 0,35 s sin dibujo, panel del brindis chico en el teléfono, rótulo 'CARA' ambiguo, 'se vendió poco' sin frase literal en el V&A)"
+  },
+  {
+   "id": "2026-12-23-B7",
+   "titulo": "Un nene llamó a Papá Noel… y lo atendió un coronel",
+   "estado": "pendiente",
+   "voz": "Sadachbia (Gemini)",
+   "duracion_s": 52.79,
+   "revisor": "SI en la 3.ª vuelta (1.ª NO: trineo ilegible; 2.ª NO: el plano detalle se salía del escenario). Menores: subtítulos chicos, banda de subtítulos cruza piernas, número de teléfono ilustrativo"
+  }
+ ],
+ "errores": [],
+ "notas": [
+  "B3 reusó el guion, la voz y la dirección del 21/12 (que había fallado por límite de uso) y se renderizó de nuevo: validate y preview oficiales pasaron en ~3 h.",
+  "B7: el director agregó el modo 'video' que faltaba en render_b7.py.",
+  "La muestra maestra B3 de config no existe en el repo; el revisor comparó contra la referencia aprobada de la skill."
+ ]
+}

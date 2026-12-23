@@ -1,0 +1,104 @@
+{
+  "idea_elegida": "idea-1",
+  "por_que": "Es la idea asignada a este video: historia navideña breve con giro (escándalo por el brindis y la subasta millonaria), en la línea de Noche de Paz que el usuario aprobó. En B3 se arma muy bien como una tarjeta que se va dibujando panel por panel, con contadores y objetos claros sobre fondo oscuro.",
+  "titulo": "La primera tarjeta de Navidad causó escándalo",
+  "narracion": "La primera tarjeta de Navidad causó un pequeño escándalo. Londres, mil ochocientos cuarenta y tres. Henry Cole no tenía tiempo para escribir sus cartas navideñas. Así que le encargó al pintor John Horsley un dibujo para imprimir. Mandaron a hacer mil copias. En el centro de la tarjeta, una familia entera levanta sus copas para brindar. A los costados, gente ayudando a los pobres. Pero hasta los niños parecían tomar vino. En plena campaña contra el alcohol, algunos críticos se indignaron. Encima era cara y se vendió poco. Hoy se conocen apenas unas doce. En dos mil trece, una se subastó por veintidós mil libras. La tarjeta del escándalo terminó valiendo una fortuna. ¿En tu familia todavía se mandan tarjetas de Navidad?",
+  "beats": [
+    {
+      "id": "b1",
+      "parte": "gancho",
+      "texto": "La primera tarjeta de Navidad causó un pequeño escándalo.",
+      "idea_visual": "Sobre fondo oscuro de TV retro, un sobre blanco se abre y asoma una tarjeta; un signo de exclamación gris tiembla encima."
+    },
+    {
+      "id": "b2",
+      "parte": "desarrollo",
+      "texto": "Londres, mil ochocientos cuarenta y tres.",
+      "idea_visual": "Siluetas blancas de techos y chimeneas de Londres se dibujan; el rótulo LONDRES 1843 aparece en tipografía mayúscula compacta."
+    },
+    {
+      "id": "b3",
+      "parte": "desarrollo",
+      "texto": "Henry Cole no tenía tiempo para escribir sus cartas navideñas.",
+      "idea_visual": "Figura blanca sentada en un escritorio; una pila de cartas grises crece a su lado hasta taparle la cabeza."
+    },
+    {
+      "id": "b4",
+      "parte": "desarrollo",
+      "texto": "Así que le encargó al pintor John Horsley un dibujo para imprimir.",
+      "idea_visual": "Entra una segunda figura con un caballete; una línea conectora une a Cole con el pintor y aparece un rectángulo vacío de tarjeta."
+    },
+    {
+      "id": "b5",
+      "parte": "desarrollo",
+      "texto": "Mandaron a hacer mil copias.",
+      "idea_visual": "Una prensa de imprenta baja y la tarjeta se multiplica en una grilla; un contador marca 1000."
+    },
+    {
+      "id": "b6",
+      "parte": "desarrollo",
+      "texto": "En el centro de la tarjeta, una familia entera levanta sus copas para brindar.",
+      "idea_visual": "Zoom a la tarjeta: el panel central se dibuja con una mesa y adultos levantando copas (gris sobre blanco)."
+    },
+    {
+      "id": "b7",
+      "parte": "desarrollo",
+      "texto": "A los costados, gente ayudando a los pobres.",
+      "idea_visual": "Los paneles laterales se completan: una figura le da pan a otra, otra cubre a alguien con un abrigo."
+    },
+    {
+      "id": "b8",
+      "parte": "desarrollo",
+      "texto": "Pero hasta los niños parecían tomar vino.",
+      "idea_visual": "Un círculo gris marca las copas pequeñas sobre la mesa junto a figuras bajitas; no mostrar a niños bebiendo, solo las copas señaladas."
+    },
+    {
+      "id": "b9",
+      "parte": "desarrollo",
+      "texto": "En plena campaña contra el alcohol, algunos críticos se indignaron.",
+      "idea_visual": "Señores victorianos de galera señalan la tarjeta indignados; un cartel CONTRA EL ALCOHOL detrás y una breve interferencia de señal."
+    },
+    {
+      "id": "b10",
+      "parte": "desarrollo",
+      "texto": "Encima era cara y se vendió poco.",
+      "idea_visual": "Una moneda grande con la etiqueta 1 CHELÍN (precio de la época) cae sobre la mesa; la grilla de mil tarjetas queda casi intacta, pocas se van."
+    },
+    {
+      "id": "b11",
+      "parte": "desarrollo",
+      "texto": "Hoy se conocen apenas unas doce.",
+      "idea_visual": "La grilla de copias se apaga una a una hasta que quedan doce brillando."
+    },
+    {
+      "id": "b12",
+      "parte": "desarrollo",
+      "texto": "En dos mil trece, una se subastó por veintidós mil libras.",
+      "idea_visual": "Un martillo de subasta golpea; junto a la tarjeta aparece la cifra 22.000 £ con un leve parpadeo de pantalla."
+    },
+    {
+      "id": "b13",
+      "parte": "cierre",
+      "texto": "La tarjeta del escándalo terminó valiendo una fortuna. ¿En tu familia todavía se mandan tarjetas de Navidad?",
+      "idea_visual": "Vuelve el sobre del inicio, ahora la tarjeta queda enmarcada como pieza de museo; un signo de pregunta parpadea en la pantalla."
+    }
+  ],
+  "palabras": 122,
+  "duracion_estimada_s": 49,
+  "fuentes": [
+    "https://www.vam.ac.uk/articles/the-first-christmas-card",
+    "https://www.vam.ac.uk/blog/tales-archives/christmas-with-the-coles",
+    "https://www.smithsonianmag.com/history/history-christmas-card-180957487/",
+    "https://www.guinnessworldrecords.com/world-records/77401-first-printed-christmas-card"
+  ],
+  "caption": "La primera tarjeta de Navidad (1843) fue criticada por su brindis… y hoy vale una fortuna. ¿En tu casa todavía se mandan?",
+  "hashtags": [
+    "#navidad",
+    "#historia",
+    "#sabiasque",
+    "#curiosidades",
+    "#tarjetasnavideñas"
+  ],
+  "creditos": [],
+  "verificacion": "- 1843, Londres, Henry Cole: V&A (the-first-christmas-card) y Smithsonian. - Cole no tenía tiempo para escribir cartas: blog V&A 'Christmas with the Coles' ('too little time to write letters'). - Encargo al pintor John Callcott Horsley: V&A y Smithsonian ('artist friend'). - Mil copias: V&A, Smithsonian y Guinness. - Panel central con la familia (tres generaciones) brindando y escenas laterales de ayuda a los pobres: V&A ('scenes of giving') y Smithsonian ('people helping the poor'). - Los niños parecían tomar vino y, en pleno movimiento por la templanza (campaña contra el alcohol), algunos críticos pensaron que fomentaba que los menores bebieran: Smithsonian. - Era cara (un chelín, caro para la época) y fue un fracaso comercial: V&A. - Se conocen unas doce: Guinness ('12 are still known to exist'). - Subasta en 2013 por 22.000 libras: V&A (artículo y blog). Nota: la subasta de 2001 que citaba la idea se reporta como 20.000 £ (Guinness) o 22.500 £ (otras); se usó la de 2013 del V&A por ser fuente institucional con cifra única. Se descartó 'millones de tarjetas hoy' por no tener fuente verificada."
+}

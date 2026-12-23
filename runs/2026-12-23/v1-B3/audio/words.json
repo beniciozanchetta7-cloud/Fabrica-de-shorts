@@ -1,0 +1,615 @@
+{
+  "words": [
+    {
+      "word": "La",
+      "start": 0.0,
+      "end": 0.139
+    },
+    {
+      "word": "primera",
+      "start": 0.174,
+      "end": 0.441
+    },
+    {
+      "word": "tarjeta",
+      "start": 0.488,
+      "end": 0.824
+    },
+    {
+      "word": "de",
+      "start": 0.859,
+      "end": 0.906
+    },
+    {
+      "word": "Navidad",
+      "start": 0.94,
+      "end": 1.358
+    },
+    {
+      "word": "causó",
+      "start": 1.416,
+      "end": 1.683
+    },
+    {
+      "word": "un",
+      "start": 1.718,
+      "end": 1.765
+    },
+    {
+      "word": "pequeño",
+      "start": 1.811,
+      "end": 2.159
+    },
+    {
+      "word": "escándalo.",
+      "start": 2.183,
+      "end": 2.961
+    },
+    {
+      "word": "Londres,",
+      "start": 3.471,
+      "end": 4.4
+    },
+    {
+      "word": "mil",
+      "start": 4.574,
+      "end": 4.76
+    },
+    {
+      "word": "ochocientos",
+      "start": 4.818,
+      "end": 5.468
+    },
+    {
+      "word": "cuarenta",
+      "start": 5.55,
+      "end": 5.933
+    },
+    {
+      "word": "y",
+      "start": 5.968,
+      "end": 5.991
+    },
+    {
+      "word": "tres.",
+      "start": 6.037,
+      "end": 6.664
+    },
+    {
+      "word": "Henry",
+      "start": 7.268,
+      "end": 7.581
+    },
+    {
+      "word": "Cole",
+      "start": 7.651,
+      "end": 7.964
+    },
+    {
+      "word": "no",
+      "start": 7.999,
+      "end": 8.081
+    },
+    {
+      "word": "tenía",
+      "start": 8.127,
+      "end": 8.359
+    },
+    {
+      "word": "tiempo",
+      "start": 8.417,
+      "end": 8.731
+    },
+    {
+      "word": "para",
+      "start": 8.777,
+      "end": 8.928
+    },
+    {
+      "word": "escribir",
+      "start": 8.951,
+      "end": 9.323
+    },
+    {
+      "word": "sus",
+      "start": 9.369,
+      "end": 9.52
+    },
+    {
+      "word": "cartas",
+      "start": 9.567,
+      "end": 9.892
+    },
+    {
+      "word": "navideñas.",
+      "start": 9.95,
+      "end": 10.867
+    },
+    {
+      "word": "Así",
+      "start": 11.471,
+      "end": 11.691
+    },
+    {
+      "word": "que",
+      "start": 11.738,
+      "end": 11.807
+    },
+    {
+      "word": "le",
+      "start": 11.842,
+      "end": 11.9
+    },
+    {
+      "word": "encargó",
+      "start": 11.923,
+      "end": 12.318
+    },
+    {
+      "word": "al",
+      "start": 12.353,
+      "end": 12.411
+    },
+    {
+      "word": "pintor",
+      "start": 12.469,
+      "end": 12.887
+    },
+    {
+      "word": "John",
+      "start": 12.98,
+      "end": 13.201
+    },
+    {
+      "word": "Horsley",
+      "start": 13.282,
+      "end": 13.735
+    },
+    {
+      "word": "un",
+      "start": 13.851,
+      "end": 13.955
+    },
+    {
+      "word": "dibujo",
+      "start": 14.002,
+      "end": 14.362
+    },
+    {
+      "word": "para",
+      "start": 14.408,
+      "end": 14.559
+    },
+    {
+      "word": "imprimir.",
+      "start": 14.582,
+      "end": 15.244
+    },
+    {
+      "word": "Mandaron",
+      "start": 16.057,
+      "end": 16.498
+    },
+    {
+      "word": "a",
+      "start": 16.556,
+      "end": 16.579
+    },
+    {
+      "word": "hacer",
+      "start": 16.603,
+      "end": 16.87
+    },
+    {
+      "word": "mil",
+      "start": 16.962,
+      "end": 17.183
+    },
+    {
+      "word": "copias.",
+      "start": 17.264,
+      "end": 18.019
+    },
+    {
+      "word": "En",
+      "start": 18.46,
+      "end": 18.576
+    },
+    {
+      "word": "el",
+      "start": 18.623,
+      "end": 18.704
+    },
+    {
+      "word": "centro",
+      "start": 18.762,
+      "end": 19.017
+    },
+    {
+      "word": "de",
+      "start": 19.052,
+      "end": 19.099
+    },
+    {
+      "word": "la",
+      "start": 19.134,
+      "end": 19.192
+    },
+    {
+      "word": "tarjeta,",
+      "start": 19.238,
+      "end": 19.958
+    },
+    {
+      "word": "una",
+      "start": 20.132,
+      "end": 20.283
+    },
+    {
+      "word": "familia",
+      "start": 20.341,
+      "end": 20.724
+    },
+    {
+      "word": "entera",
+      "start": 20.747,
+      "end": 21.119
+    },
+    {
+      "word": "levanta",
+      "start": 21.177,
+      "end": 21.514
+    },
+    {
+      "word": "sus",
+      "start": 21.56,
+      "end": 21.699
+    },
+    {
+      "word": "copas",
+      "start": 21.757,
+      "end": 22.013
+    },
+    {
+      "word": "para",
+      "start": 22.059,
+      "end": 22.199
+    },
+    {
+      "word": "brindar.",
+      "start": 22.233,
+      "end": 22.895
+    },
+    {
+      "word": "A",
+      "start": 23.499,
+      "end": 23.557
+    },
+    {
+      "word": "los",
+      "start": 23.627,
+      "end": 23.731
+    },
+    {
+      "word": "costados,",
+      "start": 23.778,
+      "end": 24.544
+    },
+    {
+      "word": "gente",
+      "start": 24.695,
+      "end": 25.008
+    },
+    {
+      "word": "ayudando",
+      "start": 25.043,
+      "end": 25.426
+    },
+    {
+      "word": "a",
+      "start": 25.449,
+      "end": 25.473
+    },
+    {
+      "word": "los",
+      "start": 25.496,
+      "end": 25.624
+    },
+    {
+      "word": "pobres.",
+      "start": 25.693,
+      "end": 26.413
+    },
+    {
+      "word": "Pero",
+      "start": 27.11,
+      "end": 27.33
+    },
+    {
+      "word": "hasta",
+      "start": 27.353,
+      "end": 27.528
+    },
+    {
+      "word": "los",
+      "start": 27.574,
+      "end": 27.713
+    },
+    {
+      "word": "niños",
+      "start": 27.783,
+      "end": 28.108
+    },
+    {
+      "word": "parecían",
+      "start": 28.178,
+      "end": 28.665
+    },
+    {
+      "word": "tomar",
+      "start": 28.723,
+      "end": 28.955
+    },
+    {
+      "word": "vino.",
+      "start": 29.013,
+      "end": 29.547
+    },
+    {
+      "word": "En",
+      "start": 30.36,
+      "end": 30.511
+    },
+    {
+      "word": "plena",
+      "start": 30.581,
+      "end": 30.859
+    },
+    {
+      "word": "campaña",
+      "start": 30.906,
+      "end": 31.358
+    },
+    {
+      "word": "contra",
+      "start": 31.405,
+      "end": 31.672
+    },
+    {
+      "word": "el",
+      "start": 31.695,
+      "end": 31.742
+    },
+    {
+      "word": "alcohol,",
+      "start": 31.8,
+      "end": 32.415
+    },
+    {
+      "word": "algunos",
+      "start": 32.74,
+      "end": 33.17
+    },
+    {
+      "word": "críticos",
+      "start": 33.228,
+      "end": 33.715
+    },
+    {
+      "word": "se",
+      "start": 33.739,
+      "end": 33.808
+    },
+    {
+      "word": "indignaron.",
+      "start": 33.855,
+      "end": 34.691
+    },
+    {
+      "word": "Encima",
+      "start": 35.503,
+      "end": 36.026
+    },
+    {
+      "word": "era",
+      "start": 36.072,
+      "end": 36.223
+    },
+    {
+      "word": "cara",
+      "start": 36.304,
+      "end": 36.618
+    },
+    {
+      "word": "y",
+      "start": 36.664,
+      "end": 36.687
+    },
+    {
+      "word": "se",
+      "start": 36.746,
+      "end": 36.827
+    },
+    {
+      "word": "vendió",
+      "start": 36.873,
+      "end": 37.198
+    },
+    {
+      "word": "poco.",
+      "start": 37.256,
+      "end": 37.848
+    },
+    {
+      "word": "Hoy",
+      "start": 38.545,
+      "end": 38.893
+    },
+    {
+      "word": "se",
+      "start": 38.975,
+      "end": 39.068
+    },
+    {
+      "word": "conocen",
+      "start": 39.126,
+      "end": 39.485
+    },
+    {
+      "word": "apenas",
+      "start": 39.532,
+      "end": 39.903
+    },
+    {
+      "word": "unas",
+      "start": 40.02,
+      "end": 40.24
+    },
+    {
+      "word": "doce.",
+      "start": 40.31,
+      "end": 40.948
+    },
+    {
+      "word": "En",
+      "start": 41.761,
+      "end": 41.935
+    },
+    {
+      "word": "dos",
+      "start": 41.993,
+      "end": 42.144
+    },
+    {
+      "word": "mil",
+      "start": 42.237,
+      "end": 42.458
+    },
+    {
+      "word": "trece,",
+      "start": 42.539,
+      "end": 43.247
+    },
+    {
+      "word": "una",
+      "start": 43.572,
+      "end": 43.828
+    },
+    {
+      "word": "se",
+      "start": 43.897,
+      "end": 43.979
+    },
+    {
+      "word": "subastó",
+      "start": 44.025,
+      "end": 44.524
+    },
+    {
+      "word": "por",
+      "start": 44.605,
+      "end": 44.756
+    },
+    {
+      "word": "veintidós",
+      "start": 44.814,
+      "end": 45.348
+    },
+    {
+      "word": "mil",
+      "start": 45.465,
+      "end": 45.662
+    },
+    {
+      "word": "libras.",
+      "start": 45.732,
+      "end": 46.451
+    },
+    {
+      "word": "La",
+      "start": 47.055,
+      "end": 47.159
+    },
+    {
+      "word": "tarjeta",
+      "start": 47.194,
+      "end": 47.566
+    },
+    {
+      "word": "del",
+      "start": 47.612,
+      "end": 47.705
+    },
+    {
+      "word": "escándalo",
+      "start": 47.763,
+      "end": 48.262
+    },
+    {
+      "word": "terminó",
+      "start": 48.309,
+      "end": 48.668
+    },
+    {
+      "word": "valiendo",
+      "start": 48.703,
+      "end": 49.179
+    },
+    {
+      "word": "una",
+      "start": 49.249,
+      "end": 49.4
+    },
+    {
+      "word": "fortuna.",
+      "start": 49.458,
+      "end": 50.166
+    },
+    {
+      "word": "¿En",
+      "start": 50.677,
+      "end": 50.886
+    },
+    {
+      "word": "tu",
+      "start": 50.932,
+      "end": 51.002
+    },
+    {
+      "word": "familia",
+      "start": 51.06,
+      "end": 51.385
+    },
+    {
+      "word": "todavía",
+      "start": 51.432,
+      "end": 51.826
+    },
+    {
+      "word": "se",
+      "start": 51.873,
+      "end": 51.942
+    },
+    {
+      "word": "mandan",
+      "start": 52.001,
+      "end": 52.233
+    },
+    {
+      "word": "tarjetas",
+      "start": 52.279,
+      "end": 52.72
+    },
+    {
+      "word": "de",
+      "start": 52.744,
+      "end": 52.79
+    },
+    {
+      "word": "Navidad?",
+      "start": 52.836,
+      "end": 53.591
+    }
+  ],
+  "method": "elevenlabs with-timestamps (alineación por caracteres)"
+}

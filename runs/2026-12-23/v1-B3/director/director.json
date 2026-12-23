@@ -1,0 +1,218 @@
+{
+  "video": "v2-B3",
+  "fecha": "2026-12-21",
+  "estilo": "B3",
+  "estado": "listo_para_render",
+  "titulo": "La primera tarjeta de Navidad causó escándalo",
+  "por_que_estilo": "Asignado por el orquestador (contexto.json: v2 → B3). Encaja: la historia es un objeto (la tarjeta) que se arma panel por panel, con contadores (1843, 1.000 copias, 12 sobrevivientes, 22.000 £) y objetos claros (sobre, imprenta, martillo) en blanco y grises sobre la pantalla oscura de TV retro; el sobre abre y cierra el video.",
+  "formato": {
+    "ratio": "9:16",
+    "salida": [
+      1080,
+      1920
+    ],
+    "plano_diseno": [
+      1280,
+      2275.56
+    ],
+    "fps_proyecto": 30,
+    "fps_entrega": 24,
+    "duracion_s": 55.091,
+    "fin_voz_s": 53.892,
+    "lead": 0.3,
+    "tail": 1.2,
+    "gramatica_visual": "sin cambios respecto de plantillas/B3-build_project.py y del B3 aprobado runs/2026-12-20/v1-B3: misma paleta, tipografía, zona segura (x 77-1126, y 182-1680; regiones x 90-1120, y 190-1670), subtítulos de una línea (máx. 24 caracteres, 46 bloques), acabado TV intensidad 0.45, safe_area, tidy/snap_alpha, mismo ambiente sintetizado"
+  },
+  "escenas": [
+    {
+      "toma": 1,
+      "beat": "b1",
+      "inicio": 0,
+      "fin": 3.651,
+      "accion": "Sobre que se abre, la tarjeta sale y un signo de exclamación tiembla (rótulo ESCÁNDALO).",
+      "eventos_b3": [
+        "s1-env-in",
+        "s1-open",
+        "s1-scandal"
+      ],
+      "conectores": []
+    },
+    {
+      "toma": 2,
+      "beat": "b2",
+      "inicio": 3.651,
+      "fin": 7.448,
+      "accion": "Silueta de Londres (casas, chimeneas y cúpula) que se levanta; el año 1843 aparece dígito por dígito; humo de las chimeneas.",
+      "eventos_b3": [
+        "s2-city-ev",
+        "s2-year",
+        "s2-smoke-ev"
+      ],
+      "conectores": []
+    },
+    {
+      "toma": 3,
+      "beat": "b3",
+      "inicio": 7.448,
+      "fin": 11.651,
+      "accion": "Henry Cole sentado al escritorio; un reloj corre (SIN TIEMPO) y la pila de cartas crece más alta que su cabeza; él baja la cabeza.",
+      "eventos_b3": [
+        "s3-clock-ev",
+        "s3-pile",
+        "s3-slump"
+      ],
+      "conectores": []
+    },
+    {
+      "toma": 4,
+      "beat": "b4",
+      "inicio": 11.651,
+      "fin": 16.237,
+      "accion": "Aparece el pintor John Horsley con su caballete; flecha de encargo de Cole al pintor; el pintor pinta y en la tela aparecen los tres paneles.",
+      "eventos_b3": [
+        "s4-painter",
+        "s4-order-ev",
+        "s4-paint"
+      ],
+      "conectores": [
+        "s4-order"
+      ]
+    },
+    {
+      "toma": 5,
+      "beat": "b5",
+      "inicio": 16.237,
+      "fin": 18.64,
+      "accion": "La prensa baja sobre la tarjeta y sube; se llena una grilla de copias; rótulo 1.000 COPIAS.",
+      "eventos_b3": [
+        "s5-press",
+        "s5-copies"
+      ],
+      "conectores": []
+    },
+    {
+      "toma": 6,
+      "beat": "b6-b7",
+      "inicio": 18.64,
+      "fin": 27.29,
+      "accion": "Zoom a la tarjeta en tres paneles: la familia aparece detrás de la mesa y levanta las copas (los niños, con las manos sobre la mesa); a los costados, una persona da pan a otra y otra le pone un abrigo sobre los hombros.",
+      "eventos_b3": [
+        "s6-zoom",
+        "s6-family",
+        "s6-toast",
+        "s6-sides",
+        "s6-bread",
+        "s6-coat"
+      ],
+      "conectores": []
+    },
+    {
+      "toma": 7,
+      "beat": "b8",
+      "inicio": 27.29,
+      "fin": 30.54,
+      "accion": "Panel central de cerca: dos copas chicas junto a niños bajitos se llenan de vino (gris) y se marcan con círculos; rótulo ¿VINO? (no se muestra a niños bebiendo).",
+      "eventos_b3": [
+        "s7-zoom",
+        "s7-mark",
+        "s7-wine-ev",
+        "s7-doubt"
+      ],
+      "conectores": []
+    },
+    {
+      "toma": 8,
+      "beat": "b9",
+      "inicio": 30.54,
+      "fin": 35.683,
+      "accion": "Cartel CONTRA EL ALCOHOL; aparecen dos señores de galera que señalan la tarjeta, que se sacude (INDIGNADOS).",
+      "eventos_b3": [
+        "s8-campaign",
+        "s8-critics",
+        "s8-point"
+      ],
+      "conectores": []
+    },
+    {
+      "toma": 9,
+      "beat": "b10",
+      "inicio": 35.683,
+      "fin": 38.725,
+      "accion": "Cae una moneda de 1 CHELÍN (CARA); de la grilla de copias se van solo cuatro (SE VENDIÓ POCO).",
+      "eventos_b3": [
+        "s9-price",
+        "s9-sold"
+      ],
+      "conectores": []
+    },
+    {
+      "toma": 10,
+      "beat": "b11",
+      "inicio": 38.725,
+      "fin": 41.941,
+      "accion": "La grilla se apaga una a una hasta que quedan doce destacadas; número 12 (HOY / SE CONOCEN).",
+      "eventos_b3": [
+        "s10-dim",
+        "s10-keep"
+      ],
+      "conectores": []
+    },
+    {
+      "toma": 11,
+      "beat": "b12",
+      "inicio": 41.941,
+      "fin": 47.235,
+      "accion": "Año 2013; el rematador levanta el martillo y golpea el podio; aparece 22.000 £ y late.",
+      "eventos_b3": [
+        "s11-year-ev",
+        "s11-hammer",
+        "s11-price-ev"
+      ],
+      "conectores": []
+    },
+    {
+      "toma": 12,
+      "beat": "b13",
+      "inicio": 47.235,
+      "fin": 55.091,
+      "accion": "Vuelve el sobre; la tarjeta sube, crece y queda enmarcada con placa 1843 (UNA FORTUNA); signo de pregunta que parpadea.",
+      "eventos_b3": [
+        "s12-env-back",
+        "s12-rise",
+        "s12-museum",
+        "s12-value",
+        "s12-ask"
+      ],
+      "conectores": []
+    }
+  ],
+  "prueba_limpia": "director/build_project.py --clean -> project-clean.json (sin acabado TV). Se miraron cuadros limpios del pase de pan, del abrigo y del golpe de martillo (las interacciones más difíciles) antes del acabado TV.",
+  "prechequeos": [
+    "tools/huecos-b3.mjs: sin huecos > 2,3 s",
+    "tools/conectores.mjs: s4-order dist 0/0",
+    "loadProject de la skill OK (audio, subtítulos, ambiente, duración 55,091 s)",
+    "checkBStylePortraitPaint de la skill por tandas (diagnóstico paralelo, NO reemplaza validate): PASAN tomas 1, 2, 4 y 9 (índices 0, 1, 3, 8) con el project.json final; las demás tomas se corrigieron (márgenes, tinta mínima, piernas y manos tapadas por la mesa) pero su re-chequeo no terminó antes de las 07:30 y se cortó para no robarle CPU al render."
+  ],
+  "musica": {
+    "verdict": "user_waived",
+    "user_override": {
+      "kind": "explicit_user_instruction",
+      "instruction": "no le agregues musica, despues la pongo yo por separado",
+      "evidence": {
+        "file": "docs/evidencia/usuario-sin-musica.md",
+        "sha256": "6d89135333294aa97e21c9dfb1ba2c2e541a5c072036ac53d276c6eeb9bea3a6"
+      }
+    }
+  },
+  "creditos": {
+    "voz": "Will (elevenlabs, eleven_multilingual_v2, voice_id bIHbv24MWmeRgasZH58o) — cupo gratis",
+    "efectos": "Kenney Interface Sounds (CC0), artisticdude Swishes (CC0) y Fupi Erase (CC0), copiados de la biblioteca de la skill; ver sfx/biblioteca/CREDITS.md",
+    "ambiente": "tono sintetizado por el proyecto (director/sintetizar_ambiente.py), sin licencia de terceros",
+    "imagenes": "ninguna generada: todo dibujado con formas del motor B3"
+  },
+  "notas": [
+    "La interferencia de señal del beat b9 se reemplazó por la sacudida de la tarjeta: la estática no cuenta como acción y el acabado TV ya da el carácter analógico.",
+    "Los niños no aparecen bebiendo: solo se marcan las copas chicas que tienen delante (pedido del guion)."
+  ],
+  "carga_pintura": "~2320 hojas·segundo (ayer 2347): se fusionaron paneles, piernas y copas en un solo trazo para que validate+preview no tarden más que ayer."
+}

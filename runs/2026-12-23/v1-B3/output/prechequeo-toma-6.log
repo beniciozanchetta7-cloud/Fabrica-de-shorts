@@ -1,0 +1,4 @@
+(node:7302) [UNDICI-EHPA] Warning: EnvHttpProxyAgent is experimental, expect them to change at any time.
+(Use `node --trace-warnings ...` to show where the warning was created)
+tomas 6 -> 1 planos
+{"ok":true,"tomas":[6],"status":"bounded_diagnostic_pass","segundos":814}
