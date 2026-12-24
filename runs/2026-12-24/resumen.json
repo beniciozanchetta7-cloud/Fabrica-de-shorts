@@ -1,0 +1,36 @@
+{
+ "fecha": "2026-12-24",
+ "estilos": [
+  "B9",
+  "B3"
+ ],
+ "videos": [
+  {
+   "id": "2026-12-24-B3",
+   "titulo": "Las 12 uvas de Año Nuevo habrían empezado como una burla",
+   "estado": "pendiente",
+   "voz": "Eric (ElevenLabs)",
+   "duracion_s": 47.42,
+   "revisor": "SI a la primera (menores: la mano 'tapando la risa' se lee como mano en la cabeza, periodista de 1907 parece festejar, rótulos chicos, arranque lento)"
+  },
+  {
+   "id": "2026-12-24-B9",
+   "titulo": "Por qué los fuegos artificiales tienen colores (y por qué el azul es el más difícil)",
+   "estado": "pendiente",
+   "voz": "Puck (Gemini)",
+   "duracion_s": 47.58,
+   "revisor": "SI a la primera (menores: verde/amarillo/azul solo por rótulo porque la paleta B9 es fija, 'amarillo' y '?' del cierre llegan ~0,5 s tarde, químico sin rótulo)"
+  }
+ ],
+ "errores": [],
+ "tiempos": {
+  "inicio_utc": "06:09",
+  "b9_entregado_utc": "06:28 aprox",
+  "b3_render_utc": "06:58-08:19",
+  "fin_utc": "08:23"
+ },
+ "notas": [
+  "Título B3 suavizado ('habrían empezado') porque la fuente lo presenta como una versión.",
+  "Las muestras maestras de config/estilos-habilitados.json (B3 y B9) no existen en disco; los revisores compararon con las referencias aprobadas de la skill."
+ ]
+}

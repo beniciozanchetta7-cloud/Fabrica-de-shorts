@@ -1,0 +1,256 @@
+{
+  "video": "v1-B3",
+  "fecha": "2026-12-24",
+  "estilo": "B3",
+  "estado": "listo_para_render",
+  "titulo": "Las 12 uvas de Año Nuevo habrían empezado como una burla",
+  "por_que_estilo": "Asignado por el orquestador (contexto.json: v1 → B3, idea-2). Encaja: es una historia corta con giro que se arma en paneles de TV retro con objetos claros (plato de uvas, cajones, diarios de 1894 y 1907, mesa con champán, la torre del reloj de la Puerta del Sol) en blanco y grises sobre la pantalla oscura; el plato de doce uvas abre y cierra el video.",
+  "formato": {
+    "ratio": "9:16",
+    "salida": [
+      1080,
+      1920
+    ],
+    "plano_diseno": [
+      1280,
+      2275.56
+    ],
+    "fps_proyecto": 30,
+    "fps_entrega": 24,
+    "duracion_s": 47.382,
+    "fin_voz_s": 46.183,
+    "lead": 0.3,
+    "tail": 1.2,
+    "gramatica_visual": "sin cambios respecto de plantillas/B3-build_project.py y del B3 aprobado runs/2026-12-23/v1-B3: misma paleta, tipografía, zona segura (x 77-1126, y 182-1680; regiones x 90-1120, y 190-1670), subtítulos de una línea (máx. 24 caracteres, 40 bloques), acabado TV intensidad 0.45, safe_area, tidy/snap_alpha, mismo ambiente sintetizado"
+  },
+  "escenas": [
+    {
+      "toma": 1,
+      "beat": "b1",
+      "inicio": 0,
+      "fin": 4.534,
+      "accion": "Plato con doce uvas que aparecen de a una; al lado una persona se tapa la risa con la mano, se sacude y aparece JA JA (sin cara: regla B3).",
+      "eventos_b3": [
+        "s1-grapes",
+        "s1-who",
+        "s1-laugh"
+      ],
+      "conectores": []
+    },
+    {
+      "toma": 2,
+      "beat": "b2",
+      "inicio": 4.534,
+      "fin": 9.979,
+      "accion": "Rótulo LA HISTORIA FAMOSA; una montaña de cajones de uva crece en tres tandas mientras aparece 1909 dígito por dígito; rótulo ESPAÑA.",
+      "eventos_b3": [
+        "s2-year",
+        "s2-crates0",
+        "s2-crates1",
+        "s2-crates"
+      ],
+      "conectores": []
+    },
+    {
+      "toma": 3,
+      "beat": "b2",
+      "inicio": 9.979,
+      "fin": 12.905,
+      "accion": "El vendedor, junto a sus cajones, le pasa una bolsita de uvas al comprador (la bolsita cambia de mano en el contacto); cartel UVAS DE LA SUERTE con trébol.",
+      "eventos_b3": [
+        "s3-sell",
+        "s3-luck"
+      ],
+      "conectores": []
+    },
+    {
+      "toma": 4,
+      "beat": "b3",
+      "inicio": 12.905,
+      "fin": 19.778,
+      "accion": "Cae un diario DIARIO DE MADRID fechado 1894; en la línea de tiempo 1894 queda ANTES de 1909; se llenan las columnas, aparecen un reloj y un racimo y la aguja llega a las doce (campanada).",
+      "eventos_b3": [
+        "s4-paper-ev",
+        "s4-date-ev",
+        "s4-before-ev",
+        "s4-cols-ev",
+        "s4-pic-ev",
+        "s4-bells"
+      ],
+      "conectores": []
+    },
+    {
+      "toma": 5,
+      "beat": "b4",
+      "inicio": 19.778,
+      "fin": 25.769,
+      "accion": "Rótulo UNA VERSIÓN; dos personas de galera a una mesa elegante; aparece un racimo y levantan las copas de champán.",
+      "eventos_b3": [
+        "s5-ver-ev",
+        "s5-rich",
+        "s5-grapes",
+        "s5-toast"
+      ],
+      "conectores": []
+    },
+    {
+      "toma": 6,
+      "beat": "b5",
+      "inicio": 25.769,
+      "fin": 34.012,
+      "accion": "Plaza de noche con la torre del reloj: llegan tres madrileños con uvas; rótulo PUERTA DEL SOL y la bola baja por su mástil; se llevan las uvas a la boca, la aguja llega a las doce y suenan las campanadas; levantan el brazo exagerando la finura, se sacuden de risa (JA JA).",
+      "eventos_b3": [
+        "s6-group",
+        "s6-place",
+        "s6-eat",
+        "s6-clock",
+        "s6-mock"
+      ],
+      "conectores": []
+    },
+    {
+      "toma": 7,
+      "beat": "b6",
+      "inicio": 34.012,
+      "fin": 35.742,
+      "accion": "La misma plaza: se suman seis personas más con uvas en alto, una por una.",
+      "eventos_b3": [
+        "s7-grow"
+      ],
+      "conectores": []
+    },
+    {
+      "toma": 8,
+      "beat": "b7",
+      "inicio": 35.742,
+      "fin": 40.583,
+      "accion": "Cae un diario LA PRENSA; 1907 dígito por dígito y columnas; el periodista se agarra la cabeza con las dos manos y la sacude; rótulo ¡YA ES COSTUMBRE!.",
+      "eventos_b3": [
+        "s8-paper-ev",
+        "s8-year",
+        "s8-cols-ev",
+        "s8-grab",
+        "s8-lbl-ev"
+      ],
+      "conectores": []
+    },
+    {
+      "toma": 9,
+      "beat": "b8",
+      "inicio": 40.583,
+      "fin": 43.753,
+      "accion": "Familia de hoy a la mesa con sus uvas; la palabra BURLA se tacha y aparece TRADICIÓN; levantan las uvas.",
+      "eventos_b3": [
+        "s9-family",
+        "s9-burla-ev",
+        "s9-strike-ev",
+        "s9-trad-ev",
+        "s9-raise"
+      ],
+      "conectores": []
+    },
+    {
+      "toma": 10,
+      "beat": "b9",
+      "inicio": 43.753,
+      "fin": 47.382,
+      "accion": "Vuelve el plato del gancho: las doce uvas aparecen de a una mientras el contador de la esquina suma hasta 12; signo de pregunta que parpadea.",
+      "eventos_b3": [
+        "s10-count",
+        "s10-twelve",
+        "s10-ask-ev"
+      ],
+      "conectores": []
+    }
+  ],
+  "prueba_limpia": "director/build_project.py --clean -> project-clean.json (sin acabado TV). Se miraron cuadros limpios del pase de la bolsita (toma 3), del brindis (toma 5), de comer con las campanadas (toma 6) y del periodista (toma 8) antes del acabado TV.",
+  "prechequeos": [
+    "tools/huecos-b3.mjs: sin huecos > 2,3 s",
+    "tools/conectores.mjs: sin conectores en este video",
+    "loadProject de la skill OK (audio, subtítulos, ambiente, duración 47,383 s)",
+    "checkBStylePortraitPaint de la skill sobre project.json (con acabado TV), por tandas de tomas en paralelo con nice -n 10 (diagnóstico, NO reemplaza validate): PASAN las 10 tomas (índices 0-9). Se corrigió antes una falla: el diario de las tomas 4 y 8 entraba desde arriba fuera de la zona segura."
+  ],
+  "musica": {
+    "verdict": "user_waived",
+    "user_override": {
+      "kind": "explicit_user_instruction",
+      "instruction": "no le agregues musica, despues la pongo yo por separado",
+      "evidence": {
+        "file": "docs/evidencia/usuario-sin-musica.md",
+        "sha256": "6d89135333294aa97e21c9dfb1ba2c2e541a5c072036ac53d276c6eeb9bea3a6"
+      }
+    }
+  },
+  "creditos": {
+    "voz": "Eric (elevenlabs, eleven_multilingual_v2, voice_id cjVigY5qzO86Huf0OWal) — cupo gratis, generada con tools/voz.py",
+    "efectos": "Kenney Interface Sounds (CC0), Kenney Impact Sounds (campana, CC0), Kenney RPG Audio (hoja de diario, CC0) y artisticdude Swishes (CC0), exportados con audio-library.mjs de la skill; ver sfx/biblioteca/CREDITS.md",
+    "ambiente": "tono sintetizado por el proyecto (director/sintetizar_ambiente.py), sin licencia de terceros",
+    "imagenes": "ninguna generada: todo dibujado con formas del motor B3"
+  },
+  "notas": [
+    "Las personas no tienen cara (regla B3: cabezas circulares en blanco): la 'carita que se ríe' del gancho es una persona que se tapa la risa y se sacude, y el guiño del cierre se reemplazó por el regreso del plato de doce uvas.",
+    "La estática de TV del beat b3 no se usó como transición: la estática no cuenta como acción (b3-television.md); el corte lo hace la caída del diario.",
+    "Las 'familias adineradas' se muestran solo con galeras y copas, sin caricatura de clase; el rótulo UNA VERSIÓN respeta la cautela del guion.",
+    "Los rótulos de texto llevan un subrayado o marco dibujado porque el planificador B3 no cuenta el texto como movimiento principal."
+  ],
+  "prechequeo_detalle": [
+    {
+      "ok": true,
+      "idx": [
+        1,
+        4
+      ],
+      "planos": [
+        "shot-0",
+        "shot-1"
+      ],
+      "segundos": 727
+    },
+    {
+      "ok": true,
+      "idx": [
+        2
+      ],
+      "segundos": 185
+    },
+    {
+      "ok": true,
+      "idx": [
+        3,
+        6,
+        9
+      ],
+      "planos": [
+        "shot-0",
+        "shot-1",
+        "shot-2"
+      ],
+      "segundos": 1525
+    },
+    {
+      "ok": true,
+      "idx": [
+        5,
+        0
+      ],
+      "planos": [
+        "shot-0",
+        "shot-1"
+      ],
+      "segundos": 1467
+    },
+    {
+      "ok": true,
+      "idx": [
+        7,
+        8
+      ],
+      "planos": [
+        "shot-0",
+        "shot-1"
+      ],
+      "segundos": 636
+    }
+  ],
+  "proyecto_sha256": "e9697b02360996e7f7769a629012e68003a0b5e77ae0cf2d6aaf6bfe75e1e3ca"
+}

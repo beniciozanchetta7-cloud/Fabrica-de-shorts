@@ -1,0 +1,10 @@
+{
+  "voz": "Eric",
+  "proveedor": "elevenlabs",
+  "modelo": "eleven_multilingual_v2",
+  "id": "cjVigY5qzO86Huf0OWal",
+  "caracteres": 674,
+  "duracion_s": 45.883,
+  "alineacion": "elevenlabs with-timestamps (alineación por caracteres)",
+  "intentos_fallidos": []
+}

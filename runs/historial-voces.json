@@ -46,5 +46,13 @@
   {
     "voz": "Sadachbia",
     "salida": "runs/2026-12-23/v2-B7/audio"
+  },
+  {
+    "voz": "Eric",
+    "salida": "runs/2026-12-24/v1-B3/audio"
+  },
+  {
+    "voz": "Puck",
+    "salida": "runs/2026-12-24/v2-B9/audio"
   }
 ]

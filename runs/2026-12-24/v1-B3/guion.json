@@ -1,0 +1,78 @@
+{
+ "idea_elegida": "idea-2",
+ "por_que": "Es la idea asignada a este video y la más fuerte para B3: es una historia corta con giro, en la línea que aprobó el usuario, y se arma naturalmente en paneles de TV retro (1909, el diario de 1894, la mesa con champán, la plaza con las campanadas). Las otras ideas o son explicaciones de ciencia (mejor para B9) o son sobrantes con un gancho más débil.",
+ "titulo": "Las 12 uvas de Año Nuevo habrían empezado como una burla",
+ "narracion": "Las doce uvas de Año Nuevo podrían haber empezado como una burla. La historia famosa dice que en mil novecientos nueve sobró uva en España, y la vendieron como uvas de la suerte. Pero en mil ochocientos noventa y cuatro, los diarios de Madrid ya hablaban de comer uvas con las campanadas. Una de las versiones más citadas cuenta que las familias adineradas cenaban uvas con champán. Y que un grupo de madrileños fue a la Puerta del Sol a comerlas con las campanadas, para reírse de esa costumbre. La broma prendió. En mil novecientos siete, la prensa ya se quejaba de lo arraigada que estaba. Así que la burla terminó siendo la tradición. ¿En tu casa se comen las doce uvas?",
+ "beats": [
+  {
+   "id": "b1",
+   "parte": "gancho",
+   "texto": "Las doce uvas de Año Nuevo podrían haber empezado como una burla.",
+   "idea_visual": "Pantalla de TV retro: un plato con doce uvas; al lado, una carita que se ríe tapándose la boca."
+  },
+  {
+   "id": "b2",
+   "parte": "desarrollo",
+   "texto": "La historia famosa dice que en mil novecientos nueve sobró uva en España, y la vendieron como uvas de la suerte.",
+   "idea_visual": "Panel 1: una montaña de cajones de uva con el rótulo ESPAÑA 1909; un vendedor stickman ofrece bolsitas de doce uvas con un cartel de trébol."
+  },
+  {
+   "id": "b3",
+   "parte": "desarrollo",
+   "texto": "Pero en mil ochocientos noventa y cuatro, los diarios de Madrid ya hablaban de comer uvas con las campanadas.",
+   "idea_visual": "Estática de TV corta el panel; aparece un diario viejo con la fecha 1894 y el dibujo de un reloj con uvas. Una flecha de línea de tiempo marca que 1894 es antes que 1909."
+  },
+  {
+   "id": "b4",
+   "parte": "desarrollo",
+   "texto": "Una de las versiones más citadas cuenta que las familias adineradas cenaban uvas con champán.",
+   "idea_visual": "Panel 2: una mesa elegante con copas de champán y un racimo; figuras con galera; rótulo pequeño «una versión»."
+  },
+  {
+   "id": "b5",
+   "parte": "desarrollo",
+   "texto": "Y que un grupo de madrileños fue a la Puerta del Sol a comerlas con las campanadas, para reírse de esa costumbre.",
+   "idea_visual": "Panel 3: una plaza de noche con un reloj grande; un grupo de stickmen con uvas en la mano imita con exageración los gestos finos, el meñique levantado."
+  },
+  {
+   "id": "b6",
+   "parte": "desarrollo",
+   "texto": "La broma prendió.",
+   "idea_visual": "El grupo de la plaza crece: cada vez más figuras con uvas."
+  },
+  {
+   "id": "b7",
+   "parte": "desarrollo",
+   "texto": "En mil novecientos siete, la prensa ya se quejaba de lo arraigada que estaba.",
+   "idea_visual": "Panel 4: un diario de 1907 con un stickman periodista que se agarra la cabeza."
+  },
+  {
+   "id": "b8",
+   "parte": "cierre",
+   "texto": "Así que la burla terminó siendo la tradición.",
+   "idea_visual": "Último panel: una mesa familiar actual, todos con sus doce uvas mirando el reloj; la carita del gancho guiña un ojo."
+  },
+  {
+   "id": "b9",
+   "parte": "cierre",
+   "texto": "¿En tu casa se comen las doce uvas?",
+   "idea_visual": "Un contador de uvas del 1 al 12 en la esquina de la TV, con un signo de pregunta."
+  }
+ ],
+ "palabras": 122,
+ "duracion_estimada_s": 49,
+ "fuentes": [
+  "https://www.nationalgeographicla.com/historia/2024/12/ano-nuevo-por-que-se-comen-12-uvas-en-nochevieja"
+ ],
+ "caption": "Las 12 uvas no nacieron por la suerte: según una de las versiones más citadas, empezaron como una burla. ¿En tu casa se comen?",
+ "hashtags": [
+  "#AñoNuevo",
+  "#12uvas",
+  "#Nochevieja",
+  "#historia",
+  "#curiosidades",
+  "#sabiasque"
+ ],
+ "creditos": [],
+ "verificacion": "Fuente única leída completa hoy (NatGeo LA, 2024-12). 1) Versión de 1909: buena cosecha y venta como 'uvas de la suerte' — NatGeo la presenta como 'una de las teorías'; en el guion se dice 'la historia famosa dice'. 2) Diarios de Madrid de 1894 ya describían comer uvas con las campanadas — NatGeo cita El Siglo Futuro y El Correo Militar del 2 de enero de 1894 (dato firme). 3) La burguesía comía uvas con champán en Nochevieja y un grupo de madrileños fue a la Puerta del Sol a comerlas con las campanadas como burla (NatGeo la ubica en 1882) — NatGeo lo presenta como 'la otra teoría'; en el guion se suavizó con 'una de las versiones más citadas cuenta', se omitió el año 1882 (la misma nota lo usa de forma ambigua) y se evitó el tono de clases ('familias adineradas', 'para reírse de esa costumbre'). 4) En 1907 la prensa se quejaba de lo arraigada que estaba la costumbre — NatGeo. Sin cifras inventadas; no se afirma cuántas personas lo hacen hoy. Sin marcas."
+}

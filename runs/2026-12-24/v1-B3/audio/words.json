@@ -1,0 +1,615 @@
+{
+  "words": [
+    {
+      "word": "Las",
+      "start": 0.0,
+      "end": 0.232
+    },
+    {
+      "word": "doce",
+      "start": 0.267,
+      "end": 0.511
+    },
+    {
+      "word": "uvas",
+      "start": 0.58,
+      "end": 0.824
+    },
+    {
+      "word": "de",
+      "start": 0.859,
+      "end": 0.906
+    },
+    {
+      "word": "Año",
+      "start": 0.94,
+      "end": 1.138
+    },
+    {
+      "word": "Nuevo",
+      "start": 1.173,
+      "end": 1.463
+    },
+    {
+      "word": "podrían",
+      "start": 1.521,
+      "end": 1.916
+    },
+    {
+      "word": "haber",
+      "start": 1.962,
+      "end": 2.136
+    },
+    {
+      "word": "empezado",
+      "start": 2.171,
+      "end": 2.647
+    },
+    {
+      "word": "como",
+      "start": 2.705,
+      "end": 2.868
+    },
+    {
+      "word": "una",
+      "start": 2.902,
+      "end": 3.053
+    },
+    {
+      "word": "burla.",
+      "start": 3.088,
+      "end": 3.657
+    },
+    {
+      "word": "La",
+      "start": 4.354,
+      "end": 4.47
+    },
+    {
+      "word": "historia",
+      "start": 4.493,
+      "end": 4.865
+    },
+    {
+      "word": "famosa",
+      "start": 4.911,
+      "end": 5.364
+    },
+    {
+      "word": "dice",
+      "start": 5.422,
+      "end": 5.735
+    },
+    {
+      "word": "que",
+      "start": 5.828,
+      "end": 5.944
+    },
+    {
+      "word": "en",
+      "start": 6.037,
+      "end": 6.107
+    },
+    {
+      "word": "mil",
+      "start": 6.188,
+      "end": 6.409
+    },
+    {
+      "word": "novecientos",
+      "start": 6.467,
+      "end": 7.117
+    },
+    {
+      "word": "nueve",
+      "start": 7.187,
+      "end": 7.5
+    },
+    {
+      "word": "sobró",
+      "start": 7.546,
+      "end": 7.895
+    },
+    {
+      "word": "uva",
+      "start": 7.953,
+      "end": 8.208
+    },
+    {
+      "word": "en",
+      "start": 8.266,
+      "end": 8.336
+    },
+    {
+      "word": "España,",
+      "start": 8.406,
+      "end": 9.102
+    },
+    {
+      "word": "y",
+      "start": 9.799,
+      "end": 9.857
+    },
+    {
+      "word": "la",
+      "start": 9.95,
+      "end": 10.019
+    },
+    {
+      "word": "vendieron",
+      "start": 10.066,
+      "end": 10.484
+    },
+    {
+      "word": "como",
+      "start": 10.553,
+      "end": 10.867
+    },
+    {
+      "word": "uvas",
+      "start": 10.96,
+      "end": 11.297
+    },
+    {
+      "word": "de",
+      "start": 11.343,
+      "end": 11.389
+    },
+    {
+      "word": "la",
+      "start": 11.436,
+      "end": 11.505
+    },
+    {
+      "word": "suerte.",
+      "start": 11.552,
+      "end": 12.121
+    },
+    {
+      "word": "Pero",
+      "start": 12.725,
+      "end": 12.957
+    },
+    {
+      "word": "en",
+      "start": 12.98,
+      "end": 13.026
+    },
+    {
+      "word": "mil",
+      "start": 13.073,
+      "end": 13.224
+    },
+    {
+      "word": "ochocientos",
+      "start": 13.293,
+      "end": 14.071
+    },
+    {
+      "word": "noventa",
+      "start": 14.164,
+      "end": 14.547
+    },
+    {
+      "word": "y",
+      "start": 14.582,
+      "end": 14.605
+    },
+    {
+      "word": "cuatro,",
+      "start": 14.675,
+      "end": 15.29
+    },
+    {
+      "word": "los",
+      "start": 15.464,
+      "end": 15.627
+    },
+    {
+      "word": "diarios",
+      "start": 15.674,
+      "end": 15.987
+    },
+    {
+      "word": "de",
+      "start": 16.01,
+      "end": 16.057
+    },
+    {
+      "word": "Madrid",
+      "start": 16.115,
+      "end": 16.51
+    },
+    {
+      "word": "ya",
+      "start": 16.591,
+      "end": 16.777
+    },
+    {
+      "word": "hablaban",
+      "start": 16.8,
+      "end": 17.218
+    },
+    {
+      "word": "de",
+      "start": 17.264,
+      "end": 17.322
+    },
+    {
+      "word": "comer",
+      "start": 17.369,
+      "end": 17.624
+    },
+    {
+      "word": "uvas",
+      "start": 17.671,
+      "end": 17.914
+    },
+    {
+      "word": "con",
+      "start": 17.984,
+      "end": 18.077
+    },
+    {
+      "word": "las",
+      "start": 18.112,
+      "end": 18.216
+    },
+    {
+      "word": "campanadas.",
+      "start": 18.263,
+      "end": 19.087
+    },
+    {
+      "word": "Una",
+      "start": 19.598,
+      "end": 19.842
+    },
+    {
+      "word": "de",
+      "start": 19.876,
+      "end": 19.935
+    },
+    {
+      "word": "las",
+      "start": 19.969,
+      "end": 20.074
+    },
+    {
+      "word": "versiones",
+      "start": 20.12,
+      "end": 20.503
+    },
+    {
+      "word": "más",
+      "start": 20.561,
+      "end": 20.689
+    },
+    {
+      "word": "citadas",
+      "start": 20.712,
+      "end": 21.304
+    },
+    {
+      "word": "cuenta",
+      "start": 21.63,
+      "end": 21.908
+    },
+    {
+      "word": "que",
+      "start": 21.943,
+      "end": 22.013
+    },
+    {
+      "word": "las",
+      "start": 22.048,
+      "end": 22.14
+    },
+    {
+      "word": "familias",
+      "start": 22.187,
+      "end": 22.547
+    },
+    {
+      "word": "adineradas",
+      "start": 22.616,
+      "end": 23.336
+    },
+    {
+      "word": "cenaban",
+      "start": 23.58,
+      "end": 24.079
+    },
+    {
+      "word": "uvas",
+      "start": 24.161,
+      "end": 24.358
+    },
+    {
+      "word": "con",
+      "start": 24.416,
+      "end": 24.52
+    },
+    {
+      "word": "champán.",
+      "start": 24.567,
+      "end": 25.147
+    },
+    {
+      "word": "Y",
+      "start": 25.589,
+      "end": 25.681
+    },
+    {
+      "word": "que",
+      "start": 25.798,
+      "end": 25.89
+    },
+    {
+      "word": "un",
+      "start": 26.007,
+      "end": 26.076
+    },
+    {
+      "word": "grupo",
+      "start": 26.134,
+      "end": 26.471
+    },
+    {
+      "word": "de",
+      "start": 26.517,
+      "end": 26.575
+    },
+    {
+      "word": "madrileños",
+      "start": 26.622,
+      "end": 27.377
+    },
+    {
+      "word": "fue",
+      "start": 27.655,
+      "end": 27.864
+    },
+    {
+      "word": "a",
+      "start": 27.899,
+      "end": 27.922
+    },
+    {
+      "word": "la",
+      "start": 27.957,
+      "end": 28.015
+    },
+    {
+      "word": "Puerta",
+      "start": 28.073,
+      "end": 28.352
+    },
+    {
+      "word": "del",
+      "start": 28.387,
+      "end": 28.514
+    },
+    {
+      "word": "Sol",
+      "start": 28.584,
+      "end": 28.863
+    },
+    {
+      "word": "a",
+      "start": 29.188,
+      "end": 29.281
+    },
+    {
+      "word": "comerlas",
+      "start": 29.35,
+      "end": 29.78
+    },
+    {
+      "word": "con",
+      "start": 29.838,
+      "end": 29.931
+    },
+    {
+      "word": "las",
+      "start": 29.966,
+      "end": 30.059
+    },
+    {
+      "word": "campanadas,",
+      "start": 30.117,
+      "end": 30.976
+    },
+    {
+      "word": "para",
+      "start": 31.185,
+      "end": 31.37
+    },
+    {
+      "word": "reírse",
+      "start": 31.463,
+      "end": 31.928
+    },
+    {
+      "word": "de",
+      "start": 31.986,
+      "end": 32.067
+    },
+    {
+      "word": "esa",
+      "start": 32.114,
+      "end": 32.276
+    },
+    {
+      "word": "costumbre.",
+      "start": 32.322,
+      "end": 33.019
+    },
+    {
+      "word": "La",
+      "start": 33.832,
+      "end": 33.936
+    },
+    {
+      "word": "broma",
+      "start": 33.983,
+      "end": 34.261
+    },
+    {
+      "word": "prendió.",
+      "start": 34.308,
+      "end": 34.958
+    },
+    {
+      "word": "En",
+      "start": 35.562,
+      "end": 35.689
+    },
+    {
+      "word": "mil",
+      "start": 35.736,
+      "end": 35.864
+    },
+    {
+      "word": "novecientos",
+      "start": 35.91,
+      "end": 36.502
+    },
+    {
+      "word": "siete,",
+      "start": 36.525,
+      "end": 37.094
+    },
+    {
+      "word": "la",
+      "start": 37.268,
+      "end": 37.373
+    },
+    {
+      "word": "prensa",
+      "start": 37.442,
+      "end": 37.779
+    },
+    {
+      "word": "ya",
+      "start": 37.837,
+      "end": 37.93
+    },
+    {
+      "word": "se",
+      "start": 37.977,
+      "end": 38.058
+    },
+    {
+      "word": "quejaba",
+      "start": 38.116,
+      "end": 38.534
+    },
+    {
+      "word": "de",
+      "start": 38.58,
+      "end": 38.65
+    },
+    {
+      "word": "lo",
+      "start": 38.696,
+      "end": 38.778
+    },
+    {
+      "word": "arraigada",
+      "start": 38.801,
+      "end": 39.312
+    },
+    {
+      "word": "que",
+      "start": 39.37,
+      "end": 39.451
+    },
+    {
+      "word": "estaba.",
+      "start": 39.474,
+      "end": 40.02
+    },
+    {
+      "word": "Así",
+      "start": 40.403,
+      "end": 40.658
+    },
+    {
+      "word": "que",
+      "start": 40.716,
+      "end": 40.798
+    },
+    {
+      "word": "la",
+      "start": 40.844,
+      "end": 40.925
+    },
+    {
+      "word": "burla",
+      "start": 40.972,
+      "end": 41.309
+    },
+    {
+      "word": "terminó",
+      "start": 41.367,
+      "end": 41.715
+    },
+    {
+      "word": "siendo",
+      "start": 41.761,
+      "end": 42.04
+    },
+    {
+      "word": "la",
+      "start": 42.086,
+      "end": 42.145
+    },
+    {
+      "word": "tradición.",
+      "start": 42.191,
+      "end": 42.969
+    },
+    {
+      "word": "¿En",
+      "start": 43.573,
+      "end": 43.84
+    },
+    {
+      "word": "tu",
+      "start": 43.886,
+      "end": 43.967
+    },
+    {
+      "word": "casa",
+      "start": 44.025,
+      "end": 44.281
+    },
+    {
+      "word": "se",
+      "start": 44.327,
+      "end": 44.42
+    },
+    {
+      "word": "comen",
+      "start": 44.478,
+      "end": 44.745
+    },
+    {
+      "word": "las",
+      "start": 44.792,
+      "end": 44.908
+    },
+    {
+      "word": "doce",
+      "start": 44.954,
+      "end": 45.175
+    },
+    {
+      "word": "uvas?",
+      "start": 45.233,
+      "end": 45.883
+    }
+  ],
+  "method": "elevenlabs with-timestamps (alineación por caracteres)"
+}

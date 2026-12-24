@@ -1,0 +1,27 @@
+{
+  "veredicto": "SI",
+  "bloqueantes": [],
+  "menores": [
+    "Gancho (0,9–4,5 s): la persona que 'se tapa la risa' se lee más como mano levantada / mano sobre la cabeza que como mano a la boca (la mano queda arriba, al costado de la cabeza). Se entiende que se ríe gracias al 'JA JA', así que no bloquea; si hay otra vuelta, bajar la mano a la altura de la boca.",
+    "Periodista de 1907 (38–40,5 s): los dos brazos en alto con las manos en la cabeza puede confundirse con un festejo; el sacudón y el rótulo ¡YA ES COSTUMBRE! ayudan.",
+    "Textos chicos a tamaño de teléfono: rótulo LA HISTORIA FAMOSA (5–10 s), el cartel UVAS DE LA SUERTE (≈11–13 s) y ¡YA ES COSTUMBRE! (al aparecer) quedan pequeños frente al resto; los subtítulos sí se leen.",
+    "Al inicio (0–0,5 s) solo se ve el plato vacío y sin subtítulo; y en el corte a la mesa familiar (≈40,5 s) hay un instante con la mesa sola. No son cuadros vacíos, pero el arranque es lento para un short.",
+    "'La historia famosa dice' (1909): la fuente la presenta como 'una de las teorías'; el rótulo sigue siendo prudente y no es engañoso, solo se anota.",
+    "La muestra maestra de config (runs/2026-12-09-muestra-B3/output/preview.mp4) no existe en disco; se comparó con la referencia vertical aprobada de la skill (portrait-approved-2026-11-13.mp4). El dibujo es más simple que esa referencia pero de la misma gramática (fondo oscuro, blanco/grises, acción local, acabado TV suave)."
+  ],
+  "no_verificado": [
+    "escucha a 1x (voz Eric, dicción, sincronía exacta voz-subtítulo, efectos debajo de la voz)",
+    "visionado continuo a 1x: fluidez del movimiento entre cuadros (solo se miraron cuadros cada 0,5 s y sueltos)",
+    "lectura completa de la fuente NatGeo (se comparó contra el resumen de verificación de guion.json, no se abrió la web)"
+  ],
+  "chequeos_hechos": {
+    "formato": "1080x1920 (9:16), 24 fps, 47,42 s (<60 s), h264 + aac 48 kHz estéreo",
+    "audio": "-14,1 LUFS integrados, pico real -3,1 dBTP (sin saturación), LRA 2,1; sin música; sin silencios largos",
+    "cuadros_vacios": "blackdetect sin resultados; ningún cuadro negro",
+    "subtitulos": "40 bloques de una línea, mayúsculas, centrados a ~79% de alto, dentro de márgenes y legibles",
+    "bordes": "nada cortado por el borde ni flotando en las hojas revisadas; figuras apoyadas en su línea de piso",
+    "datos": "1909 como 'la historia famosa'; 1894 diarios de Madrid; la burla como 'una de las versiones más citadas' + rótulo UNA VERSIÓN visible 20–26 s; 1907 la prensa se queja: coincide con la verificación del guion y queda como versión, no como hecho seguro",
+    "validate": "valid:true, technical_only (visual no revisado por la herramienta)"
+  },
+  "resumen_para_el_usuario": "El video está bien: se entiende la historia, los subtítulos se leen, el audio está parejo y la burla queda presentada como 'una versión', no como hecho seguro. Lo más flojo es la persona del principio: parece que se toca la cabeza más que taparse la risa, pero el 'JA JA' lo aclara. Falta que lo escuches y mires a velocidad normal antes de publicar."
+}
