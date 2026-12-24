@@ -1,0 +1,103 @@
+{
+  "fecha": "2026-12-24",
+  "fuentes_consultadas": [
+    {"url": "https://ads.tiktok.com/business/creativecenter/inspiration/popular/hashtag/pc/es?countryCode=AR&period=7", "consultado": "2026-12-24", "hallazgo": "Igual que los días anteriores: sin login solo muestra el menú (Trends, Top Ads, etc.), no hay hashtags ni métricas. Tendencia: sin dato."},
+    {"url": "https://theconversation.com/red-white-but-rarely-blue-the-science-of-fireworks-colors-explained-119284", "consultado": "2026-12-24", "hallazgo": "Verificado: el calor excita los electrones de los metales y al volver a su nivel liberan luz de un color fijo. Estroncio = rojo, cobre = azul, bario = verde, sodio = amarillo. El azul es el más difícil: se pierde contra el cielo y la química del cobre es delicada (el autor probó más de 20 fórmulas)."},
+    {"url": "https://www.usgs.gov/media/images/what-minerals-produce-colors-fireworks", "consultado": "2026-12-24", "hallazgo": "Aparece en la búsqueda: es la infografía oficial del Servicio Geológico de EE. UU. sobre qué minerales dan cada color. La nota relacionada (usgs.gov/news/coloring-sky-powering-our-lives-0) no respondió al fetch."},
+    {"url": "https://www.nationalgeographicla.com/historia/2024/12/ano-nuevo-por-que-se-comen-12-uvas-en-nochevieja", "consultado": "2026-12-24", "hallazgo": "Verificado: la versión famosa (excedente de uva de 1909) solo habría impulsado una costumbre que ya existía. La burguesía madrileña comía uvas con champán, y hacia 1882 gente de clases populares se fue a la Puerta del Sol a comerlas con las campanadas para burlarse. En 1894 los diarios madrileños ya describían la costumbre, y en 1907 se quejaban de que se hubiera arraigado."},
+    {"url": "https://www.que.es/2026/12/03/nochevieja-uvas-origen-burla/", "consultado": "2026-12-24", "hallazgo": "Una nota de este mes (03/12/2026) con el mismo ángulo de 'las uvas nacieron como una burla': el tema circula esta temporada. Sin métrica de popularidad."},
+    {"url": "https://www.arts.gov/stories/blog/2020/ten-things-know-about-charles-dickens-christmas-carol", "consultado": "2026-12-24", "hallazgo": "Reverificado (idea sobrante): lo escribió en 6 semanas con apuro económico; salió el 19/12/1843; la primera edición se agotó para Nochebuena y ganó poco por lo caro de los materiales."},
+    {"url": "https://www.nam.ac.uk/explore/war-christmas", "consultado": "2026-12-24", "hallazgo": "Reverificado (idea sobrante): en junio de 1647 el Parlamento abolió la Navidad (y la Pascua y Pentecostés) como fiestas; los soldados del New Model Army cortaban misas y festejos; también se prohibieron villancicos y adornos de acebo y hiedra. Volvió del todo con la Restauración de 1660."},
+    {"url": "https://news.arizona.edu/news/whats-buzz-10-things-you-probably-didnt-know-about-cicadas", "consultado": "2026-12-23", "hallazgo": "Verificado ayer y no reconsultado hoy (idea sobrante): solo canta el macho, con el tímbalo y el cuerpo hueco como caja de resonancia; cantan en la hora más calurosa y se enfrían liberando agua."}
+  ],
+  "señales_del_usuario": "No hay comentarios nuevos en el contexto. Según lo que indicó el orquestador, el usuario aprobó las historias navideñas cortas con giro (Noche de Paz, la tregua de Navidad) y las curiosidades de ciencia simples: se priorizan esas dos líneas. Hay que evitar lo reciente: la tregua, Noche de Paz, el Apolo 8, los copos de nieve, las luces del arbolito, Jingle Bells, los renos, la primera tarjeta de Navidad, el coronel de NORAD (pendiente del 23/12), la estática de la tele, el perihelio y el calendario gregoriano.",
+  "ideas": [
+    {
+      "id": "idea-1",
+      "titulo": "Por qué los fuegos artificiales tienen colores (y por qué el azul es el más difícil)",
+      "tipo": "explicacion",
+      "gancho": "Cada color de los fuegos artificiales es un metal distinto… y el azul es el que más les cuesta.",
+      "resumen": "Cuando el cohete explota, el calor 'empuja' hacia arriba a los electrones de unos metales mezclados en la pólvora; al volver a su lugar sueltan luz de un color fijo. El estroncio da rojo, el bario verde, el sodio amarillo y el cobre azul. El azul es el más difícil: necesita una temperatura justa y se pierde contra el cielo de la noche.",
+      "por_que_ahora": "Faltan 7 días para Año Nuevo y el cielo se llena de fuegos artificiales. Es una curiosidad de ciencia simple, una línea que el usuario aprobó. Tendencia en TikTok: sin dato.",
+      "fuentes_del_dato": ["https://theconversation.com/red-white-but-rarely-blue-the-science-of-fireworks-colors-explained-119284", "https://www.usgs.gov/media/images/what-minerals-produce-colors-fireworks"],
+      "hashtags_sugeridos": ["#AñoNuevo", "#fuegosartificiales", "#ciencia", "#sabiasque", "#quimica"],
+      "estilos_que_le_quedan": [
+        {"estilo": "B9", "motivo": "Es ideal para el diagrama con una sola lapicera: un átomo con un electrón que sube y baja de 'escalón' y suelta un destello, y una tabla de metal = color que se va completando. La lapicera puede 'pintar' cada color."},
+        {"estilo": "B3", "motivo": "Puede funcionar como un noticiero retro 'desde el laboratorio', pero es más explicación que historia."}
+      ],
+      "riesgos": "No dar instrucciones de fabricación ni de manipulación: hablar solo del principio. No mencionar fórmulas químicas peligrosas. En Argentina hay debate por la pirotecnia y las mascotas: tono neutral, sin promocionar el uso. Una nota de Northeastern dice que el cobre da verde: es un error, seguir a The Conversation y al USGS (cobre = azul).",
+      "puntaje": {"gancho": 9, "tendencia": 8, "afinidad_usuario": 9, "facilidad_visual": 9, "total": 8.75}
+    },
+    {
+      "id": "idea-2",
+      "titulo": "Las 12 uvas de Año Nuevo empezaron como una burla",
+      "tipo": "historia",
+      "gancho": "Las 12 uvas de Año Nuevo no nacieron por la suerte… nacieron para burlarse de los ricos.",
+      "resumen": "La historia famosa dice que en 1909 sobró uva en España y la vendieron como 'uvas de la suerte'. Pero los diarios de Madrid ya hablaban de la costumbre en 1894. Una de las versiones más citadas cuenta que los ricos comían uvas con champán y que hacia 1882 gente común fue a la Puerta del Sol a comerlas con las campanadas para burlarse… y la burla terminó siendo la tradición que hoy hacemos todos.",
+      "por_que_ahora": "Se acerca Año Nuevo y las 12 uvas son una cábala muy conocida en Latinoamérica. Hay una nota de este mes con el mismo ángulo (que.es, 03/12/2026). Es una historia corta con giro, como las que aprobó el usuario. Tendencia en TikTok: sin dato.",
+      "fuentes_del_dato": ["https://www.nationalgeographicla.com/historia/2024/12/ano-nuevo-por-que-se-comen-12-uvas-en-nochevieja"],
+      "hashtags_sugeridos": ["#AñoNuevo", "#12uvas", "#Nochevieja", "#historia", "#sabiasque"],
+      "estilos_que_le_quedan": [
+        {"estilo": "B3", "motivo": "Funciona muy bien como historia por paneles de TV retro: el panel de los ricos con el champán, el de la plaza con las campanadas, el del diario de 1894 y el giro final de la burla convertida en tradición."},
+        {"estilo": "B9", "motivo": "Podría ser una línea de tiempo dibujada (1882, 1894, 1909), aunque pierde la gracia de la escena."}
+      ],
+      "riesgos": "El origen no es seguro: decir 'una de las versiones más citadas' para la burla, y presentar como firme solo que la costumbre ya existía antes de 1909 (prensa de 1894). Es una sola fuente leída completa (NatGeo); otras notas de la búsqueda coinciden. No hablar de las \"clases sociales\" con tono político: es una anécdota de costumbres. Ninguna marca.",
+      "puntaje": {"gancho": 9, "tendencia": 8, "afinidad_usuario": 9, "facilidad_visual": 8, "total": 8.5}
+    },
+    {
+      "id": "idea-3",
+      "titulo": "El año en que Inglaterra prohibió la Navidad",
+      "tipo": "historia",
+      "gancho": "Hubo un tiempo en que en Inglaterra festejar la Navidad estaba prohibido.",
+      "resumen": "En junio de 1647 el Parlamento inglés abolió la Navidad como fiesta. Había soldados que cortaban los festejos, y se prohibieron los villancicos y hasta los adornos de acebo. La gente siguió festejando a escondidas, y la Navidad volvió del todo recién en 1660.",
+      "por_que_ahora": "Es Nochebuena y tiene un contraste fuerte, del tipo 'dato prohibido'. Es una historia navideña con giro, como las que aprobó el usuario. Es una idea sobrante de ayer, con la fuente reverificada hoy. Tendencia: sin dato.",
+      "fuentes_del_dato": ["https://www.nam.ac.uk/explore/war-christmas", "https://www.history.co.uk/articles/why-did-the-puritans-cancel-christmas"],
+      "hashtags_sugeridos": ["#Navidad", "#Nochebuena", "#historia", "#sabiasque"],
+      "estilos_que_le_quedan": [
+        {"estilo": "B3", "motivo": "Funciona como historia por paneles: el aviso de la prohibición, el soldado que confisca el acebo, la familia que festeja con las cortinas cerradas y el 'vuelve la Navidad' de 1660."},
+        {"estilo": "B9", "motivo": "Una línea de tiempo 1647-1660 dibujada con lapicera. Es posible, pero menos fuerte."}
+      ],
+      "riesgos": "Es un tema religioso e histórico, no partidario actual: tono neutral. Decir 'más de una década' en vez de un número exacto de años. No nombrar el 'motín de los budines' (tiene una sola fuente). Mostrar los conflictos sin violencia.",
+      "puntaje": {"gancho": 8, "tendencia": 7, "afinidad_usuario": 9, "facilidad_visual": 8, "total": 8.0}
+    },
+    {
+      "id": "idea-4",
+      "titulo": "Dickens escribió Cuento de Navidad en 6 semanas… y casi no ganó plata",
+      "tipo": "historia",
+      "gancho": "El libro que inventó la Navidad moderna se escribió en seis semanas… por deudas.",
+      "resumen": "En 1843, con apuro económico, Dickens escribió 'Cuento de Navidad' en seis semanas. Salió el 19 de diciembre y la primera edición se agotó para Nochebuena. Pero él había pedido materiales caros y ganó mucho menos de lo que esperaba: el libro de Scrooge, el avaro, casi no le dejó plata.",
+      "por_que_ahora": "Nochebuena: la primera edición se agotó justo un 24 de diciembre. Es una historia con giro irónico. Es una idea sobrante de ayer, con la fuente reverificada hoy. Tendencia: sin dato.",
+      "fuentes_del_dato": ["https://www.arts.gov/stories/blog/2020/ten-things-know-about-charles-dickens-christmas-carol"],
+      "hashtags_sugeridos": ["#Navidad", "#Dickens", "#libros", "#historia", "#sabiasque"],
+      "estilos_que_le_quedan": [
+        {"estilo": "B3", "motivo": "Funciona con paneles: Dickens escribiendo a contrarreloj, la fila de compradores, el cartel de 'AGOTADO' el 24/12 y la cuenta final que da casi cero."},
+        {"estilo": "B9", "motivo": "La cuenta de ingresos y costos dibujada con lapicera puede ser el remate."}
+      ],
+      "riesgos": "Las cifras de ganancia no coinciden entre fuentes: no dar un número. Es una sola fuente (un organismo oficial de EE. UU., confiable). El autor es famoso, pero se dibuja como stickman, sin cara.",
+      "puntaje": {"gancho": 7, "tendencia": 7, "afinidad_usuario": 8, "facilidad_visual": 8, "total": 7.5}
+    },
+    {
+      "id": "idea-5",
+      "titulo": "Por qué las chicharras cantan cuando más calor hace",
+      "tipo": "explicacion",
+      "gancho": "Si escuchás a la chicharra, ya sabés que hace un calor de locos… y tiene un motivo.",
+      "resumen": "Solo canta el macho, para buscar pareja: hace vibrar unas membranas (el tímbalo) y su cuerpo hueco amplifica el sonido como una guitarra. Canta en la hora más calurosa porque muchos de sus depredadores se esconden, y aguanta el calor liberando agua para enfriarse.",
+      "por_que_ahora": "Es pleno verano en Argentina y las chicharras son el sonido de estos días. Es una ciencia simple. Es una idea sobrante. Tendencia: sin dato.",
+      "fuentes_del_dato": ["https://news.arizona.edu/news/whats-buzz-10-things-you-probably-didnt-know-about-cicadas"],
+      "hashtags_sugeridos": ["#chicharras", "#verano", "#sabiasque", "#ciencia"],
+      "estilos_que_le_quedan": [
+        {"estilo": "B9", "motivo": "Un diagrama del tímbalo y de la caja de resonancia con flechas de sonido, más un termómetro que sube."},
+        {"estilo": "B3", "motivo": "Puede ser un 'pronóstico del tiempo' retro donde la chicharra avisa el calor."}
+      ],
+      "riesgos": "Es una sola fuente (universidad), verificada ayer. No es navideño. Las especies de la fuente son de EE. UU.: hablar en general.",
+      "puntaje": {"gancho": 7, "tendencia": 6, "afinidad_usuario": 7, "facilidad_visual": 8, "total": 7.0}
+    }
+  ],
+  "descartadas": [
+    {"tema": "El pino de Navidad pierde hojas en cámara lenta (sobrante del 23/12)", "motivo": "Hay un máximo de 5 ideas. Es más débil y tiene una sola fuente."},
+    {"tema": "El coronel de NORAD y Papá Noel", "motivo": "Ya se hizo el 23/12 (B7, pendiente)."},
+    {"tema": "Tregua de Navidad, Noche de Paz, copos de nieve, luces del arbolito, renos, Jingle Bells y primera tarjeta", "motivo": "Son temas recientes."},
+    {"tema": "Por qué el año empieza el 1 de enero / calendario", "motivo": "Es muy parecido a 'Los 10 días que nunca existieron' (18/12)."},
+    {"tema": "El solsticio y el día más largo en Argentina", "motivo": "Es muy parecido al video del perihelio (13/12)."}
+  ]
+}

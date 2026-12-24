@@ -1,0 +1,324 @@
+{
+ "video": "v2",
+ "fecha": "2026-12-24",
+ "estilo": "B9",
+ "estado": "listo_para_render",
+ "titulo": "Por qué los fuegos artificiales tienen colores (y por qué el azul es el más difícil)",
+ "por_que_estilo": "Asignado por el orquestador (contexto.json: v2 → B9, idea-1). Encaja: es un 'por qué pasa X' de ciencia que se explica dibujando con una sola lapicera: metal + llamas, zoom al átomo, el electrón que sube y baja un escalón (arrastres reales), la tabla metal = color que se completa fila por fila, el cielo sombreado donde el azul se pierde y la fila de más de 20 azules.",
+ "formato": {
+  "ratio": "9:16",
+  "lienzo_logico": [
+   360,
+   640
+  ],
+  "escala": 3,
+  "salida": [
+   1080,
+   1920
+  ],
+  "fps": 24,
+  "duracion_s": 47.6,
+  "cuadros": 1142,
+  "fin_voz_s": 46.28,
+  "gramatica_visual": "sin cambios respecto de la plantilla B9 aprobada: una sola lapicera global por lienzo, Hershey futural con tildes propias, tinta negra/rojo/gris, subtítulo gris y=478 cap 13, ancho máx 320, UI de arrastre de la plantilla; cortes limpios, final en lienzo blanco completo sin fundido. Los colores verde/amarillo/azul NO se pintan (la paleta no se cambia): cada cuadradito se rellena con rayado a mano y se rotula con el nombre del color; el rojo va en tinta roja (está en la paleta). El 'azul intenso' del cierre es el gajo con rayado denso."
+ },
+ "escenas": [
+  {
+   "id": "gancho",
+   "inicio": 0.0,
+   "fin": 6.1,
+   "lapicera": [
+    -0.06,
+    5.54
+   ],
+   "ritmo": "x1.00",
+   "arrastres": [],
+   "voz": "Cada color de los fuegos artificiales sale de un metal. Y el azul es el que más cuesta.",
+   "accion": "'color' escrito arriba; estallido de 4 rayos diagonales con bolitas y chispas que lo parten en 4 gajos; '= metal' en rojo; un '?' en cada gajo; círculo rojo al '?' de abajo y '¿azul?' en rojo."
+  },
+  {
+   "id": "escalon",
+   "inicio": 6.1,
+   "fin": 17.35,
+   "lapicera": [
+    6.04,
+    17.01
+   ],
+   "ritmo": "x1.00",
+   "arrastres": [
+    {
+     "gid": "e-escalon",
+     "t0": 13.63,
+     "t1": 14.13,
+     "dx": 130,
+     "dy": -80
+    },
+    {
+     "gid": "e-escalon",
+     "t0": 14.7,
+     "t1": 15.3,
+     "dx": -130,
+     "dy": 80
+    }
+   ],
+   "voz": "Todo empieza con el calor de la explosión. Ese calor les da energía a los electrones del metal. Es como si subieran un escalón. Al bajar, sueltan esa energía como luz.",
+   "accion": "Círculo 'metal' con tres llamas rojas debajo y 'calor'; líneas grises de zoom a un átomo (núcleo + órbita); flecha roja curva 'energía' de las llamas al átomo; electrón rojo en la órbita y 'electrón'; escalera de dos peldaños con un electrón rojo abajo y 'escalón'; ARRASTRE 1: el electrón se selecciona y sube al peldaño de arriba; ARRASTRE 2: baja al de abajo; sale una onda roja ondulada con destello y 'luz'. Lienzo acumulativo."
+  },
+  {
+   "id": "tabla",
+   "inicio": 17.35,
+   "fin": 25.55,
+   "lapicera": [
+    17.29,
+    25.39
+   ],
+   "ritmo": "x1.18",
+   "arrastres": [],
+   "voz": "Y cada metal tiene su color. Estroncio, rojo. Bario, verde. Sodio, amarillo. Cobre, azul.",
+   "accion": "Tabla de dos columnas 'metal' | 'color', vacía; fila por fila en la palabra: nombre del metal, cuadradito, rayado (rojo en tinta roja; los otros en negro/gris) y nombre del color. Cobre/azul último."
+  },
+  {
+   "id": "cielo",
+   "inicio": 25.55,
+   "fin": 34.12,
+   "lapicera": [
+    25.49,
+    33.92
+   ],
+   "ritmo": "x1.22",
+   "arrastres": [],
+   "voz": "Pero el azul tiene un problema: el cielo al anochecer también es azul, y se pierde. Si lo hacés más brillante, se ve desteñido.",
+   "accion": "Cuadro 1: estallido gris fino y encima el sombreado horizontal del cielo, que lo tapa; 'cielo azul' y flecha roja 'se pierde'. Cuadro 2: estallido repasado grueso en negro, el sombreado del cielo deja un hueco claro (lavado) alrededor; 'desteñido' en rojo."
+  },
+  {
+   "id": "veinte",
+   "inicio": 34.12,
+   "fin": 40.7,
+   "lapicera": [
+    34.06,
+    39.03
+   ],
+   "ritmo": "x1.22",
+   "arrastres": [
+    {
+     "gid": "elegido",
+     "also": [
+      "azul-21"
+     ],
+     "t0": 39.31,
+     "t1": 40.11,
+     "dx": -72,
+     "dy": 136
+    }
+   ],
+   "voz": "Un químico que lo estudia dice que tiene más de veinte versiones de azul, y solo una se acerca de verdad.",
+   "accion": "Persona (químico) de pie sobre el piso señalando con la mano; cuadro rayado 'ideal' (el tono buscado); 'más de 20' en rojo; tres tiras de cuadraditos (7+7+6) y un cuadradito suelto = 21; rayas rojas tachan las tres tiras; círculo rojo al único que se salva; ARRASTRE: ese cuadradito con su círculo se selecciona y se lleva junto a 'ideal' ('se acerca')."
+  },
+  {
+   "id": "cierre",
+   "inicio": 40.7,
+   "fin": 47.6,
+   "lapicera": [
+    40.64,
+    46.06
+   ],
+   "ritmo": "x1.00",
+   "arrastres": [],
+   "voz": "Así que, si ves un azul bien intenso, es el color más difícil. ¿Cuál es tu favorito?",
+   "accion": "El estallido del principio dibujado de nuevo; el gajo de abajo se rellena con rayado denso ('azul' intenso); 'rojo' (rojo), 'verde', 'difícil' (rojo) y 'amarillo' en sus gajos; '?' rojo grande abajo. Final en lienzo blanco completo, sin fundido."
+  }
+ ],
+ "arrastres_editor": "3 arrastres reales con significado: el electrón de la escalera sube un peldaño (en 'escalón') y vuelve a bajar (en 'Al bajar'); el único azul que se salva se lleva junto al tono 'ideal' (en 'se acerca de verdad'). Selección, cursor y soltar visibles; la lapicera se detiene durante cada operación; las ventanas de UI de los dos arrastres del electrón no se superponen.",
+ "subtitulos": {
+  "cantidad": 29,
+  "una_linea": true,
+  "ancho_max_logico": 302.6,
+  "limite": 320,
+  "alineados_a": "audio/words.json (palabras exactas de la voz; build_caps verifica igualdad)",
+  "fin_ultimo_s": 46.73
+ },
+ "voz": {
+  "nombre": "Puck",
+  "proveedor": "gemini",
+  "modelo": "gemini-3.1-flash-tts-preview",
+  "voice": "Puck",
+  "duracion_s": 46.6,
+  "archivo": "audio/narration.wav",
+  "alineacion": "whisper small (local) alineado al texto exacto; 125/125 palabras matched",
+  "eleccion": "Asignada por contexto.json y el pedido (Puck). Una sola llamada a tools/voz.py --voz Puck, sin fallos (intentos_fallidos vacío). Se agregó {voz: Puck, salida: runs/2026-12-24/v2-B9/audio} a runs/historial-voces.json con lectura+escritura bajo flock, sin pisar la entrada Eric del B3 de esta noche (voz.py escribió su historial en una copia del scratchpad para no competir con el otro director).",
+  "credito": "Narración: voz \"Puck\" de Gemini (gemini-3.1-flash-tts-preview), generada para este video con el cupo gratis"
+ },
+ "musica": {
+  "estado": "user_waived",
+  "evidencia": "docs/evidencia/usuario-sin-musica.md",
+  "sha256_evidencia": "6d89135333294aa97e21c9dfb1ba2c2e541a5c072036ac53d276c6eeb9bea3a6",
+  "nota": "mix_b9.py no acepta pista de música"
+ },
+ "efectos": {
+  "origen": "Biblioteca de la skill ya exportada, copiada de runs/2026-12-22/v2-B9/sfx/biblioteca a sfx/biblioteca/ (CREDITS.md, audio-selection.json, evidencia y licencias)",
+  "licencia": "CC0-1.0 (Kenney Interface Sounds; atribución no requerida)",
+  "eventos": [
+   {
+    "evento": "estallido",
+    "t": 1.04,
+    "archivo": "glass_002.ogg",
+    "db": -18
+   },
+   {
+    "evento": "marca-azul",
+    "t": 4.324,
+    "archivo": "pluck_001.ogg",
+    "db": -16
+   },
+   {
+    "evento": "grab-e-escalon",
+    "t": 13.63,
+    "archivo": "click_002.ogg",
+    "db": -14
+   },
+   {
+    "evento": "drop-e-escalon",
+    "t": 14.13,
+    "archivo": "drop_002.ogg",
+    "db": -13
+   },
+   {
+    "evento": "grab-e-escalon",
+    "t": 14.7,
+    "archivo": "click_002.ogg",
+    "db": -14
+   },
+   {
+    "evento": "drop-e-escalon",
+    "t": 15.3,
+    "archivo": "drop_002.ogg",
+    "db": -13
+   },
+   {
+    "evento": "llamas",
+    "t": 7.24,
+    "archivo": "click_002.ogg",
+    "db": -18
+   },
+   {
+    "evento": "flecha-energia",
+    "t": 9.84,
+    "archivo": "click_002.ogg",
+    "db": -17
+   },
+   {
+    "evento": "electron",
+    "t": 11.002,
+    "archivo": "glass_002.ogg",
+    "db": -19
+   },
+   {
+    "evento": "destello",
+    "t": 16.32,
+    "archivo": "glass_002.ogg",
+    "db": -17
+   },
+   {
+    "evento": "pinta-rojo",
+    "t": 20.444,
+    "archivo": "click_002.ogg",
+    "db": -18
+   },
+   {
+    "evento": "pinta-verde",
+    "t": 21.72,
+    "archivo": "click_002.ogg",
+    "db": -18
+   },
+   {
+    "evento": "pinta-amarillo",
+    "t": 23.097,
+    "archivo": "click_002.ogg",
+    "db": -18
+   },
+   {
+    "evento": "pinta-azul",
+    "t": 24.729,
+    "archivo": "click_002.ogg",
+    "db": -17
+   },
+   {
+    "evento": "flecha-pierde",
+    "t": 30.04,
+    "archivo": "pluck_001.ogg",
+    "db": -17
+   },
+   {
+    "evento": "estallido-fuerte",
+    "t": 31.443,
+    "archivo": "glass_002.ogg",
+    "db": -18
+   },
+   {
+    "evento": "grab-elegido",
+    "t": 39.31,
+    "archivo": "click_002.ogg",
+    "db": -14
+   },
+   {
+    "evento": "drop-elegido",
+    "t": 40.11,
+    "archivo": "drop_002.ogg",
+    "db": -13
+   },
+   {
+    "evento": "tachar",
+    "t": 38.428,
+    "archivo": "pluck_001.ogg",
+    "db": -17
+   },
+   {
+    "evento": "elegido",
+    "t": 38.88,
+    "archivo": "click_002.ogg",
+    "db": -17
+   },
+   {
+    "evento": "azul-intenso",
+    "t": 41.82,
+    "archivo": "glass_002.ogg",
+    "db": -17
+   },
+   {
+    "evento": "f-favorito",
+    "t": 45.92,
+    "archivo": "confirmation_001.ogg",
+    "db": -19
+   }
+  ]
+ },
+ "creditos_texto": "Voz: Puck (Gemini). Efectos: Kenney (kenney.nl), CC0.",
+ "imagenes_generadas": "ninguna",
+ "fuentes_guion": [
+  "https://theconversation.com/red-white-but-rarely-blue-the-science-of-fireworks-colors-explained-119284",
+  "https://www.usgs.gov/media/images/what-minerals-produce-colors-fireworks"
+ ],
+ "codigo": {
+  "carpeta": "director/",
+  "copiado_de": "plantillas/B9/ (lib sin cambios); motor de cola/arrastre/subtítulos igual al B9 aprobado del 22/12",
+  "cambios": [
+   "render_b9.py: DUR 47.6, 6 escenas/textos/tiempos y 29 subtítulos nuevos; helpers locales burst(), flame(), dot(), square(), hatch_square(), sky_hatch(), wave(), sparkle() con las mismas primitivas (line/poly/ellipse/spline/arrow/figure); se quitaron los helpers de los renos",
+   "mix_b9.py: el del 22/12 (loudnorm de dos pasadas, sin música) con eventos de efectos nuevos"
+  ],
+  "lib": "HersheyFonts sin cambios"
+ },
+ "para_render": [
+  "cd /home/user/Fabrica-de-shorts/runs/2026-12-24/v2-B9 && mkdir -p output",
+  "nice -n 10 python3 director/render_b9.py sheet qa/sheet-render.png",
+  "python3 director/render_b9.py strokes qa/strokes.json && python3 ../../../vendor/skill/scripts/b9_check_stroke_schedule.py $PWD/qa/strokes.json --report $PWD/qa/stroke-schedule-review.json",
+  "nice -n 10 python3 director/render_b9.py video output/v2-B9.picture.mp4",
+  "nice -n 10 python3 director/mix_b9.py output/v2-B9.picture.mp4 output/final.mp4   # sin música; deja audio/mezcla.wav"
+ ],
+ "qa_director": "Chequeo de una lapicera (b9_check_stroke_schedule.py): pass, 431 trazos, 6 escenas, pico 1, 0 solapamientos (qa/stroke-schedule-review.json). Hoja qa/sheet.png (20 cuadros) y qa/sheet-cierre.png revisadas: todo dentro de la zona segura, rótulos sin pisarse, final blanco sin subtítulo. Tiras de cuadros del MP4 de prueba revisadas: qa/cuadros-escalon.png (13.5–15.5 s, sube/baja con selección y cursor) y qa/cuadros-arrastre.png (39.0–40.6 s, azul elegido llevado junto a 'ideal'). Prueba completa render+mezcla: qa/preview.mp4 1080x1920, 24 fps, h264+aac, 47.58 s, -14.1 LUFS integrado, pico -1.2 dBFS. No se hizo escucha a 1x, ni la revisión de 6 compuertas, ni b-delivery-completeness (van con el render/revisor).",
+ "pendiente": [
+  "Render final y mezcla (agente de render); qa/preview.mp4 es solo prueba del director",
+  "Revisión a velocidad real con sonido; revisión B9 de 6 compuertas (plantilla de la skill) y b-delivery-completeness con música user_waived",
+  "Riesgo de lectura: verde/amarillo/azul no tienen color propio (paleta B9 fija negro/rojo/gris); se cuentan con rayado + rótulo. Que el revisor confirme que se entiende.",
+  "Menores: escenas tabla, cielo y veinte corren a x1.18–x1.22 (límite del motor x1.25); en el cierre 'amarillo' y el '?' llegan ~0.5 s tarde respecto de su palabra; el electrón del átomo y el de la escalera son dos dibujos (la escalera es metáfora, como dice la voz); el rótulo 'químico' se sacó por tiempo (la figura + subtítulo lo cuentan)."
+ ]
+}

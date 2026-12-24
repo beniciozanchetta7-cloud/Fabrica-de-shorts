@@ -1,0 +1,28 @@
+{
+  "video": "v2-B9",
+  "estilo": "B9",
+  "titulo": "Por qué los fuegos artificiales tienen colores (y por qué el azul es el más difícil)",
+  "estado": "ok",
+  "motivo": "lapicera única en pass, render y mezcla completos; final.mp4 cumple entrega (1080x1920, 24 fps, -14.1 LUFS, pico -1.2 dBTP). La completitud de entrega B9 queda pendiente del revisor (falta ver/escuchar a 1x).",
+  "final_mp4": "runs/2026-12-24/v2-B9/output/final.mp4",
+  "duracion_s": 47.583,
+  "duracion_proyecto_s": 47.6,
+  "tamano_bytes": 1909182,
+  "sha256": "d20ceb03fee4a8ed1358b54f9ed44b6d3312c2e9aaf9191b87e8f19d937ccbff",
+  "formato": {"ancho": 1080, "alto": 1920, "fps": 24, "frames": 1142, "video": "h264 (High, yuv420p)", "audio": "aac 48 kHz estéreo ~188k", "musica": false},
+  "sonoridad": {"integrada_lufs": -14.1, "pico_true_dbtp": -1.2, "lra_lu": 2.5},
+  "chequeos": [
+    {"chequeo": "render_b9.py sheet qa/sheet-render.png", "resultado": "pass", "detalle": "hoja de 24 cuadros revisada: todo dentro del lienzo, rótulos sin pisarse, subtítulos de una línea, final blanco"},
+    {"chequeo": "render_b9.py strokes + b9_check_stroke_schedule.py (skill)", "resultado": "pass", "detalle": "431 trazos, 6 escenas, pico simultáneo 1, 0 solapamientos", "reporte": "qa/stroke-schedule-review.json"},
+    {"chequeo": "render_b9.py video", "resultado": "pass", "detalle": "output/v2-B9.picture.mp4, 1142 cuadros a 24 fps", "log": "output/render.log"},
+    {"chequeo": "mix_b9.py (sin música)", "resultado": "pass", "detalle": "voz + 22 efectos, loudnorm de dos pasadas; deja audio/mezcla.wav"},
+    {"chequeo": "ffprobe + ebur128 + decodificación completa (ffmpeg)", "resultado": "pass", "detalle": "1080x1920, 24 fps, h264+aac, 47.58 s; -14.1 LUFS, pico -1.2 dBTP; decodifica sin errores; cuadros de los 3 arrastres (13.7 s, 14.4 s, 39.6 s, 40.1 s) y último cuadro blanco sin fundido revisados"},
+    {"chequeo": "b-delivery-completeness.mjs init/check --style B9 --ratio 9:16 (skill)", "resultado": "pendiente", "detalle": "init hecho y música cargada como user_waived con la evidencia del usuario; check no pasa ('reference: absolute file required'): faltan referencia/guion ligados, revisión a 1x con sonido, subtítulos, efectos y la revisión B9 de 6 compuertas. No se llenó nada sin haberlo visto/escuchado.", "reporte": "qa/completitud/completeness-review.json"}
+  ],
+  "notas": [
+    "Se usó la ruta ../../../vendor/skill/scripts (render.md dice vendor/skill desde el video, que no existe ahí).",
+    "Sin vueltas de corrección: ningún chequeo automático falló.",
+    "Revisión B9 de 6 compuertas (plantilla de la skill) y escucha a velocidad real: quedan para el revisor; con eso se completa b-delivery-completeness.",
+    "Riesgo de lectura que anotó el director: verde/amarillo/azul van con rayado + rótulo (paleta B9 fija)."
+  ]
+}

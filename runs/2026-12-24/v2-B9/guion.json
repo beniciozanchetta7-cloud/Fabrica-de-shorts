@@ -1,0 +1,90 @@
+{
+ "idea_elegida": "idea-1",
+ "por_que": "Idea asignada por el orquestador para el estilo B9. Es ciencia simple y de temporada (faltan siete días para Año Nuevo), y se arma muy bien con una sola lapicera: el átomo con el electrón que sube y baja un escalón y una tabla metal = color que se va completando. Las uvas (idea-2) quedan para la variante B3.",
+ "titulo": "Por qué los fuegos artificiales tienen colores (y por qué el azul es el más difícil)",
+ "narracion": "Cada color de los fuegos artificiales sale de un metal. Y el azul es el que más cuesta. Todo empieza con el calor de la explosión. Ese calor les da energía a los electrones del metal. Es como si subieran un escalón. Al bajar, sueltan esa energía como luz. Y cada metal tiene su color. Estroncio, rojo. Bario, verde. Sodio, amarillo. Cobre, azul. Pero el azul tiene un problema: el cielo al anochecer también es azul, y se pierde. Si lo hacés más brillante, se ve desteñido. Un químico que lo estudia dice que tiene más de veinte versiones de azul, y solo una se acerca de verdad. Así que, si ves un azul bien intenso, es el color más difícil. ¿Cuál es tu favorito?",
+ "beats": [
+  {
+   "id": "b1",
+   "parte": "gancho",
+   "texto": "Cada color de los fuegos artificiales sale de un metal. Y el azul es el que más cuesta.",
+   "idea_visual": "Título escrito a mano arriba. La lapicera dibuja un estallido simple (líneas radiales) y lo divide en gajos; en cada gajo escribe un signo de pregunta. Un gajo queda marcado con '¿azul?'."
+  },
+  {
+   "id": "b2",
+   "parte": "desarrollo",
+   "texto": "Todo empieza con el calor de la explosión.",
+   "idea_visual": "La lapicera dibuja un círculo pequeño (el metal) y alrededor llamitas de trazo simple, con el rótulo 'calor'."
+  },
+  {
+   "id": "b3",
+   "parte": "desarrollo",
+   "texto": "Ese calor les da energía a los electrones del metal.",
+   "idea_visual": "Zoom al círculo: se convierte en un átomo esquemático con un núcleo y un electrón como puntito; una flecha 'energía' entra desde las llamas."
+  },
+  {
+   "id": "b4",
+   "parte": "desarrollo",
+   "texto": "Es como si subieran un escalón.",
+   "idea_visual": "Al lado del átomo se dibuja una escalerita de dos peldaños; el puntito salta del peldaño de abajo al de arriba."
+  },
+  {
+   "id": "b5",
+   "parte": "desarrollo",
+   "texto": "Al bajar, sueltan esa energía como luz.",
+   "idea_visual": "El puntito baja al peldaño inicial y la lapicera traza una onda ondulada que sale hacia afuera, con un destello."
+  },
+  {
+   "id": "b6",
+   "parte": "desarrollo",
+   "texto": "Y cada metal tiene su color.",
+   "idea_visual": "Se dibuja una tabla de dos columnas: 'metal' y 'color', vacía."
+  },
+  {
+   "id": "b7",
+   "parte": "desarrollo",
+   "texto": "Estroncio, rojo. Bario, verde. Sodio, amarillo. Cobre, azul.",
+   "idea_visual": "La tabla se completa fila por fila: la lapicera escribe cada nombre y pinta un cuadradito del color al lado. El de cobre queda último, en azul."
+  },
+  {
+   "id": "b8",
+   "parte": "desarrollo",
+   "texto": "Pero el azul tiene un problema: el cielo al anochecer también es azul, y se pierde.",
+   "idea_visual": "Se dibuja un rectángulo de cielo con sombreado azul; un estallido azul adentro casi desaparece, apenas se distingue el contorno."
+  },
+  {
+   "id": "b9",
+   "parte": "desarrollo",
+   "texto": "Si lo hacés más brillante, se ve desteñido.",
+   "idea_visual": "El estallido se repasa más fuerte pero el relleno se aclara, como lavado; rótulo 'desteñido'."
+  },
+  {
+   "id": "b10",
+   "parte": "desarrollo",
+   "texto": "Un químico que lo estudia dice que tiene más de veinte versiones de azul, y solo una se acerca de verdad.",
+   "idea_visual": "Fila de muchos cuadraditos azules dibujados rápido (con el rótulo 'más de veinte'); todos se tachan menos uno, que se encierra en un círculo."
+  },
+  {
+   "id": "b11",
+   "parte": "cierre",
+   "texto": "Así que, si ves un azul bien intenso, es el color más difícil. ¿Cuál es tu favorito?",
+   "idea_visual": "Vuelta al estallido del principio: el gajo '¿azul?' se pinta de azul intenso y el resto con sus colores de la tabla. La lapicera escribe '¿tu favorito?'."
+  }
+ ],
+ "palabras": 125,
+ "duracion_estimada_s": 50,
+ "fuentes": [
+  "https://theconversation.com/red-white-but-rarely-blue-the-science-of-fireworks-colors-explained-119284",
+  "https://www.usgs.gov/media/images/what-minerals-produce-colors-fireworks"
+ ],
+ "caption": "Cada color de los fuegos artificiales es un metal distinto… y el azul es el que más cuesta. ¿Cuál es tu favorito?",
+ "hashtags": [
+  "#AñoNuevo",
+  "#fuegosartificiales",
+  "#ciencia",
+  "#quimica",
+  "#sabiasque"
+ ],
+ "creditos": [],
+ "verificacion": "- El calor de la combustión excita los electrones del elemento y al liberar esa energía emiten luz de una longitud de onda propia de cada elemento (= un color): The Conversation (verificado hoy). 'Subir un escalón' es una metáfora de nivel de energía, no un dato.\n- Estroncio = rojo, bario = verde, sodio = amarillo, cobre = azul: The Conversation (verificado hoy); el USGS tiene la infografía oficial de minerales y colores (la página dio timeout hoy; se apoya en el hallazgo de tendencias). Se ignora la nota de Northeastern que dice cobre = verde.\n- El azul es el color más difícil: The Conversation ('blue is the most difficult color to produce').\n- Se pierde contra el cielo al anochecer, que también es azul: The Conversation.\n- Si se lo hace más brillante para contrastar, se ve desteñido ('washed out'): The Conversation.\n- (No narrado) La fuente dice que hace falta un equilibrio justo entre el cobre y otros químicos. Se sacó lo de la 'temperatura justa' del resumen de la idea porque la fuente no lo dice.\n- El autor tiene más de veinte fórmulas de azul y encontró una que se acerca mucho al tono buscado: The Conversation (cita textual). Se dice 'versiones de azul' y 'solo una se acerca de verdad' como paráfrasis suave de 'one that comes very close to this elusive hue' y no se mencionan compuestos ni proporciones.\n- Seguridad: sin instrucciones de fabricación ni manipulación, sin fórmulas químicas; tono neutral, sin promover el uso de pirotecnia."
+}

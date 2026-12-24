@@ -1,0 +1,30 @@
+{
+  "veredicto": "SI",
+  "bloqueantes": [],
+  "menores": [
+    "Paleta fija: verde, amarillo y azul de la tabla (21-25 s) tienen el mismo rayado; el color lo dice solo el rótulo escrito al lado y la voz. Se entiende (cada cuadradito tiene su nombre), pero el rayado no aporta información; el azul 'intenso' del cierre sí se distingue por el rayado denso.",
+    "Cierre: 'amarillo' se escribe entre ~44,9 y 46,0 s, ya durante '¿Cuál es tu favorito?', y el '?' rojo termina ~46,0 s, casi junto con el fin de la voz (46,28 s). Llegan ~0,5 s tarde respecto de lo ideal, pero quedan 1,3 s de cuadro quieto con todo visible antes del final; no confunde.",
+    "Escena 'veinte' (34-40,7 s): el muñeco no tiene rótulo 'químico'; el cuadradito que se salva está vacío (sin rayado) y queda al lado del 'ideal' rayado, así que 'se acerca' se lee por la posición más que por el parecido.",
+    "Escena 'cielo' (31-34 s): 'más brillante' se muestra como estallido repasado más grueso con un hueco claro en el sombreado; es sutil y depende del rótulo 'desteñido'.",
+    "El estallido del cierre (40,7 s en adelante) tiene 4 rayos sin las chispas cortas del gancho; se reconoce igual como 'el del principio' gracias a los rótulos.",
+    "El archivo maestro de config (runs/2026-12-11-muestra-B9/output/b9-v2-sin-musica.mp4) no existe en disco; se comparó con la referencia aprobada de la skill (vendor/skill/assets/b9/approved-portrait-v30.mp4)."
+  ],
+  "no_verificado": [
+    "escucha a 1x (voz, dicción de Puck, efectos, que no haya música)",
+    "visionado a velocidad real: ritmo de lapicera y perceptibilidad de los 3 arrastres (revisados solo por cuadros)",
+    "b-delivery-completeness check de la skill: sigue pendiente porque exige escucha y visionado reales; no se completó con datos no observados",
+    "fuentes en línea no reabiertas hoy: datos cotejados con la nota de verificación de guion.json (The Conversation)"
+  ],
+  "compuertas_b9": {
+    "metodo": "hojas cada 0,5 s (0-47,5 s), cuadros sueltos en cortes (6,1 / 17,35 / 25,55 / 34,12 / 40,7 s), en los 3 arrastres y en el final; comparación con approved-portrait-v30.mp4; sin reproducción a 1x ni escucha",
+    "drawing_process": {"estado": "pass", "evidencia": "stroke-schedule-review.json: 431 trazos, pico simultáneo 1, 0 solapamientos; en las hojas se ve un solo frente de escritura que crece (letras a medio escribir: 'col', 'mel', 'escalói', 'b', 'sod', 'cielo', 'desteñ', 'azu', 'amari'); lienzo acumulativo dentro de cada escena. Ritmo a 1x: not_checked."},
+    "narration_and_picture": {"estado": "pass", "evidencia": "cada frase tiene dibujo: color=metal (3-4 s), calor/llamas (7,5-8,5), energía/electrón (10-11,5), escalón + subida (12,5-14,1), bajada + luz (14,7-17), tabla fila por fila sincronizada con cada metal (19-25,4), cielo/se pierde (25,5-31), desteñido (31-34), más de 20 / tachado / se salva uno (36-40,1), azul intenso + difícil + ? (41-46)."},
+    "composition_and_richness": {"estado": "pass", "evidencia": "causa-efecto completo en 'escalón' (llama → energía → electrón sube/baja → luz); la tabla y la fila de 21 cuadraditos agregan información; el final no se degrada a íconos sueltos. Menores de lectura anotados."},
+    "character_and_pen_shape": {"estado": "pass", "evidencia": "trazo, tipografía de lapicera y grosor coherentes de principio a fin y con V30; muñeco del químico con la misma gramática de cara simple."},
+    "contact_and_live_editing": {"estado": "pass", "evidencia": "3 arrastres reales con cursor y caja de selección, con posiciones intermedias visibles (13,85 s sobre la contrahuella; 14,9 s bajando; 39,7 s en tránsito) y suelta: electrón sube (13,63-14,13), baja (14,7-15,3), azul elegido llevado junto a 'ideal' (39,31-40,11). El químico apoya en el piso. Perceptibilidad a 1x: not_checked."},
+    "technical_and_preservation": {"estado": "pass", "evidencia": "1080x1920 (9:16), 24 fps, 47,58 s (<60); sin cuadros negros (blackdetect vacío), cortes limpios a lienzo blanco, último cuadro con el dibujo completo sin fundido; subtítulos grises de una línea dentro de márgenes (ancho máx 302,6/360 lógico), cubren toda la voz; audio pico -1,24 dBFS, flat factor 0 (sin recorte), -14,1 LUFS según render.json; silencio solo al final (46,33-47,57 s). Escucha: not_checked."}
+  },
+  "seguridad": "Sin instrucciones de fabricación ni manipulación de pirotecnia, sin fórmulas ni proporciones; tono neutral.",
+  "datos": "Estroncio=rojo, bario=verde, sodio=amarillo, cobre=azul; azul el más difícil; se pierde contra el cielo; más brillante se ve desteñido; más de 20 fórmulas y una que se acerca: coincide con lo verificado en guion.json (The Conversation). 'Escalón' presentado como comparación ('es como si').",
+  "resumen_para_el_usuario": "El video se entiende y está bien hecho: una sola lapicera, los dibujos acompañan cada frase y los datos coinciden con la fuente, sin nada peligroso. Como el estilo no tiene verde, amarillo ni azul, esos colores se muestran con rayado y el nombre escrito al lado; se entiende gracias al rótulo. Falta que lo mires y escuches a velocidad normal antes de publicar."
+}
