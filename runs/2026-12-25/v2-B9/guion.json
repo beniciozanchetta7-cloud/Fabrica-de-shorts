@@ -1,0 +1,97 @@
+{
+ "idea_elegida": "idea-2",
+ "por_que": "Idea asignada por el orquestador para el estilo B9. Es una curiosidad de ciencia simple y de temporada (noches de verano con bichitos de luz), y se arma muy bien con una sola lapicera: la receta luciferina + oxígeno = luz, la comparación de termómetros con una lamparita y una canilla de oxígeno que se abre y se cierra. No depende de colores. La historia de la Navidad prohibida (idea-1) queda para B7.",
+ "titulo": "Cómo prende la luz una luciérnaga (sin enchufe y casi sin calor)",
+ "narracion": "La luciérnaga tiene una lamparita que casi no se calienta. Y la prende con oxígeno. Al final de su cuerpo hay una sustancia, la luciferina. Se junta con oxígeno y una enzima, y suelta luz. Una lamparita común echa mucho calor. La luciérnaga hace luz fría: casi no pierde energía en calor. Si se calentara así, no sobreviviría. ¿Y cómo la prende y la apaga? El oxígeno le entra por tubitos cada vez más finos. Un gas que fabrica su cuerpo hace de canilla: abre el paso un instante. Con oxígeno, se prende. Sin oxígeno, se apaga. Muchas luciérnagas adultas usan un código de destellos propio de su especie para encontrar pareja. ¿Alguna vez contaste los destellos de un bichito de luz?",
+ "beats": [
+  {
+   "id": "b1",
+   "parte": "gancho",
+   "texto": "La luciérnaga tiene una lamparita que casi no se calienta. Y la prende con oxígeno.",
+   "idea_visual": "Título escrito a mano arriba. La lapicera dibuja una luciérnaga de perfil, simple, y encierra en un círculo la parte de atrás del cuerpo. Al lado escribe 'O₂' con una flecha hacia el círculo."
+  },
+  {
+   "id": "b2",
+   "parte": "desarrollo",
+   "texto": "Al final de su cuerpo hay una sustancia, la luciferina.",
+   "idea_visual": "Zoom al círculo: se convierte en un óvalo grande. Dentro del óvalo se escribe 'luciferina' y se dibujan puntitos."
+  },
+  {
+   "id": "b3",
+   "parte": "desarrollo",
+   "texto": "Se junta con oxígeno y una enzima, y suelta luz.",
+   "idea_visual": "Se arma la receta (se lee 'luciferina' en el óvalo) en una línea: 'luciferina + oxígeno' con una llave rotulada 'enzima' sobre la flecha, y del otro lado '= LUZ' con rayitas de destello."
+  },
+  {
+   "id": "b4",
+   "parte": "desarrollo",
+   "texto": "Una lamparita común echa mucho calor.",
+   "idea_visual": "A la izquierda se dibuja una lamparita vieja con ondas de calor y un termómetro alto."
+  },
+  {
+   "id": "b5",
+   "parte": "desarrollo",
+   "texto": "La luciérnaga hace luz fría: casi no pierde energía en calor.",
+   "idea_visual": "A la derecha, la luciérnaga con destello y un termómetro casi vacío. Rótulo 'luz fría'."
+  },
+  {
+   "id": "b6",
+   "parte": "desarrollo",
+   "texto": "Si se calentara así, no sobreviviría.",
+   "idea_visual": "Una flecha lleva una luciérnaga al termómetro alto y queda tachada con una cruz."
+  },
+  {
+   "id": "b7",
+   "parte": "desarrollo",
+   "texto": "¿Y cómo la prende y la apaga?",
+   "idea_visual": "Signo de pregunta grande; la luciérnaga vuelve al centro."
+  },
+  {
+   "id": "b8",
+   "parte": "desarrollo",
+   "texto": "El oxígeno le entra por tubitos cada vez más finos.",
+   "idea_visual": "Se dibujan tubitos que se ramifican y se afinan hasta llegar al óvalo del órgano de luz."
+  },
+  {
+   "id": "b9",
+   "parte": "desarrollo",
+   "texto": "Un gas que fabrica su cuerpo hace de canilla: abre el paso un instante.",
+   "idea_visual": "En el tubo final se dibuja una canilla. Se abre: flechas 'O₂' pasan y el órgano destella. Se cierra: el destello se borra con un tachón."
+  },
+  {
+   "id": "b10",
+   "parte": "desarrollo",
+   "texto": "Con oxígeno, se prende. Sin oxígeno, se apaga.",
+   "idea_visual": "Dos cuadritos uno al lado del otro: canilla abierta con destello / canilla cerrada sin luz."
+  },
+  {
+   "id": "b11",
+   "parte": "desarrollo",
+   "texto": "Muchas luciérnagas adultas usan un código de destellos propio de su especie para encontrar pareja.",
+   "idea_visual": "Dos luciérnagas adultas enfrentadas; entre ellas, una línea de puntos y rayas como código Morse que va y vuelve, con un corazón chico al final."
+  },
+  {
+   "id": "b12",
+   "parte": "cierre",
+   "texto": "¿Alguna vez contaste los destellos de un bichito de luz?",
+   "idea_visual": "Se vuelve a la luciérnaga del gancho; la lapicera agrega un signo de pregunta, marcas de conteo y un destello, y escribe 'bichito de luz'."
+  }
+ ],
+ "palabras": 122,
+ "duracion_estimada_s": 56,
+ "fuentes": [
+  "https://www.scientificamerican.com/article/how-and-why-do-fireflies/",
+  "https://www.nationalgeographic.com/animals/article/150724-fireflies-glow-bugs-summer-nation-science"
+ ],
+ "caption": "La luciérnaga tiene una lamparita que casi no se calienta y la prende con oxígeno. ¿Alguna vez contaste sus destellos?",
+ "hashtags": [
+  "#luciernagas",
+  "#bichitosdeluz",
+  "#verano",
+  "#ciencia",
+  "#sabiasque"
+ ],
+ "creditos": [],
+ "verificacion": "- La luz se produce por una reacción química en el órgano de luz del insecto (bioluminiscencia): Scientific American (releído hoy). National Geographic ubica la 'caja negra' en el abdomen; se dice 'parte de atrás del cuerpo'.\n- Luciferina + oxígeno + otros ingredientes, en presencia de la enzima luciferasa, producen luz: Scientific American y National Geographic (releídos hoy). Los otros ingredientes (calcio/magnesio, ATP) no se nombran porque las fuentes no coinciden en el metal; tampoco se nombra la luciferasa, se dice 'una enzima'.\n- Una lamparita produce mucho calor además de luz; la de la luciérnaga es 'luz fría', sin mucha energía perdida como calor: Scientific American. Se dice 'casi no se calienta' / 'casi no pierde energía en calor' / 'si se calentara así', sin porcentajes. El título dice 'casi sin calor' en vez de 'sin calentarse' para no afirmar más que la fuente.\n- Si el órgano se calentara como una lamparita, la luciérnaga no sobreviviría: Scientific American ('would not survive the experience').\n- El oxígeno entra desde afuera por tubos cada vez más chicos (traqueolas), porque los insectos no tienen pulmones: Scientific American.\n- Prende y apaga controlando la llegada de oxígeno: con oxígeno se prende, sin oxígeno se apaga: Scientific American.\n- Un gas (óxido nítrico) permite que el oxígeno llegue al órgano y, como se descompone muy rápido, el paso se vuelve a cerrar: Scientific American. Se dice 'por un instante' como paráfrasis; no se nombra el gas; 'canilla' es metáfora.\n- Muchos adultos tienen patrones de destellos propios de su especie y los usan para reconocerse y encontrar pareja: Scientific American ('As adults, many fireflies have flash patterns unique to their species'). Se dice 'muchas' y 'adultas' porque las larvas también brillan y algunas especies adultas no brillan.\n- 'Bichito de luz' es el nombre común rioplatense de la luciérnaga; no se nombran especies concretas.\n- (No narrado) Lo del electrón extra del oxígeno (estudio de 2015, National Geographic) se dejó afuera por complejo.",
+ "recorte_director": "2026-12-25: se sacó la frase de repaso 'Lamparita fría, canilla y mensaje en clave.' y 'por' en 'abre el paso por un instante' para que el video dure menos de 57 s (pedido del coordinador: regla < 60 s). No se pierde ningún dato verificado."
+}

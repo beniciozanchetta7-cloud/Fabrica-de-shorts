@@ -1,0 +1,75 @@
+{
+ "video": "v2-B9",
+ "estilo": "B9",
+ "titulo": "Cómo prende la luz una luciérnaga (sin enchufe y casi sin calor)",
+ "estado": "ok",
+ "motivo": "Corrección del bloqueante del revisor (43–46 s) hecha; lapicera única en pass; render y mezcla completos con para_render; final.mp4 cumple la entrega (1080x1920, 24 fps, 56.875 s < 60 s, -14.3 LUFS, pico -1.3 dBFS). Falta la escucha a 1x y la completitud de entrega B9 (revisor/usuario).",
+ "final_mp4": "runs/2026-12-25/v2-B9/output/final.mp4",
+ "duracion_s": 56.875,
+ "duracion_proyecto_s": 56.9,
+ "tamano_bytes": 2289517,
+ "sha256": "c63ece4565a3b2123952506798153bfab21ab78b6487e73cc710b7e198a2fa13",
+ "formato": {
+  "ancho": 1080,
+  "alto": 1920,
+  "fps": 24,
+  "frames": 1365,
+  "video": "h264 (High, yuv420p)",
+  "audio": "aac 48 kHz estéreo ~189k",
+  "musica": false
+ },
+ "sonoridad": {
+  "integrada_lufs": -14.3,
+  "pico_dbfs_ebur128": -1.3,
+  "lra_lu": 3.1
+ },
+ "voz": {
+  "nombre": "Will",
+  "proveedor": "elevenlabs",
+  "duracion_s": 56.007
+ },
+ "chequeos": [
+  {
+   "chequeo": "render_b9.py sheet qa/sheet-render.png",
+   "resultado": "pass",
+   "detalle": "hoja de 24 cuadros: todo dentro del lienzo, rótulos sin pisarse, subtítulos de una línea, final blanco"
+  },
+  {
+   "chequeo": "render_b9.py strokes + b9_check_stroke_schedule.py (skill)",
+   "resultado": "pass",
+   "detalle": "454 trazos, 6 escenas, pico simultáneo 1, 0 solapamientos",
+   "reporte": "qa/stroke-schedule-review.json"
+  },
+  {
+   "chequeo": "render_b9.py video",
+   "resultado": "pass",
+   "detalle": "output/v2-B9.picture.mp4, 1365 cuadros a 24 fps",
+   "log": "output/render.log"
+  },
+  {
+   "chequeo": "mix_b9.py (sin música)",
+   "resultado": "pass",
+   "detalle": "voz + 23 efectos CC0, loudnorm de dos pasadas; deja audio/mezcla.wav"
+  },
+  {
+   "chequeo": "ffprobe + ebur128 + decodificación completa",
+   "resultado": "pass",
+   "detalle": "1080x1920, 24 fps, h264+aac, 56.875 s; -14.3 LUFS, pico -1.3 dBFS; decodifica sin errores"
+  },
+  {
+   "chequeo": "cuadros 42.6–46 s del MP4 final (bloqueante del revisor)",
+   "resultado": "pass",
+   "detalle": "la compuerta se cierra, se borran las rayitas y la flecha de O₂ que pasaba, la nueva flecha termina en la compuerta, 'sin O₂ se apaga'; último cuadro blanco sin fundido",
+   "evidencia": "qa/cuadros-apagado-final.png"
+  },
+  {
+   "chequeo": "b-delivery-completeness (skill)",
+   "resultado": "pendiente",
+   "detalle": "falta la escucha/visionado a 1x; no se llenó nada sin verlo"
+  }
+ ],
+ "notas": [
+  "La voz y la duración no cambiaron respecto de la vuelta revisada.",
+  "Menores pendientes del revisor sin tocar: tilde de la í en subtítulos corrida (fuente compartida de la plantilla), mitad inferior vacía en las escenas de calor y código."
+ ]
+}

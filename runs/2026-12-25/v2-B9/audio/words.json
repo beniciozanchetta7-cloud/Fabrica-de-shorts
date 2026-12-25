@@ -1,0 +1,615 @@
+{
+  "words": [
+    {
+      "word": "La",
+      "start": 0.0,
+      "end": 0.139
+    },
+    {
+      "word": "luciérnaga",
+      "start": 0.186,
+      "end": 0.755
+    },
+    {
+      "word": "tiene",
+      "start": 0.813,
+      "end": 1.022
+    },
+    {
+      "word": "una",
+      "start": 1.045,
+      "end": 1.161
+    },
+    {
+      "word": "lamparita",
+      "start": 1.207,
+      "end": 1.695
+    },
+    {
+      "word": "que",
+      "start": 1.753,
+      "end": 1.834
+    },
+    {
+      "word": "casi",
+      "start": 1.916,
+      "end": 2.218
+    },
+    {
+      "word": "no",
+      "start": 2.287,
+      "end": 2.368
+    },
+    {
+      "word": "se",
+      "start": 2.415,
+      "end": 2.496
+    },
+    {
+      "word": "calienta.",
+      "start": 2.543,
+      "end": 3.355
+    },
+    {
+      "word": "Y",
+      "start": 4.052,
+      "end": 4.133
+    },
+    {
+      "word": "la",
+      "start": 4.249,
+      "end": 4.307
+    },
+    {
+      "word": "prende",
+      "start": 4.365,
+      "end": 4.609
+    },
+    {
+      "word": "con",
+      "start": 4.656,
+      "end": 4.76
+    },
+    {
+      "word": "oxígeno.",
+      "start": 4.807,
+      "end": 5.666
+    },
+    {
+      "word": "Al",
+      "start": 6.177,
+      "end": 6.293
+    },
+    {
+      "word": "final",
+      "start": 6.339,
+      "end": 6.56
+    },
+    {
+      "word": "de",
+      "start": 6.583,
+      "end": 6.629
+    },
+    {
+      "word": "su",
+      "start": 6.676,
+      "end": 6.757
+    },
+    {
+      "word": "cuerpo",
+      "start": 6.815,
+      "end": 7.163
+    },
+    {
+      "word": "hay",
+      "start": 7.221,
+      "end": 7.349
+    },
+    {
+      "word": "una",
+      "start": 7.396,
+      "end": 7.5
+    },
+    {
+      "word": "sustancia,",
+      "start": 7.546,
+      "end": 8.452
+    },
+    {
+      "word": "la",
+      "start": 8.835,
+      "end": 8.951
+    },
+    {
+      "word": "luciferina.",
+      "start": 9.009,
+      "end": 10.124
+    },
+    {
+      "word": "Se",
+      "start": 10.937,
+      "end": 11.076
+    },
+    {
+      "word": "junta",
+      "start": 11.122,
+      "end": 11.389
+    },
+    {
+      "word": "con",
+      "start": 11.436,
+      "end": 11.552
+    },
+    {
+      "word": "oxígeno",
+      "start": 11.598,
+      "end": 12.132
+    },
+    {
+      "word": "y",
+      "start": 12.19,
+      "end": 12.214
+    },
+    {
+      "word": "una",
+      "start": 12.26,
+      "end": 12.365
+    },
+    {
+      "word": "enzima,",
+      "start": 12.388,
+      "end": 13.05
+    },
+    {
+      "word": "y",
+      "start": 13.224,
+      "end": 13.305
+    },
+    {
+      "word": "suelta",
+      "start": 13.398,
+      "end": 13.769
+    },
+    {
+      "word": "luz.",
+      "start": 13.816,
+      "end": 14.373
+    },
+    {
+      "word": "Una",
+      "start": 15.325,
+      "end": 15.534
+    },
+    {
+      "word": "lamparita",
+      "start": 15.58,
+      "end": 16.033
+    },
+    {
+      "word": "común",
+      "start": 16.08,
+      "end": 16.44
+    },
+    {
+      "word": "echa",
+      "start": 16.498,
+      "end": 16.695
+    },
+    {
+      "word": "mucho",
+      "start": 16.765,
+      "end": 17.101
+    },
+    {
+      "word": "calor.",
+      "start": 17.148,
+      "end": 17.786
+    },
+    {
+      "word": "La",
+      "start": 18.39,
+      "end": 18.483
+    },
+    {
+      "word": "luciérnaga",
+      "start": 18.518,
+      "end": 19.168
+    },
+    {
+      "word": "hace",
+      "start": 19.203,
+      "end": 19.388
+    },
+    {
+      "word": "luz",
+      "start": 19.447,
+      "end": 19.656
+    },
+    {
+      "word": "fría:",
+      "start": 19.714,
+      "end": 20.399
+    },
+    {
+      "word": "casi",
+      "start": 20.909,
+      "end": 21.211
+    },
+    {
+      "word": "no",
+      "start": 21.293,
+      "end": 21.374
+    },
+    {
+      "word": "pierde",
+      "start": 21.432,
+      "end": 21.78
+    },
+    {
+      "word": "energía",
+      "start": 21.803,
+      "end": 22.314
+    },
+    {
+      "word": "en",
+      "start": 22.349,
+      "end": 22.419
+    },
+    {
+      "word": "calor.",
+      "start": 22.477,
+      "end": 23.127
+    },
+    {
+      "word": "Si",
+      "start": 23.823,
+      "end": 23.951
+    },
+    {
+      "word": "se",
+      "start": 24.009,
+      "end": 24.079
+    },
+    {
+      "word": "calentara",
+      "start": 24.114,
+      "end": 24.578
+    },
+    {
+      "word": "así,",
+      "start": 24.601,
+      "end": 25.286
+    },
+    {
+      "word": "no",
+      "start": 25.611,
+      "end": 25.739
+    },
+    {
+      "word": "sobreviviría.",
+      "start": 25.797,
+      "end": 26.865
+    },
+    {
+      "word": "¿Y",
+      "start": 27.562,
+      "end": 27.771
+    },
+    {
+      "word": "cómo",
+      "start": 27.887,
+      "end": 28.108
+    },
+    {
+      "word": "la",
+      "start": 28.154,
+      "end": 28.224
+    },
+    {
+      "word": "prende",
+      "start": 28.293,
+      "end": 28.7
+    },
+    {
+      "word": "y",
+      "start": 28.746,
+      "end": 28.781
+    },
+    {
+      "word": "la",
+      "start": 28.862,
+      "end": 28.932
+    },
+    {
+      "word": "apaga?",
+      "start": 28.955,
+      "end": 29.698
+    },
+    {
+      "word": "El",
+      "start": 30.302,
+      "end": 30.453
+    },
+    {
+      "word": "oxígeno",
+      "start": 30.511,
+      "end": 31.022
+    },
+    {
+      "word": "le",
+      "start": 31.068,
+      "end": 31.149
+    },
+    {
+      "word": "entra",
+      "start": 31.196,
+      "end": 31.451
+    },
+    {
+      "word": "por",
+      "start": 31.497,
+      "end": 31.625
+    },
+    {
+      "word": "tubitos",
+      "start": 31.695,
+      "end": 32.171
+    },
+    {
+      "word": "cada",
+      "start": 32.24,
+      "end": 32.461
+    },
+    {
+      "word": "vez",
+      "start": 32.519,
+      "end": 32.693
+    },
+    {
+      "word": "más",
+      "start": 32.774,
+      "end": 32.925
+    },
+    {
+      "word": "finos.",
+      "start": 32.995,
+      "end": 33.761
+    },
+    {
+      "word": "Un",
+      "start": 34.272,
+      "end": 34.446
+    },
+    {
+      "word": "gas",
+      "start": 34.504,
+      "end": 34.69
+    },
+    {
+      "word": "que",
+      "start": 34.748,
+      "end": 34.818
+    },
+    {
+      "word": "fabrica",
+      "start": 34.864,
+      "end": 35.224
+    },
+    {
+      "word": "su",
+      "start": 35.271,
+      "end": 35.363
+    },
+    {
+      "word": "cuerpo",
+      "start": 35.41,
+      "end": 35.828
+    },
+    {
+      "word": "hace",
+      "start": 35.886,
+      "end": 36.072
+    },
+    {
+      "word": "de",
+      "start": 36.118,
+      "end": 36.188
+    },
+    {
+      "word": "canilla:",
+      "start": 36.234,
+      "end": 37.198
+    },
+    {
+      "word": "abre",
+      "start": 37.801,
+      "end": 38.045
+    },
+    {
+      "word": "el",
+      "start": 38.069,
+      "end": 38.127
+    },
+    {
+      "word": "paso",
+      "start": 38.208,
+      "end": 38.568
+    },
+    {
+      "word": "un",
+      "start": 38.637,
+      "end": 38.707
+    },
+    {
+      "word": "instante.",
+      "start": 38.788,
+      "end": 39.613
+    },
+    {
+      "word": "Con",
+      "start": 40.309,
+      "end": 40.472
+    },
+    {
+      "word": "oxígeno,",
+      "start": 40.518,
+      "end": 41.308
+    },
+    {
+      "word": "se",
+      "start": 41.377,
+      "end": 41.493
+    },
+    {
+      "word": "prende.",
+      "start": 41.552,
+      "end": 42.236
+    },
+    {
+      "word": "Sin",
+      "start": 43.049,
+      "end": 43.27
+    },
+    {
+      "word": "oxígeno,",
+      "start": 43.328,
+      "end": 44.28
+    },
+    {
+      "word": "se",
+      "start": 44.454,
+      "end": 44.57
+    },
+    {
+      "word": "apaga.",
+      "start": 44.628,
+      "end": 45.452
+    },
+    {
+      "word": "Muchas",
+      "start": 46.265,
+      "end": 46.602
+    },
+    {
+      "word": "luciérnagas",
+      "start": 46.648,
+      "end": 47.252
+    },
+    {
+      "word": "adultas",
+      "start": 47.322,
+      "end": 47.832
+    },
+    {
+      "word": "usan",
+      "start": 47.902,
+      "end": 48.146
+    },
+    {
+      "word": "un",
+      "start": 48.204,
+      "end": 48.25
+    },
+    {
+      "word": "código",
+      "start": 48.331,
+      "end": 48.714
+    },
+    {
+      "word": "de",
+      "start": 48.761,
+      "end": 48.83
+    },
+    {
+      "word": "destellos",
+      "start": 48.877,
+      "end": 49.365
+    },
+    {
+      "word": "propio",
+      "start": 49.434,
+      "end": 49.783
+    },
+    {
+      "word": "de",
+      "start": 49.829,
+      "end": 49.899
+    },
+    {
+      "word": "su",
+      "start": 49.945,
+      "end": 50.026
+    },
+    {
+      "word": "especie",
+      "start": 50.061,
+      "end": 50.526
+    },
+    {
+      "word": "para",
+      "start": 50.572,
+      "end": 50.735
+    },
+    {
+      "word": "encontrar",
+      "start": 50.758,
+      "end": 51.234
+    },
+    {
+      "word": "pareja.",
+      "start": 51.303,
+      "end": 52.012
+    },
+    {
+      "word": "¿Alguna",
+      "start": 52.708,
+      "end": 53.184
+    },
+    {
+      "word": "vez",
+      "start": 53.219,
+      "end": 53.347
+    },
+    {
+      "word": "contaste",
+      "start": 53.393,
+      "end": 53.846
+    },
+    {
+      "word": "los",
+      "start": 53.881,
+      "end": 53.997
+    },
+    {
+      "word": "destellos",
+      "start": 54.032,
+      "end": 54.485
+    },
+    {
+      "word": "de",
+      "start": 54.519,
+      "end": 54.577
+    },
+    {
+      "word": "un",
+      "start": 54.659,
+      "end": 54.728
+    },
+    {
+      "word": "bichito",
+      "start": 54.775,
+      "end": 55.17
+    },
+    {
+      "word": "de",
+      "start": 55.228,
+      "end": 55.274
+    },
+    {
+      "word": "luz?",
+      "start": 55.32,
+      "end": 56.005
+    }
+  ],
+  "method": "elevenlabs with-timestamps (alineación por caracteres)"
+}

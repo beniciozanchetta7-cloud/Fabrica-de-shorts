@@ -1,0 +1,21 @@
+luciernaga: lapicera 0.00-9.98 (corte 10.536999999999999) ritmo x1.00
+receta: lapicera 10.54-14.77 (corte 15.075) ritmo x1.06
+calor: lapicera 15.07-26.10 (corte 27.262) ritmo x1.00
+canilla: lapicera 27.26-45.17 (corte 46.015) ritmo x1.00
+codigo: lapicera 46.02-51.38 (corte 51.803) ritmo x1.00
+cierre: lapicera 51.80-55.92 (corte 56.9) ritmo x1.00
+   AVISO rótulo tarde: receta/r-mas +0.37s
+   AVISO rótulo tarde: canilla/lbl-sin +0.35s
+   AVISO rótulo tarde: canilla/lbl-sin-o2 +0.37s
+   AVISO rótulo tarde: cierre/f-pregunta +0.43s
+luciernaga: lapicera 0.00-9.98 (corte 10.536999999999999) ritmo x1.00
+receta: lapicera 10.54-14.77 (corte 15.075) ritmo x1.06
+calor: lapicera 15.07-26.10 (corte 27.262) ritmo x1.00
+canilla: lapicera 27.26-45.17 (corte 46.015) ritmo x1.00
+codigo: lapicera 46.02-51.38 (corte 51.803) ritmo x1.00
+cierre: lapicera 51.80-55.92 (corte 56.9) ritmo x1.00
+   AVISO rótulo tarde: receta/r-mas +0.37s
+   AVISO rótulo tarde: canilla/lbl-sin +0.35s
+   AVISO rótulo tarde: canilla/lbl-sin-o2 +0.37s
+   AVISO rótulo tarde: cierre/f-pregunta +0.43s
+qa/preview.mp4

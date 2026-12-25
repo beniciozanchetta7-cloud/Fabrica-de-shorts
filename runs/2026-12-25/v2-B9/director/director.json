@@ -1,0 +1,415 @@
+{
+ "video": "v2",
+ "fecha": "2026-12-25",
+ "estilo": "B9",
+ "estado": "render_hecho",
+ "titulo": "Cómo prende la luz una luciérnaga (sin enchufe y casi sin calor)",
+ "por_que_estilo": "Asignado por el orquestador (contexto.json: v2 → B9, voz Will, idea-2). Encaja: es un 'cómo funciona' de ciencia que se explica dibujando con una sola lapicera: el farol de la cola, la receta luciferina + O₂ con la enzima como llave, la comparación de termómetros con una lamparita, los tubitos que se afinan y una canilla que se abre y se cierra arrastrándola (arrastres reales). No depende de colores (paleta B9 fija negro/rojo/gris).",
+ "formato": {
+  "ratio": "9:16",
+  "lienzo_logico": [
+   360,
+   640
+  ],
+  "escala": 3,
+  "salida": [
+   1080,
+   1920
+  ],
+  "fps": 24,
+  "duracion_s": 56.9,
+  "cuadros": 1365,
+  "fin_voz_s": 56.005,
+  "gramatica_visual": "sin cambios respecto de la plantilla B9 aprobada (motor de cola/arrastre/subtítulos igual al 24/12): una sola lapicera global por lienzo, Hershey futural con tildes propias, tinta negra/rojo/gris, subtítulo gris y=478 cap 13, ancho máx 320, UI de arrastre de la plantilla; cortes limpios, final en lienzo blanco completo sin fundido. Nada depende de colores: destello = rayitas rojas, calor = ondas rojas + termómetro lleno, apagado = tachón."
+ },
+ "escenas": [
+  {
+   "id": "luciernaga",
+   "inicio": 0.0,
+   "fin": 10.537,
+   "lapicera": [
+    -0.06,
+    9.98
+   ],
+   "ritmo": "x1.00",
+   "arrastres": [],
+   "voz": "La luciérnaga tiene una lamparita que casi no se calienta. Y la prende con oxígeno. Al final de su cuerpo hay una sustancia, la luciferina.",
+   "accion": "Título 'luciérnaga' (rótulo del personaje) en su palabra; luciérnaga de perfil apoyada en una rama (patas tocando); círculo rojo al farol de la cola + 'casi sin calor'; rayitas de destello en 'prende'; 'O₂' con flecha roja al farol en 'oxígeno'. Mismo lienzo: líneas de zoom grises del farol a un óvalo grande, puntitos (la sustancia) y 'luciferina' escrita adentro en su palabra.",
+   "borrados": []
+  },
+  {
+   "id": "receta",
+   "inicio": 10.537,
+   "fin": 15.075,
+   "lapicera": [
+    10.48,
+    14.77
+   ],
+   "ritmo": "x1.06",
+   "arrastres": [],
+   "voz": "Se junta con oxígeno y una enzima, y suelta luz.",
+   "accion": "Receta vertical: óvalo con 'luciferina', '+', 'O₂' grande, flecha hacia abajo con una llave rotulada 'enzima' al costado, '= LUZ' en rojo con rayos de destello en 'luz'.",
+   "borrados": []
+  },
+  {
+   "id": "calor",
+   "inicio": 15.075,
+   "fin": 27.262,
+   "lapicera": [
+    15.02,
+    26.1
+   ],
+   "ritmo": "x1.00",
+   "arrastres": [
+    {
+     "gid": "luc2",
+     "also": [
+      "rama2",
+      "brillo2"
+     ],
+     "t0": 24.114,
+     "t1": 24.714,
+     "dx": -110,
+     "dy": 165
+    }
+   ],
+   "voz": "Una lamparita común echa mucho calor. La luciérnaga hace luz fría: casi no pierde energía en calor. Si se calentara así, no sobreviviría.",
+   "accion": "Izquierda: lamparita común (vidrio, rosca, filamento) + 'lamparita', ondas de calor rojas y termómetro que se llena en rojo hasta arriba en 'calor'. Derecha: luciérnaga (más grande, escala 0.58) en su rama con destello y 'luz fría' arriba (en su palabra; fuera del recorrido del arrastre) y termómetro casi vacío. ARRASTRE: flecha roja y la luciérnaga (con rama y destello) se selecciona y se lleva junto a la lamparita/termómetro caliente en 'calentara'; ondas de calor encima y cruz roja en 'no sobreviviría'.",
+   "borrados": []
+  },
+  {
+   "id": "canilla",
+   "inicio": 27.262,
+   "fin": 46.015,
+   "lapicera": [
+    27.2,
+    45.17
+   ],
+   "ritmo": "x1.00",
+   "arrastres": [
+    {
+     "gid": "canilla",
+     "also": [
+      "lbl-canilla"
+     ],
+     "t0": 37.801,
+     "t1": 38.301,
+     "dx": 0,
+     "dy": -22
+    },
+    {
+     "gid": "canilla",
+     "also": [
+      "lbl-canilla"
+     ],
+     "t0": 42.549,
+     "t1": 43.049,
+     "dx": 0,
+     "dy": 22
+    }
+   ],
+   "voz": "¿Y cómo la prende y la apaga? El oxígeno le entra por tubitos cada vez más finos. Un gas que fabrica su cuerpo hace de canilla: abre el paso un instante. Con oxígeno, se prende. Sin oxígeno, se apaga.",
+   "accion": "Luciérnaga al centro arriba con '?' rojo grande; zoom al órgano de luz (óvalo); 'O₂' entra por un tubo doble que se ramifica en tubitos cada vez más finos (3 grosores, en 'tubitos' / 'cada vez' / 'más finos') hasta el óvalo + 'tubitos'; puntitos grises + 'gas'; canilla (compuerta con manija) cerrada en el tubo + 'canilla'. ARRASTRE 1 ('abre'): la compuerta sube y deja el paso libre; flecha roja de O₂ pasa y el órgano destella ('instante'). 'con O₂ se prende' en 'Con oxígeno'. ARRASTRE 2 (justo antes de 'Sin'): la compuerta baja y cierra; BORRADO acotado tipo deshacer (lapicera quieta, 0.32 s): se retiran las rayitas de luz y la flecha de O₂ que pasaba; 'sin O₂', flecha de O₂ nueva que llega solo hasta la compuerta cerrada (el oxígeno espera) y 'se apaga': el órgano queda sin rayitas. Rótulos 'con O₂ se prende'/'sin O₂ se apaga' corridos a x 150–290 (lejos de los botones de TikTok).",
+   "borrados": [
+    {
+     "name": "apagar",
+     "gids": [
+      "o2-pasa",
+      "destello"
+     ],
+     "t0": 43.149,
+     "t1": 43.469
+    }
+   ]
+  },
+  {
+   "id": "codigo",
+   "inicio": 46.015,
+   "fin": 51.803,
+   "lapicera": [
+    45.96,
+    51.38
+   ],
+   "ritmo": "x1.00",
+   "arrastres": [],
+   "voz": "Muchas luciérnagas adultas usan un código de destellos propio de su especie para encontrar pareja.",
+   "accion": "Rama larga con dos luciérnagas adultas enfrentadas; 'código' en rojo en su palabra; fila de puntos y rayas rojas que va (→) y otra que vuelve (←) entre ellas: los destellos en clave; 'su especie' en su palabra; corazón rojo en 'pareja'.",
+   "borrados": []
+  },
+  {
+   "id": "cierre",
+   "inicio": 51.803,
+   "fin": 56.9,
+   "lapicera": [
+    51.74,
+    55.92
+   ],
+   "ritmo": "x1.00",
+   "arrastres": [],
+   "voz": "¿Alguna vez contaste los destellos de un bichito de luz?",
+   "accion": "Luciérnaga grande nueva en su rama; '?' rojo en '¿Alguna'; marcas de conteo (IIII tachado) en 'contaste'; destello en la cola en 'destellos'; título 'bichito de luz' en su palabra. Final en lienzo blanco completo, sin fundido.",
+   "borrados": []
+  }
+ ],
+ "arrastres_editor": "3 arrastres reales con significado: la luciérnaga (con su rama y destello) se lleva junto a la lamparita/termómetro caliente en 'Si se calentara así' (y después se tacha); la compuerta de la canilla sube en 'abre el paso' (pasa el O₂, destella) y baja justo antes de 'Sin oxígeno' (se tacha el destello). Selección, cursor y soltar visibles; la lapicera se detiene durante cada operación; ventanas de UI sin superponerse.",
+ "rotulos": {
+  "regla": "Lección del 24/12: cada rótulo empieza con su palabra. render_b9.py mide el atraso (inicio del primer trazo − palabra) y avisa si pasa 0.35 s; queda en qa/strokes.json → 'rotulos'.",
+  "atraso_max_s": 0.541,
+  "mayores_a_0_3": [
+   {
+    "scene": "receta",
+    "gid": "r-mas",
+    "palabra": 11.436,
+    "empieza": 11.803,
+    "atraso": 0.367
+   },
+   {
+    "scene": "receta",
+    "gid": "r-o2",
+    "palabra": 11.598,
+    "empieza": 11.921,
+    "atraso": 0.323
+   },
+   {
+    "scene": "calor",
+    "gid": "lbl-lamparita",
+    "palabra": 15.58,
+    "empieza": 15.927,
+    "atraso": 0.347
+   },
+   {
+    "scene": "canilla",
+    "gid": "lbl-sin",
+    "palabra": 43.049,
+    "empieza": 43.569,
+    "atraso": 0.52
+   },
+   {
+    "scene": "canilla",
+    "gid": "lbl-sin-o2",
+    "palabra": 43.328,
+    "empieza": 43.869,
+    "atraso": 0.541
+   },
+   {
+    "scene": "cierre",
+    "gid": "f-pregunta",
+    "palabra": 52.658,
+    "empieza": 53.091,
+    "atraso": 0.433
+   }
+  ],
+  "personajes_rotulados": "'luciérnaga' (título del gancho, en su palabra), 'lamparita' (en su palabra), órgano: 'luciferina'/'canilla'/'tubitos'/'gas'; cierre: 'bichito de luz' en su palabra."
+ },
+ "cambios_respecto_del_guion": [
+  "b1: la lapicera dibuja primero el título y la luciérnaga; el círculo del farol llega en 'no se calienta' con 'casi sin calor' (no en 'lamparita': la luciérnaga se está dibujando en esa palabra).",
+  "b3: se sacó el rótulo 'oxígeno' junto a O₂ (no entraba sin atrasar los otros); lo dice la voz y el subtítulo.",
+  "b5: sin rótulo 'luciérnaga' en la escena de termómetros (ya rotulada en el gancho); entra 'luz fría' en su palabra.",
+  "b6: la 'flecha que lleva la luciérnaga' es una flecha + un arrastre real del editor.",
+  "b9+b10: en vez de dos cuadritos nuevos, el mismo lienzo de la canilla sigue: 'con O₂ se prende' con la compuerta abierta, y la compuerta se arrastra a cerrado + tachón + 'sin O₂ se apaga' (acumulación y segundo arrastre con significado).",
+  "b11: sin título 'luciérnagas adultas' (no entraba en 6 s); rótulos 'código' y 'su especie' en sus palabras; los puntos y rayas rojos son los destellos.",
+  "b12: el cierre es solo la pregunta (se sacó el repaso): luciérnaga, '?', marcas de conteo en 'contaste', destello en 'destellos' y 'bichito de luz' en su palabra."
+ ],
+ "subtitulos": {
+  "cantidad": 27,
+  "una_linea": true,
+  "ancho_max_logico": 298.9,
+  "limite": 320,
+  "alineados_a": "audio/words.json (build_caps verifica igualdad palabra por palabra)",
+  "fin_ultimo_s": 56.455
+ },
+ "voz": {
+  "nombre": "Will",
+  "proveedor": "elevenlabs",
+  "modelo": "eleven_multilingual_v2",
+  "voice_id": "bIHbv24MWmeRgasZH58o",
+  "duracion_s": 56.007,
+  "archivo": "audio/narration.wav",
+  "alineacion": "elevenlabs with-timestamps (alineación por caracteres); 122/122 palabras",
+  "eleccion": "Asignada por contexto.json y el pedido (Will). Dos llamadas a tools/voz.py --voz Will, ambas sin fallos: la 1ª (60.19 s, guardada en audio-v1-61s/) quedó descartada porque el video pasaba de 60 s; la 2ª, con el guion recortado por pedido del coordinador, es audio/ (56.01 s). voz.py escribió su historial en copias del scratchpad; en runs/historial-voces.json hay una sola entrada {voz: Will, salida: runs/2026-12-25/v2-B9/audio} (misma carpeta para las dos tomas), agregada bajo flock sin pisar al director B7.",
+  "credito": "Narración: voz \"Will\" de ElevenLabs (eleven_multilingual_v2), generada para este video"
+ },
+ "musica": {
+  "estado": "user_waived",
+  "evidencia": "docs/evidencia/usuario-sin-musica.md",
+  "sha256_evidencia": "6d89135333294aa97e21c9dfb1ba2c2e541a5c072036ac53d276c6eeb9bea3a6",
+  "nota": "mix_b9.py no acepta pista de música"
+ },
+ "efectos": {
+  "origen": "Biblioteca de la skill ya exportada, copiada de runs/2026-12-24/v2-B9/sfx/biblioteca a sfx/biblioteca/ (CREDITS.md, audio-selection.json, evidencia y licencias)",
+  "licencia": "CC0-1.0 (Kenney Interface Sounds; atribución no requerida)",
+  "eventos": [
+   {
+    "evento": "marca-lamparita",
+    "t": 2.547,
+    "archivo": "pluck_001.ogg",
+    "db": -17
+   },
+   {
+    "evento": "brillo",
+    "t": 4.265,
+    "archivo": "glass_002.ogg",
+    "db": -18
+   },
+   {
+    "evento": "r-destello",
+    "t": 14.099,
+    "archivo": "glass_002.ogg",
+    "db": -17
+   },
+   {
+    "evento": "ondas",
+    "t": 17.042,
+    "archivo": "click_002.ogg",
+    "db": -19
+   },
+   {
+    "evento": "fill-alto",
+    "t": 18.086,
+    "archivo": "click_002.ogg",
+    "db": -18
+   },
+   {
+    "evento": "brillo2",
+    "t": 19.669,
+    "archivo": "glass_002.ogg",
+    "db": -19
+   },
+   {
+    "evento": "grab-luc2",
+    "t": 24.114,
+    "archivo": "click_002.ogg",
+    "db": -14
+   },
+   {
+    "evento": "drop-luc2",
+    "t": 24.714,
+    "archivo": "drop_002.ogg",
+    "db": -13
+   },
+   {
+    "evento": "tachar-x",
+    "t": 25.697,
+    "archivo": "pluck_001.ogg",
+    "db": -16
+   },
+   {
+    "evento": "pregunta",
+    "t": 28.433,
+    "archivo": "pluck_001.ogg",
+    "db": -18
+   },
+   {
+    "evento": "grab-canilla",
+    "t": 37.801,
+    "archivo": "click_002.ogg",
+    "db": -14
+   },
+   {
+    "evento": "drop-canilla",
+    "t": 38.301,
+    "archivo": "drop_002.ogg",
+    "db": -13
+   },
+   {
+    "evento": "o2-pasa",
+    "t": 38.651,
+    "archivo": "click_002.ogg",
+    "db": -18
+   },
+   {
+    "evento": "destello",
+    "t": 38.95,
+    "archivo": "glass_002.ogg",
+    "db": -17
+   },
+   {
+    "evento": "grab-canilla",
+    "t": 42.549,
+    "archivo": "click_002.ogg",
+    "db": -14
+   },
+   {
+    "evento": "drop-canilla",
+    "t": 43.049,
+    "archivo": "drop_002.ogg",
+    "db": -13
+   },
+   {
+    "evento": "borrar-apagar",
+    "t": 43.149,
+    "archivo": "pluck_001.ogg",
+    "db": -17
+   },
+   {
+    "evento": "o2-espera",
+    "t": 44.046,
+    "archivo": "click_002.ogg",
+    "db": -19
+   },
+   {
+    "evento": "fila-ida",
+    "t": 49.075,
+    "archivo": "click_002.ogg",
+    "db": -19
+   },
+   {
+    "evento": "fila-vuelta",
+    "t": 49.566,
+    "archivo": "click_002.ogg",
+    "db": -19
+   },
+   {
+    "evento": "corazon",
+    "t": 51.153,
+    "archivo": "confirmation_001.ogg",
+    "db": -19
+   },
+   {
+    "evento": "f-pregunta",
+    "t": 53.091,
+    "archivo": "confirmation_001.ogg",
+    "db": -19
+   },
+   {
+    "evento": "f-destellos",
+    "t": 54.032,
+    "archivo": "glass_002.ogg",
+    "db": -18
+   }
+  ]
+ },
+ "creditos_texto": "Voz: Will (ElevenLabs). Efectos: Kenney (kenney.nl), CC0.",
+ "imagenes_generadas": "ninguna",
+ "fuentes_guion": [
+  "https://www.scientificamerican.com/article/how-and-why-do-fireflies/",
+  "https://www.nationalgeographic.com/animals/article/150724-fireflies-glow-bugs-summer-nation-science"
+ ],
+ "codigo": {
+  "carpeta": "director/",
+  "copiado_de": "runs/2026-12-24/v2-B9/director (motor = plantillas/B9; lib sin cambios)",
+  "cambios": [
+   "render_b9.py: DUR 56.9, 6 escenas/textos/tiempos y 27 subtítulos nuevos; helpers nuevos firefly(), glow(), ring_rays(), bulb(), thermo(), key(), heart(), code_row(), box(), o2_strokes() con las mismas primitivas; Scene.o2 para escribir O₂; cortes de escena derivados de words.json",
+   "render_b9.py: semillas del temblor de letra con zlib.crc32 en vez de hash() (determinista entre procesos: el ledger, la mezcla y el video calculan los mismos tiempos)",
+   "render_b9.py: report_labels() mide el atraso de cada rótulo y lo guarda en el ledger ('rotulos')",
+   "mix_b9.py: el del 24/12 (loudnorm de dos pasadas, sin música) con eventos de efectos nuevos",
+   "render_b9.py: Scene.erase + erase_keep(): borrado acotado tipo deshacer (los trazos se retiran del último al primero; la lapicera no escribe durante el borrado; queda en qa/strokes.json → 'borrados'); mix_b9.py: efecto pluck al borrar y click en 'o2-espera' (se sacó 'tachon')"
+  ],
+  "lib": "HersheyFonts sin cambios"
+ },
+ "para_render": [
+  "cd /home/user/Fabrica-de-shorts/runs/2026-12-25/v2-B9 && mkdir -p output",
+  "nice -n 10 python3 director/render_b9.py sheet qa/sheet-render.png",
+  "python3 director/render_b9.py strokes qa/strokes.json && python3 ../../../vendor/skill/scripts/b9_check_stroke_schedule.py $PWD/qa/strokes.json --report $PWD/qa/stroke-schedule-review.json",
+  "nice -n 10 python3 director/render_b9.py video output/v2-B9.picture.mp4",
+  "nice -n 10 python3 director/mix_b9.py output/v2-B9.picture.mp4 output/final.mp4   # sin música; deja audio/mezcla.wav"
+ ],
+ "qa_director": "Chequeo de una lapicera (b9_check_stroke_schedule.py): pass, 454 trazos, 6 escenas, pico 1, 0 solapamientos. Render final y mezcla hechos con para_render: output/final.mp4. Cuadros 42.6–46 s del MP4 final revisados (qa/cuadros-apagado-final.png): canilla cerrada, flecha de O₂ que llega solo hasta la compuerta, órgano sin rayitas, 'sin O₂ se apaga'. Rótulos: atraso máximo 0.54 s ('sin' después del cierre y el borrado). No se hizo escucha a 1x ni las revisiones formales.",
+ "pendiente": [
+  "Render final y mezcla (agente de render) con los comandos de para_render; qa/preview.mp4 es solo prueba del director",
+  "Revisión a velocidad real con sonido; revisión B9 de 6 compuertas (plantilla de la skill) y b-delivery-completeness con música user_waived",
+  "Menores: el rótulo 'casi sin calor' del gancho llega en 'no se calienta', no en 'lamparita'; b9/b10 se resolvieron en el mismo lienzo de la canilla (abrir/cerrar arrastrando) en vez de dos cuadritos nuevos; la compuerta se cierra 0.5 s antes de 'Sin'; el cierre ya no tiene el repaso de 3 rótulos (se recortó de la voz)."
+ ],
+ "recorte": "Pedido del coordinador (regla < 60 s): se sacó la frase de repaso 'Lamparita fría, canilla y mensaje en clave.' y 'por' en 'abre el paso por un instante'. guion.json (campo recorte_director) y narracion.txt actualizados; voz regenerada una vez; sin acelerar la voz. Todos los cortes de escena salen ahora de los tiempos de las palabras (C1..C5), no de números fijos.",
+ "correccion_revisor_v1": "qa/revisor.json (NO): entre 43 y 46 s la flecha de O₂ seguía cruzando la canilla cerrada y el tachón en zigzag parecía un destello más fuerte. Arreglo: se sacó el tachón; al cerrar hay un borrado acotado (Scene.erase, tipo deshacer, con la lapicera detenida) de las rayitas y de la flecha, y se dibuja una flecha de O₂ que termina en la compuerta. Órgano corrido 8 px a la izquierda, rayitas más cortas y rótulos a la izquierda (margen derecho ≥ 50 px lógicos). Voz y duración sin cambios (56.9 s). Revisado en cuadros del MP4 final: qa/cuadros-apagado-final.png (42.6–46 s y último cuadro)."
+}

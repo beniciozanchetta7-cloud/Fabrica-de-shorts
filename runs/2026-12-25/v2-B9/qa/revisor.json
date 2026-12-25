@@ -1,0 +1,30 @@
+{
+  "veredicto": "SI",
+  "bloqueantes": [],
+  "menores": [
+    "Bloqueante anterior corregido (revisado en el final.mp4 rehecho, 42,9–46 s): al cerrar la canilla se deshacen las rayitas de luz, la flecha de O₂ nueva llega solo hasta la compuerta cerrada y el órgano queda sin luz con 'sin O₂ se apaga'. Se lee bien el contraste prendido/apagado sin depender de colores.",
+    "Durante ~0,1–0,3 s después de soltar la compuerta (≈43,4 s) la flecha larga vieja todavía cruza la canilla antes de ser reemplazada por la corta; casi imperceptible a 1x.",
+    "Rótulos 'sin' / 'sin O₂ se apaga' llegan ~0,6 s después de su palabra (el subtítulo ya lo dice); los demás rótulos con atraso ≤0,43 s.",
+    "'con O₂ se prende' ahora a ~85 px del borde derecho (antes ~30 px); sigue cerca de la columna de botones de TikTok pero ya no pegado al borde.",
+    "Escena calor (15–27 s): la luciérnaga es chica pero se entiende (patas en la rama, antenas, destello); el arrastre la deja debajo de la lamparita/termómetro caliente, con flecha, ondas de calor y cruz: se lee 'si se calentara así, no sobreviviría'.",
+    "Los 3 arrastres (24,1 s luciérnaga; 37,8 s abrir y 42,5 s cerrar canilla) tienen selección, cursor, movimiento y suelta visibles, con sentido.",
+    "Mitad inferior del lienzo vacía en las escenas calor y código; la tilde de la 'í' de los subtítulos queda corrida a la derecha.",
+    "Cierre (51,8–56,9 s): solo la pregunta, con luciérnaga, '?', marcas de conteo, destello y 'bichito de luz'; tiene acción en cada palabra y no queda pobre.",
+    "Comparado con la muestra V30 (vendor/skill/assets/b9/approved-portrait-v30.mp4; el 'maestro' de config/estilos-habilitados.json no existe en disco): misma gramática de una lapicera, trazo y subtítulos; nivel similar."
+  ],
+  "no_verificado": [
+    "escucha a 1x (voz, efectos, que no haya música, sincronía audible)",
+    "ritmo de la lapicera y de los arrastres a velocidad real (revisado con cuadros cada 0,5 s y cuadros sueltos)",
+    "revisión B9 formal de 6 compuertas y b-delivery-completeness check (requieren visionado/escucha a 1x)",
+    "relectura de las fuentes web (se contrastó con la verificación escrita en guion.json)"
+  ],
+  "verificado": [
+    "9:16 1080x1920, 24 fps, h264+aac, 56,875 s (<60 s)",
+    "-14,3 LUFS integrada, pico -1,3 dBFS (sin saturar); sin silencios largos ni cuadros negros",
+    "Cortes limpios; final en lienzo blanco sin fundido",
+    "Subtítulos de una línea, legibles, dentro de márgenes y a tiempo",
+    "Datos narrados coinciden con la verificación del guion",
+    "Resto del video (0–42 s y 46–57 s) sin cambios respecto de la revisión anterior"
+  ],
+  "resumen_para_el_usuario": "El video está listo: se entiende cómo la luciérnaga hace luz y la prende y apaga, y el momento de 'sin oxígeno, se apaga' ya se ve bien. Quedan detalles chicos (algunos rótulos llegan medio segundo tarde). Falta que lo mires y escuches vos a velocidad normal en el portal."
+}

@@ -1,0 +1,3414 @@
+{
+ "strokes": [
+  {
+   "scene": "luciernaga",
+   "id": "luciernaga-000",
+   "gid": "titulo",
+   "start": -0.06,
+   "end": -0.025
+  },
+  {
+   "scene": "luciernaga",
+   "id": "luciernaga-001",
+   "gid": "titulo",
+   "start": 0.0,
+   "end": 0.035
+  },
+  {
+   "scene": "luciernaga",
+   "id": "luciernaga-002",
+   "gid": "titulo",
+   "start": 0.06,
+   "end": 0.095
+  },
+  {
+   "scene": "luciernaga",
+   "id": "luciernaga-003",
+   "gid": "titulo",
+   "start": 0.12,
+   "end": 0.1639
+  },
+  {
+   "scene": "luciernaga",
+   "id": "luciernaga-004",
+   "gid": "titulo",
+   "start": 0.1889,
+   "end": 0.2239
+  },
+  {
+   "scene": "luciernaga",
+   "id": "luciernaga-005",
+   "gid": "titulo",
+   "start": 0.2489,
+   "end": 0.2839
+  },
+  {
+   "scene": "luciernaga",
+   "id": "luciernaga-006",
+   "gid": "titulo",
+   "start": 0.3089,
+   "end": 0.3715
+  },
+  {
+   "scene": "luciernaga",
+   "id": "luciernaga-007",
+   "gid": "titulo",
+   "start": 0.3965,
+   "end": 0.4315
+  },
+  {
+   "scene": "luciernaga",
+   "id": "luciernaga-008",
+   "gid": "titulo",
+   "start": 0.4565,
+   "end": 0.4915
+  },
+  {
+   "scene": "luciernaga",
+   "id": "luciernaga-009",
+   "gid": "titulo",
+   "start": 0.5165,
+   "end": 0.5515
+  },
+  {
+   "scene": "luciernaga",
+   "id": "luciernaga-010",
+   "gid": "titulo",
+   "start": 0.5765,
+   "end": 0.6115
+  },
+  {
+   "scene": "luciernaga",
+   "id": "luciernaga-011",
+   "gid": "titulo",
+   "start": 0.6365,
+   "end": 0.6715
+  },
+  {
+   "scene": "luciernaga",
+   "id": "luciernaga-012",
+   "gid": "titulo",
+   "start": 0.6965,
+   "end": 0.7315
+  },
+  {
+   "scene": "luciernaga",
+   "id": "luciernaga-013",
+   "gid": "titulo",
+   "start": 0.7565,
+   "end": 0.8004
+  },
+  {
+   "scene": "luciernaga",
+   "id": "luciernaga-014",
+   "gid": "titulo",
+   "start": 0.8254,
+   "end": 0.8608
+  },
+  {
+   "scene": "luciernaga",
+   "id": "luciernaga-015",
+   "gid": "titulo",
+   "start": 0.8858,
+   "end": 0.93
+  },
+  {
+   "scene": "luciernaga",
+   "id": "luciernaga-016",
+   "gid": "titulo",
+   "start": 0.955,
+   "end": 0.99
+  },
+  {
+   "scene": "luciernaga",
+   "id": "luciernaga-017",
+   "gid": "titulo",
+   "start": 1.015,
+   "end": 1.059
+  },
+  {
+   "scene": "luciernaga",
+   "id": "luciernaga-018",
+   "gid": "rama",
+   "start": 1.119,
+   "end": 1.2431
+  },
+  {
+   "scene": "luciernaga",
+   "id": "luciernaga-019",
+   "gid": "luciernaga",
+   "start": 1.3031,
+   "end": 1.4148
+  },
+  {
+   "scene": "luciernaga",
+   "id": "luciernaga-020",
+   "gid": "luciernaga",
+   "start": 1.4748,
+   "end": 1.5253
+  },
+  {
+   "scene": "luciernaga",
+   "id": "luciernaga-021",
+   "gid": "luciernaga",
+   "start": 1.5853,
+   "end": 1.6203
+  },
+  {
+   "scene": "luciernaga",
+   "id": "luciernaga-022",
+   "gid": "luciernaga",
+   "start": 1.6803,
+   "end": 1.7153
+  },
+  {
+   "scene": "luciernaga",
+   "id": "luciernaga-023",
+   "gid": "luciernaga",
+   "start": 1.7753,
+   "end": 1.8103
+  },
+  {
+   "scene": "luciernaga",
+   "id": "luciernaga-024",
+   "gid": "luciernaga",
+   "start": 1.8703,
+   "end": 1.9053
+  },
+  {
+   "scene": "luciernaga",
+   "id": "luciernaga-025",
+   "gid": "luciernaga",
+   "start": 1.9653,
+   "end": 2.0003
+  },
+  {
+   "scene": "luciernaga",
+   "id": "luciernaga-026",
+   "gid": "luciernaga",
+   "start": 2.0603,
+   "end": 2.1068
+  },
+  {
+   "scene": "luciernaga",
+   "id": "luciernaga-027",
+   "gid": "luciernaga",
+   "start": 2.1668,
+   "end": 2.2018
+  },
+  {
+   "scene": "luciernaga",
+   "id": "luciernaga-028",
+   "gid": "luciernaga",
+   "start": 2.2618,
+   "end": 2.2968
+  },
+  {
+   "scene": "luciernaga",
+   "id": "luciernaga-029",
+   "gid": "luciernaga",
+   "start": 2.3568,
+   "end": 2.3918
+  },
+  {
+   "scene": "luciernaga",
+   "id": "luciernaga-030",
+   "gid": "luciernaga",
+   "start": 2.4518,
+   "end": 2.4868
+  },
+  {
+   "scene": "luciernaga",
+   "id": "luciernaga-031",
+   "gid": "marca-lamparita",
+   "start": 2.5468,
+   "end": 2.7753
+  },
+  {
+   "scene": "luciernaga",
+   "id": "luciernaga-032",
+   "gid": "lbl-sincalor",
+   "start": 2.8003,
+   "end": 2.8353
+  },
+  {
+   "scene": "luciernaga",
+   "id": "luciernaga-033",
+   "gid": "lbl-sincalor",
+   "start": 2.8603,
+   "end": 2.8953
+  },
+  {
+   "scene": "luciernaga",
+   "id": "luciernaga-034",
+   "gid": "lbl-sincalor",
+   "start": 2.9203,
+   "end": 2.9553
+  },
+  {
+   "scene": "luciernaga",
+   "id": "luciernaga-035",
+   "gid": "lbl-sincalor",
+   "start": 2.9803,
+   "end": 3.0153
+  },
+  {
+   "scene": "luciernaga",
+   "id": "luciernaga-036",
+   "gid": "lbl-sincalor",
+   "start": 3.0403,
+   "end": 3.0753
+  },
+  {
+   "scene": "luciernaga",
+   "id": "luciernaga-037",
+   "gid": "lbl-sincalor",
+   "start": 3.1003,
+   "end": 3.1353
+  },
+  {
+   "scene": "luciernaga",
+   "id": "luciernaga-038",
+   "gid": "lbl-sincalor",
+   "start": 3.1603,
+   "end": 3.1953
+  },
+  {
+   "scene": "luciernaga",
+   "id": "luciernaga-039",
+   "gid": "lbl-sincalor",
+   "start": 3.2203,
+   "end": 3.2553
+  },
+  {
+   "scene": "luciernaga",
+   "id": "luciernaga-040",
+   "gid": "lbl-sincalor",
+   "start": 3.2803,
+   "end": 3.3153
+  },
+  {
+   "scene": "luciernaga",
+   "id": "luciernaga-041",
+   "gid": "lbl-sincalor",
+   "start": 3.3403,
+   "end": 3.3753
+  },
+  {
+   "scene": "luciernaga",
+   "id": "luciernaga-042",
+   "gid": "lbl-sincalor",
+   "start": 3.4003,
+   "end": 3.4353
+  },
+  {
+   "scene": "luciernaga",
+   "id": "luciernaga-043",
+   "gid": "lbl-sincalor",
+   "start": 3.4603,
+   "end": 3.4953
+  },
+  {
+   "scene": "luciernaga",
+   "id": "luciernaga-044",
+   "gid": "lbl-sincalor",
+   "start": 3.5203,
+   "end": 3.5553
+  },
+  {
+   "scene": "luciernaga",
+   "id": "luciernaga-045",
+   "gid": "lbl-sincalor",
+   "start": 3.5803,
+   "end": 3.6153
+  },
+  {
+   "scene": "luciernaga",
+   "id": "luciernaga-046",
+   "gid": "lbl-sincalor",
+   "start": 3.6403,
+   "end": 3.6753
+  },
+  {
+   "scene": "luciernaga",
+   "id": "luciernaga-047",
+   "gid": "lbl-sincalor",
+   "start": 3.7003,
+   "end": 3.7353
+  },
+  {
+   "scene": "luciernaga",
+   "id": "luciernaga-048",
+   "gid": "lbl-sincalor",
+   "start": 3.7603,
+   "end": 3.7953
+  },
+  {
+   "scene": "luciernaga",
+   "id": "luciernaga-049",
+   "gid": "lbl-sincalor",
+   "start": 3.8203,
+   "end": 3.8553
+  },
+  {
+   "scene": "luciernaga",
+   "id": "luciernaga-050",
+   "gid": "brillo",
+   "start": 4.265,
+   "end": 4.3
+  },
+  {
+   "scene": "luciernaga",
+   "id": "luciernaga-051",
+   "gid": "brillo",
+   "start": 4.36,
+   "end": 4.395
+  },
+  {
+   "scene": "luciernaga",
+   "id": "luciernaga-052",
+   "gid": "brillo",
+   "start": 4.455,
+   "end": 4.49
+  },
+  {
+   "scene": "luciernaga",
+   "id": "luciernaga-053",
+   "gid": "brillo",
+   "start": 4.55,
+   "end": 4.585
+  },
+  {
+   "scene": "luciernaga",
+   "id": "luciernaga-054",
+   "gid": "brillo",
+   "start": 4.645,
+   "end": 4.68
+  },
+  {
+   "scene": "luciernaga",
+   "id": "luciernaga-055",
+   "gid": "o2",
+   "start": 4.705,
+   "end": 4.8197
+  },
+  {
+   "scene": "luciernaga",
+   "id": "luciernaga-056",
+   "gid": "o2",
+   "start": 4.8447,
+   "end": 4.8997
+  },
+  {
+   "scene": "luciernaga",
+   "id": "luciernaga-057",
+   "gid": "flecha-o2",
+   "start": 5.007,
+   "end": 5.0736
+  },
+  {
+   "scene": "luciernaga",
+   "id": "luciernaga-058",
+   "gid": "flecha-o2",
+   "start": 5.1336,
+   "end": 5.1696
+  },
+  {
+   "scene": "luciernaga",
+   "id": "luciernaga-059",
+   "gid": "zoom",
+   "start": 6.177,
+   "end": 6.3067
+  },
+  {
+   "scene": "luciernaga",
+   "id": "luciernaga-060",
+   "gid": "zoom",
+   "start": 6.3667,
+   "end": 6.4492
+  },
+  {
+   "scene": "luciernaga",
+   "id": "luciernaga-061",
+   "gid": "ovalo",
+   "start": 6.5092,
+   "end": 7.2894
+  },
+  {
+   "scene": "luciernaga",
+   "id": "luciernaga-062",
+   "gid": "sustancia",
+   "start": 7.446,
+   "end": 7.4929
+  },
+  {
+   "scene": "luciernaga",
+   "id": "luciernaga-063",
+   "gid": "sustancia",
+   "start": 7.5529,
+   "end": 7.5999
+  },
+  {
+   "scene": "luciernaga",
+   "id": "luciernaga-064",
+   "gid": "sustancia",
+   "start": 7.6599,
+   "end": 7.7068
+  },
+  {
+   "scene": "luciernaga",
+   "id": "luciernaga-065",
+   "gid": "sustancia",
+   "start": 7.7668,
+   "end": 7.8136
+  },
+  {
+   "scene": "luciernaga",
+   "id": "luciernaga-066",
+   "gid": "sustancia",
+   "start": 7.8736,
+   "end": 7.9203
+  },
+  {
+   "scene": "luciernaga",
+   "id": "luciernaga-067",
+   "gid": "sustancia",
+   "start": 7.9803,
+   "end": 8.027
+  },
+  {
+   "scene": "luciernaga",
+   "id": "luciernaga-068",
+   "gid": "sustancia",
+   "start": 8.087,
+   "end": 8.1339
+  },
+  {
+   "scene": "luciernaga",
+   "id": "luciernaga-069",
+   "gid": "sustancia",
+   "start": 8.1939,
+   "end": 8.2408
+  },
+  {
+   "scene": "luciernaga",
+   "id": "luciernaga-070",
+   "gid": "sustancia",
+   "start": 8.3008,
+   "end": 8.3476
+  },
+  {
+   "scene": "luciernaga",
+   "id": "luciernaga-071",
+   "gid": "sustancia",
+   "start": 8.4076,
+   "end": 8.4545
+  },
+  {
+   "scene": "luciernaga",
+   "id": "luciernaga-072",
+   "gid": "sustancia",
+   "start": 8.5145,
+   "end": 8.5613
+  },
+  {
+   "scene": "luciernaga",
+   "id": "luciernaga-073",
+   "gid": "sustancia",
+   "start": 8.6213,
+   "end": 8.6682
+  },
+  {
+   "scene": "luciernaga",
+   "id": "luciernaga-074",
+   "gid": "sustancia",
+   "start": 8.7282,
+   "end": 8.7751
+  },
+  {
+   "scene": "luciernaga",
+   "id": "luciernaga-075",
+   "gid": "sustancia",
+   "start": 8.8351,
+   "end": 8.8819
+  },
+  {
+   "scene": "luciernaga",
+   "id": "luciernaga-076",
+   "gid": "lbl-luciferina",
+   "start": 8.909,
+   "end": 8.944
+  },
+  {
+   "scene": "luciernaga",
+   "id": "luciernaga-077",
+   "gid": "lbl-luciferina",
+   "start": 8.969,
+   "end": 9.0062
+  },
+  {
+   "scene": "luciernaga",
+   "id": "luciernaga-078",
+   "gid": "lbl-luciferina",
+   "start": 9.0312,
+   "end": 9.0662
+  },
+  {
+   "scene": "luciernaga",
+   "id": "luciernaga-079",
+   "gid": "lbl-luciferina",
+   "start": 9.0912,
+   "end": 9.1432
+  },
+  {
+   "scene": "luciernaga",
+   "id": "luciernaga-080",
+   "gid": "lbl-luciferina",
+   "start": 9.1682,
+   "end": 9.2032
+  },
+  {
+   "scene": "luciernaga",
+   "id": "luciernaga-081",
+   "gid": "lbl-luciferina",
+   "start": 9.2282,
+   "end": 9.2632
+  },
+  {
+   "scene": "luciernaga",
+   "id": "luciernaga-082",
+   "gid": "lbl-luciferina",
+   "start": 9.2882,
+   "end": 9.3249
+  },
+  {
+   "scene": "luciernaga",
+   "id": "luciernaga-083",
+   "gid": "lbl-luciferina",
+   "start": 9.3499,
+   "end": 9.3849
+  },
+  {
+   "scene": "luciernaga",
+   "id": "luciernaga-084",
+   "gid": "lbl-luciferina",
+   "start": 9.4099,
+   "end": 9.4839
+  },
+  {
+   "scene": "luciernaga",
+   "id": "luciernaga-085",
+   "gid": "lbl-luciferina",
+   "start": 9.5089,
+   "end": 9.5439
+  },
+  {
+   "scene": "luciernaga",
+   "id": "luciernaga-086",
+   "gid": "lbl-luciferina",
+   "start": 9.5689,
+   "end": 9.6039
+  },
+  {
+   "scene": "luciernaga",
+   "id": "luciernaga-087",
+   "gid": "lbl-luciferina",
+   "start": 9.6289,
+   "end": 9.6639
+  },
+  {
+   "scene": "luciernaga",
+   "id": "luciernaga-088",
+   "gid": "lbl-luciferina",
+   "start": 9.6889,
+   "end": 9.7239
+  },
+  {
+   "scene": "luciernaga",
+   "id": "luciernaga-089",
+   "gid": "lbl-luciferina",
+   "start": 9.7489,
+   "end": 9.7839
+  },
+  {
+   "scene": "luciernaga",
+   "id": "luciernaga-090",
+   "gid": "lbl-luciferina",
+   "start": 9.8089,
+   "end": 9.8462
+  },
+  {
+   "scene": "luciernaga",
+   "id": "luciernaga-091",
+   "gid": "lbl-luciferina",
+   "start": 9.8712,
+   "end": 9.9062
+  },
+  {
+   "scene": "luciernaga",
+   "id": "luciernaga-092",
+   "gid": "lbl-luciferina",
+   "start": 9.9312,
+   "end": 9.983
+  },
+  {
+   "scene": "receta",
+   "id": "receta-000",
+   "gid": "r-ovalo",
+   "start": 10.477,
+   "end": 10.782
+  },
+  {
+   "scene": "receta",
+   "id": "receta-001",
+   "gid": "r-luciferina",
+   "start": 10.8055,
+   "end": 10.8405
+  },
+  {
+   "scene": "receta",
+   "id": "receta-002",
+   "gid": "r-luciferina",
+   "start": 10.864,
+   "end": 10.899
+  },
+  {
+   "scene": "receta",
+   "id": "receta-003",
+   "gid": "r-luciferina",
+   "start": 10.9225,
+   "end": 10.9575
+  },
+  {
+   "scene": "receta",
+   "id": "receta-004",
+   "gid": "r-luciferina",
+   "start": 10.981,
+   "end": 11.016
+  },
+  {
+   "scene": "receta",
+   "id": "receta-005",
+   "gid": "r-luciferina",
+   "start": 11.0395,
+   "end": 11.0745
+  },
+  {
+   "scene": "receta",
+   "id": "receta-006",
+   "gid": "r-luciferina",
+   "start": 11.098,
+   "end": 11.133
+  },
+  {
+   "scene": "receta",
+   "id": "receta-007",
+   "gid": "r-luciferina",
+   "start": 11.1565,
+   "end": 11.1915
+  },
+  {
+   "scene": "receta",
+   "id": "receta-008",
+   "gid": "r-luciferina",
+   "start": 11.215,
+   "end": 11.25
+  },
+  {
+   "scene": "receta",
+   "id": "receta-009",
+   "gid": "r-luciferina",
+   "start": 11.2735,
+   "end": 11.3113
+  },
+  {
+   "scene": "receta",
+   "id": "receta-010",
+   "gid": "r-luciferina",
+   "start": 11.3348,
+   "end": 11.3698
+  },
+  {
+   "scene": "receta",
+   "id": "receta-011",
+   "gid": "r-luciferina",
+   "start": 11.3933,
+   "end": 11.4283
+  },
+  {
+   "scene": "receta",
+   "id": "receta-012",
+   "gid": "r-luciferina",
+   "start": 11.4518,
+   "end": 11.4868
+  },
+  {
+   "scene": "receta",
+   "id": "receta-013",
+   "gid": "r-luciferina",
+   "start": 11.5103,
+   "end": 11.5453
+  },
+  {
+   "scene": "receta",
+   "id": "receta-014",
+   "gid": "r-luciferina",
+   "start": 11.5688,
+   "end": 11.6038
+  },
+  {
+   "scene": "receta",
+   "id": "receta-015",
+   "gid": "r-luciferina",
+   "start": 11.6273,
+   "end": 11.6623
+  },
+  {
+   "scene": "receta",
+   "id": "receta-016",
+   "gid": "r-luciferina",
+   "start": 11.6858,
+   "end": 11.7208
+  },
+  {
+   "scene": "receta",
+   "id": "receta-017",
+   "gid": "r-luciferina",
+   "start": 11.7443,
+   "end": 11.7793
+  },
+  {
+   "scene": "receta",
+   "id": "receta-018",
+   "gid": "r-mas",
+   "start": 11.8028,
+   "end": 11.8384
+  },
+  {
+   "scene": "receta",
+   "id": "receta-019",
+   "gid": "r-mas",
+   "start": 11.8619,
+   "end": 11.8972
+  },
+  {
+   "scene": "receta",
+   "id": "receta-020",
+   "gid": "r-o2",
+   "start": 11.9207,
+   "end": 12.0709
+  },
+  {
+   "scene": "receta",
+   "id": "receta-021",
+   "gid": "r-o2",
+   "start": 12.0944,
+   "end": 12.1673
+  },
+  {
+   "scene": "receta",
+   "id": "receta-022",
+   "gid": "r-flecha",
+   "start": 12.2237,
+   "end": 12.3345
+  },
+  {
+   "scene": "receta",
+   "id": "receta-023",
+   "gid": "r-flecha",
+   "start": 12.3909,
+   "end": 12.4259
+  },
+  {
+   "scene": "receta",
+   "id": "receta-024",
+   "gid": "llave",
+   "start": 12.4823,
+   "end": 12.5531
+  },
+  {
+   "scene": "receta",
+   "id": "receta-025",
+   "gid": "llave",
+   "start": 12.6095,
+   "end": 12.6461
+  },
+  {
+   "scene": "receta",
+   "id": "receta-026",
+   "gid": "llave",
+   "start": 12.6696,
+   "end": 12.7046
+  },
+  {
+   "scene": "receta",
+   "id": "receta-027",
+   "gid": "llave",
+   "start": 12.7281,
+   "end": 12.7631
+  },
+  {
+   "scene": "receta",
+   "id": "receta-028",
+   "gid": "r-lbl-enzima",
+   "start": 12.7866,
+   "end": 12.8228
+  },
+  {
+   "scene": "receta",
+   "id": "receta-029",
+   "gid": "r-lbl-enzima",
+   "start": 12.8463,
+   "end": 12.8813
+  },
+  {
+   "scene": "receta",
+   "id": "receta-030",
+   "gid": "r-lbl-enzima",
+   "start": 12.9048,
+   "end": 12.9398
+  },
+  {
+   "scene": "receta",
+   "id": "receta-031",
+   "gid": "r-lbl-enzima",
+   "start": 12.9633,
+   "end": 12.9983
+  },
+  {
+   "scene": "receta",
+   "id": "receta-032",
+   "gid": "r-lbl-enzima",
+   "start": 13.0218,
+   "end": 13.0568
+  },
+  {
+   "scene": "receta",
+   "id": "receta-033",
+   "gid": "r-lbl-enzima",
+   "start": 13.0803,
+   "end": 13.1153
+  },
+  {
+   "scene": "receta",
+   "id": "receta-034",
+   "gid": "r-lbl-enzima",
+   "start": 13.1388,
+   "end": 13.1738
+  },
+  {
+   "scene": "receta",
+   "id": "receta-035",
+   "gid": "r-lbl-enzima",
+   "start": 13.1973,
+   "end": 13.2323
+  },
+  {
+   "scene": "receta",
+   "id": "receta-036",
+   "gid": "r-lbl-enzima",
+   "start": 13.2558,
+   "end": 13.2908
+  },
+  {
+   "scene": "receta",
+   "id": "receta-037",
+   "gid": "r-lbl-enzima",
+   "start": 13.3143,
+   "end": 13.3493
+  },
+  {
+   "scene": "receta",
+   "id": "receta-038",
+   "gid": "r-lbl-enzima",
+   "start": 13.3728,
+   "end": 13.4078
+  },
+  {
+   "scene": "receta",
+   "id": "receta-039",
+   "gid": "r-lbl-enzima",
+   "start": 13.4313,
+   "end": 13.4663
+  },
+  {
+   "scene": "receta",
+   "id": "receta-040",
+   "gid": "r-lbl-enzima",
+   "start": 13.4898,
+   "end": 13.5248
+  },
+  {
+   "scene": "receta",
+   "id": "receta-041",
+   "gid": "r-luz",
+   "start": 13.5483,
+   "end": 13.5833
+  },
+  {
+   "scene": "receta",
+   "id": "receta-042",
+   "gid": "r-luz",
+   "start": 13.6068,
+   "end": 13.6418
+  },
+  {
+   "scene": "receta",
+   "id": "receta-043",
+   "gid": "r-luz",
+   "start": 13.6653,
+   "end": 13.7003
+  },
+  {
+   "scene": "receta",
+   "id": "receta-044",
+   "gid": "r-luz",
+   "start": 13.7238,
+   "end": 13.7588
+  },
+  {
+   "scene": "receta",
+   "id": "receta-045",
+   "gid": "r-luz",
+   "start": 13.7823,
+   "end": 13.8622
+  },
+  {
+   "scene": "receta",
+   "id": "receta-046",
+   "gid": "r-luz",
+   "start": 13.8857,
+   "end": 13.926
+  },
+  {
+   "scene": "receta",
+   "id": "receta-047",
+   "gid": "r-luz",
+   "start": 13.9495,
+   "end": 13.9845
+  },
+  {
+   "scene": "receta",
+   "id": "receta-048",
+   "gid": "r-luz",
+   "start": 14.008,
+   "end": 14.043
+  },
+  {
+   "scene": "receta",
+   "id": "receta-049",
+   "gid": "r-destello",
+   "start": 14.0994,
+   "end": 14.1344
+  },
+  {
+   "scene": "receta",
+   "id": "receta-050",
+   "gid": "r-destello",
+   "start": 14.1908,
+   "end": 14.2258
+  },
+  {
+   "scene": "receta",
+   "id": "receta-051",
+   "gid": "r-destello",
+   "start": 14.2822,
+   "end": 14.3172
+  },
+  {
+   "scene": "receta",
+   "id": "receta-052",
+   "gid": "r-destello",
+   "start": 14.3736,
+   "end": 14.4086
+  },
+  {
+   "scene": "receta",
+   "id": "receta-053",
+   "gid": "r-destello",
+   "start": 14.465,
+   "end": 14.5
+  },
+  {
+   "scene": "receta",
+   "id": "receta-054",
+   "gid": "r-destello",
+   "start": 14.5564,
+   "end": 14.5914
+  },
+  {
+   "scene": "receta",
+   "id": "receta-055",
+   "gid": "r-destello",
+   "start": 14.6478,
+   "end": 14.6828
+  },
+  {
+   "scene": "receta",
+   "id": "receta-056",
+   "gid": "r-destello",
+   "start": 14.7392,
+   "end": 14.7742
+  },
+  {
+   "scene": "calor",
+   "id": "calor-000",
+   "gid": "lamparita",
+   "start": 15.015,
+   "end": 15.2075
+  },
+  {
+   "scene": "calor",
+   "id": "calor-001",
+   "gid": "lamparita",
+   "start": 15.2675,
+   "end": 15.3025
+  },
+  {
+   "scene": "calor",
+   "id": "calor-002",
+   "gid": "lamparita",
+   "start": 15.3625,
+   "end": 15.3975
+  },
+  {
+   "scene": "calor",
+   "id": "calor-003",
+   "gid": "lamparita",
+   "start": 15.4575,
+   "end": 15.5509
+  },
+  {
+   "scene": "calor",
+   "id": "calor-004",
+   "gid": "lamparita",
+   "start": 15.6109,
+   "end": 15.6459
+  },
+  {
+   "scene": "calor",
+   "id": "calor-005",
+   "gid": "lamparita",
+   "start": 15.7059,
+   "end": 15.7409
+  },
+  {
+   "scene": "calor",
+   "id": "calor-006",
+   "gid": "lamparita",
+   "start": 15.8009,
+   "end": 15.9018
+  },
+  {
+   "scene": "calor",
+   "id": "calor-007",
+   "gid": "lbl-lamparita",
+   "start": 15.9268,
+   "end": 15.9618
+  },
+  {
+   "scene": "calor",
+   "id": "calor-008",
+   "gid": "lbl-lamparita",
+   "start": 15.9868,
+   "end": 16.0218
+  },
+  {
+   "scene": "calor",
+   "id": "calor-009",
+   "gid": "lbl-lamparita",
+   "start": 16.0468,
+   "end": 16.0818
+  },
+  {
+   "scene": "calor",
+   "id": "calor-010",
+   "gid": "lbl-lamparita",
+   "start": 16.1068,
+   "end": 16.1418
+  },
+  {
+   "scene": "calor",
+   "id": "calor-011",
+   "gid": "lbl-lamparita",
+   "start": 16.1668,
+   "end": 16.2018
+  },
+  {
+   "scene": "calor",
+   "id": "calor-012",
+   "gid": "lbl-lamparita",
+   "start": 16.2268,
+   "end": 16.2618
+  },
+  {
+   "scene": "calor",
+   "id": "calor-013",
+   "gid": "lbl-lamparita",
+   "start": 16.2868,
+   "end": 16.3218
+  },
+  {
+   "scene": "calor",
+   "id": "calor-014",
+   "gid": "lbl-lamparita",
+   "start": 16.3468,
+   "end": 16.3818
+  },
+  {
+   "scene": "calor",
+   "id": "calor-015",
+   "gid": "lbl-lamparita",
+   "start": 16.4068,
+   "end": 16.4418
+  },
+  {
+   "scene": "calor",
+   "id": "calor-016",
+   "gid": "lbl-lamparita",
+   "start": 16.4668,
+   "end": 16.5018
+  },
+  {
+   "scene": "calor",
+   "id": "calor-017",
+   "gid": "lbl-lamparita",
+   "start": 16.5268,
+   "end": 16.5618
+  },
+  {
+   "scene": "calor",
+   "id": "calor-018",
+   "gid": "lbl-lamparita",
+   "start": 16.5868,
+   "end": 16.6218
+  },
+  {
+   "scene": "calor",
+   "id": "calor-019",
+   "gid": "lbl-lamparita",
+   "start": 16.6468,
+   "end": 16.6818
+  },
+  {
+   "scene": "calor",
+   "id": "calor-020",
+   "gid": "lbl-lamparita",
+   "start": 16.7068,
+   "end": 16.7418
+  },
+  {
+   "scene": "calor",
+   "id": "calor-021",
+   "gid": "lbl-lamparita",
+   "start": 16.7668,
+   "end": 16.8018
+  },
+  {
+   "scene": "calor",
+   "id": "calor-022",
+   "gid": "lbl-lamparita",
+   "start": 16.8268,
+   "end": 16.8618
+  },
+  {
+   "scene": "calor",
+   "id": "calor-023",
+   "gid": "lbl-lamparita",
+   "start": 16.8868,
+   "end": 16.9218
+  },
+  {
+   "scene": "calor",
+   "id": "calor-024",
+   "gid": "lbl-lamparita",
+   "start": 16.9468,
+   "end": 16.9818
+  },
+  {
+   "scene": "calor",
+   "id": "calor-025",
+   "gid": "ondas",
+   "start": 17.0418,
+   "end": 17.1181
+  },
+  {
+   "scene": "calor",
+   "id": "calor-026",
+   "gid": "ondas",
+   "start": 17.1781,
+   "end": 17.2636
+  },
+  {
+   "scene": "calor",
+   "id": "calor-027",
+   "gid": "ondas",
+   "start": 17.3236,
+   "end": 17.4001
+  },
+  {
+   "scene": "calor",
+   "id": "calor-028",
+   "gid": "termo-alto",
+   "start": 17.4601,
+   "end": 17.6752
+  },
+  {
+   "scene": "calor",
+   "id": "calor-029",
+   "gid": "termo-alto",
+   "start": 17.7352,
+   "end": 17.7857
+  },
+  {
+   "scene": "calor",
+   "id": "calor-030",
+   "gid": "termo-alto",
+   "start": 17.8107,
+   "end": 17.8457
+  },
+  {
+   "scene": "calor",
+   "id": "calor-031",
+   "gid": "termo-alto",
+   "start": 17.8707,
+   "end": 17.9057
+  },
+  {
+   "scene": "calor",
+   "id": "calor-032",
+   "gid": "termo-alto",
+   "start": 17.9307,
+   "end": 17.9657
+  },
+  {
+   "scene": "calor",
+   "id": "calor-033",
+   "gid": "termo-alto",
+   "start": 17.9907,
+   "end": 18.0257
+  },
+  {
+   "scene": "calor",
+   "id": "calor-034",
+   "gid": "fill-alto",
+   "start": 18.0857,
+   "end": 18.3999
+  },
+  {
+   "scene": "calor",
+   "id": "calor-035",
+   "gid": "rama2",
+   "start": 18.4599,
+   "end": 18.5048
+  },
+  {
+   "scene": "calor",
+   "id": "calor-036",
+   "gid": "luc2",
+   "start": 18.5648,
+   "end": 18.6342
+  },
+  {
+   "scene": "calor",
+   "id": "calor-037",
+   "gid": "luc2",
+   "start": 18.6942,
+   "end": 18.7292
+  },
+  {
+   "scene": "calor",
+   "id": "calor-038",
+   "gid": "luc2",
+   "start": 18.7892,
+   "end": 18.8242
+  },
+  {
+   "scene": "calor",
+   "id": "calor-039",
+   "gid": "luc2",
+   "start": 18.8492,
+   "end": 18.8842
+  },
+  {
+   "scene": "calor",
+   "id": "calor-040",
+   "gid": "luc2",
+   "start": 18.9442,
+   "end": 18.9792
+  },
+  {
+   "scene": "calor",
+   "id": "calor-041",
+   "gid": "luc2",
+   "start": 19.0392,
+   "end": 19.0742
+  },
+  {
+   "scene": "calor",
+   "id": "calor-042",
+   "gid": "luc2",
+   "start": 19.1342,
+   "end": 19.1692
+  },
+  {
+   "scene": "calor",
+   "id": "calor-043",
+   "gid": "luc2",
+   "start": 19.2292,
+   "end": 19.2642
+  },
+  {
+   "scene": "calor",
+   "id": "calor-044",
+   "gid": "luc2",
+   "start": 19.3242,
+   "end": 19.3592
+  },
+  {
+   "scene": "calor",
+   "id": "calor-045",
+   "gid": "luc2",
+   "start": 19.4192,
+   "end": 19.4542
+  },
+  {
+   "scene": "calor",
+   "id": "calor-046",
+   "gid": "luc2",
+   "start": 19.5142,
+   "end": 19.5492
+  },
+  {
+   "scene": "calor",
+   "id": "calor-047",
+   "gid": "luc2",
+   "start": 19.6092,
+   "end": 19.6442
+  },
+  {
+   "scene": "calor",
+   "id": "calor-048",
+   "gid": "brillo2",
+   "start": 19.6692,
+   "end": 19.7042
+  },
+  {
+   "scene": "calor",
+   "id": "calor-049",
+   "gid": "brillo2",
+   "start": 19.7292,
+   "end": 19.7642
+  },
+  {
+   "scene": "calor",
+   "id": "calor-050",
+   "gid": "brillo2",
+   "start": 19.7892,
+   "end": 19.8242
+  },
+  {
+   "scene": "calor",
+   "id": "calor-051",
+   "gid": "brillo2",
+   "start": 19.8492,
+   "end": 19.8842
+  },
+  {
+   "scene": "calor",
+   "id": "calor-052",
+   "gid": "brillo2",
+   "start": 19.9092,
+   "end": 19.9442
+  },
+  {
+   "scene": "calor",
+   "id": "calor-053",
+   "gid": "lbl-fria",
+   "start": 19.9692,
+   "end": 20.0042
+  },
+  {
+   "scene": "calor",
+   "id": "calor-054",
+   "gid": "lbl-fria",
+   "start": 20.0292,
+   "end": 20.0642
+  },
+  {
+   "scene": "calor",
+   "id": "calor-055",
+   "gid": "lbl-fria",
+   "start": 20.0892,
+   "end": 20.1242
+  },
+  {
+   "scene": "calor",
+   "id": "calor-056",
+   "gid": "lbl-fria",
+   "start": 20.1492,
+   "end": 20.1842
+  },
+  {
+   "scene": "calor",
+   "id": "calor-057",
+   "gid": "lbl-fria",
+   "start": 20.2092,
+   "end": 20.2442
+  },
+  {
+   "scene": "calor",
+   "id": "calor-058",
+   "gid": "lbl-fria",
+   "start": 20.2692,
+   "end": 20.3042
+  },
+  {
+   "scene": "calor",
+   "id": "calor-059",
+   "gid": "lbl-fria",
+   "start": 20.3292,
+   "end": 20.3642
+  },
+  {
+   "scene": "calor",
+   "id": "calor-060",
+   "gid": "lbl-fria",
+   "start": 20.3892,
+   "end": 20.4242
+  },
+  {
+   "scene": "calor",
+   "id": "calor-061",
+   "gid": "lbl-fria",
+   "start": 20.4492,
+   "end": 20.4842
+  },
+  {
+   "scene": "calor",
+   "id": "calor-062",
+   "gid": "lbl-fria",
+   "start": 20.5092,
+   "end": 20.5442
+  },
+  {
+   "scene": "calor",
+   "id": "calor-063",
+   "gid": "lbl-fria",
+   "start": 20.5692,
+   "end": 20.6042
+  },
+  {
+   "scene": "calor",
+   "id": "calor-064",
+   "gid": "lbl-fria",
+   "start": 20.6292,
+   "end": 20.6642
+  },
+  {
+   "scene": "calor",
+   "id": "calor-065",
+   "gid": "lbl-fria",
+   "start": 20.6892,
+   "end": 20.7242
+  },
+  {
+   "scene": "calor",
+   "id": "calor-066",
+   "gid": "lbl-fria",
+   "start": 20.7492,
+   "end": 20.7842
+  },
+  {
+   "scene": "calor",
+   "id": "calor-067",
+   "gid": "lbl-fria",
+   "start": 20.8092,
+   "end": 20.8442
+  },
+  {
+   "scene": "calor",
+   "id": "calor-068",
+   "gid": "termo-bajo",
+   "start": 20.909,
+   "end": 21.1246
+  },
+  {
+   "scene": "calor",
+   "id": "calor-069",
+   "gid": "termo-bajo",
+   "start": 21.1846,
+   "end": 21.2353
+  },
+  {
+   "scene": "calor",
+   "id": "calor-070",
+   "gid": "termo-bajo",
+   "start": 21.2603,
+   "end": 21.2953
+  },
+  {
+   "scene": "calor",
+   "id": "calor-071",
+   "gid": "termo-bajo",
+   "start": 21.3203,
+   "end": 21.3553
+  },
+  {
+   "scene": "calor",
+   "id": "calor-072",
+   "gid": "termo-bajo",
+   "start": 21.3803,
+   "end": 21.4153
+  },
+  {
+   "scene": "calor",
+   "id": "calor-073",
+   "gid": "termo-bajo",
+   "start": 21.4403,
+   "end": 21.4753
+  },
+  {
+   "scene": "calor",
+   "id": "calor-074",
+   "gid": "fill-bajo",
+   "start": 21.5353,
+   "end": 21.6245
+  },
+  {
+   "scene": "calor",
+   "id": "calor-075",
+   "gid": "flecha-calor",
+   "start": 23.423,
+   "end": 23.5237
+  },
+  {
+   "scene": "calor",
+   "id": "calor-076",
+   "gid": "flecha-calor",
+   "start": 23.5837,
+   "end": 23.6187
+  },
+  {
+   "scene": "calor",
+   "id": "calor-077",
+   "gid": "ondas2",
+   "start": 25.064,
+   "end": 25.1222
+  },
+  {
+   "scene": "calor",
+   "id": "calor-078",
+   "gid": "ondas2",
+   "start": 25.1822,
+   "end": 25.2408
+  },
+  {
+   "scene": "calor",
+   "id": "calor-079",
+   "gid": "tachar-x",
+   "start": 25.697,
+   "end": 25.8669
+  },
+  {
+   "scene": "calor",
+   "id": "calor-080",
+   "gid": "tachar-x",
+   "start": 25.9269,
+   "end": 26.0974
+  },
+  {
+   "scene": "canilla",
+   "id": "canilla-000",
+   "gid": "rama3",
+   "start": 27.202,
+   "end": 27.2652
+  },
+  {
+   "scene": "canilla",
+   "id": "canilla-001",
+   "gid": "luc3",
+   "start": 27.3252,
+   "end": 27.3975
+  },
+  {
+   "scene": "canilla",
+   "id": "canilla-002",
+   "gid": "luc3",
+   "start": 27.4575,
+   "end": 27.4925
+  },
+  {
+   "scene": "canilla",
+   "id": "canilla-003",
+   "gid": "luc3",
+   "start": 27.5525,
+   "end": 27.5875
+  },
+  {
+   "scene": "canilla",
+   "id": "canilla-004",
+   "gid": "luc3",
+   "start": 27.6125,
+   "end": 27.6475
+  },
+  {
+   "scene": "canilla",
+   "id": "canilla-005",
+   "gid": "luc3",
+   "start": 27.7075,
+   "end": 27.7425
+  },
+  {
+   "scene": "canilla",
+   "id": "canilla-006",
+   "gid": "luc3",
+   "start": 27.8025,
+   "end": 27.8375
+  },
+  {
+   "scene": "canilla",
+   "id": "canilla-007",
+   "gid": "luc3",
+   "start": 27.8975,
+   "end": 27.9325
+  },
+  {
+   "scene": "canilla",
+   "id": "canilla-008",
+   "gid": "luc3",
+   "start": 27.9925,
+   "end": 28.0275
+  },
+  {
+   "scene": "canilla",
+   "id": "canilla-009",
+   "gid": "luc3",
+   "start": 28.0875,
+   "end": 28.1225
+  },
+  {
+   "scene": "canilla",
+   "id": "canilla-010",
+   "gid": "luc3",
+   "start": 28.1825,
+   "end": 28.2175
+  },
+  {
+   "scene": "canilla",
+   "id": "canilla-011",
+   "gid": "luc3",
+   "start": 28.2775,
+   "end": 28.3125
+  },
+  {
+   "scene": "canilla",
+   "id": "canilla-012",
+   "gid": "luc3",
+   "start": 28.3725,
+   "end": 28.4075
+  },
+  {
+   "scene": "canilla",
+   "id": "canilla-013",
+   "gid": "pregunta",
+   "start": 28.4325,
+   "end": 28.5414
+  },
+  {
+   "scene": "canilla",
+   "id": "canilla-014",
+   "gid": "pregunta",
+   "start": 28.5664,
+   "end": 28.6014
+  },
+  {
+   "scene": "canilla",
+   "id": "canilla-015",
+   "gid": "zoom3",
+   "start": 30.202,
+   "end": 30.3061
+  },
+  {
+   "scene": "canilla",
+   "id": "canilla-016",
+   "gid": "zoom3",
+   "start": 30.3661,
+   "end": 30.4803
+  },
+  {
+   "scene": "canilla",
+   "id": "canilla-017",
+   "gid": "o2-entra",
+   "start": 30.511,
+   "end": 30.6135
+  },
+  {
+   "scene": "canilla",
+   "id": "canilla-018",
+   "gid": "o2-entra",
+   "start": 30.6385,
+   "end": 30.6883
+  },
+  {
+   "scene": "canilla",
+   "id": "canilla-019",
+   "gid": "organo",
+   "start": 30.7483,
+   "end": 31.1667
+  },
+  {
+   "scene": "canilla",
+   "id": "canilla-020",
+   "gid": "tubo",
+   "start": 31.2267,
+   "end": 31.3336
+  },
+  {
+   "scene": "canilla",
+   "id": "canilla-021",
+   "gid": "tubo",
+   "start": 31.3936,
+   "end": 31.5006
+  },
+  {
+   "scene": "canilla",
+   "id": "canilla-022",
+   "gid": "tubitos-1",
+   "start": 31.695,
+   "end": 31.7675
+  },
+  {
+   "scene": "canilla",
+   "id": "canilla-023",
+   "gid": "tubitos-1",
+   "start": 31.8275,
+   "end": 31.8976
+  },
+  {
+   "scene": "canilla",
+   "id": "canilla-024",
+   "gid": "tubitos-2",
+   "start": 32.24,
+   "end": 32.3215
+  },
+  {
+   "scene": "canilla",
+   "id": "canilla-025",
+   "gid": "tubitos-2",
+   "start": 32.3815,
+   "end": 32.4522
+  },
+  {
+   "scene": "canilla",
+   "id": "canilla-026",
+   "gid": "tubitos-2",
+   "start": 32.5122,
+   "end": 32.5812
+  },
+  {
+   "scene": "canilla",
+   "id": "canilla-027",
+   "gid": "tubitos-2",
+   "start": 32.6412,
+   "end": 32.7254
+  },
+  {
+   "scene": "canilla",
+   "id": "canilla-028",
+   "gid": "tubitos-3",
+   "start": 32.7854,
+   "end": 32.8229
+  },
+  {
+   "scene": "canilla",
+   "id": "canilla-029",
+   "gid": "tubitos-3",
+   "start": 32.8829,
+   "end": 32.9247
+  },
+  {
+   "scene": "canilla",
+   "id": "canilla-030",
+   "gid": "tubitos-3",
+   "start": 32.9847,
+   "end": 33.0246
+  },
+  {
+   "scene": "canilla",
+   "id": "canilla-031",
+   "gid": "tubitos-3",
+   "start": 33.0846,
+   "end": 33.1257
+  },
+  {
+   "scene": "canilla",
+   "id": "canilla-032",
+   "gid": "tubitos-3",
+   "start": 33.1857,
+   "end": 33.2279
+  },
+  {
+   "scene": "canilla",
+   "id": "canilla-033",
+   "gid": "tubitos-3",
+   "start": 33.2879,
+   "end": 33.3276
+  },
+  {
+   "scene": "canilla",
+   "id": "canilla-034",
+   "gid": "lbl-tubitos",
+   "start": 33.3526,
+   "end": 33.3876
+  },
+  {
+   "scene": "canilla",
+   "id": "canilla-035",
+   "gid": "lbl-tubitos",
+   "start": 33.4126,
+   "end": 33.4476
+  },
+  {
+   "scene": "canilla",
+   "id": "canilla-036",
+   "gid": "lbl-tubitos",
+   "start": 33.4726,
+   "end": 33.5076
+  },
+  {
+   "scene": "canilla",
+   "id": "canilla-037",
+   "gid": "lbl-tubitos",
+   "start": 33.5326,
+   "end": 33.5676
+  },
+  {
+   "scene": "canilla",
+   "id": "canilla-038",
+   "gid": "lbl-tubitos",
+   "start": 33.5926,
+   "end": 33.6276
+  },
+  {
+   "scene": "canilla",
+   "id": "canilla-039",
+   "gid": "lbl-tubitos",
+   "start": 33.6526,
+   "end": 33.6876
+  },
+  {
+   "scene": "canilla",
+   "id": "canilla-040",
+   "gid": "lbl-tubitos",
+   "start": 33.7126,
+   "end": 33.7476
+  },
+  {
+   "scene": "canilla",
+   "id": "canilla-041",
+   "gid": "lbl-tubitos",
+   "start": 33.7726,
+   "end": 33.8076
+  },
+  {
+   "scene": "canilla",
+   "id": "canilla-042",
+   "gid": "lbl-tubitos",
+   "start": 33.8326,
+   "end": 33.8676
+  },
+  {
+   "scene": "canilla",
+   "id": "canilla-043",
+   "gid": "lbl-tubitos",
+   "start": 33.8926,
+   "end": 33.9276
+  },
+  {
+   "scene": "canilla",
+   "id": "canilla-044",
+   "gid": "lbl-tubitos",
+   "start": 33.9526,
+   "end": 33.9876
+  },
+  {
+   "scene": "canilla",
+   "id": "canilla-045",
+   "gid": "lbl-tubitos",
+   "start": 34.0126,
+   "end": 34.0476
+  },
+  {
+   "scene": "canilla",
+   "id": "canilla-046",
+   "gid": "gas",
+   "start": 34.304,
+   "end": 34.3489
+  },
+  {
+   "scene": "canilla",
+   "id": "canilla-047",
+   "gid": "gas",
+   "start": 34.4089,
+   "end": 34.4538
+  },
+  {
+   "scene": "canilla",
+   "id": "canilla-048",
+   "gid": "gas",
+   "start": 34.5138,
+   "end": 34.5587
+  },
+  {
+   "scene": "canilla",
+   "id": "canilla-049",
+   "gid": "gas",
+   "start": 34.6187,
+   "end": 34.6635
+  },
+  {
+   "scene": "canilla",
+   "id": "canilla-050",
+   "gid": "gas",
+   "start": 34.7235,
+   "end": 34.7684
+  },
+  {
+   "scene": "canilla",
+   "id": "canilla-051",
+   "gid": "lbl-gas",
+   "start": 34.7934,
+   "end": 34.8284
+  },
+  {
+   "scene": "canilla",
+   "id": "canilla-052",
+   "gid": "lbl-gas",
+   "start": 34.8534,
+   "end": 34.889
+  },
+  {
+   "scene": "canilla",
+   "id": "canilla-053",
+   "gid": "lbl-gas",
+   "start": 34.914,
+   "end": 34.949
+  },
+  {
+   "scene": "canilla",
+   "id": "canilla-054",
+   "gid": "lbl-gas",
+   "start": 34.974,
+   "end": 35.009
+  },
+  {
+   "scene": "canilla",
+   "id": "canilla-055",
+   "gid": "lbl-gas",
+   "start": 35.034,
+   "end": 35.078
+  },
+  {
+   "scene": "canilla",
+   "id": "canilla-056",
+   "gid": "canilla",
+   "start": 35.886,
+   "end": 35.9741
+  },
+  {
+   "scene": "canilla",
+   "id": "canilla-057",
+   "gid": "canilla",
+   "start": 36.0341,
+   "end": 36.0691
+  },
+  {
+   "scene": "canilla",
+   "id": "canilla-058",
+   "gid": "canilla",
+   "start": 36.1291,
+   "end": 36.1644
+  },
+  {
+   "scene": "canilla",
+   "id": "canilla-059",
+   "gid": "lbl-canilla",
+   "start": 36.284,
+   "end": 36.319
+  },
+  {
+   "scene": "canilla",
+   "id": "canilla-060",
+   "gid": "lbl-canilla",
+   "start": 36.344,
+   "end": 36.379
+  },
+  {
+   "scene": "canilla",
+   "id": "canilla-061",
+   "gid": "lbl-canilla",
+   "start": 36.404,
+   "end": 36.439
+  },
+  {
+   "scene": "canilla",
+   "id": "canilla-062",
+   "gid": "lbl-canilla",
+   "start": 36.464,
+   "end": 36.499
+  },
+  {
+   "scene": "canilla",
+   "id": "canilla-063",
+   "gid": "lbl-canilla",
+   "start": 36.524,
+   "end": 36.559
+  },
+  {
+   "scene": "canilla",
+   "id": "canilla-064",
+   "gid": "lbl-canilla",
+   "start": 36.584,
+   "end": 36.619
+  },
+  {
+   "scene": "canilla",
+   "id": "canilla-065",
+   "gid": "lbl-canilla",
+   "start": 36.644,
+   "end": 36.679
+  },
+  {
+   "scene": "canilla",
+   "id": "canilla-066",
+   "gid": "lbl-canilla",
+   "start": 36.704,
+   "end": 36.739
+  },
+  {
+   "scene": "canilla",
+   "id": "canilla-067",
+   "gid": "lbl-canilla",
+   "start": 36.764,
+   "end": 36.799
+  },
+  {
+   "scene": "canilla",
+   "id": "canilla-068",
+   "gid": "lbl-canilla",
+   "start": 36.824,
+   "end": 36.859
+  },
+  {
+   "scene": "canilla",
+   "id": "canilla-069",
+   "gid": "lbl-canilla",
+   "start": 36.884,
+   "end": 36.919
+  },
+  {
+   "scene": "canilla",
+   "id": "canilla-070",
+   "gid": "o2-pasa",
+   "start": 38.651,
+   "end": 38.7947
+  },
+  {
+   "scene": "canilla",
+   "id": "canilla-071",
+   "gid": "o2-pasa",
+   "start": 38.8547,
+   "end": 38.8897
+  },
+  {
+   "scene": "canilla",
+   "id": "canilla-072",
+   "gid": "destello",
+   "start": 38.9497,
+   "end": 38.9847
+  },
+  {
+   "scene": "canilla",
+   "id": "canilla-073",
+   "gid": "destello",
+   "start": 39.0447,
+   "end": 39.0797
+  },
+  {
+   "scene": "canilla",
+   "id": "canilla-074",
+   "gid": "destello",
+   "start": 39.1397,
+   "end": 39.1747
+  },
+  {
+   "scene": "canilla",
+   "id": "canilla-075",
+   "gid": "destello",
+   "start": 39.2347,
+   "end": 39.2697
+  },
+  {
+   "scene": "canilla",
+   "id": "canilla-076",
+   "gid": "destello",
+   "start": 39.3297,
+   "end": 39.3647
+  },
+  {
+   "scene": "canilla",
+   "id": "canilla-077",
+   "gid": "destello",
+   "start": 39.4247,
+   "end": 39.4597
+  },
+  {
+   "scene": "canilla",
+   "id": "canilla-078",
+   "gid": "destello",
+   "start": 39.5197,
+   "end": 39.5547
+  },
+  {
+   "scene": "canilla",
+   "id": "canilla-079",
+   "gid": "destello",
+   "start": 39.6147,
+   "end": 39.6497
+  },
+  {
+   "scene": "canilla",
+   "id": "canilla-080",
+   "gid": "destello",
+   "start": 39.7097,
+   "end": 39.7447
+  },
+  {
+   "scene": "canilla",
+   "id": "canilla-081",
+   "gid": "lbl-con",
+   "start": 40.309,
+   "end": 40.344
+  },
+  {
+   "scene": "canilla",
+   "id": "canilla-082",
+   "gid": "lbl-con",
+   "start": 40.369,
+   "end": 40.404
+  },
+  {
+   "scene": "canilla",
+   "id": "canilla-083",
+   "gid": "lbl-con",
+   "start": 40.429,
+   "end": 40.464
+  },
+  {
+   "scene": "canilla",
+   "id": "canilla-084",
+   "gid": "lbl-con",
+   "start": 40.489,
+   "end": 40.524
+  },
+  {
+   "scene": "canilla",
+   "id": "canilla-085",
+   "gid": "lbl-con-o2",
+   "start": 40.549,
+   "end": 40.6065
+  },
+  {
+   "scene": "canilla",
+   "id": "canilla-086",
+   "gid": "lbl-con-o2",
+   "start": 40.6315,
+   "end": 40.6665
+  },
+  {
+   "scene": "canilla",
+   "id": "canilla-087",
+   "gid": "lbl-prende",
+   "start": 41.402,
+   "end": 41.437
+  },
+  {
+   "scene": "canilla",
+   "id": "canilla-088",
+   "gid": "lbl-prende",
+   "start": 41.462,
+   "end": 41.4988
+  },
+  {
+   "scene": "canilla",
+   "id": "canilla-089",
+   "gid": "lbl-prende",
+   "start": 41.5238,
+   "end": 41.5588
+  },
+  {
+   "scene": "canilla",
+   "id": "canilla-090",
+   "gid": "lbl-prende",
+   "start": 41.5838,
+   "end": 41.6188
+  },
+  {
+   "scene": "canilla",
+   "id": "canilla-091",
+   "gid": "lbl-prende",
+   "start": 41.6438,
+   "end": 41.6788
+  },
+  {
+   "scene": "canilla",
+   "id": "canilla-092",
+   "gid": "lbl-prende",
+   "start": 41.7038,
+   "end": 41.7388
+  },
+  {
+   "scene": "canilla",
+   "id": "canilla-093",
+   "gid": "lbl-prende",
+   "start": 41.7638,
+   "end": 41.8003
+  },
+  {
+   "scene": "canilla",
+   "id": "canilla-094",
+   "gid": "lbl-prende",
+   "start": 41.8253,
+   "end": 41.8603
+  },
+  {
+   "scene": "canilla",
+   "id": "canilla-095",
+   "gid": "lbl-prende",
+   "start": 41.8853,
+   "end": 41.9203
+  },
+  {
+   "scene": "canilla",
+   "id": "canilla-096",
+   "gid": "lbl-prende",
+   "start": 41.9453,
+   "end": 41.9803
+  },
+  {
+   "scene": "canilla",
+   "id": "canilla-097",
+   "gid": "lbl-prende",
+   "start": 42.0053,
+   "end": 42.0403
+  },
+  {
+   "scene": "canilla",
+   "id": "canilla-098",
+   "gid": "lbl-prende",
+   "start": 42.0653,
+   "end": 42.102
+  },
+  {
+   "scene": "canilla",
+   "id": "canilla-099",
+   "gid": "lbl-sin",
+   "start": 43.569,
+   "end": 43.604
+  },
+  {
+   "scene": "canilla",
+   "id": "canilla-100",
+   "gid": "lbl-sin",
+   "start": 43.629,
+   "end": 43.664
+  },
+  {
+   "scene": "canilla",
+   "id": "canilla-101",
+   "gid": "lbl-sin",
+   "start": 43.689,
+   "end": 43.724
+  },
+  {
+   "scene": "canilla",
+   "id": "canilla-102",
+   "gid": "lbl-sin",
+   "start": 43.749,
+   "end": 43.784
+  },
+  {
+   "scene": "canilla",
+   "id": "canilla-103",
+   "gid": "lbl-sin",
+   "start": 43.809,
+   "end": 43.844
+  },
+  {
+   "scene": "canilla",
+   "id": "canilla-104",
+   "gid": "lbl-sin-o2",
+   "start": 43.869,
+   "end": 43.9259
+  },
+  {
+   "scene": "canilla",
+   "id": "canilla-105",
+   "gid": "lbl-sin-o2",
+   "start": 43.9509,
+   "end": 43.9859
+  },
+  {
+   "scene": "canilla",
+   "id": "canilla-106",
+   "gid": "o2-espera",
+   "start": 44.0459,
+   "end": 44.1323
+  },
+  {
+   "scene": "canilla",
+   "id": "canilla-107",
+   "gid": "o2-espera",
+   "start": 44.1923,
+   "end": 44.2283
+  },
+  {
+   "scene": "canilla",
+   "id": "canilla-108",
+   "gid": "lbl-apaga",
+   "start": 44.478,
+   "end": 44.513
+  },
+  {
+   "scene": "canilla",
+   "id": "canilla-109",
+   "gid": "lbl-apaga",
+   "start": 44.538,
+   "end": 44.5745
+  },
+  {
+   "scene": "canilla",
+   "id": "canilla-110",
+   "gid": "lbl-apaga",
+   "start": 44.5995,
+   "end": 44.6345
+  },
+  {
+   "scene": "canilla",
+   "id": "canilla-111",
+   "gid": "lbl-apaga",
+   "start": 44.6595,
+   "end": 44.6945
+  },
+  {
+   "scene": "canilla",
+   "id": "canilla-112",
+   "gid": "lbl-apaga",
+   "start": 44.7195,
+   "end": 44.7545
+  },
+  {
+   "scene": "canilla",
+   "id": "canilla-113",
+   "gid": "lbl-apaga",
+   "start": 44.7795,
+   "end": 44.8145
+  },
+  {
+   "scene": "canilla",
+   "id": "canilla-114",
+   "gid": "lbl-apaga",
+   "start": 44.8395,
+   "end": 44.8745
+  },
+  {
+   "scene": "canilla",
+   "id": "canilla-115",
+   "gid": "lbl-apaga",
+   "start": 44.8995,
+   "end": 44.9345
+  },
+  {
+   "scene": "canilla",
+   "id": "canilla-116",
+   "gid": "lbl-apaga",
+   "start": 44.9595,
+   "end": 44.9945
+  },
+  {
+   "scene": "canilla",
+   "id": "canilla-117",
+   "gid": "lbl-apaga",
+   "start": 45.0195,
+   "end": 45.0545
+  },
+  {
+   "scene": "canilla",
+   "id": "canilla-118",
+   "gid": "lbl-apaga",
+   "start": 45.0795,
+   "end": 45.1145
+  },
+  {
+   "scene": "canilla",
+   "id": "canilla-119",
+   "gid": "lbl-apaga",
+   "start": 45.1395,
+   "end": 45.1745
+  },
+  {
+   "scene": "codigo",
+   "id": "codigo-000",
+   "gid": "rama4",
+   "start": 45.955,
+   "end": 46.1209
+  },
+  {
+   "scene": "codigo",
+   "id": "codigo-001",
+   "gid": "luc-izq",
+   "start": 46.1809,
+   "end": 46.2564
+  },
+  {
+   "scene": "codigo",
+   "id": "codigo-002",
+   "gid": "luc-izq",
+   "start": 46.3164,
+   "end": 46.3514
+  },
+  {
+   "scene": "codigo",
+   "id": "codigo-003",
+   "gid": "luc-izq",
+   "start": 46.4114,
+   "end": 46.4464
+  },
+  {
+   "scene": "codigo",
+   "id": "codigo-004",
+   "gid": "luc-izq",
+   "start": 46.4714,
+   "end": 46.5064
+  },
+  {
+   "scene": "codigo",
+   "id": "codigo-005",
+   "gid": "luc-izq",
+   "start": 46.5664,
+   "end": 46.6014
+  },
+  {
+   "scene": "codigo",
+   "id": "codigo-006",
+   "gid": "luc-izq",
+   "start": 46.6614,
+   "end": 46.6964
+  },
+  {
+   "scene": "codigo",
+   "id": "codigo-007",
+   "gid": "luc-izq",
+   "start": 46.7564,
+   "end": 46.7914
+  },
+  {
+   "scene": "codigo",
+   "id": "codigo-008",
+   "gid": "luc-izq",
+   "start": 46.8514,
+   "end": 46.8864
+  },
+  {
+   "scene": "codigo",
+   "id": "codigo-009",
+   "gid": "luc-izq",
+   "start": 46.9464,
+   "end": 46.9814
+  },
+  {
+   "scene": "codigo",
+   "id": "codigo-010",
+   "gid": "luc-izq",
+   "start": 47.0414,
+   "end": 47.0764
+  },
+  {
+   "scene": "codigo",
+   "id": "codigo-011",
+   "gid": "luc-izq",
+   "start": 47.1364,
+   "end": 47.1714
+  },
+  {
+   "scene": "codigo",
+   "id": "codigo-012",
+   "gid": "luc-izq",
+   "start": 47.2314,
+   "end": 47.2664
+  },
+  {
+   "scene": "codigo",
+   "id": "codigo-013",
+   "gid": "luc-der",
+   "start": 47.3264,
+   "end": 47.4019
+  },
+  {
+   "scene": "codigo",
+   "id": "codigo-014",
+   "gid": "luc-der",
+   "start": 47.4619,
+   "end": 47.4972
+  },
+  {
+   "scene": "codigo",
+   "id": "codigo-015",
+   "gid": "luc-der",
+   "start": 47.5572,
+   "end": 47.5922
+  },
+  {
+   "scene": "codigo",
+   "id": "codigo-016",
+   "gid": "luc-der",
+   "start": 47.6172,
+   "end": 47.6522
+  },
+  {
+   "scene": "codigo",
+   "id": "codigo-017",
+   "gid": "luc-der",
+   "start": 47.7122,
+   "end": 47.7472
+  },
+  {
+   "scene": "codigo",
+   "id": "codigo-018",
+   "gid": "luc-der",
+   "start": 47.8072,
+   "end": 47.8422
+  },
+  {
+   "scene": "codigo",
+   "id": "codigo-019",
+   "gid": "luc-der",
+   "start": 47.9022,
+   "end": 47.9372
+  },
+  {
+   "scene": "codigo",
+   "id": "codigo-020",
+   "gid": "luc-der",
+   "start": 47.9972,
+   "end": 48.0322
+  },
+  {
+   "scene": "codigo",
+   "id": "codigo-021",
+   "gid": "luc-der",
+   "start": 48.0922,
+   "end": 48.1272
+  },
+  {
+   "scene": "codigo",
+   "id": "codigo-022",
+   "gid": "luc-der",
+   "start": 48.1872,
+   "end": 48.2222
+  },
+  {
+   "scene": "codigo",
+   "id": "codigo-023",
+   "gid": "luc-der",
+   "start": 48.2822,
+   "end": 48.3172
+  },
+  {
+   "scene": "codigo",
+   "id": "codigo-024",
+   "gid": "luc-der",
+   "start": 48.3772,
+   "end": 48.4122
+  },
+  {
+   "scene": "codigo",
+   "id": "codigo-025",
+   "gid": "lbl-codigo",
+   "start": 48.4372,
+   "end": 48.4722
+  },
+  {
+   "scene": "codigo",
+   "id": "codigo-026",
+   "gid": "lbl-codigo",
+   "start": 48.4972,
+   "end": 48.5333
+  },
+  {
+   "scene": "codigo",
+   "id": "codigo-027",
+   "gid": "lbl-codigo",
+   "start": 48.5583,
+   "end": 48.5933
+  },
+  {
+   "scene": "codigo",
+   "id": "codigo-028",
+   "gid": "lbl-codigo",
+   "start": 48.6183,
+   "end": 48.6533
+  },
+  {
+   "scene": "codigo",
+   "id": "codigo-029",
+   "gid": "lbl-codigo",
+   "start": 48.6783,
+   "end": 48.7133
+  },
+  {
+   "scene": "codigo",
+   "id": "codigo-030",
+   "gid": "lbl-codigo",
+   "start": 48.7383,
+   "end": 48.7733
+  },
+  {
+   "scene": "codigo",
+   "id": "codigo-031",
+   "gid": "lbl-codigo",
+   "start": 48.7983,
+   "end": 48.8333
+  },
+  {
+   "scene": "codigo",
+   "id": "codigo-032",
+   "gid": "lbl-codigo",
+   "start": 48.8583,
+   "end": 48.8933
+  },
+  {
+   "scene": "codigo",
+   "id": "codigo-033",
+   "gid": "lbl-codigo",
+   "start": 48.9183,
+   "end": 48.9533
+  },
+  {
+   "scene": "codigo",
+   "id": "codigo-034",
+   "gid": "lbl-codigo",
+   "start": 48.9783,
+   "end": 49.0148
+  },
+  {
+   "scene": "codigo",
+   "id": "codigo-035",
+   "gid": "fila-ida",
+   "start": 49.0748,
+   "end": 49.1098
+  },
+  {
+   "scene": "codigo",
+   "id": "codigo-036",
+   "gid": "fila-ida",
+   "start": 49.1698,
+   "end": 49.213
+  },
+  {
+   "scene": "codigo",
+   "id": "codigo-037",
+   "gid": "fila-ida",
+   "start": 49.273,
+   "end": 49.308
+  },
+  {
+   "scene": "codigo",
+   "id": "codigo-038",
+   "gid": "fila-ida",
+   "start": 49.368,
+   "end": 49.4105
+  },
+  {
+   "scene": "codigo",
+   "id": "codigo-039",
+   "gid": "fila-ida",
+   "start": 49.4705,
+   "end": 49.5055
+  },
+  {
+   "scene": "codigo",
+   "id": "codigo-040",
+   "gid": "fila-vuelta",
+   "start": 49.5655,
+   "end": 49.6186
+  },
+  {
+   "scene": "codigo",
+   "id": "codigo-041",
+   "gid": "fila-vuelta",
+   "start": 49.6786,
+   "end": 49.7136
+  },
+  {
+   "scene": "codigo",
+   "id": "codigo-042",
+   "gid": "fila-vuelta",
+   "start": 49.7736,
+   "end": 49.8261
+  },
+  {
+   "scene": "codigo",
+   "id": "codigo-043",
+   "gid": "fila-vuelta",
+   "start": 49.8861,
+   "end": 49.9211
+  },
+  {
+   "scene": "codigo",
+   "id": "codigo-044",
+   "gid": "lbl-especie",
+   "start": 50.061,
+   "end": 50.096
+  },
+  {
+   "scene": "codigo",
+   "id": "codigo-045",
+   "gid": "lbl-especie",
+   "start": 50.121,
+   "end": 50.156
+  },
+  {
+   "scene": "codigo",
+   "id": "codigo-046",
+   "gid": "lbl-especie",
+   "start": 50.181,
+   "end": 50.216
+  },
+  {
+   "scene": "codigo",
+   "id": "codigo-047",
+   "gid": "lbl-especie",
+   "start": 50.241,
+   "end": 50.276
+  },
+  {
+   "scene": "codigo",
+   "id": "codigo-048",
+   "gid": "lbl-especie",
+   "start": 50.301,
+   "end": 50.336
+  },
+  {
+   "scene": "codigo",
+   "id": "codigo-049",
+   "gid": "lbl-especie",
+   "start": 50.361,
+   "end": 50.396
+  },
+  {
+   "scene": "codigo",
+   "id": "codigo-050",
+   "gid": "lbl-especie",
+   "start": 50.421,
+   "end": 50.456
+  },
+  {
+   "scene": "codigo",
+   "id": "codigo-051",
+   "gid": "lbl-especie",
+   "start": 50.481,
+   "end": 50.516
+  },
+  {
+   "scene": "codigo",
+   "id": "codigo-052",
+   "gid": "lbl-especie",
+   "start": 50.541,
+   "end": 50.576
+  },
+  {
+   "scene": "codigo",
+   "id": "codigo-053",
+   "gid": "lbl-especie",
+   "start": 50.601,
+   "end": 50.636
+  },
+  {
+   "scene": "codigo",
+   "id": "codigo-054",
+   "gid": "lbl-especie",
+   "start": 50.661,
+   "end": 50.696
+  },
+  {
+   "scene": "codigo",
+   "id": "codigo-055",
+   "gid": "lbl-especie",
+   "start": 50.721,
+   "end": 50.756
+  },
+  {
+   "scene": "codigo",
+   "id": "codigo-056",
+   "gid": "corazon",
+   "start": 51.153,
+   "end": 51.3826
+  },
+  {
+   "scene": "cierre",
+   "id": "cierre-000",
+   "gid": "rama5",
+   "start": 51.743,
+   "end": 51.8467
+  },
+  {
+   "scene": "cierre",
+   "id": "cierre-001",
+   "gid": "luc5",
+   "start": 51.9067,
+   "end": 52.0052
+  },
+  {
+   "scene": "cierre",
+   "id": "cierre-002",
+   "gid": "luc5",
+   "start": 52.0652,
+   "end": 52.1094
+  },
+  {
+   "scene": "cierre",
+   "id": "cierre-003",
+   "gid": "luc5",
+   "start": 52.1694,
+   "end": 52.2044
+  },
+  {
+   "scene": "cierre",
+   "id": "cierre-004",
+   "gid": "luc5",
+   "start": 52.2644,
+   "end": 52.2994
+  },
+  {
+   "scene": "cierre",
+   "id": "cierre-005",
+   "gid": "luc5",
+   "start": 52.3594,
+   "end": 52.3944
+  },
+  {
+   "scene": "cierre",
+   "id": "cierre-006",
+   "gid": "luc5",
+   "start": 52.4544,
+   "end": 52.4894
+  },
+  {
+   "scene": "cierre",
+   "id": "cierre-007",
+   "gid": "luc5",
+   "start": 52.5494,
+   "end": 52.5844
+  },
+  {
+   "scene": "cierre",
+   "id": "cierre-008",
+   "gid": "luc5",
+   "start": 52.6444,
+   "end": 52.6855
+  },
+  {
+   "scene": "cierre",
+   "id": "cierre-009",
+   "gid": "luc5",
+   "start": 52.7455,
+   "end": 52.7805
+  },
+  {
+   "scene": "cierre",
+   "id": "cierre-010",
+   "gid": "luc5",
+   "start": 52.8405,
+   "end": 52.8755
+  },
+  {
+   "scene": "cierre",
+   "id": "cierre-011",
+   "gid": "luc5",
+   "start": 52.9355,
+   "end": 52.9705
+  },
+  {
+   "scene": "cierre",
+   "id": "cierre-012",
+   "gid": "luc5",
+   "start": 53.0305,
+   "end": 53.0655
+  },
+  {
+   "scene": "cierre",
+   "id": "cierre-013",
+   "gid": "f-pregunta",
+   "start": 53.0905,
+   "end": 53.1867
+  },
+  {
+   "scene": "cierre",
+   "id": "cierre-014",
+   "gid": "f-pregunta",
+   "start": 53.2117,
+   "end": 53.2467
+  },
+  {
+   "scene": "cierre",
+   "id": "cierre-015",
+   "gid": "f-cuenta",
+   "start": 53.393,
+   "end": 53.4454
+  },
+  {
+   "scene": "cierre",
+   "id": "cierre-016",
+   "gid": "f-cuenta",
+   "start": 53.5054,
+   "end": 53.5581
+  },
+  {
+   "scene": "cierre",
+   "id": "cierre-017",
+   "gid": "f-cuenta",
+   "start": 53.6181,
+   "end": 53.6697
+  },
+  {
+   "scene": "cierre",
+   "id": "cierre-018",
+   "gid": "f-cuenta",
+   "start": 53.7297,
+   "end": 53.7823
+  },
+  {
+   "scene": "cierre",
+   "id": "cierre-019",
+   "gid": "f-cuenta",
+   "start": 53.8423,
+   "end": 53.9356
+  },
+  {
+   "scene": "cierre",
+   "id": "cierre-020",
+   "gid": "f-destellos",
+   "start": 54.032,
+   "end": 54.067
+  },
+  {
+   "scene": "cierre",
+   "id": "cierre-021",
+   "gid": "f-destellos",
+   "start": 54.127,
+   "end": 54.162
+  },
+  {
+   "scene": "cierre",
+   "id": "cierre-022",
+   "gid": "f-destellos",
+   "start": 54.222,
+   "end": 54.257
+  },
+  {
+   "scene": "cierre",
+   "id": "cierre-023",
+   "gid": "f-destellos",
+   "start": 54.317,
+   "end": 54.352
+  },
+  {
+   "scene": "cierre",
+   "id": "cierre-024",
+   "gid": "f-destellos",
+   "start": 54.412,
+   "end": 54.447
+  },
+  {
+   "scene": "cierre",
+   "id": "cierre-025",
+   "gid": "f-bichito",
+   "start": 54.675,
+   "end": 54.71
+  },
+  {
+   "scene": "cierre",
+   "id": "cierre-026",
+   "gid": "f-bichito",
+   "start": 54.735,
+   "end": 54.77
+  },
+  {
+   "scene": "cierre",
+   "id": "cierre-027",
+   "gid": "f-bichito",
+   "start": 54.795,
+   "end": 54.83
+  },
+  {
+   "scene": "cierre",
+   "id": "cierre-028",
+   "gid": "f-bichito",
+   "start": 54.855,
+   "end": 54.89
+  },
+  {
+   "scene": "cierre",
+   "id": "cierre-029",
+   "gid": "f-bichito",
+   "start": 54.915,
+   "end": 54.95
+  },
+  {
+   "scene": "cierre",
+   "id": "cierre-030",
+   "gid": "f-bichito",
+   "start": 54.975,
+   "end": 55.01
+  },
+  {
+   "scene": "cierre",
+   "id": "cierre-031",
+   "gid": "f-bichito",
+   "start": 55.035,
+   "end": 55.07
+  },
+  {
+   "scene": "cierre",
+   "id": "cierre-032",
+   "gid": "f-bichito",
+   "start": 55.095,
+   "end": 55.13
+  },
+  {
+   "scene": "cierre",
+   "id": "cierre-033",
+   "gid": "f-bichito",
+   "start": 55.155,
+   "end": 55.19
+  },
+  {
+   "scene": "cierre",
+   "id": "cierre-034",
+   "gid": "f-bichito",
+   "start": 55.215,
+   "end": 55.25
+  },
+  {
+   "scene": "cierre",
+   "id": "cierre-035",
+   "gid": "f-bichito",
+   "start": 55.275,
+   "end": 55.31
+  },
+  {
+   "scene": "cierre",
+   "id": "cierre-036",
+   "gid": "f-bichito",
+   "start": 55.335,
+   "end": 55.3725
+  },
+  {
+   "scene": "cierre",
+   "id": "cierre-037",
+   "gid": "f-bichito",
+   "start": 55.3975,
+   "end": 55.4325
+  },
+  {
+   "scene": "cierre",
+   "id": "cierre-038",
+   "gid": "f-bichito",
+   "start": 55.4575,
+   "end": 55.4925
+  },
+  {
+   "scene": "cierre",
+   "id": "cierre-039",
+   "gid": "f-bichito",
+   "start": 55.5175,
+   "end": 55.5599
+  },
+  {
+   "scene": "cierre",
+   "id": "cierre-040",
+   "gid": "f-bichito",
+   "start": 55.5849,
+   "end": 55.6199
+  },
+  {
+   "scene": "cierre",
+   "id": "cierre-041",
+   "gid": "f-bichito",
+   "start": 55.6449,
+   "end": 55.6799
+  },
+  {
+   "scene": "cierre",
+   "id": "cierre-042",
+   "gid": "f-bichito",
+   "start": 55.7049,
+   "end": 55.7399
+  },
+  {
+   "scene": "cierre",
+   "id": "cierre-043",
+   "gid": "f-bichito",
+   "start": 55.7649,
+   "end": 55.7999
+  },
+  {
+   "scene": "cierre",
+   "id": "cierre-044",
+   "gid": "f-bichito",
+   "start": 55.8249,
+   "end": 55.8599
+  },
+  {
+   "scene": "cierre",
+   "id": "cierre-045",
+   "gid": "f-bichito",
+   "start": 55.8849,
+   "end": 55.9199
+  }
+ ],
+ "drags": [
+  {
+   "scene": "calor",
+   "gid": "luc2",
+   "t0": 24.114,
+   "t1": 24.714000000000002,
+   "dx": -110,
+   "dy": 165,
+   "also": [
+    "rama2",
+    "brillo2"
+   ]
+  },
+  {
+   "scene": "canilla",
+   "gid": "canilla",
+   "t0": 37.801,
+   "t1": 38.301,
+   "dx": 0,
+   "dy": -22,
+   "also": [
+    "lbl-canilla"
+   ]
+  },
+  {
+   "scene": "canilla",
+   "gid": "canilla",
+   "t0": 42.549,
+   "t1": 43.049,
+   "dx": 0,
+   "dy": 22,
+   "also": [
+    "lbl-canilla"
+   ]
+  }
+ ],
+ "rotulos": [
+  {
+   "scene": "luciernaga",
+   "gid": "titulo",
+   "palabra": 0.0,
+   "empieza": -0.06,
+   "atraso": -0.06
+  },
+  {
+   "scene": "luciernaga",
+   "gid": "lbl-sincalor",
+   "palabra": 2.543,
+   "empieza": 2.8,
+   "atraso": 0.257
+  },
+  {
+   "scene": "luciernaga",
+   "gid": "o2",
+   "palabra": 4.657,
+   "empieza": 4.705,
+   "atraso": 0.048
+  },
+  {
+   "scene": "luciernaga",
+   "gid": "lbl-luciferina",
+   "palabra": 8.909,
+   "empieza": 8.909,
+   "atraso": 0.0
+  },
+  {
+   "scene": "receta",
+   "gid": "r-luciferina",
+   "palabra": 10.537,
+   "empieza": 10.806,
+   "atraso": 0.269
+  },
+  {
+   "scene": "receta",
+   "gid": "r-mas",
+   "palabra": 11.436,
+   "empieza": 11.803,
+   "atraso": 0.367
+  },
+  {
+   "scene": "receta",
+   "gid": "r-o2",
+   "palabra": 11.598,
+   "empieza": 11.921,
+   "atraso": 0.323
+  },
+  {
+   "scene": "receta",
+   "gid": "r-lbl-enzima",
+   "palabra": 12.588,
+   "empieza": 12.787,
+   "atraso": 0.199
+  },
+  {
+   "scene": "receta",
+   "gid": "r-luz",
+   "palabra": 13.298,
+   "empieza": 13.548,
+   "atraso": 0.25
+  },
+  {
+   "scene": "calor",
+   "gid": "lbl-lamparita",
+   "palabra": 15.58,
+   "empieza": 15.927,
+   "atraso": 0.347
+  },
+  {
+   "scene": "calor",
+   "gid": "lbl-fria",
+   "palabra": 19.714,
+   "empieza": 19.969,
+   "atraso": 0.255
+  },
+  {
+   "scene": "canilla",
+   "gid": "pregunta",
+   "palabra": 28.193,
+   "empieza": 28.433,
+   "atraso": 0.24
+  },
+  {
+   "scene": "canilla",
+   "gid": "o2-entra",
+   "palabra": 30.511,
+   "empieza": 30.511,
+   "atraso": 0.0
+  },
+  {
+   "scene": "canilla",
+   "gid": "lbl-tubitos",
+   "palabra": 33.095,
+   "empieza": 33.353,
+   "atraso": 0.258
+  },
+  {
+   "scene": "canilla",
+   "gid": "lbl-gas",
+   "palabra": 34.754,
+   "empieza": 34.793,
+   "atraso": 0.039
+  },
+  {
+   "scene": "canilla",
+   "gid": "lbl-canilla",
+   "palabra": 36.284,
+   "empieza": 36.284,
+   "atraso": 0.0
+  },
+  {
+   "scene": "canilla",
+   "gid": "lbl-con",
+   "palabra": 40.309,
+   "empieza": 40.309,
+   "atraso": 0.0
+  },
+  {
+   "scene": "canilla",
+   "gid": "lbl-con-o2",
+   "palabra": 40.459,
+   "empieza": 40.549,
+   "atraso": 0.09
+  },
+  {
+   "scene": "canilla",
+   "gid": "lbl-prende",
+   "palabra": 41.402,
+   "empieza": 41.402,
+   "atraso": 0.0
+  },
+  {
+   "scene": "canilla",
+   "gid": "lbl-sin",
+   "palabra": 43.049,
+   "empieza": 43.569,
+   "atraso": 0.52
+  },
+  {
+   "scene": "canilla",
+   "gid": "lbl-sin-o2",
+   "palabra": 43.328,
+   "empieza": 43.869,
+   "atraso": 0.541
+  },
+  {
+   "scene": "canilla",
+   "gid": "lbl-apaga",
+   "palabra": 44.478,
+   "empieza": 44.478,
+   "atraso": 0.0
+  },
+  {
+   "scene": "codigo",
+   "gid": "lbl-codigo",
+   "palabra": 48.281,
+   "empieza": 48.437,
+   "atraso": 0.156
+  },
+  {
+   "scene": "codigo",
+   "gid": "lbl-especie",
+   "palabra": 50.061,
+   "empieza": 50.061,
+   "atraso": 0.0
+  },
+  {
+   "scene": "cierre",
+   "gid": "f-pregunta",
+   "palabra": 52.658,
+   "empieza": 53.091,
+   "atraso": 0.433
+  },
+  {
+   "scene": "cierre",
+   "gid": "f-bichito",
+   "palabra": 54.675,
+   "empieza": 54.675,
+   "atraso": 0.0
+  }
+ ],
+ "borrados": [
+  {
+   "scene": "canilla",
+   "name": "apagar",
+   "gids": [
+    "o2-pasa",
+    "destello"
+   ],
+   "t0": 43.149,
+   "t1": 43.469
+  }
+ ]
+}

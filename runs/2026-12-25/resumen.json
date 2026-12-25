@@ -1,0 +1,30 @@
+{
+ "fecha": "2026-12-25",
+ "estilos": [
+  "B7",
+  "B9"
+ ],
+ "videos": [
+  {
+   "id": "2026-12-25-B7",
+   "titulo": "Cuando Inglaterra prohibió la Navidad",
+   "estado": "pendiente",
+   "voz": "Achird (Gemini)",
+   "duracion_s": 56.46,
+   "revisor": "SI a la primera (menores: cartel final sin tilde en 'PROHÍBEN', caballo/banderines/olla simples, pasos en puntas de pie rápidos)"
+  },
+  {
+   "id": "2026-12-25-B9",
+   "titulo": "Cómo prende la luz una luciérnaga (sin enchufe y casi sin calor)",
+   "estado": "pendiente",
+   "voz": "Will (ElevenLabs)",
+   "duracion_s": 56.88,
+   "revisor": "SI en la 2.ª vuelta (1.ª: NO, en 'sin oxígeno, se apaga' el dibujo mostraba lo contrario). Menores: algunos rótulos ~0,6 s tarde, mitad de abajo vacía en 2 escenas, tilde de la í corrida"
+  }
+ ],
+ "errores": [],
+ "notas": [
+  "B9 salió primero de 61,3 s (más de 60): el director recortó una frase de repaso y regrabó la voz Will (2 llamadas a voz.py).",
+  "Las muestras maestras de config/estilos-habilitados.json no existen en disco; los revisores compararon con las referencias aprobadas de la skill."
+ ]
+}
