@@ -1,0 +1,105 @@
+{
+  "fecha": "2026-12-25",
+  "fuentes_consultadas": [
+    {"url": "https://ads.tiktok.com/business/creativecenter/inspiration/popular/hashtag/pc/es?countryCode=AR&period=7", "consultado": "2026-12-25", "hallazgo": "Igual que los días anteriores: sin login solo muestra el menú y la opción de iniciar sesión. No hay hashtags ni métricas. Tendencia: sin dato."},
+    {"url": "https://www.nam.ac.uk/explore/war-christmas", "consultado": "2026-12-25", "hallazgo": "Reverificado (idea sobrante): en junio de 1647 el Parlamento abolió la Navidad, la Pascua y Pentecostés como fiestas; soldados del New Model Army cortaban misas y festejos; en Londres confiscaban la comida que se cocinaba para Navidad; se prohibieron los adornos de acebo y hiedra y cantar villancicos. Con la Restauración de 1660 la Navidad volvió del todo."},
+    {"url": "https://www.scientificamerican.com/article/how-and-why-do-fireflies/", "consultado": "2026-12-25", "hallazgo": "Verificado (idea nueva): la luz sale de una reacción entre la luciferina, el oxígeno y ATP, con la enzima luciferasa. Es 'luz fría', casi sin pérdida de calor. La luciérnaga la prende y apaga controlando el paso de oxígeno (con óxido nítrico). Los adultos usan patrones de destellos propios de cada especie para encontrar pareja. Este artículo menciona el calcio, otras fuentes hablan de magnesio: no nombrar ninguno."},
+    {"url": "https://www.nationalgeographic.com/animals/article/150724-fireflies-glow-bugs-summer-nation-science", "consultado": "2026-12-25", "hallazgo": "Confirma: entran oxígeno y luciferina y sale luz amarilla, verde o naranja. Un estudio de 2015 mostró que el oxígeno reacciona en una forma especial, con un electrón extra (superóxido). No habla de calor ni de cortejo."},
+    {"url": "https://www.livescience.com/animals/insects/how-do-fireflies-light-up", "consultado": "2026-12-25", "hallazgo": "Aparece en la búsqueda con la misma explicación (luciferina + luciferasa + oxígeno). El fetch dio 403: no se leyó completa."},
+    {"url": "https://newtonproject.ox.ac.uk/his-life-and-work-at-a-glance", "consultado": "2026-12-25", "hallazgo": "Verificado (idea nueva): 'Birth of Isaac Newton' el 25 de diciembre de 1642 / 4 de enero de 1643 en Woolsthorpe. Gran Bretaña usaba el calendario juliano (Old Style). Su padre murió en octubre de 1642, antes de que naciera."},
+    {"url": "https://earthsky.org/human-world/this-date-in-science-isaac-newtons-birthday", "consultado": "2026-12-25", "hallazgo": "Confirma: Inglaterra seguía usando el calendario juliano; Newton habría dicho que su cumpleaños era el 25 de diciembre, y fuera de Inglaterra era el 4 de enero. Hoy se usa el 4 de enero de 1643."},
+    {"url": "https://www.johndcook.com/blog/2025/12/23/when-was-newton-born/", "consultado": "2026-12-25", "hallazgo": "Aparece en la búsqueda: es una nota de diciembre de 2025 sobre el mismo tema, que circula cada Navidad. Sin métrica de popularidad."},
+    {"url": "https://www.arts.gov/stories/blog/2020/ten-things-know-about-charles-dickens-christmas-carol", "consultado": "2026-12-24", "hallazgo": "Verificado ayer y no reconsultado hoy (idea sobrante): lo escribió en 6 semanas con apuro económico; salió el 19/12/1843; la primera edición se agotó para Nochebuena y ganó poco por los materiales caros."},
+    {"url": "https://news.arizona.edu/news/whats-buzz-10-things-you-probably-didnt-know-about-cicadas", "consultado": "2026-12-23", "hallazgo": "Verificado el 23/12 y no reconsultado hoy (idea sobrante): solo canta el macho, con el tímbalo y el cuerpo hueco como caja de resonancia; cantan en las horas de más calor y se enfrían liberando agua."}
+  ],
+  "señales_del_usuario": "No hay comentarios nuevos en el contexto. Según el orquestador, el usuario aprobó las historias navideñas o de fin de año cortas con giro y las curiosidades de ciencia simples: se priorizan esas dos líneas. Hay que evitar lo reciente: la tregua, Noche de Paz, el Apolo 8, los copos de nieve, las luces del arbolito, Jingle Bells, los renos, la primera tarjeta, el coronel de NORAD, las 12 uvas y los fuegos artificiales (pendientes del 24/12), la estática de la tele, el perihelio y el calendario gregoriano ('Los 10 días que nunca existieron'). La versión B9 de la estática de la tele fue descartada.",
+  "ideas": [
+    {
+      "id": "idea-1",
+      "titulo": "El año en que Inglaterra prohibió la Navidad",
+      "tipo": "historia",
+      "gancho": "Hubo un tiempo en que en Inglaterra festejar la Navidad estaba prohibido.",
+      "resumen": "En junio de 1647 el Parlamento inglés abolió la Navidad como fiesta. Había soldados que cortaban los festejos y, en Londres, se llevaban hasta la comida que se estaba cocinando. Se prohibieron los villancicos y los adornos de acebo. La gente siguió festejando a escondidas y la Navidad volvió del todo recién en 1660.",
+      "por_que_ahora": "Es el día de Navidad y la idea tiene un contraste fuerte, del tipo 'dato prohibido'. Es una historia navideña con giro, como las que aprobó el usuario. Es una idea sobrante de los días 23 y 24, con la fuente reverificada hoy. Tendencia en TikTok: sin dato.",
+      "fuentes_del_dato": ["https://www.nam.ac.uk/explore/war-christmas", "https://www.history.co.uk/articles/why-did-the-puritans-cancel-christmas"],
+      "hashtags_sugeridos": ["#Navidad", "#historia", "#sabiasque", "#Inglaterra"],
+      "estilos_que_le_quedan": [
+        {"estilo": "B7", "motivo": "Es la mejor para el teatro pixelado: tiene personajes claros. Un pregonero lee el aviso, un soldado se lleva la comida de la olla, una familia canta bajito con las cortinas cerradas y al final, en 1660, todos salen a festejar. La comedia visual sale sola."},
+        {"estilo": "B9", "motivo": "Podría ser una línea de tiempo de 1647 a 1660 dibujada con la lapicera, pero pierde las escenas."}
+      ],
+      "riesgos": "Es un tema religioso e histórico, no partidario actual: usar un tono neutral. Decir 'más de una década' en vez de un número exacto de años. No nombrar el 'motín de los budines' (tiene una sola fuente). Mostrar los conflictos sin violencia. La fuente de history.co.uk no se reconsultó hoy.",
+      "puntaje": {"gancho": 9, "tendencia": 7, "afinidad_usuario": 9, "facilidad_visual": 9, "total": 8.5}
+    },
+    {
+      "id": "idea-2",
+      "titulo": "Cómo prende la luz una luciérnaga (sin enchufe y sin calentarse)",
+      "tipo": "explicacion",
+      "gancho": "La luciérnaga tiene una lamparita que no se calienta… y la prende con aire.",
+      "resumen": "En la cola de la luciérnaga hay una sustancia, la luciferina, que al juntarse con oxígeno, gracias a una enzima, suelta luz. Es 'luz fría': casi no pierde energía en calor, al revés que una lamparita vieja. Para prender y apagar, la luciérnaga abre y cierra el paso del oxígeno, y cada especie tiene su propio 'código' de destellos para encontrar pareja.",
+      "por_que_ahora": "Las noches de verano en Argentina, como las de estas fiestas, son de bichitos de luz. Es una curiosidad de ciencia simple, una línea que el usuario aprobó. Tendencia en TikTok: sin dato.",
+      "fuentes_del_dato": ["https://www.scientificamerican.com/article/how-and-why-do-fireflies/", "https://www.nationalgeographic.com/animals/article/150724-fireflies-glow-bugs-summer-nation-science"],
+      "hashtags_sugeridos": ["#luciernagas", "#bichitosdeluz", "#verano", "#ciencia", "#sabiasque"],
+      "estilos_que_le_quedan": [
+        {"estilo": "B9", "motivo": "Es ideal para el diagrama con una sola lapicera: la 'receta' luciferina + oxígeno + enzima = luz, una canilla de oxígeno que se abre y se cierra, la comparación con una lamparita que echa calor y, al final, dos luciérnagas que se mandan destellos como código Morse."},
+        {"estilo": "B7", "motivo": "Puede funcionar con dos luciérnagas como personajes que se buscan con destellos, pero la gracia está en la explicación."}
+      ],
+      "riesgos": "Las fuentes no coinciden en si interviene el calcio o el magnesio: no nombrar ninguno. No dar porcentajes de eficiencia (no están en las fuentes leídas): decir 'casi no se calienta'. No hablar de especies argentinas concretas. Las luciérnagas también brillan como larvas: decir 'muchas' en vez de 'todas', y aclarar que el cortejo es de los adultos.",
+      "puntaje": {"gancho": 8, "tendencia": 7, "afinidad_usuario": 9, "facilidad_visual": 9, "total": 8.25}
+    },
+    {
+      "id": "idea-3",
+      "titulo": "Newton nació un día de Navidad… o no",
+      "tipo": "historia",
+      "gancho": "Isaac Newton nació un 25 de diciembre… pero su cumpleaños es el 4 de enero.",
+      "resumen": "Newton nació en un pueblito de Inglaterra el día de Navidad de 1642, con su padre ya muerto desde hacía unos meses. Pero Inglaterra todavía usaba el calendario viejo, el juliano, mientras gran parte de Europa ya iba diez días adelante. Por eso, para el resto del mundo y para los historiadores de hoy, el que explicó la gravedad nació el 4 de enero de 1643: un bebé con dos cumpleaños y dos años de nacimiento.",
+      "por_que_ahora": "Hoy es 25 de diciembre, la fecha exacta. Es un dato que circula cada Navidad (hay una nota de diciembre de 2025, johndcook.com). Tendencia en TikTok: sin dato.",
+      "fuentes_del_dato": ["https://newtonproject.ox.ac.uk/his-life-and-work-at-a-glance", "https://earthsky.org/human-world/this-date-in-science-isaac-newtons-birthday"],
+      "hashtags_sugeridos": ["#Navidad", "#Newton", "#ciencia", "#historia", "#sabiasque"],
+      "estilos_que_le_quedan": [
+        {"estilo": "B7", "motivo": "Escenas con personajes: el bebé en la cuna de Navidad, un inglés con un calendario y un europeo con otro que discuten la fecha, y al final Newton grande con la manzana."},
+        {"estilo": "B9", "motivo": "Dos calendarios dibujados uno al lado del otro con la flecha de 10 días entre el 25/12/1642 y el 4/1/1643 son un diagrama muy claro."}
+      ],
+      "riesgos": "Se parece a 'Los 10 días que nunca existieron' (18/12, calendario gregoriano): el foco tiene que ser Newton y la Navidad, no la reforma del calendario. No decir que era prematuro ni lo de 'cabía en un jarro' (no está en las fuentes leídas). Newton es famoso, pero se dibuja como stickman, sin cara. Ninguna marca.",
+      "puntaje": {"gancho": 9, "tendencia": 8, "afinidad_usuario": 8, "facilidad_visual": 8, "total": 8.25}
+    },
+    {
+      "id": "idea-4",
+      "titulo": "Dickens escribió Cuento de Navidad en 6 semanas… y casi no ganó plata",
+      "tipo": "historia",
+      "gancho": "El libro que inventó la Navidad moderna se escribió en seis semanas… por deudas.",
+      "resumen": "En 1843, con apuro económico, Dickens escribió 'Cuento de Navidad' en seis semanas. Salió el 19 de diciembre y la primera edición se agotó para Nochebuena. Pero él había pedido materiales caros y ganó mucho menos de lo que esperaba: el libro del avaro Scrooge casi no le dejó plata.",
+      "por_que_ahora": "Es Navidad y Scrooge es un clásico de estas fechas. Es una historia con giro irónico. Es una idea sobrante, verificada ayer. Tendencia: sin dato.",
+      "fuentes_del_dato": ["https://www.arts.gov/stories/blog/2020/ten-things-know-about-charles-dickens-christmas-carol"],
+      "hashtags_sugeridos": ["#Navidad", "#Dickens", "#libros", "#historia", "#sabiasque"],
+      "estilos_que_le_quedan": [
+        {"estilo": "B7", "motivo": "Tiene personajes en escena: Dickens escribiendo a contrarreloj, la imprenta, la fila de compradores, el cartel de 'AGOTADO' y la cuenta final que da casi cero."},
+        {"estilo": "B9", "motivo": "La cuenta de ingresos y costos dibujada con la lapicera puede ser el remate."}
+      ],
+      "riesgos": "Las cifras de ganancia no coinciden entre fuentes: no dar un número. Es una sola fuente (un organismo oficial de EE. UU.), no reconsultada hoy. El autor se dibuja como stickman, sin cara.",
+      "puntaje": {"gancho": 7, "tendencia": 7, "afinidad_usuario": 8, "facilidad_visual": 8, "total": 7.5}
+    },
+    {
+      "id": "idea-5",
+      "titulo": "Por qué las chicharras cantan cuando más calor hace",
+      "tipo": "explicacion",
+      "gancho": "Si escuchás a la chicharra, ya sabés que hace un calor de locos… y tiene un motivo.",
+      "resumen": "Solo canta el macho, para buscar pareja: hace vibrar unas membranas (el tímbalo) y su cuerpo hueco amplifica el sonido como una guitarra. Canta en las horas de más calor y aguanta liberando agua para enfriarse.",
+      "por_que_ahora": "Es pleno verano en Argentina y las chicharras son el sonido de estos días. Es ciencia simple. Es una idea sobrante. Tendencia: sin dato.",
+      "fuentes_del_dato": ["https://news.arizona.edu/news/whats-buzz-10-things-you-probably-didnt-know-about-cicadas"],
+      "hashtags_sugeridos": ["#chicharras", "#verano", "#sabiasque", "#ciencia"],
+      "estilos_que_le_quedan": [
+        {"estilo": "B9", "motivo": "Un diagrama del tímbalo y de la caja de resonancia, con flechas de sonido y un termómetro que sube."},
+        {"estilo": "B7", "motivo": "La chicharra puede ser un personaje que da un concierto a la hora de la siesta, aunque tiene poca historia."}
+      ],
+      "riesgos": "Es una sola fuente (universidad), verificada el 23/12 y no reconsultada. No es navideño. Las especies de la fuente son de EE. UU.: hablar en general. Si se elige la luciérnaga para B9, son dos insectos de verano: no hacer las dos la misma noche.",
+      "puntaje": {"gancho": 7, "tendencia": 6, "afinidad_usuario": 7, "facilidad_visual": 8, "total": 7.0}
+    }
+  ],
+  "descartadas": [
+    {"tema": "Las 12 uvas y los colores de los fuegos artificiales", "motivo": "Se hicieron el 24/12 (pendientes)."},
+    {"tema": "El pino de Navidad pierde hojas en cámara lenta (sobrante del 23/12)", "motivo": "Hay un máximo de 5 ideas. Es más débil y tiene una sola fuente."},
+    {"tema": "El coronel de NORAD, la tregua, Noche de Paz, copos de nieve, luces del arbolito, renos, Jingle Bells y la primera tarjeta", "motivo": "Son temas recientes."},
+    {"tema": "Papá Noel vestido de rojo por una gaseosa", "motivo": "Una marca registrada sería la protagonista."},
+    {"tema": "Por qué en Navidad es verano en Argentina / el solsticio", "motivo": "Es muy parecido al video del perihelio (13/12)."}
+  ]
+}

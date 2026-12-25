@@ -1,0 +1,30 @@
+{
+  "veredicto": "SI",
+  "bloqueantes": [],
+  "menores": [
+    "Cartel final 'LAS GANAS DE FESTEJAR NO SE PROHIBEN.' sin tilde en 'PROHÍBEN' (el ayudante de final usa el alfabeto base). Los subtítulos sí llevan tildes, así que queda inconsistente; es un error de ortografía visible, pero no impide entender. Conviene arreglarlo en la plantilla (mapa de tildes en el tipeo final).",
+    "Caballo del carruaje (39-41 s) muy simple: cabeza con oreja y ojo y cuerpo de bloque; se entiende como caballo por el contexto (carruaje + trote), pero a tamaño celular cuesta.",
+    "Banderines del festejo (43-50 s) y hiedra de la puerta (15-16 s) son líneas finas de 1 píxel lógico: se ven como guirnalda de colores pero sin detalle.",
+    "Olla de la cocina (24-26 s): bloque oscuro con vapor sobre fondo oscuro de chimenea; se lee porque el soldado la levanta y se va con ella, pero tiene poco contraste.",
+    "Salida en puntas de pie del soldado (≈25,7-26,9 s): unos 8 pasos en 1,1 s, sale por el borde izquierdo. En cuadros sueltos las poses alternan bien y no hay deslizamiento visible, pero el ritmo es muy rápido (efecto cómico); a 1x podría verse nervioso.",
+    "La muestra maestra declarada (runs/2026-12-11-muestra-B7/output/b7-v4-sin-musica.mp4) no existe en el repo; comparé contra la referencia aprobada de B7 de la skill y el contrato b7-pixel-theater/b7-native-portrait."
+  ],
+  "no_verificado": [
+    "escucha a 1x (voz, sincronía labial/frases, efectos y aplausos)",
+    "visionado a 1x de la fluidez de las caminatas (en especial los pasos en puntas de pie de la cocina)",
+    "lectura en pantalla de celular real (solo vi cuadros ampliados)",
+    "b7-review check y b-delivery-completeness check siguen bloqueados hasta la revisión humana a 1x"
+  ],
+  "comprobado": {
+    "formato": "1080x1920 (9:16), 24 fps, 56,46 s (<60 s), H.264 + AAC 48 kHz estéreo",
+    "audio": "-14,1 LUFS, pico -1,9 dBFS, sin saturar; stem de música a -91 dB (silencio); los efectos son foley CC0 (pasos, fuego, olla, trote, aplausos, campana de un golpe, tecleo); nada melódico ni villancico audible según stems y plan; silencio solo en el fundido final (54,0-56,4 s)",
+    "cortes": "8 cortes (4,4 / 13,7 / 16,5 / 22,8 / 27,8 / 31,4 / 35,3 / 38,0 s), todos con tiempo de lectura",
+    "carteles_y_caras": "JUNIO 1647, LONDRES, 1660, rollo del pregonero, globo de villancico, calendario, '?' y recuadro final no tapan ninguna cara en las hojas cada 0,5 s",
+    "planos_de_detalle": "zoom de la puerta (≈15-17 s) queda dentro del decorado; calendario es escena propia; nada fuera del escenario",
+    "subtitulos": "una línea, legibles, centrados en la banda, ancho máx. 62% y margen mín. 204 px (>17,5%); texto coincide con la narración",
+    "cuadros": "sin cuadros vacíos; entradas/salidas por borde (soldado, carruaje, cartel 1660 que baja) son movimiento motivado; nada flotando visto",
+    "final": "tipeo letra a letra con pulso suave, escena viva atenuada y fundido limpio a negro: coincide con el 'ending' de la skill (reflexión ganada después de la voz, clean fade)",
+    "datos": "junio 1647 Parlamento abolió Navidad y Pascua, acebo/hiedra y villancicos, soldados, comida confiscada en Londres, celebraciones a escondidas, 1660 vuelta del rey y de la Navidad: coincide con NAM y History.co.uk citadas en guion.json; nada de política actual"
+  },
+  "resumen_para_el_usuario": "El video está bien: cuenta claro la historia de la Navidad prohibida en Inglaterra, los datos coinciden con las fuentes y no hay música ni carteles tapando caras. Detalles menores: al cartel final le falta la tilde en 'PROHÍBEN' y algunos objetos chicos (caballo, banderines, olla) son simples. Falta que lo mires y escuches una vez a velocidad normal antes de publicar."
+}

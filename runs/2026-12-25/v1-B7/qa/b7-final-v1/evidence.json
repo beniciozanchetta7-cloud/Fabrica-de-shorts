@@ -1,0 +1,414 @@
+{
+  "schema": 1,
+  "style": "B7",
+  "created_at": "2026-12-25T06:33:12.758Z",
+  "scope": "current final media and declared production assets",
+  "video": {
+    "path": "/home/user/Fabrica-de-shorts/runs/2026-12-25/v1-B7/output/final.mp4",
+    "sha256": "7557cd4a33dab09bfa9e7cb5bc4ccc58748fc80986c863b969859a3b8f7a5265",
+    "duration": 56.458333,
+    "fps": 24,
+    "width": 1080,
+    "height": 1920,
+    "audio": true
+  },
+  "plan": {
+    "path": "/home/user/Fabrica-de-shorts/runs/2026-12-25/v1-B7/b7-plan.json",
+    "sha256": "cf631c41799c5bccf09dfdce5022e16826cdc3e2958a3b999c13247dc77cad72"
+  },
+  "reference": {
+    "path": "/home/user/Fabrica-de-shorts/vendor/skill/assets/b7/reference-manifest.json",
+    "sha256": "be9105a4cdfe1269fd134d6b92381ded738da7980ffb0fe1d02110e6d490ae42",
+    "version": "approved_reference_pack"
+  },
+  "reference_files": [
+    {
+      "path": "/home/user/Fabrica-de-shorts/vendor/skill/assets/b7/CREDITS.md",
+      "sha256": "75398d58e644971c526396dcc51390eac2b4fef196f89437418e7156df08553b"
+    },
+    {
+      "path": "/home/user/Fabrica-de-shorts/vendor/skill/assets/b7/approved-film-board.png",
+      "sha256": "1ab9421099efeb48c942d0291f57b591d38f34c0b67b0a5dd7f94d7f254d9bbb"
+    },
+    {
+      "path": "/home/user/Fabrica-de-shorts/vendor/skill/assets/b7/approved-portrait/MUSIC-CREDITS.txt",
+      "sha256": "f31c38158d4de9d0f26831a6b925abbfef3dbf7f6402f22732f113dd6eb6a7d3"
+    },
+    {
+      "path": "/home/user/Fabrica-de-shorts/vendor/skill/assets/b7/approved-portrait/README.md",
+      "sha256": "4d6f2063c420e60201c8397c3365181f8b325f517b13d1d9396d851db3d0df99"
+    },
+    {
+      "path": "/home/user/Fabrica-de-shorts/vendor/skill/assets/b7/approved-portrait/captions.json",
+      "sha256": "0fc8636f68ec0666cb214564d2597fa7c2d1a0f410586f38cb61401cffb6f395"
+    },
+    {
+      "path": "/home/user/Fabrica-de-shorts/vendor/skill/assets/b7/approved-portrait/fast-forward-portrait-v3-10s.mp4",
+      "sha256": "b0aa0e97c3b74dbccc79b8cde042efaf25e98e98273e78a55be7485524345a8b"
+    },
+    {
+      "path": "/home/user/Fabrica-de-shorts/vendor/skill/assets/b7/approved-portrait/layout-board.png",
+      "sha256": "3f5e9faff0759093e3ecfea1a5d837a9dd063e7b32bdff066379df22b38c510d"
+    },
+    {
+      "path": "/home/user/Fabrica-de-shorts/vendor/skill/assets/b7/approved-portrait/reference.json",
+      "sha256": "6f0509e9e1d6e9c0377789fca08d9d76b17cc2c39e9b3e96955ab13b8c6e030b"
+    },
+    {
+      "path": "/home/user/Fabrica-de-shorts/vendor/skill/assets/b7/approved-v6-v11/README.md",
+      "sha256": "f2eeb1f377b84d8285eca42107f675d595f3c490127c46b4098119ca2c23bc69"
+    },
+    {
+      "path": "/home/user/Fabrica-de-shorts/vendor/skill/assets/b7/approved-v6-v11/fast-forward-v11-MUSIC-CREDITS.txt",
+      "sha256": "f31c38158d4de9d0f26831a6b925abbfef3dbf7f6402f22732f113dd6eb6a7d3"
+    },
+    {
+      "path": "/home/user/Fabrica-de-shorts/vendor/skill/assets/b7/approved-v6-v11/fast-forward-v11-full.mp4",
+      "sha256": "5aa572a5efc3855ec0455523664c0c23bd5e9d8a6337c04ed53869c40e50ae90"
+    },
+    {
+      "path": "/home/user/Fabrica-de-shorts/vendor/skill/assets/b7/approved-v6-v11/paths-v6-MUSIC-CREDITS.txt",
+      "sha256": "964c3eaf30c3d6838487f259bfb08d68611d5166b331e5447e7159d93f07369d"
+    },
+    {
+      "path": "/home/user/Fabrica-de-shorts/vendor/skill/assets/b7/approved-v6-v11/paths-v6-full.mp4",
+      "sha256": "ef34ef602d97502ae295b91d282afe5eea3f69c4ee88855832c7a11e7bb482d8"
+    },
+    {
+      "path": "/home/user/Fabrica-de-shorts/vendor/skill/assets/b7/button-and-years.mp4",
+      "sha256": "d9f7be8f294b19b655d7f838fe1131b9803cfbd4ff0a291a37d7ad4b5b09f793"
+    },
+    {
+      "path": "/home/user/Fabrica-de-shorts/vendor/skill/assets/b7/choices-and-noodles.mp4",
+      "sha256": "d8acd5a39d6fa482eafc17b7fc7476fcdfeb196791e45858ab9cc421d2a79134"
+    },
+    {
+      "path": "/home/user/Fabrica-de-shorts/vendor/skill/assets/b7/ocean-payoff.mp4",
+      "sha256": "9e876a1fafe3ab766b82d129566e904b16cfa28bda5368b82b4c8bf59aad2bce"
+    },
+    {
+      "path": "/home/user/Fabrica-de-shorts/vendor/skill/assets/b7/professions-approved.png",
+      "sha256": "7a4a7f100b43ab8d859f8b34b2a133184b7e39fdc8ede10491ffb2ffcbcde535"
+    },
+    {
+      "path": "/home/user/Fabrica-de-shorts/vendor/skill/assets/b7/reference-manifest.json",
+      "sha256": "be9105a4cdfe1269fd134d6b92381ded738da7980ffb0fe1d02110e6d490ae42"
+    },
+    {
+      "path": "/home/user/Fabrica-de-shorts/vendor/skill/assets/b7/release-readiness.json",
+      "sha256": "7eeb33854f50e4e577ebd545e48a13216165609d5dbc1d091c239d3b37847d7c"
+    }
+  ],
+  "assets": [
+    {
+      "id": "asset-render-b7-src",
+      "path": "/home/user/Fabrica-de-shorts/runs/2026-12-25/v1-B7/director/render_b7.py",
+      "role": "renderer/source",
+      "sha256": "053d3f3ee2d83dae1bcd96357298217bc8a596eec721a87425c3aa359cc5fbd9"
+    },
+    {
+      "id": "asset-mix-b7-src",
+      "path": "/home/user/Fabrica-de-shorts/runs/2026-12-25/v1-B7/director/mix_b7.py",
+      "role": "renderer/source",
+      "sha256": "368ccd06708a41faca324ff6fe951288db28200d3032b61a272b3c68a6985714"
+    },
+    {
+      "id": "asset-plan-b7-src",
+      "path": "/home/user/Fabrica-de-shorts/runs/2026-12-25/v1-B7/director/plan_b7.py",
+      "role": "renderer/source",
+      "sha256": "b4ae3faa1bce8307efb1ca9e4e931d64a495d3e929ba7296f64d3f3f2b805bdc"
+    },
+    {
+      "id": "asset-b7-pixel-primitives-src",
+      "path": "/home/user/Fabrica-de-shorts/runs/2026-12-25/v1-B7/director/lib/b7_pixel_primitives.py",
+      "role": "renderer/source",
+      "sha256": "b437df64ef49cb8ffd70bd0d05b4fe951df6bdb60d18727f739d9ff18fe6011f"
+    },
+    {
+      "id": "asset-b7-pure-pixel-kit-src",
+      "path": "/home/user/Fabrica-de-shorts/runs/2026-12-25/v1-B7/director/lib/b7_pure_pixel_kit.py",
+      "role": "renderer/source",
+      "sha256": "8d5275028892734030991e9f01017333b64a676135088600c95d533e6324bab5"
+    },
+    {
+      "id": "asset-b7-reflective-ending-src",
+      "path": "/home/user/Fabrica-de-shorts/runs/2026-12-25/v1-B7/director/lib/b7_reflective_ending.py",
+      "role": "renderer/source",
+      "sha256": "e4dd46914dbfd77fcfe3fb82c3c292f481ce9d104c566acd677073f064483d2f"
+    },
+    {
+      "id": "asset-narration",
+      "path": "/home/user/Fabrica-de-shorts/runs/2026-12-25/v1-B7/audio/narration.wav",
+      "role": "production input",
+      "sha256": "d5c48c39ff35f173aea03a75434955f97420fc381a78f405c0bc00bb323083b8"
+    },
+    {
+      "id": "asset-words",
+      "path": "/home/user/Fabrica-de-shorts/runs/2026-12-25/v1-B7/audio/words.json",
+      "role": "production input",
+      "sha256": "8bb4a0b793dc95b6914ea86ba9d44c4a2ce9487423601c59d32701af87977e3c"
+    },
+    {
+      "id": "asset-caption-bounds-logical",
+      "path": "/home/user/Fabrica-de-shorts/runs/2026-12-25/v1-B7/qa/caption-bounds-logical.json",
+      "role": "production input",
+      "sha256": "7a8a69b8955eb9bf14b488ac2886483b6b9045bd2347799548bbd5107f2665c8"
+    },
+    {
+      "id": "asset-fire-1",
+      "path": "/home/user/Fabrica-de-shorts/runs/2026-12-25/v1-B7/sfx/biblioteca/audio/antum-fire/fire-1.wav",
+      "role": "production input",
+      "sha256": "26702de8a195bcbafeae72034861d875a1b7917168a25106f4e1957ecdddf7e5"
+    },
+    {
+      "id": "asset-swish-2",
+      "path": "/home/user/Fabrica-de-shorts/runs/2026-12-25/v1-B7/sfx/biblioteca/audio/artisticdude-swishes/swish-2.wav",
+      "role": "production input",
+      "sha256": "1ce7752cce3d43f16fc222ad7f7ffb69d9a5fc01e64b93d205765fc37b8e9b0d"
+    },
+    {
+      "id": "asset-applause-clapping-church-crowd-immersive",
+      "path": "/home/user/Fabrica-de-shorts/runs/2026-12-25/v1-B7/sfx/biblioteca/audio/expl0it3r-applause/applause-clapping-church-crowd-immersive.wav",
+      "role": "production input",
+      "sha256": "0d3bfde5a050f3c5e6685bd7f1efc7ab1d289fbad65c88c1ce9b4691228c69c9"
+    },
+    {
+      "id": "asset-trot",
+      "path": "/home/user/Fabrica-de-shorts/runs/2026-12-25/v1-B7/sfx/biblioteca/audio/horse-trotting/Trot.ogg",
+      "role": "production input",
+      "sha256": "0fd1a787f3ebb2c0213de8a807566a4879b659bdf2643c8720d6e1720bb436b9"
+    },
+    {
+      "id": "asset-footstep-concrete-000",
+      "path": "/home/user/Fabrica-de-shorts/runs/2026-12-25/v1-B7/sfx/biblioteca/audio/kenney-impact/footstep_concrete_000.ogg",
+      "role": "production input",
+      "sha256": "d7267e183067757c92c169de2a379abea592cfca6b39bb2e8feea15221ad79fe"
+    },
+    {
+      "id": "asset-footstep-concrete-001",
+      "path": "/home/user/Fabrica-de-shorts/runs/2026-12-25/v1-B7/sfx/biblioteca/audio/kenney-impact/footstep_concrete_001.ogg",
+      "role": "production input",
+      "sha256": "507a75eb19b897087855a3be3cf11a12d7fa37d143ad535eeebe0b8031c7325d"
+    },
+    {
+      "id": "asset-footstep-wood-000",
+      "path": "/home/user/Fabrica-de-shorts/runs/2026-12-25/v1-B7/sfx/biblioteca/audio/kenney-impact/footstep_wood_000.ogg",
+      "role": "production input",
+      "sha256": "5f1c252942a220d658121bd9417448cd19649ded9fff2ff15f6e50899373ce8e"
+    },
+    {
+      "id": "asset-footstep-wood-001",
+      "path": "/home/user/Fabrica-de-shorts/runs/2026-12-25/v1-B7/sfx/biblioteca/audio/kenney-impact/footstep_wood_001.ogg",
+      "role": "production input",
+      "sha256": "e4f68e1c9fd55b4dc8ca89ed2bbab6f200171bc54bdc18aa96b80d8e7336f462"
+    },
+    {
+      "id": "asset-footstep-wood-002",
+      "path": "/home/user/Fabrica-de-shorts/runs/2026-12-25/v1-B7/sfx/biblioteca/audio/kenney-impact/footstep_wood_002.ogg",
+      "role": "production input",
+      "sha256": "9ff095b05cee5eec40b081defe3f0eef7232bb16d4865ce03b9f6dbab875cfdd"
+    },
+    {
+      "id": "asset-impactbell-heavy-000",
+      "path": "/home/user/Fabrica-de-shorts/runs/2026-12-25/v1-B7/sfx/biblioteca/audio/kenney-impact/impactBell_heavy_000.ogg",
+      "role": "production input",
+      "sha256": "94b8bb5f2d43ab65e4bcc32b28562416e9bc2c51d9fd4be1e333660ee52f977f"
+    },
+    {
+      "id": "asset-impactsoft-heavy-000",
+      "path": "/home/user/Fabrica-de-shorts/runs/2026-12-25/v1-B7/sfx/biblioteca/audio/kenney-impact/impactSoft_heavy_000.ogg",
+      "role": "production input",
+      "sha256": "49e7ca88743fca974bb8676ea138b751cfd8f9033b5e7af8736c2a215d6edbc1"
+    },
+    {
+      "id": "asset-impactsoft-medium-000",
+      "path": "/home/user/Fabrica-de-shorts/runs/2026-12-25/v1-B7/sfx/biblioteca/audio/kenney-impact/impactSoft_medium_000.ogg",
+      "role": "production input",
+      "sha256": "7d3ba0bb5e60a11b5d3e558c141303dcf494256675fbf753c0d252d2cf0481e3"
+    },
+    {
+      "id": "asset-impactwood-heavy-000",
+      "path": "/home/user/Fabrica-de-shorts/runs/2026-12-25/v1-B7/sfx/biblioteca/audio/kenney-impact/impactWood_heavy_000.ogg",
+      "role": "production input",
+      "sha256": "15ff82332f342c30e469215539e1cc57e11b221aa2cf7e11e811d313a9927f3d"
+    },
+    {
+      "id": "asset-glass-001",
+      "path": "/home/user/Fabrica-de-shorts/runs/2026-12-25/v1-B7/sfx/biblioteca/audio/kenney-interface/glass_001.ogg",
+      "role": "production input",
+      "sha256": "183eebee20eb0a532b0b85104d139cbf2673eb66d95c3cc733ac9ea98362e7e8"
+    },
+    {
+      "id": "asset-glass-002",
+      "path": "/home/user/Fabrica-de-shorts/runs/2026-12-25/v1-B7/sfx/biblioteca/audio/kenney-interface/glass_002.ogg",
+      "role": "production input",
+      "sha256": "08e972c73e53c91d6d310e107e80db60edce78ae47225889a028e628a6f3da49"
+    },
+    {
+      "id": "asset-glass-004",
+      "path": "/home/user/Fabrica-de-shorts/runs/2026-12-25/v1-B7/sfx/biblioteca/audio/kenney-interface/glass_004.ogg",
+      "role": "production input",
+      "sha256": "2379b58f953e3d86982aa8cddcae763022c6258e9820171bf905ce58b4e97766"
+    },
+    {
+      "id": "asset-question-001",
+      "path": "/home/user/Fabrica-de-shorts/runs/2026-12-25/v1-B7/sfx/biblioteca/audio/kenney-interface/question_001.ogg",
+      "role": "production input",
+      "sha256": "abb8f9e4eb2071491b0b15f84ee302386b1847609310c1b000ae174639a6cc5a"
+    },
+    {
+      "id": "asset-scratch-004",
+      "path": "/home/user/Fabrica-de-shorts/runs/2026-12-25/v1-B7/sfx/biblioteca/audio/kenney-interface/scratch_004.ogg",
+      "role": "production input",
+      "sha256": "26009c67ef90ee7a5a2bc458ef9e7f5a9da83da9397a830cff9e4a1813914687"
+    },
+    {
+      "id": "asset-bookflip1",
+      "path": "/home/user/Fabrica-de-shorts/runs/2026-12-25/v1-B7/sfx/biblioteca/audio/kenney-rpg/bookFlip1.ogg",
+      "role": "production input",
+      "sha256": "fa81ac2fedc8c641661b87e349630a36c9800e795e0c800e029214efdbe26a7d"
+    },
+    {
+      "id": "asset-bookflip2",
+      "path": "/home/user/Fabrica-de-shorts/runs/2026-12-25/v1-B7/sfx/biblioteca/audio/kenney-rpg/bookFlip2.ogg",
+      "role": "production input",
+      "sha256": "3409042acbfaebc24c1a6327dc073e36f9250841712e96c5040da566a97df73c"
+    },
+    {
+      "id": "asset-bookopen",
+      "path": "/home/user/Fabrica-de-shorts/runs/2026-12-25/v1-B7/sfx/biblioteca/audio/kenney-rpg/bookOpen.ogg",
+      "role": "production input",
+      "sha256": "953390534377222bee89ac8cd9e60a58fdc037c71a4d7c18c43cd647c7f34ba8"
+    },
+    {
+      "id": "asset-cloth1",
+      "path": "/home/user/Fabrica-de-shorts/runs/2026-12-25/v1-B7/sfx/biblioteca/audio/kenney-rpg/cloth1.ogg",
+      "role": "production input",
+      "sha256": "ddb93a3671233f95da0e0b10367f082f7eb42fa6caaddcf776410aa8833c747d"
+    },
+    {
+      "id": "asset-cloth2",
+      "path": "/home/user/Fabrica-de-shorts/runs/2026-12-25/v1-B7/sfx/biblioteca/audio/kenney-rpg/cloth2.ogg",
+      "role": "production input",
+      "sha256": "8a7451193c38bc05483aec25dd193e163a15d44cf7fff04ac7912573231b0201"
+    },
+    {
+      "id": "asset-creak1",
+      "path": "/home/user/Fabrica-de-shorts/runs/2026-12-25/v1-B7/sfx/biblioteca/audio/kenney-rpg/creak1.ogg",
+      "role": "production input",
+      "sha256": "8a346186fd297254248cab8e8117060a52a5cf2a84f603153a762108550ea95e"
+    },
+    {
+      "id": "asset-metalpot1",
+      "path": "/home/user/Fabrica-de-shorts/runs/2026-12-25/v1-B7/sfx/biblioteca/audio/kenney-rpg/metalPot1.ogg",
+      "role": "production input",
+      "sha256": "159def979e8e386c2c539f5e99cc30a080eb2dcb6c911fa2e4ccc0785b2522fd"
+    }
+  ],
+  "coverage": {
+    "beat_ids": [
+      "crier",
+      "parliament",
+      "decor",
+      "choir",
+      "soldiers",
+      "kitchen",
+      "people",
+      "facade",
+      "inside",
+      "decade",
+      "king",
+      "return",
+      "toast",
+      "ending"
+    ],
+    "caption_ids": [
+      "c01",
+      "c02",
+      "c03",
+      "c04",
+      "c05",
+      "c06",
+      "c07",
+      "c08",
+      "c09",
+      "c10",
+      "c11",
+      "c12",
+      "c13",
+      "c14",
+      "c15",
+      "c16",
+      "c17",
+      "c18",
+      "c19",
+      "c20",
+      "c21",
+      "c22",
+      "c23",
+      "c24",
+      "c25",
+      "c26",
+      "c27",
+      "c28",
+      "c29",
+      "c30",
+      "c31",
+      "c32",
+      "c33",
+      "c34",
+      "c35",
+      "c36",
+      "c37",
+      "c38",
+      "c39",
+      "c40",
+      "c41",
+      "c42",
+      "c43",
+      "c44",
+      "c45",
+      "c46"
+    ],
+    "audio_ids": [
+      "narrator",
+      "ending-keys",
+      "foley-fire-1",
+      "foley-swish-2",
+      "foley-applause-clapping-church-crowd-immersive",
+      "foley-trot",
+      "foley-footstep-concrete-000",
+      "foley-footstep-concrete-001",
+      "foley-footstep-wood-000",
+      "foley-footstep-wood-001",
+      "foley-footstep-wood-002",
+      "foley-impactbell-heavy-000",
+      "foley-impactsoft-heavy-000",
+      "foley-impactsoft-medium-000",
+      "foley-impactwood-heavy-000",
+      "foley-glass-001",
+      "foley-glass-002",
+      "foley-glass-004",
+      "foley-question-001",
+      "foley-scratch-004",
+      "foley-bookflip1",
+      "foley-bookflip2",
+      "foley-bookopen",
+      "foley-cloth1",
+      "foley-cloth2",
+      "foley-creak1",
+      "foley-metalpot1"
+    ]
+  },
+  "technical": {
+    "status": "pass",
+    "full_decode": "pass",
+    "meaning": "Decode, chronology, coverage, caption/layout declarations and integrity only; no visual quality or listening approval."
+  },
+  "limits": [
+    "Principal action and review observations are declarations, not computer-vision findings.",
+    "Portrait font measurements, caption/action bounds, native layout and pixel scaling are production declarations; arithmetic checks do not prove actual glyph pixels, absence of occlusion, semantic completeness or nearest-neighbor rendering.",
+    "Reviewer identity, actual playback, listening and rights are recorded claims, not authenticated facts.",
+    "A technical pass never sets creative review or user acceptance to pass."
+  ]
+}

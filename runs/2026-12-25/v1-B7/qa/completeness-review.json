@@ -1,0 +1,101 @@
+{
+ "schema_version": 1,
+ "style": "B7",
+ "ratio": "9:16",
+ "delivery_classification": "final_delivery",
+ "output": {
+  "file": "/home/user/Fabrica-de-shorts/runs/2026-12-25/v1-B7/output/final.mp4",
+  "sha256": "7557cd4a33dab09bfa9e7cb5bc4ccc58748fc80986c863b969859a3b8f7a5265",
+  "duration": 56.458333,
+  "width": 1080,
+  "height": 1920
+ },
+ "reference": {
+  "file": "",
+  "sha256": "",
+  "study_observations": ""
+ },
+ "approved_script": {
+  "file": "",
+  "sha256": ""
+ },
+ "reviewer": {
+  "id": "",
+  "inspected_at": "",
+  "actual_picture_playback": false,
+  "actual_encoded_audio_listening": false
+ },
+ "full_scope_review": {
+  "verdict": "not_checked",
+  "ranges": []
+ },
+ "components": {
+  "captions": {
+   "verdict": "not_checked",
+   "plan": {
+    "file": "",
+    "sha256": ""
+   },
+   "items": [],
+   "all_planned_items_checked": false,
+   "rendered_in_candidate": false,
+   "encoded_review": {
+    "verdict": "not_checked",
+    "observation": ""
+   },
+   "user_override": null
+  },
+  "sfx": {
+   "verdict": "not_checked",
+   "plan": {
+    "file": "",
+    "sha256": ""
+   },
+   "items": [],
+   "all_planned_items_checked": false,
+   "rendered_in_candidate": false,
+   "encoded_review": {
+    "verdict": "not_checked",
+    "observation": ""
+   },
+   "user_override": null
+  },
+  "music": {
+   "verdict": "user_waived",
+   "plan": {
+    "file": "",
+    "sha256": ""
+   },
+   "items": [],
+   "all_planned_items_checked": false,
+   "rendered_in_candidate": false,
+   "encoded_review": {
+    "verdict": "not_checked",
+    "observation": ""
+   },
+   "user_override": {
+    "kind": "explicit_user_instruction",
+    "instruction": "no le agregues musica, despues la pongo yo por separado",
+    "evidence": {
+     "file": "/home/user/Fabrica-de-shorts/docs/evidencia/usuario-sin-musica.md",
+     "sha256": "6d89135333294aa97e21c9dfb1ba2c2e541a5c072036ac53d276c6eeb9bea3a6"
+    }
+   },
+   "intentional_silence": []
+  }
+ },
+ "style_specific_acceptance": {
+  "verdict": "not_checked",
+  "style": "",
+  "ratio": "",
+  "output_sha256": "",
+  "evidence": {
+   "file": "",
+   "sha256": ""
+  }
+ },
+ "unresolved_issues": [
+  "Sin reproducción a velocidad 1x ni escucha del audio codificado por el agente de render: full_scope_review, captions, sfx y la revisión B7 (b7-review) quedan not_checked para el revisor."
+ ],
+ "note": "All fields start unchecked. Populate only after actual playback/listening. This gate never substitutes for style-specific visual/motion/text/audio, rights or user-approval gates."
+}

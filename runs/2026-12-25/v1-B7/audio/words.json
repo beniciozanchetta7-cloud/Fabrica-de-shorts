@@ -1,0 +1,767 @@
+{
+  "words": [
+    {
+      "word": "Hubo",
+      "start": 0.0,
+      "end": 0.54,
+      "matched": true
+    },
+    {
+      "word": "un",
+      "start": 0.54,
+      "end": 0.66,
+      "matched": true
+    },
+    {
+      "word": "tiempo",
+      "start": 0.66,
+      "end": 1.0,
+      "matched": true
+    },
+    {
+      "word": "en",
+      "start": 1.0,
+      "end": 1.24,
+      "matched": true
+    },
+    {
+      "word": "que",
+      "start": 1.24,
+      "end": 1.36,
+      "matched": true
+    },
+    {
+      "word": "en",
+      "start": 1.36,
+      "end": 1.5,
+      "matched": true
+    },
+    {
+      "word": "Inglaterra",
+      "start": 1.5,
+      "end": 2.14,
+      "matched": true
+    },
+    {
+      "word": "la",
+      "start": 2.14,
+      "end": 2.48,
+      "matched": true
+    },
+    {
+      "word": "Navidad",
+      "start": 2.48,
+      "end": 2.92,
+      "matched": true
+    },
+    {
+      "word": "estaba",
+      "start": 2.92,
+      "end": 3.38,
+      "matched": true
+    },
+    {
+      "word": "prohibida.",
+      "start": 3.38,
+      "end": 4.04,
+      "matched": true
+    },
+    {
+      "word": "Fue",
+      "start": 4.54,
+      "end": 4.82,
+      "matched": true
+    },
+    {
+      "word": "en",
+      "start": 4.82,
+      "end": 5.02,
+      "matched": true
+    },
+    {
+      "word": "junio",
+      "start": 5.02,
+      "end": 5.42,
+      "matched": true
+    },
+    {
+      "word": "de",
+      "start": 5.42,
+      "end": 5.56,
+      "matched": true
+    },
+    {
+      "word": "mil",
+      "start": 5.56,
+      "end": 5.8,
+      "matched": true
+    },
+    {
+      "word": "seiscientos",
+      "start": 5.8,
+      "end": 6.54,
+      "matched": true
+    },
+    {
+      "word": "cuarenta",
+      "start": 6.54,
+      "end": 6.94,
+      "matched": true
+    },
+    {
+      "word": "y",
+      "start": 6.94,
+      "end": 7.02,
+      "matched": true
+    },
+    {
+      "word": "siete.",
+      "start": 7.02,
+      "end": 7.28,
+      "matched": true
+    },
+    {
+      "word": "El",
+      "start": 7.92,
+      "end": 8.14,
+      "matched": true
+    },
+    {
+      "word": "Parlamento",
+      "start": 8.14,
+      "end": 8.64,
+      "matched": true
+    },
+    {
+      "word": "decidió",
+      "start": 8.64,
+      "end": 9.24,
+      "matched": true
+    },
+    {
+      "word": "que",
+      "start": 9.24,
+      "end": 9.34,
+      "matched": true
+    },
+    {
+      "word": "la",
+      "start": 9.34,
+      "end": 9.48,
+      "matched": true
+    },
+    {
+      "word": "Navidad",
+      "start": 9.48,
+      "end": 9.94,
+      "matched": true
+    },
+    {
+      "word": "ya",
+      "start": 9.94,
+      "end": 10.32,
+      "matched": true
+    },
+    {
+      "word": "no",
+      "start": 10.32,
+      "end": 10.48,
+      "matched": true
+    },
+    {
+      "word": "sería",
+      "start": 10.48,
+      "end": 10.78,
+      "matched": true
+    },
+    {
+      "word": "una",
+      "start": 10.78,
+      "end": 11.0,
+      "matched": true
+    },
+    {
+      "word": "fiesta.",
+      "start": 11.0,
+      "end": 11.4,
+      "matched": true
+    },
+    {
+      "word": "Y",
+      "start": 11.84,
+      "end": 12.1,
+      "matched": true
+    },
+    {
+      "word": "la",
+      "start": 12.1,
+      "end": 12.26,
+      "matched": true
+    },
+    {
+      "word": "Pascua",
+      "start": 12.26,
+      "end": 12.66,
+      "matched": true
+    },
+    {
+      "word": "tampoco.",
+      "start": 12.66,
+      "end": 13.0,
+      "matched": true
+    },
+    {
+      "word": "Nada",
+      "start": 13.84,
+      "end": 14.2,
+      "matched": true
+    },
+    {
+      "word": "de",
+      "start": 14.2,
+      "end": 14.42,
+      "matched": true
+    },
+    {
+      "word": "adornos",
+      "start": 14.42,
+      "end": 14.88,
+      "matched": true
+    },
+    {
+      "word": "de",
+      "start": 14.88,
+      "end": 15.0,
+      "matched": true
+    },
+    {
+      "word": "acebo",
+      "start": 15.0,
+      "end": 15.48,
+      "matched": true
+    },
+    {
+      "word": "ni",
+      "start": 15.48,
+      "end": 15.72,
+      "matched": true
+    },
+    {
+      "word": "de",
+      "start": 15.72,
+      "end": 15.84,
+      "matched": true
+    },
+    {
+      "word": "hiedra.",
+      "start": 15.84,
+      "end": 16.3,
+      "matched": true
+    },
+    {
+      "word": "Nada",
+      "start": 16.74,
+      "end": 17.12,
+      "matched": true
+    },
+    {
+      "word": "de",
+      "start": 17.12,
+      "end": 17.34,
+      "matched": true
+    },
+    {
+      "word": "villancicos.",
+      "start": 17.34,
+      "end": 17.94,
+      "matched": true
+    },
+    {
+      "word": "Había",
+      "start": 18.68,
+      "end": 19.08,
+      "matched": true
+    },
+    {
+      "word": "soldados",
+      "start": 19.08,
+      "end": 19.56,
+      "matched": true
+    },
+    {
+      "word": "enviados",
+      "start": 19.56,
+      "end": 20.14,
+      "matched": true
+    },
+    {
+      "word": "a",
+      "start": 20.14,
+      "end": 20.32,
+      "matched": true
+    },
+    {
+      "word": "cortar",
+      "start": 20.32,
+      "end": 20.64,
+      "matched": true
+    },
+    {
+      "word": "las",
+      "start": 20.64,
+      "end": 20.92,
+      "matched": true
+    },
+    {
+      "word": "misas",
+      "start": 20.92,
+      "end": 21.42,
+      "matched": true
+    },
+    {
+      "word": "y",
+      "start": 21.42,
+      "end": 21.58,
+      "matched": true
+    },
+    {
+      "word": "los",
+      "start": 21.58,
+      "end": 21.74,
+      "matched": true
+    },
+    {
+      "word": "festejos.",
+      "start": 21.74,
+      "end": 22.22,
+      "matched": true
+    },
+    {
+      "word": "En",
+      "start": 22.96,
+      "end": 23.18,
+      "matched": true
+    },
+    {
+      "word": "Londres,",
+      "start": 23.18,
+      "end": 23.64,
+      "matched": true
+    },
+    {
+      "word": "hasta",
+      "start": 23.9,
+      "end": 24.18,
+      "matched": true
+    },
+    {
+      "word": "se",
+      "start": 24.18,
+      "end": 24.32,
+      "matched": true
+    },
+    {
+      "word": "llevaban",
+      "start": 24.32,
+      "end": 24.72,
+      "matched": true
+    },
+    {
+      "word": "la",
+      "start": 24.72,
+      "end": 24.88,
+      "matched": true
+    },
+    {
+      "word": "comida",
+      "start": 24.88,
+      "end": 25.14,
+      "matched": true
+    },
+    {
+      "word": "que",
+      "start": 25.14,
+      "end": 25.48,
+      "matched": true
+    },
+    {
+      "word": "se",
+      "start": 25.48,
+      "end": 25.6,
+      "matched": true
+    },
+    {
+      "word": "estaba",
+      "start": 25.6,
+      "end": 25.88,
+      "matched": true
+    },
+    {
+      "word": "cocinando",
+      "start": 25.88,
+      "end": 26.48,
+      "matched": true
+    },
+    {
+      "word": "para",
+      "start": 26.48,
+      "end": 26.68,
+      "matched": true
+    },
+    {
+      "word": "la",
+      "start": 26.68,
+      "end": 26.84,
+      "matched": true
+    },
+    {
+      "word": "Navidad.",
+      "start": 26.84,
+      "end": 27.24,
+      "matched": true
+    },
+    {
+      "word": "Pero",
+      "start": 27.94,
+      "end": 28.26,
+      "matched": true
+    },
+    {
+      "word": "la",
+      "start": 28.26,
+      "end": 28.42,
+      "matched": true
+    },
+    {
+      "word": "mayoría",
+      "start": 28.42,
+      "end": 28.8,
+      "matched": true
+    },
+    {
+      "word": "de",
+      "start": 28.8,
+      "end": 28.98,
+      "matched": true
+    },
+    {
+      "word": "la",
+      "start": 28.98,
+      "end": 29.1,
+      "matched": true
+    },
+    {
+      "word": "gente",
+      "start": 29.1,
+      "end": 29.38,
+      "matched": true
+    },
+    {
+      "word": "no",
+      "start": 29.38,
+      "end": 29.78,
+      "matched": true
+    },
+    {
+      "word": "quiso",
+      "start": 29.78,
+      "end": 30.14,
+      "matched": true
+    },
+    {
+      "word": "dejar",
+      "start": 30.14,
+      "end": 30.46,
+      "matched": true
+    },
+    {
+      "word": "de",
+      "start": 30.46,
+      "end": 30.62,
+      "matched": true
+    },
+    {
+      "word": "festejar.",
+      "start": 30.62,
+      "end": 31.06,
+      "matched": true
+    },
+    {
+      "word": "Hubo",
+      "start": 31.56,
+      "end": 32.0,
+      "matched": true
+    },
+    {
+      "word": "celebraciones",
+      "start": 32.0,
+      "end": 32.62,
+      "matched": true
+    },
+    {
+      "word": "a",
+      "start": 32.62,
+      "end": 32.8,
+      "matched": true
+    },
+    {
+      "word": "escondidas,",
+      "start": 32.8,
+      "end": 33.48,
+      "matched": true
+    },
+    {
+      "word": "puertas",
+      "start": 33.8,
+      "end": 34.22,
+      "matched": true
+    },
+    {
+      "word": "adentro.",
+      "start": 34.22,
+      "end": 34.8,
+      "matched": true
+    },
+    {
+      "word": "Y",
+      "start": 35.46,
+      "end": 35.54,
+      "matched": true
+    },
+    {
+      "word": "así",
+      "start": 35.54,
+      "end": 35.82,
+      "matched": true
+    },
+    {
+      "word": "pasó",
+      "start": 35.82,
+      "end": 36.16,
+      "matched": true
+    },
+    {
+      "word": "más",
+      "start": 36.16,
+      "end": 36.56,
+      "matched": true
+    },
+    {
+      "word": "de",
+      "start": 36.56,
+      "end": 36.74,
+      "matched": true
+    },
+    {
+      "word": "una",
+      "start": 36.74,
+      "end": 36.96,
+      "matched": true
+    },
+    {
+      "word": "década.",
+      "start": 36.96,
+      "end": 37.4,
+      "matched": true
+    },
+    {
+      "word": "Hasta",
+      "start": 38.14,
+      "end": 38.4,
+      "matched": true
+    },
+    {
+      "word": "que",
+      "start": 38.4,
+      "end": 38.6,
+      "matched": true
+    },
+    {
+      "word": "en",
+      "start": 38.6,
+      "end": 38.78,
+      "matched": true
+    },
+    {
+      "word": "mil",
+      "start": 38.78,
+      "end": 38.9,
+      "matched": true
+    },
+    {
+      "word": "seiscientos",
+      "start": 38.9,
+      "end": 39.48,
+      "matched": true
+    },
+    {
+      "word": "sesenta",
+      "start": 39.48,
+      "end": 39.92,
+      "matched": true
+    },
+    {
+      "word": "volvió",
+      "start": 39.92,
+      "end": 40.6,
+      "matched": true
+    },
+    {
+      "word": "el",
+      "start": 40.6,
+      "end": 40.74,
+      "matched": true
+    },
+    {
+      "word": "rey,",
+      "start": 40.74,
+      "end": 41.04,
+      "matched": true
+    },
+    {
+      "word": "y",
+      "start": 41.48,
+      "end": 41.56,
+      "matched": true
+    },
+    {
+      "word": "con",
+      "start": 41.56,
+      "end": 41.8,
+      "matched": true
+    },
+    {
+      "word": "él",
+      "start": 41.8,
+      "end": 41.94,
+      "matched": true
+    },
+    {
+      "word": "volvió",
+      "start": 41.94,
+      "end": 42.52,
+      "matched": true
+    },
+    {
+      "word": "la",
+      "start": 42.52,
+      "end": 42.66,
+      "matched": true
+    },
+    {
+      "word": "Navidad",
+      "start": 42.66,
+      "end": 43.08,
+      "matched": true
+    },
+    {
+      "word": "del",
+      "start": 43.08,
+      "end": 43.26,
+      "matched": true
+    },
+    {
+      "word": "todo.",
+      "start": 43.26,
+      "end": 43.5,
+      "matched": true
+    },
+    {
+      "word": "Así",
+      "start": 44.32,
+      "end": 44.54,
+      "matched": true
+    },
+    {
+      "word": "que,",
+      "start": 44.54,
+      "end": 44.74,
+      "matched": true
+    },
+    {
+      "word": "si",
+      "start": 44.82,
+      "end": 44.96,
+      "matched": true
+    },
+    {
+      "word": "hoy",
+      "start": 44.96,
+      "end": 45.22,
+      "matched": true
+    },
+    {
+      "word": "estás",
+      "start": 45.22,
+      "end": 45.48,
+      "matched": true
+    },
+    {
+      "word": "festejando,",
+      "start": 45.48,
+      "end": 46.14,
+      "matched": true
+    },
+    {
+      "word": "festejá",
+      "start": 46.6,
+      "end": 47.08,
+      "matched": true
+    },
+    {
+      "word": "con",
+      "start": 47.08,
+      "end": 47.26,
+      "matched": true
+    },
+    {
+      "word": "ganas.",
+      "start": 47.26,
+      "end": 47.7,
+      "matched": true
+    },
+    {
+      "word": "¿Te",
+      "start": 48.44,
+      "end": 48.58,
+      "matched": true
+    },
+    {
+      "word": "habrías",
+      "start": 48.58,
+      "end": 48.98,
+      "matched": true
+    },
+    {
+      "word": "animado",
+      "start": 48.98,
+      "end": 49.46,
+      "matched": true
+    },
+    {
+      "word": "a",
+      "start": 49.46,
+      "end": 49.54,
+      "matched": true
+    },
+    {
+      "word": "festejar",
+      "start": 49.54,
+      "end": 50.0,
+      "matched": true
+    },
+    {
+      "word": "a",
+      "start": 50.0,
+      "end": 50.08,
+      "matched": true
+    },
+    {
+      "word": "escondidas?",
+      "start": 50.08,
+      "end": 50.64,
+      "matched": true
+    }
+  ],
+  "method": "whisper small (local) alineado al texto exacto"
+}

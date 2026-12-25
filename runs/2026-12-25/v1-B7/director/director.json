@@ -1,0 +1,697 @@
+{
+ "video": "v1",
+ "fecha": "2026-12-25",
+ "estilo": "B7",
+ "estado": "listo_para_render",
+ "titulo": "Cuando Inglaterra prohibió la Navidad",
+ "por_que_estilo": "Asignado por el orquestador (contexto.json: v1 → B7). Encaja: es una historia de personajes con oficio y vestuario de época (pregonero, lores con peluca, soldado con casco, familia, rey) y de objetos que cambian de estado por una acción visible (corona de acebo que se descuelga y se esconde, martillo que tacha las fiestas, olla que se llevan en puntas de pie, cortinas que se cierran, calendario que pasa los años, corona que vuelve a la puerta): el teatro pixel lo cuenta con gestos, contactos y consecuencias, con tono de comedia y sin violencia.",
+ "formato": {
+  "ratio": "9:16",
+  "lienzo_logico": [
+   180,
+   320
+  ],
+  "escala": 6,
+  "salida": [
+   1080,
+   1920
+  ],
+  "fps": 24,
+  "duracion_s": 56.49,
+  "fin_voz_s": 50.64,
+  "inicio_final_tipeado_s": 51.09,
+  "actores": "capa 90x160 ampliada 2x (sin cambios de la plantilla), huesos fijos, contactos con reach() que falla si no llega; caminatas de perfil con pie de apoyo fijo en el mundo (clase Walk)",
+  "gramatica_visual": "sin cambios: alfabeto B7 aprobado + mapa de tildes del proyecto, banda de subtítulo y=220-242, margen 32 (máx. 116/180)"
+ },
+ "reparto": {
+  "Pregonero": "sombrero de tres picos + faja dorada, campana en la mano (al final: gorro navideño + la misma faja, copa)",
+  "Vecino": "sombrero de ala ancha + bufanda turquesa",
+  "Vecina / madre": "cofia blanca + delantal",
+  "Chico": "gorrita verde + bufanda roja",
+  "Lores del Parlamento": "peluca blanca de rulos + cuello blanco",
+  "Soldado": "casco de acero con cresta + banda roja cruzada (alabarda en el festejo)",
+  "Rey": "corona dorada + capa roja (en el carruaje)"
+ },
+ "reglas_fabrica": {
+  "sin_musica": "mix_b7.py deja la pista de música en cero (CON_MUSICA no definido). Los villancicos solo se ven (globo con nota tachada); nadie toca ni canta audible. Prueba de mezcla descartada: stem musica.wav max -91 dB (silencio), mezcla -14.1 LUFS, pico -1.8 dBFS.",
+  "caras_libres": "render_b7.py registra cara de cada actor y caja de cada cartel/rollo/globo/calendario/?/recuadro final/subtítulo por cuadro y falla si se tocan (check y video). check: 1355 cuadros sin choques. Carteles JUNIO 1647, LONDRES y 1660 arriba de todo (y≤50); cabezas desde y≈118.",
+  "objetos_legibles": "Íconos grandes y de alto contraste: corona de acebo r=8 en el rollo, arbolito y huevo de 20-26 px en el cuadro, nota de 16 px en el globo, año del calendario a escala 4 (pantalla completa), ? a escala 5. Los carteles usan el alfabeto a escala 2-3.",
+  "planos_de_detalle": "Solo dos: zoom 2x de la puerta en \"acebo/hiedra\" (recorte dentro del lienzo, centrado para que el piso quede sobre la banda) y el calendario como escena propia a pantalla completa. No hay inserto con relleno ni nada fuera del decorado.",
+  "acciones_dentro_del_beat": "plan_b7.py ya no recorta: falla si anticipación/disparo/respuesta/asentado o una acción principal salen del beat. Los 14 beats pasan sin recorte; inactividad máxima declarada 2.03 s (5.76-7.79, lore leyendo el papel → levanta el martillo).",
+  "modo_video": "render_b7.py tiene still / sheet / check / video; video probado en el scratchpad (final.picture.mp4 1080x1920 24 fps 56.46 s → mix → b7-review init technical_status pass). Prueba descartada, no está en output/."
+ },
+ "subtitulos": {
+  "cantidad": 46,
+  "una_linea": true,
+  "ancho_max_px": 672,
+  "ancho_max_pct": 62.2,
+  "margen_min_px": 204,
+  "alineados_a": "audio/words.json (palabras exactas de la voz, 127/127 alineadas)",
+  "nota": "Cortes por sentido y pausas; se partieron las frases largas (p. ej. \"Así que, si hoy\" / \"estás festejando,\")."
+ },
+ "final": {
+  "reflexion": [
+   "LAS GANAS DE FESTEJAR",
+   "NO SE PROHIBEN."
+  ],
+  "tipeo": "2 cuadros por letra desde 51.09 s, pulso suave hasta el fundido; el pregonero baja la mano, mira a los vecinos que aplauden y vuelve al espectador",
+  "nota": "Sin tildes porque el ayudante de final usa el alfabeto base (no admite el mapa de tildes)."
+ },
+ "voz": {
+  "nombre": "Achird",
+  "proveedor": "gemini",
+  "modelo": "gemini-3.1-flash-tts-preview",
+  "duracion_s": 51.16,
+  "archivo": "audio/narration.wav",
+  "alineacion": "whisper small (local) alineado al texto exacto (127/127 palabras con pareja, sin ajustes)",
+  "intentos_fallidos": [],
+  "distinta_a": "Puck (última del historial al empezar, 2026-12-24 v2-B9) y Will (B9 de hoy). Asignada por el orquestador.",
+  "historial": "runs/historial-voces.json: voz.py se corrió con una copia del historial en el scratchpad (para no pisar la entrada del director B9) y la entrada {Achird, runs/2026-12-25/v1-B7/audio} se agregó al final del archivo real releyéndolo con bloqueo; la entrada de Will (v2-B9) quedó intacta.",
+  "credito": "Narración: voz \"Achird\" de Google Gemini TTS (gemini-3.1-flash-tts-preview), generada para este video; sin atribución obligatoria"
+ },
+ "musica": {
+  "estado": "user_waived",
+  "evidencia": "docs/evidencia/usuario-sin-musica.md",
+  "sha256_evidencia": "6d89135333294aa97e21c9dfb1ba2c2e541a5c072036ac53d276c6eeb9bea3a6",
+  "instruccion": "no le agregues musica, despues la pongo yo por separado",
+  "nota": "Sin música ni melodías diegéticas."
+ },
+ "ambiente": "fuego de la chimenea (antum fire-1 en loop a -27 dB) en la cocina; trote del caballo (loop) al llegar el carruaje; aplausos de gente a -24 dB cuando vuelve la Navidad; nieve visual en la plaza",
+ "efectos": {
+  "origen": "Biblioteca de la skill exportada con audio-library.mjs export a sfx/biblioteca/ (CREDITS.md, audio-selection.json, evidencia y licencias). No hay sonidos sintetizados propios en este video.",
+  "licencia": [
+   "CC0-1.0"
+  ],
+  "biblioteca": [
+   {
+    "id": "kenney-impact-impact-bell-heavy-000",
+    "titulo": "Impact Bell Heavy 000",
+    "autor": "Kenney",
+    "licencia": "CC0-1.0",
+    "fuente": "https://kenney.nl/assets/impact-sounds",
+    "archivo": "sfx/biblioteca/audio/kenney-impact/impactBell_heavy_000.ogg",
+    "usado": true
+   },
+   {
+    "id": "kenney-rpg-book-flip1",
+    "titulo": "Book Flip1",
+    "autor": "Kenney",
+    "licencia": "CC0-1.0",
+    "fuente": "https://kenney.nl/assets/rpg-audio",
+    "archivo": "sfx/biblioteca/audio/kenney-rpg/bookFlip1.ogg",
+    "usado": true
+   },
+   {
+    "id": "kenney-rpg-book-flip2",
+    "titulo": "Book Flip2",
+    "autor": "Kenney",
+    "licencia": "CC0-1.0",
+    "fuente": "https://kenney.nl/assets/rpg-audio",
+    "archivo": "sfx/biblioteca/audio/kenney-rpg/bookFlip2.ogg",
+    "usado": true
+   },
+   {
+    "id": "kenney-rpg-book-open",
+    "titulo": "Book Open",
+    "autor": "Kenney",
+    "licencia": "CC0-1.0",
+    "fuente": "https://kenney.nl/assets/rpg-audio",
+    "archivo": "sfx/biblioteca/audio/kenney-rpg/bookOpen.ogg",
+    "usado": true
+   },
+   {
+    "id": "kenney-impact-impact-wood-heavy-000",
+    "titulo": "Impact Wood Heavy 000",
+    "autor": "Kenney",
+    "licencia": "CC0-1.0",
+    "fuente": "https://kenney.nl/assets/impact-sounds",
+    "archivo": "sfx/biblioteca/audio/kenney-impact/impactWood_heavy_000.ogg",
+    "usado": true
+   },
+   {
+    "id": "kenney-impact-impact-soft-medium-000",
+    "titulo": "Impact Soft Medium 000",
+    "autor": "Kenney",
+    "licencia": "CC0-1.0",
+    "fuente": "https://kenney.nl/assets/impact-sounds",
+    "archivo": "sfx/biblioteca/audio/kenney-impact/impactSoft_medium_000.ogg",
+    "usado": true
+   },
+   {
+    "id": "kenney-impact-impact-soft-heavy-000",
+    "titulo": "Impact Soft Heavy 000",
+    "autor": "Kenney",
+    "licencia": "CC0-1.0",
+    "fuente": "https://kenney.nl/assets/impact-sounds",
+    "archivo": "sfx/biblioteca/audio/kenney-impact/impactSoft_heavy_000.ogg",
+    "usado": true
+   },
+   {
+    "id": "kenney-rpg-cloth1",
+    "titulo": "Cloth1",
+    "autor": "Kenney",
+    "licencia": "CC0-1.0",
+    "fuente": "https://kenney.nl/assets/rpg-audio",
+    "archivo": "sfx/biblioteca/audio/kenney-rpg/cloth1.ogg",
+    "usado": true
+   },
+   {
+    "id": "kenney-rpg-cloth2",
+    "titulo": "Cloth2",
+    "autor": "Kenney",
+    "licencia": "CC0-1.0",
+    "fuente": "https://kenney.nl/assets/rpg-audio",
+    "archivo": "sfx/biblioteca/audio/kenney-rpg/cloth2.ogg",
+    "usado": true
+   },
+   {
+    "id": "kenney-impact-footstep-wood-000",
+    "titulo": "Footstep Wood 000",
+    "autor": "Kenney",
+    "licencia": "CC0-1.0",
+    "fuente": "https://kenney.nl/assets/impact-sounds",
+    "archivo": "sfx/biblioteca/audio/kenney-impact/footstep_wood_000.ogg",
+    "usado": true
+   },
+   {
+    "id": "kenney-impact-footstep-wood-001",
+    "titulo": "Footstep Wood 001",
+    "autor": "Kenney",
+    "licencia": "CC0-1.0",
+    "fuente": "https://kenney.nl/assets/impact-sounds",
+    "archivo": "sfx/biblioteca/audio/kenney-impact/footstep_wood_001.ogg",
+    "usado": true
+   },
+   {
+    "id": "kenney-impact-footstep-wood-002",
+    "titulo": "Footstep Wood 002",
+    "autor": "Kenney",
+    "licencia": "CC0-1.0",
+    "fuente": "https://kenney.nl/assets/impact-sounds",
+    "archivo": "sfx/biblioteca/audio/kenney-impact/footstep_wood_002.ogg",
+    "usado": true
+   },
+   {
+    "id": "kenney-impact-footstep-concrete-000",
+    "titulo": "Footstep Concrete 000",
+    "autor": "Kenney",
+    "licencia": "CC0-1.0",
+    "fuente": "https://kenney.nl/assets/impact-sounds",
+    "archivo": "sfx/biblioteca/audio/kenney-impact/footstep_concrete_000.ogg",
+    "usado": true
+   },
+   {
+    "id": "kenney-impact-footstep-concrete-001",
+    "titulo": "Footstep Concrete 001",
+    "autor": "Kenney",
+    "licencia": "CC0-1.0",
+    "fuente": "https://kenney.nl/assets/impact-sounds",
+    "archivo": "sfx/biblioteca/audio/kenney-impact/footstep_concrete_001.ogg",
+    "usado": true
+   },
+   {
+    "id": "kenney-rpg-metal-pot1",
+    "titulo": "Metal Pot1",
+    "autor": "Kenney",
+    "licencia": "CC0-1.0",
+    "fuente": "https://kenney.nl/assets/rpg-audio",
+    "archivo": "sfx/biblioteca/audio/kenney-rpg/metalPot1.ogg",
+    "usado": true
+   },
+   {
+    "id": "antum-fire-fire-1",
+    "titulo": "fire 1",
+    "autor": "AntumDeluge",
+    "licencia": "CC0-1.0",
+    "fuente": "https://opengameart.org/content/fire-crackling",
+    "archivo": "sfx/biblioteca/audio/antum-fire/fire-1.wav",
+    "usado": true
+   },
+   {
+    "id": "kenney-rpg-creak1",
+    "titulo": "Creak1",
+    "autor": "Kenney",
+    "licencia": "CC0-1.0",
+    "fuente": "https://kenney.nl/assets/rpg-audio",
+    "archivo": "sfx/biblioteca/audio/kenney-rpg/creak1.ogg",
+    "usado": true
+   },
+   {
+    "id": "kenney-interface-glass-001",
+    "titulo": "Glass 001",
+    "autor": "Kenney",
+    "licencia": "CC0-1.0",
+    "fuente": "https://kenney.nl/assets/interface-sounds",
+    "archivo": "sfx/biblioteca/audio/kenney-interface/glass_001.ogg",
+    "usado": true
+   },
+   {
+    "id": "kenney-interface-glass-002",
+    "titulo": "Glass 002",
+    "autor": "Kenney",
+    "licencia": "CC0-1.0",
+    "fuente": "https://kenney.nl/assets/interface-sounds",
+    "archivo": "sfx/biblioteca/audio/kenney-interface/glass_002.ogg",
+    "usado": true
+   },
+   {
+    "id": "kenney-interface-glass-004",
+    "titulo": "Glass 004",
+    "autor": "Kenney",
+    "licencia": "CC0-1.0",
+    "fuente": "https://kenney.nl/assets/interface-sounds",
+    "archivo": "sfx/biblioteca/audio/kenney-interface/glass_004.ogg",
+    "usado": true
+   },
+   {
+    "id": "kenney-interface-question-001",
+    "titulo": "Question 001",
+    "autor": "Kenney",
+    "licencia": "CC0-1.0",
+    "fuente": "https://kenney.nl/assets/interface-sounds",
+    "archivo": "sfx/biblioteca/audio/kenney-interface/question_001.ogg",
+    "usado": true
+   },
+   {
+    "id": "kenney-interface-scratch-004",
+    "titulo": "Scratch 004",
+    "autor": "Kenney",
+    "licencia": "CC0-1.0",
+    "fuente": "https://kenney.nl/assets/interface-sounds",
+    "archivo": "sfx/biblioteca/audio/kenney-interface/scratch_004.ogg",
+    "usado": true
+   },
+   {
+    "id": "horse-trotting-trot",
+    "titulo": "Trot",
+    "autor": "EZduzziteh",
+    "licencia": "CC0-1.0",
+    "fuente": "https://opengameart.org/content/horse-trotting",
+    "archivo": "sfx/biblioteca/audio/horse-trotting/Trot.ogg",
+    "usado": true
+   },
+   {
+    "id": "expl0it3r-applause-applause-clapping-church-crowd-immersive",
+    "titulo": "applause clapping church crowd immersive",
+    "autor": "eXpl0it3r",
+    "licencia": "CC0-1.0",
+    "fuente": "https://opengameart.org/content/applause-in-a-large-hall-or-church",
+    "archivo": "sfx/biblioteca/audio/expl0it3r-applause/applause-clapping-church-crowd-immersive.wav",
+    "usado": true
+   },
+   {
+    "id": "artisticdude-swishes-swish-2",
+    "titulo": "Swish 2",
+    "autor": "artisticdude",
+    "licencia": "CC0-1.0",
+    "fuente": "https://opengameart.org/content/swishes-sound-pack",
+    "archivo": "sfx/biblioteca/audio/artisticdude-swishes/swish-2.wav",
+    "usado": true
+   }
+  ]
+ },
+ "creditos_texto": "Voz: Achird (Google Gemini TTS). Efectos (CC0): AntumDeluge (opengameart.org); EZduzziteh (opengameart.org); Kenney (kenney.nl); artisticdude (opengameart.org); eXpl0it3r (opengameart.org).",
+ "fuentes_guion": [
+  "https://www.nam.ac.uk/explore/war-christmas",
+  "https://www.history.co.uk/articles/why-did-the-puritans-cancel-christmas"
+ ],
+ "escenas": [
+  {
+   "id": "crier",
+   "inicio": 0.0,
+   "fin": 4.34,
+   "voz": "Hubo un tiempo en que en Inglaterra la Navidad estaba prohibida.",
+   "accion": "Gancho: en la plaza el pregonero toca la campana y desenrolla un aviso con una corona de acebo que se tacha; los vecinos se sorprenden",
+   "eventos_sfx": [
+    "bell-ring",
+    "scroll-unroll",
+    "wreath-cross",
+    "neighbors-gasp"
+   ],
+   "anticipacion": [
+    0.05,
+    0.25
+   ],
+   "disparo": 0.3,
+   "respuesta": [
+    0.3,
+    3.93
+   ],
+   "asentado": 4.13
+  },
+  {
+   "id": "parliament",
+   "inicio": 4.34,
+   "fin": 13.64,
+   "voz": "estaba prohibida. Fue en junio de mil seiscientos cuarenta y siete. El Parlamento decidió que la Navidad ya no sería una fiesta. Y la Pascua tampoco.",
+   "accion": "Junio de 1647: el Parlamento golpea el martillo y se tachan la Navidad (arbolito) y la Pascua (huevo)",
+   "eventos_sfx": [
+    "sign-1647",
+    "paper-read",
+    "gavel-1",
+    "tree-cross",
+    "gavel-2",
+    "egg-cross"
+   ],
+   "anticipacion": [
+    4.87,
+    5.22
+   ],
+   "disparo": 8.69,
+   "respuesta": [
+    8.69,
+    13.06
+   ],
+   "asentado": 13.21
+  },
+  {
+   "id": "decor",
+   "inicio": 13.64,
+   "fin": 16.54,
+   "voz": "Y la Pascua tampoco. Nada de adornos de acebo ni de hiedra.",
+   "accion": "Nada de acebo ni hiedra: el vecino descuelga la corona de la puerta y la esconde; la vecina arranca la hiedra del marco",
+   "eventos_sfx": [
+    "wreath-off",
+    "ivy-off"
+   ],
+   "anticipacion": [
+    14.5,
+    14.95
+   ],
+   "disparo": 14.95,
+   "respuesta": [
+    14.95,
+    16.19
+   ],
+   "asentado": 16.39
+  },
+  {
+   "id": "choir",
+   "inicio": 16.54,
+   "fin": 18.48,
+   "voz": "ni de hiedra. Nada de villancicos.",
+   "accion": "Nada de villancicos: tres cantores abren la boca, aparece un globo con una nota y se tacha; cierran el cancionero",
+   "eventos_sfx": [
+    "note-bubble",
+    "note-cross",
+    "songbook-close"
+   ],
+   "anticipacion": [
+    16.54,
+    16.69
+   ],
+   "disparo": 16.99,
+   "respuesta": [
+    16.99,
+    17.79
+   ],
+   "asentado": 18.14
+  },
+  {
+   "id": "soldiers",
+   "inicio": 18.48,
+   "fin": 22.76,
+   "voz": "Nada de villancicos. Había soldados enviados a cortar las misas y los festejos.",
+   "accion": "Soldados enviados a cortar los festejos: un soldado entra caminando, levanta la palma y tira abajo los banderines",
+   "eventos_sfx": [
+    "soldier-step-1",
+    "soldier-step-2",
+    "soldier-step-3",
+    "soldier-step-4",
+    "soldier-step-5",
+    "soldier-step-6",
+    "soldier-step-7",
+    "stop-hand",
+    "bunting-fall"
+   ],
+   "anticipacion": [
+    18.58,
+    20.02
+   ],
+   "disparo": 20.27,
+   "respuesta": [
+    20.27,
+    22.04
+   ],
+   "asentado": 22.29
+  },
+  {
+   "id": "kitchen",
+   "inicio": 22.76,
+   "fin": 27.74,
+   "voz": "y los festejos. En Londres, hasta se llevaban la comida que se estaba cocinando para la Navidad.",
+   "accion": "En Londres se llevaban la comida: el soldado entra en puntas de pie, levanta la olla humeante y se va; la familia mira la mesa vacía",
+   "eventos_sfx": [
+    "fire-bed",
+    "sign-londres",
+    "tiptoe-in-step-1",
+    "tiptoe-in-step-2",
+    "tiptoe-in-step-3",
+    "tiptoe-in-step-4",
+    "tiptoe-in-step-5",
+    "tiptoe-in-step-6",
+    "tiptoe-in-step-7",
+    "tiptoe-in-step-8",
+    "pot-lift",
+    "tiptoe-out-step-1",
+    "tiptoe-out-step-2",
+    "tiptoe-out-step-3",
+    "tiptoe-out-step-4",
+    "tiptoe-out-step-5",
+    "tiptoe-out-step-6",
+    "tiptoe-out-step-7",
+    "tiptoe-out-step-8",
+    "tiptoe-out-step-9",
+    "family-look"
+   ],
+   "anticipacion": [
+    22.86,
+    23.92
+   ],
+   "disparo": 24.37,
+   "respuesta": [
+    24.37,
+    27.19
+   ],
+   "asentado": 27.39
+  },
+  {
+   "id": "people",
+   "inicio": 27.74,
+   "fin": 31.36,
+   "voz": "para la Navidad. Pero la mayoría de la gente no quiso dejar de festejar.",
+   "accion": "La mayoría no quiso dejar de festejar: los vecinos se miran, niegan con la cabeza y el vecino saca la corona escondida",
+   "eventos_sfx": [
+    "heads-shake",
+    "wreath-reveal"
+   ],
+   "anticipacion": [
+    27.74,
+    27.99
+   ],
+   "disparo": 29.33,
+   "respuesta": [
+    29.33,
+    30.92
+   ],
+   "asentado": 31.17
+  },
+  {
+   "id": "facade",
+   "inicio": 31.36,
+   "fin": 33.65,
+   "voz": "de festejar. Hubo celebraciones a escondidas,",
+   "accion": "Celebraciones a escondidas: de noche una vecina entra a la casa y se cierran las cortinas",
+   "eventos_sfx": [
+    "neighbor-step-1",
+    "neighbor-step-2",
+    "neighbor-step-3",
+    "neighbor-step-4",
+    "door-close",
+    "curtain-close"
+   ],
+   "anticipacion": [
+    31.51,
+    32.4
+   ],
+   "disparo": 32.5,
+   "respuesta": [
+    32.5,
+    33.1
+   ],
+   "asentado": 33.3
+  },
+  {
+   "id": "inside",
+   "inicio": 33.65,
+   "fin": 35.26,
+   "voz": "a escondidas, puertas adentro.",
+   "accion": "Puertas adentro: la familia canta bajito junto a la vela; la sombra de un soldado pasa por la cortina y se quedan quietos",
+   "eventos_sfx": [
+    "shadow-step-1",
+    "shadow-step-2",
+    "shadow-step-3",
+    "shadow-step-4",
+    "shadow-step-5",
+    "shadow-step-6",
+    "shadow-step-7",
+    "shadow-step-8",
+    "shadow-step-9",
+    "family-shh"
+   ],
+   "anticipacion": [
+    33.65,
+    34.02
+   ],
+   "disparo": 34.17,
+   "respuesta": [
+    34.17,
+    35.21
+   ],
+   "asentado": 35.24
+  },
+  {
+   "id": "decade",
+   "inicio": 35.26,
+   "fin": 37.94,
+   "voz": "puertas adentro. Y así pasó más de una década.",
+   "accion": "Así pasó más de una década: el calendario pasa hojas de 1647 a 1659 y la vela se consume",
+   "eventos_sfx": [
+    "page-1",
+    "page-2",
+    "page-3",
+    "page-4",
+    "page-5",
+    "page-6",
+    "page-7",
+    "page-8",
+    "page-9",
+    "page-10",
+    "page-11",
+    "page-12"
+   ],
+   "anticipacion": [
+    35.26,
+    35.729
+   ],
+   "disparo": 35.729,
+   "respuesta": [
+    35.729,
+    37.46
+   ],
+   "asentado": 37.61
+  },
+  {
+   "id": "king",
+   "inicio": 37.94,
+   "fin": 41.33,
+   "voz": "más de una década. Hasta que en mil seiscientos sesenta volvió el rey,",
+   "accion": "1660: llega el carruaje del rey trotando, se detiene y el rey saluda; los vecinos lo saludan",
+   "eventos_sfx": [
+    "trot",
+    "sign-1660",
+    "king-wave"
+   ],
+   "anticipacion": [
+    38.04,
+    40.49
+   ],
+   "disparo": 40.49,
+   "respuesta": [
+    40.49,
+    41.24
+   ],
+   "asentado": 41.29
+  },
+  {
+   "id": "return",
+   "inicio": 41.33,
+   "fin": 44.12,
+   "voz": "volvió el rey, y con él volvió la Navidad del todo.",
+   "accion": "Volvió la Navidad del todo: se abren los postigos, el vecino cuelga la corona en la puerta, suben los banderines y todos saltan",
+   "eventos_sfx": [
+    "shutters-open",
+    "wreath-hang",
+    "crowd-joy"
+   ],
+   "anticipacion": [
+    41.43,
+    42.61
+   ],
+   "disparo": 42.61,
+   "respuesta": [
+    42.61,
+    43.66
+   ],
+   "asentado": 43.86
+  },
+  {
+   "id": "toast",
+   "inicio": 44.12,
+   "fin": 51.09,
+   "voz": "la Navidad del todo. Así que, si hoy estás festejando, festejá con ganas. ¿Te habrías animado a festejar a escondidas?",
+   "accion": "Hoy: el pregonero del principio, con gorro navideño, levanta la copa, guiña y pregunta con el dedo en los labios; aparece un ? pixel",
+   "eventos_sfx": [
+    "cup-raise",
+    "cup-clink",
+    "wink",
+    "question-pop",
+    "shh-finger"
+   ],
+   "anticipacion": [
+    44.27,
+    46.5
+   ],
+   "disparo": 46.5,
+   "respuesta": [
+    46.5,
+    49.98
+   ],
+   "asentado": 50.18
+  },
+  {
+   "id": "ending",
+   "inicio": 51.09,
+   "fin": 56.49,
+   "voz": "(sin voz: reflexión final tipeada)",
+   "accion": "Reflexión final tipeada después de la última frase",
+   "eventos_sfx": [],
+   "anticipacion": [
+    51.09,
+    51.14
+   ],
+   "disparo": 51.14,
+   "respuesta": [
+    51.14,
+    54.007
+   ],
+   "asentado": 54.207
+  }
+ ],
+ "codigo": {
+  "carpeta": "director/",
+  "copiado_de": "plantillas/B7/lib (sin cambios, idéntica a vendor/skill/scripts) + infraestructura de render_b7.py/plan_b7.py/mix_b7.py de runs/2026-12-23/v2-B7 (la aprobada, con modo video y control de caras)",
+  "cambios": [
+   "render_b7.py: escenas, textos, tiempos (anclados a audio/words.json), eventos, subtítulos, accesorios y caminatas nuevos",
+   "plan_b7.py: beats, regiones y voz de este video; valida sin recortar que todo quede dentro de cada beat",
+   "mix_b7.py: igual al de v2-B7 del 23/12 (solo cambia el docstring)"
+  ]
+ },
+ "para_render": [
+  "cd runs/2026-12-25/v1-B7",
+  "nice -n 10 python3 director/render_b7.py check   # opcional: 1355 cuadros, contactos, subtítulos y caras",
+  "nice -n 10 python3 director/render_b7.py video output/final.mp4   # deja output/final.picture.mp4 y qa/caption-bounds-logical.json; falla si un texto toca una cara",
+  "nice -n 10 python3 director/mix_b7.py output/final.picture.mp4 output/final.mp4   # sin música, -14 LUFS; stems en audio/stems/",
+  "nice -n 10 python3 director/plan_b7.py   # reescribe b7-plan.json con los límites medidos (falla si un beat se desborda)",
+  "node ../../../vendor/skill/scripts/b7-review.mjs init --video $PWD/output/final.mp4 --plan $PWD/b7-plan.json --out $PWD/qa/b7-final-v1",
+  "node ../../../vendor/skill/scripts/b7-review.mjs check --evidence $PWD/qa/b7-final-v1/evidence.json --review $PWD/qa/b7-final-v1/review.json   # queda bloqueado hasta la revisión humana a 1x",
+  "node ../../../vendor/skill/scripts/b-delivery-completeness.mjs init --style B7 --ratio 9:16 --media $PWD/output/final.mp4 --output $PWD/qa/completeness-review.json ; luego check (declarar scope final_delivery; música user_waived con docs/evidencia/usuario-sin-musica.md)"
+ ],
+ "qa_director": "render_b7.py check: 1355 cuadros sin errores (contactos reach dentro del brazo, piernas IK dentro del largo, 46 subtítulos dentro del margen, caras despejadas). Hojas qa/hoja-1.png, hoja-2.png, hoja-3.png, hoja-final.png revisadas; corregido: cartel JUNIO 1647 que pisaba el cuadro, zoom de la puerta que cortaba los pies bajo la banda, caballo muy chico (ahora en capa 2x), familia apretada en la escena de adentro, banderines inalcanzables, caminata con pie de apoyo atrasado. Prueba completa en el scratchpad (descartada): video → mix (-14.1 LUFS, pico -1.8 dBFS, música -91 dB) → plan → b7-review init technical_status pass; b7-review check bloquea solo por la revisión humana (reviewer pendiente), como corresponde. Efectos fuertes bajados (carteles -14 dB, martillo -14/-15, páginas -23).",
+ "pendiente": [
+  "Render final + mezcla (agente de render)",
+  "Revisión humana a 1x con sonido de todo el MP4 (b7-review review.json y completitud): el director no la marca como pasada",
+  "Mirar a 1x: los pasos en puntas de pie del soldado en la cocina son rápidos (8 pasos en ~1.1 s); el caballo es un dibujo simple",
+  "Escuchar que los pasos, el trote y los aplausos (-24 dB) no tapen la voz"
+ ]
+}

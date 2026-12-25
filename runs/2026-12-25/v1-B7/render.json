@@ -1,0 +1,60 @@
+{
+ "video": "v1-B7",
+ "fecha": "2026-12-25",
+ "estado": "ok",
+ "motivo": "Técnico OK: render, mezcla sin música, plan y b7-review init pasan (technical_status pass). La revisión 1x con sonido la hace el usuario/revisor (no se inventa).",
+ "historial": "1er intento: todos los chequeos automáticos pasaron; sin vueltas de corrección.",
+ "salida": {
+  "archivo": "output/final.mp4",
+  "sha256": "7557cd4a33dab09bfa9e7cb5bc4ccc58748fc80986c863b969859a3b8f7a5265",
+  "duracion_s": 56.458,
+  "tamano_bytes": 3688959,
+  "video": "H.264 1080x1920 24 fps (1355 cuadros)",
+  "audio": "AAC 48 kHz estéreo",
+  "sonoridad_lufs": -14.1,
+  "pico_real_dbtp": -1.8,
+  "musica": "ninguna (stem musica.wav max -91 dB)"
+ },
+ "chequeos": [
+  {
+   "comando": "nice -n 10 python3 director/render_b7.py check",
+   "resultado": "ok: 1355 cuadros; 46 subtítulos medidos; dur 56.49; caras despejadas en todos los cuadros"
+  },
+  {
+   "comando": "nice -n 10 python3 director/render_b7.py video output/final.mp4",
+   "resultado": "ok: output/final.picture.mp4 y qa/caption-bounds-logical.json"
+  },
+  {
+   "comando": "nice -n 10 python3 director/mix_b7.py output/final.picture.mp4 output/final.mp4",
+   "resultado": "ok, sin música; stems en audio/stems/"
+  },
+  {
+   "comando": "nice -n 10 python3 director/plan_b7.py",
+   "resultado": "ok: b7-plan.json reescrito, ningún beat se desborda"
+  },
+  {
+   "comando": "ffprobe + ebur128 + decodificación completa",
+   "resultado": "ok: 1080x1920, 24 fps, H.264+AAC, 56.46 s, -14.1 LUFS, pico real -1.8 dBTP, decodifica sin errores; hoja de cuadros cada 5 s en qa/hoja-render.png"
+  },
+  {
+   "comando": "node ../../../vendor/skill/scripts/b7-review.mjs init --out qa/b7-final-v1",
+   "resultado": "ok: technical_status pass, delivery_ready false (falta la revisión 1x)"
+  },
+  {
+   "comando": "node ../../../vendor/skill/scripts/b7-review.mjs check",
+   "resultado": "pendiente: bloqueado ('actual reviewer identity/method/independence declaration is missing'); requiere revisión humana a 1x"
+  },
+  {
+   "comando": "node ../../../vendor/skill/scripts/b-delivery-completeness.mjs init/check --style B7 --ratio 9:16",
+   "resultado": "pendiente: init hecho, scope final_delivery, música user_waived con docs/evidencia/usuario-sin-musica.md; check no pasa ('reference: absolute file required'): faltan referencia/guion ligados, revisión 1x con sonido, subtítulos y efectos. No se llenó nada sin verlo/escucharlo.",
+   "reporte": "qa/completeness-review.json"
+  }
+ ],
+ "vueltas_de_correccion": 0,
+ "revision_1x": "pendiente (usuario/revisor); b7-review check y b-delivery-completeness check quedan bloqueados hasta entonces",
+ "notas": [
+  "Se usó la ruta ../../../vendor/skill/scripts (render.md dice vendor/skill desde el video, que no existe ahí).",
+  "Se siguieron los comandos de director.json para_render (salida de imagen output/final.picture.mp4 en vez de output/picture.mp4 de render.md).",
+  "El último cuadro termina en negro con fundido (cartel 'LAS GANAS DE FESTEJAR NO SE PROHIBEN'): que el revisor confirme que es el cierre buscado."
+ ]
+}

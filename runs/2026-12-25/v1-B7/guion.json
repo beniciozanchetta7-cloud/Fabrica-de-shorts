@@ -1,0 +1,66 @@
+{
+  "idea_elegida": "idea-1",
+  "por_que": "Idea asignada por el orquestador para B7. Tiene personajes claros (pregonero, soldado, familia, rey) y un contraste fuerte de 'dato prohibido' en el día de Navidad, la línea de historias navideñas con giro que aprobó el usuario.",
+  "titulo": "Cuando Inglaterra prohibió la Navidad",
+  "narracion": "Hubo un tiempo en que en Inglaterra la Navidad estaba prohibida. Fue en junio de mil seiscientos cuarenta y siete. El Parlamento decidió que la Navidad ya no sería una fiesta. Y la Pascua tampoco. Nada de adornos de acebo ni de hiedra. Nada de villancicos. Había soldados enviados a cortar las misas y los festejos. En Londres, hasta se llevaban la comida que se estaba cocinando para la Navidad. Pero la mayoría de la gente no quiso dejar de festejar. Hubo celebraciones a escondidas, puertas adentro. Y así pasó más de una década. Hasta que en mil seiscientos sesenta volvió el rey, y con él volvió la Navidad del todo. Así que, si hoy estás festejando, festejá con ganas. ¿Te habrías animado a festejar a escondidas?",
+  "beats": [
+    {
+      "id": "b1",
+      "parte": "gancho",
+      "texto": "Hubo un tiempo en que en Inglaterra la Navidad estaba prohibida.",
+      "idea_visual": "Un pregonero pixelado en una plaza desenrolla un aviso con una corona de acebo tachada; los vecinos se miran sorprendidos."
+    },
+    {
+      "id": "b2",
+      "parte": "desarrollo",
+      "texto": "Fue en junio de mil seiscientos cuarenta y siete. El Parlamento decidió que la Navidad ya no sería una fiesta. Y la Pascua tampoco.",
+      "idea_visual": "Cartel '1647' sobre el escenario; un salón con señores de peluca que golpean un martillo; se apagan un arbolito y un huevo de Pascua dibujados."
+    },
+    {
+      "id": "b3",
+      "parte": "desarrollo",
+      "texto": "Nada de adornos de acebo ni de hiedra. Nada de villancicos.",
+      "idea_visual": "Un vecino descuelga una guirnalda de acebo y la esconde; un coro abre la boca y aparece un globo de diálogo con una nota musical tachada."
+    },
+    {
+      "id": "b4",
+      "parte": "desarrollo",
+      "texto": "Había soldados enviados a cortar las misas y los festejos. En Londres, hasta se llevaban la comida que se estaba cocinando para la Navidad.",
+      "idea_visual": "Un soldado pixelado entra a una cocina, levanta la olla humeante y se va de puntillas; la familia queda mirando la mesa vacía (sin violencia, tono de comedia)."
+    },
+    {
+      "id": "b5",
+      "parte": "desarrollo",
+      "texto": "Pero la mayoría de la gente no quiso dejar de festejar. Hubo celebraciones a escondidas, puertas adentro. Y así pasó más de una década.",
+      "idea_visual": "Casa con las cortinas cerradas; adentro una familia canta bajito alrededor de una vela; afuera pasa un soldado y todos se quedan quietos. Calendario que pasa hojas de 1647 a 1660."
+    },
+    {
+      "id": "b6",
+      "parte": "cierre",
+      "texto": "Hasta que en mil seiscientos sesenta volvió el rey, y con él volvió la Navidad del todo.",
+      "idea_visual": "Telón '1660': un rey con corona llega en carroza, se abren todas las ventanas, cuelgan acebo y todos salen a la plaza a festejar."
+    },
+    {
+      "id": "b7",
+      "parte": "cierre",
+      "texto": "Así que, si hoy estás festejando, festejá con ganas. ¿Te habrías animado a festejar a escondidas?",
+      "idea_visual": "El pregonero del principio, ahora con gorro navideño, guiña y levanta una copa; signo de pregunta en pixeles sobre la escena."
+    }
+  ],
+  "palabras": 127,
+  "duracion_estimada_s": 51,
+  "fuentes": [
+    "https://www.nam.ac.uk/explore/war-christmas",
+    "https://www.history.co.uk/articles/why-did-the-puritans-cancel-christmas"
+  ],
+  "caption": "Durante más de una década, en Inglaterra la Navidad estuvo prohibida. ¿Te habrías animado a festejar a escondidas?",
+  "hashtags": [
+    "#Navidad",
+    "#historia",
+    "#sabiasque",
+    "#Inglaterra",
+    "#curiosidades"
+  ],
+  "creditos": [],
+  "verificacion": "- En junio de 1647 el Parlamento abolió la Navidad como fiesta, y también la Pascua: NAM ('In June 1647, the feast days of Christmas, Easter and Whitsun were all abolished by Parliament') y History.co.uk (ordenanza de junio de 1647). - Se prohibieron los adornos de acebo y hiedra y los villancicos: NAM y History.co.uk. - Soldados enviados a cortar misas y festejos: NAM ('Soldiers of the New Model Army were sent to break up church services and festivals'); History.co.uk dice que las tropas hicieron cumplir las medidas. - En Londres se llevaban la comida que se cocinaba para Navidad: NAM ('took by force any food being cooked for a Christmas celebration'). - La mayoría no quiso dejar de festejar: NAM ('the majority of people were not willing to stop celebrating'). - Celebraciones a escondidas: History.co.uk ('clandestine services and celebrations'); NAM no lo menciona. - 'Más de una década' (1647-1660, sin dar número exacto) y en 1660, con el regreso del rey Carlos II, la Navidad volvió del todo: NAM ('fully restored') y History.co.uk. Suavizado/omitido: no se nombra el motín de los budines ni los disturbios; no se dice 'el año' en el título porque la prohibición duró más de un año; no se nombra a Pentecostés para simplificar; tono neutral, sin política actual. Ambas fuentes consultadas hoy (2026-12-25)."
+}

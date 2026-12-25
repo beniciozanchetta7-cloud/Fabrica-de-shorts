@@ -1,0 +1,2551 @@
+{
+ "schema": 1,
+ "style": "B7",
+ "author_id": "fabrica-director-claude",
+ "duration": 56.49,
+ "require_user_acceptance": false,
+ "narration": "Hubo un tiempo en que en Inglaterra la Navidad estaba prohibida. Fue en junio de mil seiscientos cuarenta y siete. El Parlamento decidió que la Navidad ya no sería una fiesta. Y la Pascua tampoco. Nada de adornos de acebo ni de hiedra. Nada de villancicos. Había soldados enviados a cortar las misas y los festejos. En Londres, hasta se llevaban la comida que se estaba cocinando para la Navidad. Pero la mayoría de la gente no quiso dejar de festejar. Hubo celebraciones a escondidas, puertas adentro. Y así pasó más de una década. Hasta que en mil seiscientos sesenta volvió el rey, y con él volvió la Navidad del todo. Así que, si hoy estás festejando, festejá con ganas. ¿Te habrías animado a festejar a escondidas?",
+ "beats": [
+  {
+   "id": "crier",
+   "start": 0.0,
+   "end": 4.34,
+   "intent": "Gancho: en la plaza el pregonero toca la campana y desenrolla un aviso con una corona de acebo que se tacha; los vecinos se sorprenden",
+   "actor_object": "Pregonero (sombrero de tres picos, faja dorada, campana), rollo con corona de acebo, dos vecinos",
+   "before": "Plaza tranquila, rollo cerrado",
+   "after": "Corona tachada en rojo; vecinos con la mano en la cara, se miran",
+   "cue": {
+    "text": "Hubo un tiempo en que en Inglaterra la Navidad estaba prohibida.",
+    "start": 0.0,
+    "end": 4.34
+   },
+   "anticipation": [
+    0.05,
+    0.25
+   ],
+   "trigger": 0.3,
+   "response": [
+    0.3,
+    3.93
+   ],
+   "settle": 4.13,
+   "principal_action": [
+    [
+     0.05,
+     1.4
+    ],
+    [
+     1.1,
+     1.9
+    ],
+    [
+     3.48,
+     3.78
+    ],
+    [
+     3.73,
+     4.28
+    ]
+   ],
+   "sfx": [
+    {
+     "id": "sfx-bell-ring",
+     "event_id": "crier",
+     "resource_id": "foley-impactbell-heavy-000",
+     "offset": 0.0,
+     "time": 0.3,
+     "purpose": "Sonido causal del evento bell-ring"
+    },
+    {
+     "id": "sfx-scroll-unroll",
+     "event_id": "crier",
+     "resource_id": "foley-bookopen",
+     "offset": 1.15,
+     "time": 1.45,
+     "purpose": "Sonido causal del evento scroll-unroll"
+    },
+    {
+     "id": "sfx-wreath-cross",
+     "event_id": "crier",
+     "resource_id": "foley-scratch-004",
+     "offset": 3.18,
+     "time": 3.48,
+     "purpose": "Sonido causal del evento wreath-cross"
+    },
+    {
+     "id": "sfx-neighbors-gasp",
+     "event_id": "crier",
+     "resource_id": "foley-cloth2",
+     "offset": 3.43,
+     "time": 3.73,
+     "purpose": "Sonido causal del evento neighbors-gasp"
+    }
+   ]
+  },
+  {
+   "id": "parliament",
+   "start": 4.34,
+   "end": 13.64,
+   "intent": "Junio de 1647: el Parlamento golpea el martillo y se tachan la Navidad (arbolito) y la Pascua (huevo)",
+   "actor_object": "Dos lores con peluca, martillo y taco, cartel JUNIO 1647, cuadro con arbolito y huevo",
+   "before": "Cuadro con las dos fiestas encendidas",
+   "after": "Arbolito y huevo apagados y tachados",
+   "cue": {
+    "text": "estaba prohibida. Fue en junio de mil seiscientos cuarenta y siete. El Parlamento decidió que la Navidad ya no sería una fiesta. Y la Pascua tampoco.",
+    "start": 4.34,
+    "end": 13.64
+   },
+   "anticipation": [
+    4.87,
+    5.22
+   ],
+   "trigger": 8.69,
+   "response": [
+    8.69,
+    13.06
+   ],
+   "settle": 13.21,
+   "principal_action": [
+    [
+     4.87,
+     5.47
+    ],
+    [
+     5.36,
+     5.76
+    ],
+    [
+     7.79,
+     9.09
+    ],
+    [
+     11.0,
+     11.4
+    ],
+    [
+     11.1,
+     11.4
+    ],
+    [
+     11.31,
+     12.31
+    ],
+    [
+     12.76,
+     13.06
+    ]
+   ],
+   "sfx": [
+    {
+     "id": "sfx-sign-1647",
+     "event_id": "parliament",
+     "resource_id": "foley-impactsoft-medium-000",
+     "offset": -3.47,
+     "time": 5.22,
+     "purpose": "Sonido causal del evento sign-1647"
+    },
+    {
+     "id": "sfx-paper-read",
+     "event_id": "parliament",
+     "resource_id": "foley-bookflip1",
+     "offset": -3.03,
+     "time": 5.66,
+     "purpose": "Sonido causal del evento paper-read"
+    },
+    {
+     "id": "sfx-gavel-1",
+     "event_id": "parliament",
+     "resource_id": "foley-impactwood-heavy-000",
+     "offset": 0.0,
+     "time": 8.69,
+     "purpose": "Sonido causal del evento gavel-1"
+    },
+    {
+     "id": "sfx-tree-cross",
+     "event_id": "parliament",
+     "resource_id": "foley-scratch-004",
+     "offset": 2.41,
+     "time": 11.1,
+     "purpose": "Sonido causal del evento tree-cross"
+    },
+    {
+     "id": "sfx-gavel-2",
+     "event_id": "parliament",
+     "resource_id": "foley-impactwood-heavy-000",
+     "offset": 3.52,
+     "time": 12.21,
+     "purpose": "Sonido causal del evento gavel-2"
+    },
+    {
+     "id": "sfx-egg-cross",
+     "event_id": "parliament",
+     "resource_id": "foley-scratch-004",
+     "offset": 4.07,
+     "time": 12.76,
+     "purpose": "Sonido causal del evento egg-cross"
+    }
+   ]
+  },
+  {
+   "id": "decor",
+   "start": 13.64,
+   "end": 16.54,
+   "intent": "Nada de acebo ni hiedra: el vecino descuelga la corona de la puerta y la esconde; la vecina arranca la hiedra del marco",
+   "actor_object": "Vecino (sombrero), corona de acebo, vecina (cofia), hiedra del marco de la puerta",
+   "before": "Corona en la puerta, hiedra en el marco",
+   "after": "Corona escondida detrás del vecino, hiedra en la mano de la vecina; plano 2x de la puerta",
+   "cue": {
+    "text": "Y la Pascua tampoco. Nada de adornos de acebo ni de hiedra.",
+    "start": 13.64,
+    "end": 16.54
+   },
+   "anticipation": [
+    14.5,
+    14.95
+   ],
+   "trigger": 14.95,
+   "response": [
+    14.95,
+    16.19
+   ],
+   "settle": 16.39,
+   "principal_action": [
+    [
+     14.5,
+     15.95
+    ],
+    [
+     15.39,
+     16.19
+    ]
+   ],
+   "sfx": [
+    {
+     "id": "sfx-wreath-off",
+     "event_id": "decor",
+     "resource_id": "foley-cloth1",
+     "offset": 0.0,
+     "time": 14.95,
+     "purpose": "Sonido causal del evento wreath-off"
+    },
+    {
+     "id": "sfx-ivy-off",
+     "event_id": "decor",
+     "resource_id": "foley-cloth2",
+     "offset": 0.84,
+     "time": 15.79,
+     "purpose": "Sonido causal del evento ivy-off"
+    }
+   ]
+  },
+  {
+   "id": "choir",
+   "start": 16.54,
+   "end": 18.48,
+   "intent": "Nada de villancicos: tres cantores abren la boca, aparece un globo con una nota y se tacha; cierran el cancionero",
+   "actor_object": "Tres cantores, cancionero, globo con nota musical (imagen, sin sonido de canto)",
+   "before": "Cantores cantando",
+   "after": "Nota tachada, cantores tristes, cancionero cerrado",
+   "cue": {
+    "text": "ni de hiedra. Nada de villancicos.",
+    "start": 16.54,
+    "end": 18.48
+   },
+   "anticipation": [
+    16.54,
+    16.69
+   ],
+   "trigger": 16.99,
+   "response": [
+    16.99,
+    17.79
+   ],
+   "settle": 18.14,
+   "principal_action": [
+    [
+     16.69,
+     18.14
+    ]
+   ],
+   "sfx": [
+    {
+     "id": "sfx-note-bubble",
+     "event_id": "choir",
+     "resource_id": "foley-glass-002",
+     "offset": 0.0,
+     "time": 16.99,
+     "purpose": "Sonido causal del evento note-bubble"
+    },
+    {
+     "id": "sfx-note-cross",
+     "event_id": "choir",
+     "resource_id": "foley-scratch-004",
+     "offset": 0.5,
+     "time": 17.49,
+     "purpose": "Sonido causal del evento note-cross"
+    },
+    {
+     "id": "sfx-songbook-close",
+     "event_id": "choir",
+     "resource_id": "foley-bookflip2",
+     "offset": 0.85,
+     "time": 17.84,
+     "purpose": "Sonido causal del evento songbook-close"
+    }
+   ]
+  },
+  {
+   "id": "soldiers",
+   "start": 18.48,
+   "end": 22.76,
+   "intent": "Soldados enviados a cortar los festejos: un soldado entra caminando, levanta la palma y tira abajo los banderines",
+   "actor_object": "Soldado (casco y banda roja, alabarda), dos vecinos que bailan, banderines",
+   "before": "Vecinos bailando bajo los banderines",
+   "after": "Banderines caídos, vecinos quietos y tristes",
+   "cue": {
+    "text": "Nada de villancicos. Había soldados enviados a cortar las misas y los festejos.",
+    "start": 18.48,
+    "end": 22.76
+   },
+   "anticipation": [
+    18.58,
+    20.02
+   ],
+   "trigger": 20.27,
+   "response": [
+    20.27,
+    22.04
+   ],
+   "settle": 22.29,
+   "principal_action": [
+    [
+     18.58,
+     19.97
+    ],
+    [
+     20.02,
+     20.62
+    ],
+    [
+     21.24,
+     22.04
+    ]
+   ],
+   "sfx": [
+    {
+     "id": "sfx-soldier-step-1",
+     "event_id": "soldiers",
+     "resource_id": "foley-footstep-concrete-000",
+     "offset": -1.491,
+     "time": 18.779,
+     "purpose": "Sonido causal del evento soldier-step-1"
+    },
+    {
+     "id": "sfx-soldier-step-2",
+     "event_id": "soldiers",
+     "resource_id": "foley-footstep-concrete-001",
+     "offset": -1.293,
+     "time": 18.977,
+     "purpose": "Sonido causal del evento soldier-step-2"
+    },
+    {
+     "id": "sfx-soldier-step-3",
+     "event_id": "soldiers",
+     "resource_id": "foley-footstep-concrete-000",
+     "offset": -1.094,
+     "time": 19.176,
+     "purpose": "Sonido causal del evento soldier-step-3"
+    },
+    {
+     "id": "sfx-soldier-step-4",
+     "event_id": "soldiers",
+     "resource_id": "foley-footstep-concrete-001",
+     "offset": -0.896,
+     "time": 19.374,
+     "purpose": "Sonido causal del evento soldier-step-4"
+    },
+    {
+     "id": "sfx-soldier-step-5",
+     "event_id": "soldiers",
+     "resource_id": "foley-footstep-concrete-000",
+     "offset": -0.697,
+     "time": 19.573,
+     "purpose": "Sonido causal del evento soldier-step-5"
+    },
+    {
+     "id": "sfx-soldier-step-6",
+     "event_id": "soldiers",
+     "resource_id": "foley-footstep-concrete-001",
+     "offset": -0.499,
+     "time": 19.771,
+     "purpose": "Sonido causal del evento soldier-step-6"
+    },
+    {
+     "id": "sfx-soldier-step-7",
+     "event_id": "soldiers",
+     "resource_id": "foley-footstep-concrete-000",
+     "offset": -0.3,
+     "time": 19.97,
+     "purpose": "Sonido causal del evento soldier-step-7"
+    },
+    {
+     "id": "sfx-stop-hand",
+     "event_id": "soldiers",
+     "resource_id": "foley-cloth1",
+     "offset": 0.0,
+     "time": 20.27,
+     "purpose": "Sonido causal del evento stop-hand"
+    },
+    {
+     "id": "sfx-bunting-fall",
+     "event_id": "soldiers",
+     "resource_id": "foley-impactsoft-heavy-000",
+     "offset": 1.67,
+     "time": 21.94,
+     "purpose": "Sonido causal del evento bunting-fall"
+    }
+   ]
+  },
+  {
+   "id": "kitchen",
+   "start": 22.76,
+   "end": 27.74,
+   "intent": "En Londres se llevaban la comida: el soldado entra en puntas de pie, levanta la olla humeante y se va; la familia mira la mesa vacía",
+   "actor_object": "Soldado, olla con vapor, chimenea, madre (cofia) y chico (gorrita), mesa con platos vacíos, cartel LONDRES",
+   "before": "Olla colgada sobre el fuego",
+   "after": "Gancho vacío; familia triste mirando",
+   "cue": {
+    "text": "y los festejos. En Londres, hasta se llevaban la comida que se estaba cocinando para la Navidad.",
+    "start": 22.76,
+    "end": 27.74
+   },
+   "anticipation": [
+    22.86,
+    23.92
+   ],
+   "trigger": 24.37,
+   "response": [
+    24.37,
+    27.19
+   ],
+   "settle": 27.39,
+   "principal_action": [
+    [
+     22.86,
+     23.97
+    ],
+    [
+     22.93,
+     23.53
+    ],
+    [
+     23.92,
+     24.67
+    ],
+    [
+     24.88,
+     27.19
+    ],
+    [
+     26.74,
+     27.04
+    ]
+   ],
+   "sfx": [
+    {
+     "id": "sfx-fire-bed",
+     "event_id": "kitchen",
+     "resource_id": "foley-fire-1",
+     "offset": -1.61,
+     "time": 22.76,
+     "purpose": "Sonido causal del evento fire-bed"
+    },
+    {
+     "id": "sfx-sign-londres",
+     "event_id": "kitchen",
+     "resource_id": "foley-impactsoft-medium-000",
+     "offset": -1.09,
+     "time": 23.28,
+     "purpose": "Sonido causal del evento sign-londres"
+    },
+    {
+     "id": "sfx-tiptoe-in-step-1",
+     "event_id": "kitchen",
+     "resource_id": "foley-footstep-wood-000",
+     "offset": -1.371,
+     "time": 22.999,
+     "purpose": "Sonido causal del evento tiptoe-in-step-1"
+    },
+    {
+     "id": "sfx-tiptoe-in-step-2",
+     "event_id": "kitchen",
+     "resource_id": "foley-footstep-wood-001",
+     "offset": -1.233,
+     "time": 23.137,
+     "purpose": "Sonido causal del evento tiptoe-in-step-2"
+    },
+    {
+     "id": "sfx-tiptoe-in-step-3",
+     "event_id": "kitchen",
+     "resource_id": "foley-footstep-wood-002",
+     "offset": -1.094,
+     "time": 23.276,
+     "purpose": "Sonido causal del evento tiptoe-in-step-3"
+    },
+    {
+     "id": "sfx-tiptoe-in-step-4",
+     "event_id": "kitchen",
+     "resource_id": "foley-footstep-wood-000",
+     "offset": -0.955,
+     "time": 23.415,
+     "purpose": "Sonido causal del evento tiptoe-in-step-4"
+    },
+    {
+     "id": "sfx-tiptoe-in-step-5",
+     "event_id": "kitchen",
+     "resource_id": "foley-footstep-wood-001",
+     "offset": -0.816,
+     "time": 23.554,
+     "purpose": "Sonido causal del evento tiptoe-in-step-5"
+    },
+    {
+     "id": "sfx-tiptoe-in-step-6",
+     "event_id": "kitchen",
+     "resource_id": "foley-footstep-wood-002",
+     "offset": -0.678,
+     "time": 23.692,
+     "purpose": "Sonido causal del evento tiptoe-in-step-6"
+    },
+    {
+     "id": "sfx-tiptoe-in-step-7",
+     "event_id": "kitchen",
+     "resource_id": "foley-footstep-wood-000",
+     "offset": -0.539,
+     "time": 23.831,
+     "purpose": "Sonido causal del evento tiptoe-in-step-7"
+    },
+    {
+     "id": "sfx-tiptoe-in-step-8",
+     "event_id": "kitchen",
+     "resource_id": "foley-footstep-wood-001",
+     "offset": -0.4,
+     "time": 23.97,
+     "purpose": "Sonido causal del evento tiptoe-in-step-8"
+    },
+    {
+     "id": "sfx-pot-lift",
+     "event_id": "kitchen",
+     "resource_id": "foley-metalpot1",
+     "offset": 0.0,
+     "time": 24.37,
+     "purpose": "Sonido causal del evento pot-lift"
+    },
+    {
+     "id": "sfx-tiptoe-out-step-1",
+     "event_id": "kitchen",
+     "resource_id": "foley-footstep-wood-000",
+     "offset": 0.989,
+     "time": 25.359,
+     "purpose": "Sonido causal del evento tiptoe-out-step-1"
+    },
+    {
+     "id": "sfx-tiptoe-out-step-2",
+     "event_id": "kitchen",
+     "resource_id": "foley-footstep-wood-001",
+     "offset": 1.218,
+     "time": 25.588,
+     "purpose": "Sonido causal del evento tiptoe-out-step-2"
+    },
+    {
+     "id": "sfx-tiptoe-out-step-3",
+     "event_id": "kitchen",
+     "resource_id": "foley-footstep-wood-002",
+     "offset": 1.447,
+     "time": 25.817,
+     "purpose": "Sonido causal del evento tiptoe-out-step-3"
+    },
+    {
+     "id": "sfx-tiptoe-out-step-4",
+     "event_id": "kitchen",
+     "resource_id": "foley-footstep-wood-000",
+     "offset": 1.676,
+     "time": 26.046,
+     "purpose": "Sonido causal del evento tiptoe-out-step-4"
+    },
+    {
+     "id": "sfx-tiptoe-out-step-5",
+     "event_id": "kitchen",
+     "resource_id": "foley-footstep-wood-001",
+     "offset": 1.904,
+     "time": 26.274,
+     "purpose": "Sonido causal del evento tiptoe-out-step-5"
+    },
+    {
+     "id": "sfx-tiptoe-out-step-6",
+     "event_id": "kitchen",
+     "resource_id": "foley-footstep-wood-002",
+     "offset": 2.133,
+     "time": 26.503,
+     "purpose": "Sonido causal del evento tiptoe-out-step-6"
+    },
+    {
+     "id": "sfx-tiptoe-out-step-7",
+     "event_id": "kitchen",
+     "resource_id": "foley-footstep-wood-000",
+     "offset": 2.362,
+     "time": 26.732,
+     "purpose": "Sonido causal del evento tiptoe-out-step-7"
+    },
+    {
+     "id": "sfx-tiptoe-out-step-8",
+     "event_id": "kitchen",
+     "resource_id": "foley-footstep-wood-001",
+     "offset": 2.591,
+     "time": 26.961,
+     "purpose": "Sonido causal del evento tiptoe-out-step-8"
+    },
+    {
+     "id": "sfx-tiptoe-out-step-9",
+     "event_id": "kitchen",
+     "resource_id": "foley-footstep-wood-002",
+     "offset": 2.82,
+     "time": 27.19,
+     "purpose": "Sonido causal del evento tiptoe-out-step-9"
+    },
+    {
+     "id": "sfx-family-look",
+     "event_id": "kitchen",
+     "resource_id": "foley-cloth2",
+     "offset": 2.37,
+     "time": 26.74,
+     "purpose": "Sonido causal del evento family-look"
+    }
+   ]
+  },
+  {
+   "id": "people",
+   "start": 27.74,
+   "end": 31.36,
+   "intent": "La mayoría no quiso dejar de festejar: los vecinos se miran, niegan con la cabeza y el vecino saca la corona escondida",
+   "actor_object": "Tres vecinos, corona de acebo escondida",
+   "before": "Corona detrás de la espalda",
+   "after": "Corona en alto, todos sonríen y aplauden",
+   "cue": {
+    "text": "para la Navidad. Pero la mayoría de la gente no quiso dejar de festejar.",
+    "start": 27.74,
+    "end": 31.36
+   },
+   "anticipation": [
+    27.74,
+    27.99
+   ],
+   "trigger": 29.33,
+   "response": [
+    29.33,
+    30.92
+   ],
+   "settle": 31.17,
+   "principal_action": [
+    [
+     27.99,
+     28.59
+    ],
+    [
+     29.33,
+     30.23
+    ],
+    [
+     30.57,
+     31.17
+    ]
+   ],
+   "sfx": [
+    {
+     "id": "sfx-heads-shake",
+     "event_id": "people",
+     "resource_id": "foley-cloth1",
+     "offset": 0.0,
+     "time": 29.33,
+     "purpose": "Sonido causal del evento heads-shake"
+    },
+    {
+     "id": "sfx-wreath-reveal",
+     "event_id": "people",
+     "resource_id": "foley-glass-004",
+     "offset": 1.24,
+     "time": 30.57,
+     "purpose": "Sonido causal del evento wreath-reveal"
+    }
+   ]
+  },
+  {
+   "id": "facade",
+   "start": 31.36,
+   "end": 33.65,
+   "intent": "Celebraciones a escondidas: de noche una vecina entra a la casa y se cierran las cortinas",
+   "actor_object": "Vecina (cofia), puerta, ventanas con cortinas",
+   "before": "Ventanas encendidas abiertas",
+   "after": "Cortinas cerradas con sombritas que festejan",
+   "cue": {
+    "text": "de festejar. Hubo celebraciones a escondidas,",
+    "start": 31.36,
+    "end": 33.65
+   },
+   "anticipation": [
+    31.51,
+    32.4
+   ],
+   "trigger": 32.5,
+   "response": [
+    32.5,
+    33.1
+   ],
+   "settle": 33.3,
+   "principal_action": [
+    [
+     31.51,
+     32.5
+    ],
+    [
+     32.7,
+     33.1
+    ],
+    [
+     33.1,
+     33.65
+    ]
+   ],
+   "sfx": [
+    {
+     "id": "sfx-neighbor-step-1",
+     "event_id": "facade",
+     "resource_id": "foley-footstep-concrete-000",
+     "offset": -0.767,
+     "time": 31.733,
+     "purpose": "Sonido causal del evento neighbor-step-1"
+    },
+    {
+     "id": "sfx-neighbor-step-2",
+     "event_id": "facade",
+     "resource_id": "foley-footstep-concrete-001",
+     "offset": -0.545,
+     "time": 31.955,
+     "purpose": "Sonido causal del evento neighbor-step-2"
+    },
+    {
+     "id": "sfx-neighbor-step-3",
+     "event_id": "facade",
+     "resource_id": "foley-footstep-concrete-000",
+     "offset": -0.322,
+     "time": 32.178,
+     "purpose": "Sonido causal del evento neighbor-step-3"
+    },
+    {
+     "id": "sfx-neighbor-step-4",
+     "event_id": "facade",
+     "resource_id": "foley-footstep-concrete-001",
+     "offset": -0.1,
+     "time": 32.4,
+     "purpose": "Sonido causal del evento neighbor-step-4"
+    },
+    {
+     "id": "sfx-door-close",
+     "event_id": "facade",
+     "resource_id": "foley-creak1",
+     "offset": 0.0,
+     "time": 32.5,
+     "purpose": "Sonido causal del evento door-close"
+    },
+    {
+     "id": "sfx-curtain-close",
+     "event_id": "facade",
+     "resource_id": "foley-cloth1",
+     "offset": 0.2,
+     "time": 32.7,
+     "purpose": "Sonido causal del evento curtain-close"
+    }
+   ]
+  },
+  {
+   "id": "inside",
+   "start": 33.65,
+   "end": 35.26,
+   "intent": "Puertas adentro: la familia canta bajito junto a la vela; la sombra de un soldado pasa por la cortina y se quedan quietos",
+   "actor_object": "Familia de tres, vela, acebo, sombra del soldado en la cortina",
+   "before": "Familia cantando",
+   "after": "Familia quieta, la madre con el dedo en los labios",
+   "cue": {
+    "text": "a escondidas, puertas adentro.",
+    "start": 33.65,
+    "end": 35.26
+   },
+   "anticipation": [
+    33.65,
+    34.02
+   ],
+   "trigger": 34.17,
+   "response": [
+    34.17,
+    35.21
+   ],
+   "settle": 35.24,
+   "principal_action": [
+    [
+     33.65,
+     34.22
+    ],
+    [
+     34.02,
+     35.21
+    ],
+    [
+     33.97,
+     34.17
+    ]
+   ],
+   "sfx": [
+    {
+     "id": "sfx-shadow-step-1",
+     "event_id": "inside",
+     "resource_id": "foley-footstep-concrete-000",
+     "offset": -0.018,
+     "time": 34.152,
+     "purpose": "Sonido causal del evento shadow-step-1"
+    },
+    {
+     "id": "sfx-shadow-step-2",
+     "event_id": "inside",
+     "resource_id": "foley-footstep-concrete-001",
+     "offset": 0.114,
+     "time": 34.284,
+     "purpose": "Sonido causal del evento shadow-step-2"
+    },
+    {
+     "id": "sfx-shadow-step-3",
+     "event_id": "inside",
+     "resource_id": "foley-footstep-concrete-000",
+     "offset": 0.247,
+     "time": 34.417,
+     "purpose": "Sonido causal del evento shadow-step-3"
+    },
+    {
+     "id": "sfx-shadow-step-4",
+     "event_id": "inside",
+     "resource_id": "foley-footstep-concrete-001",
+     "offset": 0.379,
+     "time": 34.549,
+     "purpose": "Sonido causal del evento shadow-step-4"
+    },
+    {
+     "id": "sfx-shadow-step-5",
+     "event_id": "inside",
+     "resource_id": "foley-footstep-concrete-000",
+     "offset": 0.511,
+     "time": 34.681,
+     "purpose": "Sonido causal del evento shadow-step-5"
+    },
+    {
+     "id": "sfx-shadow-step-6",
+     "event_id": "inside",
+     "resource_id": "foley-footstep-concrete-001",
+     "offset": 0.643,
+     "time": 34.813,
+     "purpose": "Sonido causal del evento shadow-step-6"
+    },
+    {
+     "id": "sfx-shadow-step-7",
+     "event_id": "inside",
+     "resource_id": "foley-footstep-concrete-000",
+     "offset": 0.776,
+     "time": 34.946,
+     "purpose": "Sonido causal del evento shadow-step-7"
+    },
+    {
+     "id": "sfx-shadow-step-8",
+     "event_id": "inside",
+     "resource_id": "foley-footstep-concrete-001",
+     "offset": 0.908,
+     "time": 35.078,
+     "purpose": "Sonido causal del evento shadow-step-8"
+    },
+    {
+     "id": "sfx-shadow-step-9",
+     "event_id": "inside",
+     "resource_id": "foley-footstep-concrete-000",
+     "offset": 1.04,
+     "time": 35.21,
+     "purpose": "Sonido causal del evento shadow-step-9"
+    },
+    {
+     "id": "sfx-family-shh",
+     "event_id": "inside",
+     "resource_id": "foley-cloth2",
+     "offset": 0.0,
+     "time": 34.17,
+     "purpose": "Sonido causal del evento family-shh"
+    }
+   ]
+  },
+  {
+   "id": "decade",
+   "start": 35.26,
+   "end": 37.94,
+   "intent": "Así pasó más de una década: el calendario pasa hojas de 1647 a 1659 y la vela se consume",
+   "actor_object": "Calendario de pared, hojas que vuelan, vela",
+   "before": "Calendario en 1647, vela entera",
+   "after": "Calendario en 1659, vela casi consumida",
+   "cue": {
+    "text": "puertas adentro. Y así pasó más de una década.",
+    "start": 35.26,
+    "end": 37.94
+   },
+   "anticipation": [
+    35.26,
+    35.729
+   ],
+   "trigger": 35.729,
+   "response": [
+    35.729,
+    37.46
+   ],
+   "settle": 37.61,
+   "principal_action": [
+    [
+     35.729,
+     37.46
+    ]
+   ],
+   "sfx": [
+    {
+     "id": "sfx-page-1",
+     "event_id": "decade",
+     "resource_id": "foley-bookflip1",
+     "offset": 0.0,
+     "time": 35.729,
+     "purpose": "Sonido causal del evento page-1"
+    },
+    {
+     "id": "sfx-page-2",
+     "event_id": "decade",
+     "resource_id": "foley-bookflip2",
+     "offset": 0.163,
+     "time": 35.892,
+     "purpose": "Sonido causal del evento page-2"
+    },
+    {
+     "id": "sfx-page-3",
+     "event_id": "decade",
+     "resource_id": "foley-bookflip1",
+     "offset": 0.309,
+     "time": 36.038,
+     "purpose": "Sonido causal del evento page-3"
+    },
+    {
+     "id": "sfx-page-4",
+     "event_id": "decade",
+     "resource_id": "foley-bookflip2",
+     "offset": 0.445,
+     "time": 36.174,
+     "purpose": "Sonido causal del evento page-4"
+    },
+    {
+     "id": "sfx-page-5",
+     "event_id": "decade",
+     "resource_id": "foley-bookflip1",
+     "offset": 0.575,
+     "time": 36.304,
+     "purpose": "Sonido causal del evento page-5"
+    },
+    {
+     "id": "sfx-page-6",
+     "event_id": "decade",
+     "resource_id": "foley-bookflip2",
+     "offset": 0.7,
+     "time": 36.429,
+     "purpose": "Sonido causal del evento page-6"
+    },
+    {
+     "id": "sfx-page-7",
+     "event_id": "decade",
+     "resource_id": "foley-bookflip1",
+     "offset": 0.821,
+     "time": 36.55,
+     "purpose": "Sonido causal del evento page-7"
+    },
+    {
+     "id": "sfx-page-8",
+     "event_id": "decade",
+     "resource_id": "foley-bookflip2",
+     "offset": 0.938,
+     "time": 36.667,
+     "purpose": "Sonido causal del evento page-8"
+    },
+    {
+     "id": "sfx-page-9",
+     "event_id": "decade",
+     "resource_id": "foley-bookflip1",
+     "offset": 1.052,
+     "time": 36.781,
+     "purpose": "Sonido causal del evento page-9"
+    },
+    {
+     "id": "sfx-page-10",
+     "event_id": "decade",
+     "resource_id": "foley-bookflip2",
+     "offset": 1.164,
+     "time": 36.893,
+     "purpose": "Sonido causal del evento page-10"
+    },
+    {
+     "id": "sfx-page-11",
+     "event_id": "decade",
+     "resource_id": "foley-bookflip1",
+     "offset": 1.273,
+     "time": 37.002,
+     "purpose": "Sonido causal del evento page-11"
+    },
+    {
+     "id": "sfx-page-12",
+     "event_id": "decade",
+     "resource_id": "foley-bookflip2",
+     "offset": 1.381,
+     "time": 37.11,
+     "purpose": "Sonido causal del evento page-12"
+    }
+   ]
+  },
+  {
+   "id": "king",
+   "start": 37.94,
+   "end": 41.33,
+   "intent": "1660: llega el carruaje del rey trotando, se detiene y el rey saluda; los vecinos lo saludan",
+   "actor_object": "Carruaje con caballo, rey (corona y capa), cartel 1660, dos vecinos",
+   "before": "Plaza vacía",
+   "after": "Carruaje detenido, rey saludando",
+   "cue": {
+    "text": "más de una década. Hasta que en mil seiscientos sesenta volvió el rey,",
+    "start": 37.94,
+    "end": 41.33
+   },
+   "anticipation": [
+    38.04,
+    40.49
+   ],
+   "trigger": 40.49,
+   "response": [
+    40.49,
+    41.24
+   ],
+   "settle": 41.29,
+   "principal_action": [
+    [
+     38.04,
+     40.49
+    ],
+    [
+     38.63,
+     39.23
+    ],
+    [
+     40.59,
+     41.33
+    ]
+   ],
+   "sfx": [
+    {
+     "id": "sfx-trot",
+     "event_id": "king",
+     "resource_id": "foley-trot",
+     "offset": -2.45,
+     "time": 38.04,
+     "purpose": "Sonido causal del evento trot"
+    },
+    {
+     "id": "sfx-sign-1660",
+     "event_id": "king",
+     "resource_id": "foley-impactsoft-medium-000",
+     "offset": -1.51,
+     "time": 38.98,
+     "purpose": "Sonido causal del evento sign-1660"
+    },
+    {
+     "id": "sfx-king-wave",
+     "event_id": "king",
+     "resource_id": "foley-cloth1",
+     "offset": 0.3,
+     "time": 40.79,
+     "purpose": "Sonido causal del evento king-wave"
+    }
+   ]
+  },
+  {
+   "id": "return",
+   "start": 41.33,
+   "end": 44.12,
+   "intent": "Volvió la Navidad del todo: se abren los postigos, el vecino cuelga la corona en la puerta, suben los banderines y todos saltan",
+   "actor_object": "Vecino con la corona, puerta, postigos, banderines, vecinos",
+   "before": "Postigos cerrados, puerta sin corona",
+   "after": "Ventanas encendidas con acebo, corona colgada, todos festejan",
+   "cue": {
+    "text": "volvió el rey, y con él volvió la Navidad del todo.",
+    "start": 41.33,
+    "end": 44.12
+   },
+   "anticipation": [
+    41.43,
+    42.61
+   ],
+   "trigger": 42.61,
+   "response": [
+    42.61,
+    43.66
+   ],
+   "settle": 43.86,
+   "principal_action": [
+    [
+     41.43,
+     43.11
+    ],
+    [
+     41.89,
+     42.29
+    ],
+    [
+     42.96,
+     44.12
+    ]
+   ],
+   "sfx": [
+    {
+     "id": "sfx-shutters-open",
+     "event_id": "return",
+     "resource_id": "foley-creak1",
+     "offset": -0.72,
+     "time": 41.89,
+     "purpose": "Sonido causal del evento shutters-open"
+    },
+    {
+     "id": "sfx-wreath-hang",
+     "event_id": "return",
+     "resource_id": "foley-cloth2",
+     "offset": 0.0,
+     "time": 42.61,
+     "purpose": "Sonido causal del evento wreath-hang"
+    },
+    {
+     "id": "sfx-crowd-joy",
+     "event_id": "return",
+     "resource_id": "foley-applause-clapping-church-crowd-immersive",
+     "offset": 0.45,
+     "time": 43.06,
+     "purpose": "Sonido causal del evento crowd-joy"
+    }
+   ]
+  },
+  {
+   "id": "toast",
+   "start": 44.12,
+   "end": 51.09,
+   "intent": "Hoy: el pregonero del principio, con gorro navideño, levanta la copa, guiña y pregunta con el dedo en los labios; aparece un ? pixel",
+   "actor_object": "Pregonero (gorro navideño), copa, dos vecinos que aplauden, signo ?",
+   "before": "Pregonero con la copa baja",
+   "after": "Pregonero con el dedo en los labios, ? arriba",
+   "cue": {
+    "text": "la Navidad del todo. Así que, si hoy estás festejando, festejá con ganas. ¿Te habrías animado a festejar a escondidas?",
+    "start": 44.12,
+    "end": 51.09
+   },
+   "anticipation": [
+    44.27,
+    46.5
+   ],
+   "trigger": 46.5,
+   "response": [
+    46.5,
+    49.98
+   ],
+   "settle": 50.18,
+   "principal_action": [
+    [
+     44.27,
+     44.67
+    ],
+    [
+     45.38,
+     46.08
+    ],
+    [
+     46.5,
+     47.1
+    ],
+    [
+     47.31,
+     47.76
+    ],
+    [
+     48.29,
+     48.54
+    ],
+    [
+     49.58,
+     49.98
+    ]
+   ],
+   "sfx": [
+    {
+     "id": "sfx-cup-raise",
+     "event_id": "toast",
+     "resource_id": "foley-swish-2",
+     "offset": 0.0,
+     "time": 46.5,
+     "purpose": "Sonido causal del evento cup-raise"
+    },
+    {
+     "id": "sfx-cup-clink",
+     "event_id": "toast",
+     "resource_id": "foley-glass-001",
+     "offset": 0.3,
+     "time": 46.8,
+     "purpose": "Sonido causal del evento cup-clink"
+    },
+    {
+     "id": "sfx-wink",
+     "event_id": "toast",
+     "resource_id": "foley-glass-004",
+     "offset": 0.81,
+     "time": 47.31,
+     "purpose": "Sonido causal del evento wink"
+    },
+    {
+     "id": "sfx-question-pop",
+     "event_id": "toast",
+     "resource_id": "foley-question-001",
+     "offset": 1.89,
+     "time": 48.39,
+     "purpose": "Sonido causal del evento question-pop"
+    },
+    {
+     "id": "sfx-shh-finger",
+     "event_id": "toast",
+     "resource_id": "foley-cloth2",
+     "offset": 3.48,
+     "time": 49.98,
+     "purpose": "Sonido causal del evento shh-finger"
+    }
+   ]
+  },
+  {
+   "id": "ending",
+   "start": 51.09,
+   "end": 56.49,
+   "intent": "Reflexión final tipeada después de la última frase",
+   "actor_object": "Texto pixel arriba, pregonero y vecinos en la plaza",
+   "before": "Pregunta hecha",
+   "after": "Reflexión completa pulsando; el pregonero baja la mano, mira a los vecinos y vuelve",
+   "cue": {
+    "text": "(sin voz: reflexión final tipeada)",
+    "start": 51.09,
+    "end": 56.49
+   },
+   "anticipation": [
+    51.09,
+    51.14
+   ],
+   "trigger": 51.14,
+   "response": [
+    51.14,
+    54.007
+   ],
+   "settle": 54.207,
+   "principal_action": [
+    [
+     51.14,
+     54.007
+    ],
+    [
+     52.29,
+     52.69
+    ],
+    [
+     53.04,
+     53.24
+    ],
+    [
+     54.64,
+     54.84
+    ]
+   ],
+   "sfx": [],
+   "no_sfx_reason": "El final tipeado lleva su propio tecleo (b7_reflective_ending.key_samples)"
+  }
+ ],
+ "captions": [
+  {
+   "id": "c01",
+   "start": 0.0,
+   "end": 1.0,
+   "text": "Hubo un tiempo",
+   "line_count": 1,
+   "drawn_width": 468,
+   "safe_width": 696,
+   "bounds": {
+    "left": 306,
+    "top": 1356,
+    "right": 774,
+    "bottom": 1416
+   },
+   "left_margin": 306,
+   "right_margin": 306
+  },
+  {
+   "id": "c02",
+   "start": 1.0,
+   "end": 2.14,
+   "text": "en que en Inglaterra",
+   "line_count": 1,
+   "drawn_width": 672,
+   "safe_width": 696,
+   "bounds": {
+    "left": 204,
+    "top": 1356,
+    "right": 876,
+    "bottom": 1416
+   },
+   "left_margin": 204,
+   "right_margin": 204
+  },
+  {
+   "id": "c03",
+   "start": 2.14,
+   "end": 2.93,
+   "text": "la Navidad",
+   "line_count": 1,
+   "drawn_width": 336,
+   "safe_width": 696,
+   "bounds": {
+    "left": 372,
+    "top": 1356,
+    "right": 708,
+    "bottom": 1416
+   },
+   "left_margin": 372,
+   "right_margin": 372
+  },
+  {
+   "id": "c04",
+   "start": 2.93,
+   "end": 4.54,
+   "text": "estaba prohibida.",
+   "line_count": 1,
+   "drawn_width": 552,
+   "safe_width": 696,
+   "bounds": {
+    "left": 264,
+    "top": 1356,
+    "right": 816,
+    "bottom": 1416
+   },
+   "left_margin": 264,
+   "right_margin": 264
+  },
+  {
+   "id": "c05",
+   "start": 4.54,
+   "end": 5.42,
+   "text": "Fue en junio",
+   "line_count": 1,
+   "drawn_width": 396,
+   "safe_width": 696,
+   "bounds": {
+    "left": 342,
+    "top": 1356,
+    "right": 738,
+    "bottom": 1416
+   },
+   "left_margin": 342,
+   "right_margin": 342
+  },
+  {
+   "id": "c06",
+   "start": 5.42,
+   "end": 6.54,
+   "text": "de mil seiscientos",
+   "line_count": 1,
+   "drawn_width": 588,
+   "safe_width": 696,
+   "bounds": {
+    "left": 246,
+    "top": 1356,
+    "right": 834,
+    "bottom": 1416
+   },
+   "left_margin": 246,
+   "right_margin": 246
+  },
+  {
+   "id": "c07",
+   "start": 6.54,
+   "end": 7.92,
+   "text": "cuarenta y siete.",
+   "line_count": 1,
+   "drawn_width": 552,
+   "safe_width": 696,
+   "bounds": {
+    "left": 264,
+    "top": 1356,
+    "right": 816,
+    "bottom": 1416
+   },
+   "left_margin": 264,
+   "right_margin": 264
+  },
+  {
+   "id": "c08",
+   "start": 7.92,
+   "end": 8.79,
+   "text": "El Parlamento",
+   "line_count": 1,
+   "drawn_width": 456,
+   "safe_width": 696,
+   "bounds": {
+    "left": 312,
+    "top": 1356,
+    "right": 768,
+    "bottom": 1416
+   },
+   "left_margin": 312,
+   "right_margin": 312
+  },
+  {
+   "id": "c09",
+   "start": 8.79,
+   "end": 9.34,
+   "text": "decidió que",
+   "line_count": 1,
+   "drawn_width": 360,
+   "safe_width": 696,
+   "bounds": {
+    "left": 360,
+    "top": 1356,
+    "right": 720,
+    "bottom": 1416
+   },
+   "left_margin": 360,
+   "right_margin": 360
+  },
+  {
+   "id": "c10",
+   "start": 9.34,
+   "end": 9.94,
+   "text": "la Navidad",
+   "line_count": 1,
+   "drawn_width": 336,
+   "safe_width": 696,
+   "bounds": {
+    "left": 372,
+    "top": 1356,
+    "right": 708,
+    "bottom": 1416
+   },
+   "left_margin": 372,
+   "right_margin": 372
+  },
+  {
+   "id": "c11",
+   "start": 9.94,
+   "end": 10.78,
+   "text": "ya no sería",
+   "line_count": 1,
+   "drawn_width": 360,
+   "safe_width": 696,
+   "bounds": {
+    "left": 360,
+    "top": 1356,
+    "right": 720,
+    "bottom": 1416
+   },
+   "left_margin": 360,
+   "right_margin": 360
+  },
+  {
+   "id": "c12",
+   "start": 10.78,
+   "end": 11.84,
+   "text": "una fiesta.",
+   "line_count": 1,
+   "drawn_width": 348,
+   "safe_width": 696,
+   "bounds": {
+    "left": 366,
+    "top": 1356,
+    "right": 714,
+    "bottom": 1416
+   },
+   "left_margin": 366,
+   "right_margin": 366
+  },
+  {
+   "id": "c13",
+   "start": 11.84,
+   "end": 13.84,
+   "text": "Y la Pascua tampoco.",
+   "line_count": 1,
+   "drawn_width": 660,
+   "safe_width": 696,
+   "bounds": {
+    "left": 210,
+    "top": 1356,
+    "right": 870,
+    "bottom": 1416
+   },
+   "left_margin": 210,
+   "right_margin": 210
+  },
+  {
+   "id": "c14",
+   "start": 13.84,
+   "end": 14.88,
+   "text": "Nada de adornos",
+   "line_count": 1,
+   "drawn_width": 516,
+   "safe_width": 696,
+   "bounds": {
+    "left": 282,
+    "top": 1356,
+    "right": 798,
+    "bottom": 1416
+   },
+   "left_margin": 282,
+   "right_margin": 282
+  },
+  {
+   "id": "c15",
+   "start": 14.88,
+   "end": 15.48,
+   "text": "de acebo",
+   "line_count": 1,
+   "drawn_width": 276,
+   "safe_width": 696,
+   "bounds": {
+    "left": 402,
+    "top": 1356,
+    "right": 678,
+    "bottom": 1416
+   },
+   "left_margin": 402,
+   "right_margin": 402
+  },
+  {
+   "id": "c16",
+   "start": 15.48,
+   "end": 16.74,
+   "text": "ni de hiedra.",
+   "line_count": 1,
+   "drawn_width": 396,
+   "safe_width": 696,
+   "bounds": {
+    "left": 342,
+    "top": 1356,
+    "right": 738,
+    "bottom": 1416
+   },
+   "left_margin": 342,
+   "right_margin": 342
+  },
+  {
+   "id": "c17",
+   "start": 16.74,
+   "end": 18.68,
+   "text": "Nada de villancicos.",
+   "line_count": 1,
+   "drawn_width": 648,
+   "safe_width": 696,
+   "bounds": {
+    "left": 216,
+    "top": 1356,
+    "right": 864,
+    "bottom": 1416
+   },
+   "left_margin": 216,
+   "right_margin": 216
+  },
+  {
+   "id": "c18",
+   "start": 18.68,
+   "end": 19.69,
+   "text": "Había soldados",
+   "line_count": 1,
+   "drawn_width": 480,
+   "safe_width": 696,
+   "bounds": {
+    "left": 300,
+    "top": 1356,
+    "right": 780,
+    "bottom": 1416
+   },
+   "left_margin": 300,
+   "right_margin": 300
+  },
+  {
+   "id": "c19",
+   "start": 19.69,
+   "end": 20.64,
+   "text": "enviados a cortar",
+   "line_count": 1,
+   "drawn_width": 576,
+   "safe_width": 696,
+   "bounds": {
+    "left": 252,
+    "top": 1356,
+    "right": 828,
+    "bottom": 1416
+   },
+   "left_margin": 252,
+   "right_margin": 252
+  },
+  {
+   "id": "c20",
+   "start": 20.64,
+   "end": 21.42,
+   "text": "las misas",
+   "line_count": 1,
+   "drawn_width": 300,
+   "safe_width": 696,
+   "bounds": {
+    "left": 390,
+    "top": 1356,
+    "right": 690,
+    "bottom": 1416
+   },
+   "left_margin": 390,
+   "right_margin": 390
+  },
+  {
+   "id": "c21",
+   "start": 21.42,
+   "end": 22.96,
+   "text": "y los festejos.",
+   "line_count": 1,
+   "drawn_width": 492,
+   "safe_width": 696,
+   "bounds": {
+    "left": 294,
+    "top": 1356,
+    "right": 786,
+    "bottom": 1416
+   },
+   "left_margin": 294,
+   "right_margin": 294
+  },
+  {
+   "id": "c22",
+   "start": 22.96,
+   "end": 23.9,
+   "text": "En Londres,",
+   "line_count": 1,
+   "drawn_width": 366,
+   "safe_width": 696,
+   "bounds": {
+    "left": 354,
+    "top": 1356,
+    "right": 720,
+    "bottom": 1416
+   },
+   "left_margin": 354,
+   "right_margin": 360
+  },
+  {
+   "id": "c23",
+   "start": 23.9,
+   "end": 24.72,
+   "text": "hasta se llevaban",
+   "line_count": 1,
+   "drawn_width": 588,
+   "safe_width": 696,
+   "bounds": {
+    "left": 246,
+    "top": 1356,
+    "right": 834,
+    "bottom": 1416
+   },
+   "left_margin": 246,
+   "right_margin": 246
+  },
+  {
+   "id": "c24",
+   "start": 24.72,
+   "end": 25.48,
+   "text": "la comida que",
+   "line_count": 1,
+   "drawn_width": 432,
+   "safe_width": 696,
+   "bounds": {
+    "left": 324,
+    "top": 1356,
+    "right": 756,
+    "bottom": 1416
+   },
+   "left_margin": 324,
+   "right_margin": 324
+  },
+  {
+   "id": "c25",
+   "start": 25.48,
+   "end": 26.48,
+   "text": "se estaba cocinando",
+   "line_count": 1,
+   "drawn_width": 648,
+   "safe_width": 696,
+   "bounds": {
+    "left": 216,
+    "top": 1356,
+    "right": 864,
+    "bottom": 1416
+   },
+   "left_margin": 216,
+   "right_margin": 216
+  },
+  {
+   "id": "c26",
+   "start": 26.48,
+   "end": 27.94,
+   "text": "para la Navidad.",
+   "line_count": 1,
+   "drawn_width": 516,
+   "safe_width": 696,
+   "bounds": {
+    "left": 282,
+    "top": 1356,
+    "right": 798,
+    "bottom": 1416
+   },
+   "left_margin": 282,
+   "right_margin": 282
+  },
+  {
+   "id": "c27",
+   "start": 27.94,
+   "end": 28.8,
+   "text": "Pero la mayoría",
+   "line_count": 1,
+   "drawn_width": 504,
+   "safe_width": 696,
+   "bounds": {
+    "left": 288,
+    "top": 1356,
+    "right": 792,
+    "bottom": 1416
+   },
+   "left_margin": 288,
+   "right_margin": 288
+  },
+  {
+   "id": "c28",
+   "start": 28.8,
+   "end": 29.38,
+   "text": "de la gente",
+   "line_count": 1,
+   "drawn_width": 372,
+   "safe_width": 696,
+   "bounds": {
+    "left": 354,
+    "top": 1356,
+    "right": 726,
+    "bottom": 1416
+   },
+   "left_margin": 354,
+   "right_margin": 354
+  },
+  {
+   "id": "c29",
+   "start": 29.38,
+   "end": 30.46,
+   "text": "no quiso dejar",
+   "line_count": 1,
+   "drawn_width": 468,
+   "safe_width": 696,
+   "bounds": {
+    "left": 306,
+    "top": 1356,
+    "right": 774,
+    "bottom": 1416
+   },
+   "left_margin": 306,
+   "right_margin": 306
+  },
+  {
+   "id": "c30",
+   "start": 30.46,
+   "end": 31.56,
+   "text": "de festejar.",
+   "line_count": 1,
+   "drawn_width": 396,
+   "safe_width": 696,
+   "bounds": {
+    "left": 342,
+    "top": 1356,
+    "right": 738,
+    "bottom": 1416
+   },
+   "left_margin": 342,
+   "right_margin": 342
+  },
+  {
+   "id": "c31",
+   "start": 31.56,
+   "end": 32.62,
+   "text": "Hubo celebraciones",
+   "line_count": 1,
+   "drawn_width": 624,
+   "safe_width": 696,
+   "bounds": {
+    "left": 228,
+    "top": 1356,
+    "right": 852,
+    "bottom": 1416
+   },
+   "left_margin": 228,
+   "right_margin": 228
+  },
+  {
+   "id": "c32",
+   "start": 32.62,
+   "end": 33.8,
+   "text": "a escondidas,",
+   "line_count": 1,
+   "drawn_width": 426,
+   "safe_width": 696,
+   "bounds": {
+    "left": 324,
+    "top": 1356,
+    "right": 750,
+    "bottom": 1416
+   },
+   "left_margin": 324,
+   "right_margin": 330
+  },
+  {
+   "id": "c33",
+   "start": 33.8,
+   "end": 35.46,
+   "text": "puertas adentro.",
+   "line_count": 1,
+   "drawn_width": 540,
+   "safe_width": 696,
+   "bounds": {
+    "left": 270,
+    "top": 1356,
+    "right": 810,
+    "bottom": 1416
+   },
+   "left_margin": 270,
+   "right_margin": 270
+  },
+  {
+   "id": "c34",
+   "start": 35.46,
+   "end": 36.16,
+   "text": "Y así pasó",
+   "line_count": 1,
+   "drawn_width": 324,
+   "safe_width": 696,
+   "bounds": {
+    "left": 378,
+    "top": 1356,
+    "right": 702,
+    "bottom": 1416
+   },
+   "left_margin": 378,
+   "right_margin": 378
+  },
+  {
+   "id": "c35",
+   "start": 36.16,
+   "end": 38.14,
+   "text": "más de una década.",
+   "line_count": 1,
+   "drawn_width": 588,
+   "safe_width": 696,
+   "bounds": {
+    "left": 246,
+    "top": 1356,
+    "right": 834,
+    "bottom": 1416
+   },
+   "left_margin": 246,
+   "right_margin": 246
+  },
+  {
+   "id": "c36",
+   "start": 38.14,
+   "end": 39.03,
+   "text": "Hasta que en mil",
+   "line_count": 1,
+   "drawn_width": 528,
+   "safe_width": 696,
+   "bounds": {
+    "left": 276,
+    "top": 1356,
+    "right": 804,
+    "bottom": 1416
+   },
+   "left_margin": 276,
+   "right_margin": 276
+  },
+  {
+   "id": "c37",
+   "start": 39.03,
+   "end": 40.15,
+   "text": "seiscientos sesenta",
+   "line_count": 1,
+   "drawn_width": 648,
+   "safe_width": 696,
+   "bounds": {
+    "left": 216,
+    "top": 1356,
+    "right": 864,
+    "bottom": 1416
+   },
+   "left_margin": 216,
+   "right_margin": 216
+  },
+  {
+   "id": "c38",
+   "start": 40.15,
+   "end": 41.48,
+   "text": "volvió el rey,",
+   "line_count": 1,
+   "drawn_width": 450,
+   "safe_width": 696,
+   "bounds": {
+    "left": 312,
+    "top": 1356,
+    "right": 762,
+    "bottom": 1416
+   },
+   "left_margin": 312,
+   "right_margin": 318
+  },
+  {
+   "id": "c39",
+   "start": 41.48,
+   "end": 42.52,
+   "text": "y con él volvió",
+   "line_count": 1,
+   "drawn_width": 492,
+   "safe_width": 696,
+   "bounds": {
+    "left": 294,
+    "top": 1356,
+    "right": 786,
+    "bottom": 1416
+   },
+   "left_margin": 294,
+   "right_margin": 294
+  },
+  {
+   "id": "c40",
+   "start": 42.52,
+   "end": 44.32,
+   "text": "la Navidad del todo.",
+   "line_count": 1,
+   "drawn_width": 648,
+   "safe_width": 696,
+   "bounds": {
+    "left": 216,
+    "top": 1356,
+    "right": 864,
+    "bottom": 1416
+   },
+   "left_margin": 216,
+   "right_margin": 216
+  },
+  {
+   "id": "c41",
+   "start": 44.32,
+   "end": 45.22,
+   "text": "Así que, si hoy",
+   "line_count": 1,
+   "drawn_width": 462,
+   "safe_width": 696,
+   "bounds": {
+    "left": 306,
+    "top": 1356,
+    "right": 768,
+    "bottom": 1416
+   },
+   "left_margin": 306,
+   "right_margin": 312
+  },
+  {
+   "id": "c42",
+   "start": 45.22,
+   "end": 46.63,
+   "text": "estás festejando,",
+   "line_count": 1,
+   "drawn_width": 582,
+   "safe_width": 696,
+   "bounds": {
+    "left": 246,
+    "top": 1356,
+    "right": 828,
+    "bottom": 1416
+   },
+   "left_margin": 246,
+   "right_margin": 252
+  },
+  {
+   "id": "c43",
+   "start": 46.63,
+   "end": 48.44,
+   "text": "festejá con ganas.",
+   "line_count": 1,
+   "drawn_width": 600,
+   "safe_width": 696,
+   "bounds": {
+    "left": 240,
+    "top": 1356,
+    "right": 840,
+    "bottom": 1416
+   },
+   "left_margin": 240,
+   "right_margin": 240
+  },
+  {
+   "id": "c44",
+   "start": 48.44,
+   "end": 49.46,
+   "text": "¿Te habrías animado",
+   "line_count": 1,
+   "drawn_width": 636,
+   "safe_width": 696,
+   "bounds": {
+    "left": 222,
+    "top": 1356,
+    "right": 858,
+    "bottom": 1416
+   },
+   "left_margin": 222,
+   "right_margin": 222
+  },
+  {
+   "id": "c45",
+   "start": 49.46,
+   "end": 50.0,
+   "text": "a festejar",
+   "line_count": 1,
+   "drawn_width": 348,
+   "safe_width": 696,
+   "bounds": {
+    "left": 366,
+    "top": 1356,
+    "right": 714,
+    "bottom": 1416
+   },
+   "left_margin": 366,
+   "right_margin": 366
+  },
+  {
+   "id": "c46",
+   "start": 50.0,
+   "end": 51.09,
+   "text": "a escondidas?",
+   "line_count": 1,
+   "drawn_width": 444,
+   "safe_width": 696,
+   "bounds": {
+    "left": 318,
+    "top": 1356,
+    "right": 762,
+    "bottom": 1416
+   },
+   "left_margin": 318,
+   "right_margin": 318
+  }
+ ],
+ "assets": [
+  {
+   "id": "asset-render-b7-src",
+   "path": "director/render_b7.py",
+   "role": "renderer/source"
+  },
+  {
+   "id": "asset-mix-b7-src",
+   "path": "director/mix_b7.py",
+   "role": "renderer/source"
+  },
+  {
+   "id": "asset-plan-b7-src",
+   "path": "director/plan_b7.py",
+   "role": "renderer/source"
+  },
+  {
+   "id": "asset-b7-pixel-primitives-src",
+   "path": "director/lib/b7_pixel_primitives.py",
+   "role": "renderer/source"
+  },
+  {
+   "id": "asset-b7-pure-pixel-kit-src",
+   "path": "director/lib/b7_pure_pixel_kit.py",
+   "role": "renderer/source"
+  },
+  {
+   "id": "asset-b7-reflective-ending-src",
+   "path": "director/lib/b7_reflective_ending.py",
+   "role": "renderer/source"
+  },
+  {
+   "id": "asset-narration",
+   "path": "audio/narration.wav",
+   "role": "production input"
+  },
+  {
+   "id": "asset-words",
+   "path": "audio/words.json",
+   "role": "production input"
+  },
+  {
+   "id": "asset-caption-bounds-logical",
+   "path": "qa/caption-bounds-logical.json",
+   "role": "production input"
+  },
+  {
+   "id": "asset-fire-1",
+   "path": "sfx/biblioteca/audio/antum-fire/fire-1.wav",
+   "role": "production input"
+  },
+  {
+   "id": "asset-swish-2",
+   "path": "sfx/biblioteca/audio/artisticdude-swishes/swish-2.wav",
+   "role": "production input"
+  },
+  {
+   "id": "asset-applause-clapping-church-crowd-immersive",
+   "path": "sfx/biblioteca/audio/expl0it3r-applause/applause-clapping-church-crowd-immersive.wav",
+   "role": "production input"
+  },
+  {
+   "id": "asset-trot",
+   "path": "sfx/biblioteca/audio/horse-trotting/Trot.ogg",
+   "role": "production input"
+  },
+  {
+   "id": "asset-footstep-concrete-000",
+   "path": "sfx/biblioteca/audio/kenney-impact/footstep_concrete_000.ogg",
+   "role": "production input"
+  },
+  {
+   "id": "asset-footstep-concrete-001",
+   "path": "sfx/biblioteca/audio/kenney-impact/footstep_concrete_001.ogg",
+   "role": "production input"
+  },
+  {
+   "id": "asset-footstep-wood-000",
+   "path": "sfx/biblioteca/audio/kenney-impact/footstep_wood_000.ogg",
+   "role": "production input"
+  },
+  {
+   "id": "asset-footstep-wood-001",
+   "path": "sfx/biblioteca/audio/kenney-impact/footstep_wood_001.ogg",
+   "role": "production input"
+  },
+  {
+   "id": "asset-footstep-wood-002",
+   "path": "sfx/biblioteca/audio/kenney-impact/footstep_wood_002.ogg",
+   "role": "production input"
+  },
+  {
+   "id": "asset-impactbell-heavy-000",
+   "path": "sfx/biblioteca/audio/kenney-impact/impactBell_heavy_000.ogg",
+   "role": "production input"
+  },
+  {
+   "id": "asset-impactsoft-heavy-000",
+   "path": "sfx/biblioteca/audio/kenney-impact/impactSoft_heavy_000.ogg",
+   "role": "production input"
+  },
+  {
+   "id": "asset-impactsoft-medium-000",
+   "path": "sfx/biblioteca/audio/kenney-impact/impactSoft_medium_000.ogg",
+   "role": "production input"
+  },
+  {
+   "id": "asset-impactwood-heavy-000",
+   "path": "sfx/biblioteca/audio/kenney-impact/impactWood_heavy_000.ogg",
+   "role": "production input"
+  },
+  {
+   "id": "asset-glass-001",
+   "path": "sfx/biblioteca/audio/kenney-interface/glass_001.ogg",
+   "role": "production input"
+  },
+  {
+   "id": "asset-glass-002",
+   "path": "sfx/biblioteca/audio/kenney-interface/glass_002.ogg",
+   "role": "production input"
+  },
+  {
+   "id": "asset-glass-004",
+   "path": "sfx/biblioteca/audio/kenney-interface/glass_004.ogg",
+   "role": "production input"
+  },
+  {
+   "id": "asset-question-001",
+   "path": "sfx/biblioteca/audio/kenney-interface/question_001.ogg",
+   "role": "production input"
+  },
+  {
+   "id": "asset-scratch-004",
+   "path": "sfx/biblioteca/audio/kenney-interface/scratch_004.ogg",
+   "role": "production input"
+  },
+  {
+   "id": "asset-bookflip1",
+   "path": "sfx/biblioteca/audio/kenney-rpg/bookFlip1.ogg",
+   "role": "production input"
+  },
+  {
+   "id": "asset-bookflip2",
+   "path": "sfx/biblioteca/audio/kenney-rpg/bookFlip2.ogg",
+   "role": "production input"
+  },
+  {
+   "id": "asset-bookopen",
+   "path": "sfx/biblioteca/audio/kenney-rpg/bookOpen.ogg",
+   "role": "production input"
+  },
+  {
+   "id": "asset-cloth1",
+   "path": "sfx/biblioteca/audio/kenney-rpg/cloth1.ogg",
+   "role": "production input"
+  },
+  {
+   "id": "asset-cloth2",
+   "path": "sfx/biblioteca/audio/kenney-rpg/cloth2.ogg",
+   "role": "production input"
+  },
+  {
+   "id": "asset-creak1",
+   "path": "sfx/biblioteca/audio/kenney-rpg/creak1.ogg",
+   "role": "production input"
+  },
+  {
+   "id": "asset-metalpot1",
+   "path": "sfx/biblioteca/audio/kenney-rpg/metalPot1.ogg",
+   "role": "production input"
+  }
+ ],
+ "audio_resources": [
+  {
+   "id": "narrator",
+   "kind": "speech",
+   "provenance": "Gemini TTS (gemini-3.1-flash-tts-preview), voz aprobada Achird, generada con tools/voz.py para este video (tiempos: Whisper small local alineado al texto exacto, 127/127 palabras con pareja)",
+   "asset_id": "asset-narration"
+  },
+  {
+   "id": "ending-keys",
+   "kind": "sfx",
+   "provenance": "Tecleo determinístico de b7_reflective_ending.key_samples",
+   "asset_id": "asset-b7-reflective-ending-src"
+  },
+  {
+   "id": "foley-fire-1",
+   "kind": "sfx",
+   "provenance": "Biblioteca de la skill (CC0): antum-fire/fire-1.wav",
+   "asset_id": "asset-fire-1"
+  },
+  {
+   "id": "foley-swish-2",
+   "kind": "sfx",
+   "provenance": "Biblioteca de la skill (CC0): artisticdude-swishes/swish-2.wav",
+   "asset_id": "asset-swish-2"
+  },
+  {
+   "id": "foley-applause-clapping-church-crowd-immersive",
+   "kind": "sfx",
+   "provenance": "Biblioteca de la skill (CC0): expl0it3r-applause/applause-clapping-church-crowd-immersive.wav",
+   "asset_id": "asset-applause-clapping-church-crowd-immersive"
+  },
+  {
+   "id": "foley-trot",
+   "kind": "sfx",
+   "provenance": "Biblioteca de la skill (CC0): horse-trotting/Trot.ogg",
+   "asset_id": "asset-trot"
+  },
+  {
+   "id": "foley-footstep-concrete-000",
+   "kind": "sfx",
+   "provenance": "Biblioteca de la skill (CC0): kenney-impact/footstep_concrete_000.ogg",
+   "asset_id": "asset-footstep-concrete-000"
+  },
+  {
+   "id": "foley-footstep-concrete-001",
+   "kind": "sfx",
+   "provenance": "Biblioteca de la skill (CC0): kenney-impact/footstep_concrete_001.ogg",
+   "asset_id": "asset-footstep-concrete-001"
+  },
+  {
+   "id": "foley-footstep-wood-000",
+   "kind": "sfx",
+   "provenance": "Biblioteca de la skill (CC0): kenney-impact/footstep_wood_000.ogg",
+   "asset_id": "asset-footstep-wood-000"
+  },
+  {
+   "id": "foley-footstep-wood-001",
+   "kind": "sfx",
+   "provenance": "Biblioteca de la skill (CC0): kenney-impact/footstep_wood_001.ogg",
+   "asset_id": "asset-footstep-wood-001"
+  },
+  {
+   "id": "foley-footstep-wood-002",
+   "kind": "sfx",
+   "provenance": "Biblioteca de la skill (CC0): kenney-impact/footstep_wood_002.ogg",
+   "asset_id": "asset-footstep-wood-002"
+  },
+  {
+   "id": "foley-impactbell-heavy-000",
+   "kind": "sfx",
+   "provenance": "Biblioteca de la skill (CC0): kenney-impact/impactBell_heavy_000.ogg",
+   "asset_id": "asset-impactbell-heavy-000"
+  },
+  {
+   "id": "foley-impactsoft-heavy-000",
+   "kind": "sfx",
+   "provenance": "Biblioteca de la skill (CC0): kenney-impact/impactSoft_heavy_000.ogg",
+   "asset_id": "asset-impactsoft-heavy-000"
+  },
+  {
+   "id": "foley-impactsoft-medium-000",
+   "kind": "sfx",
+   "provenance": "Biblioteca de la skill (CC0): kenney-impact/impactSoft_medium_000.ogg",
+   "asset_id": "asset-impactsoft-medium-000"
+  },
+  {
+   "id": "foley-impactwood-heavy-000",
+   "kind": "sfx",
+   "provenance": "Biblioteca de la skill (CC0): kenney-impact/impactWood_heavy_000.ogg",
+   "asset_id": "asset-impactwood-heavy-000"
+  },
+  {
+   "id": "foley-glass-001",
+   "kind": "sfx",
+   "provenance": "Biblioteca de la skill (CC0): kenney-interface/glass_001.ogg",
+   "asset_id": "asset-glass-001"
+  },
+  {
+   "id": "foley-glass-002",
+   "kind": "sfx",
+   "provenance": "Biblioteca de la skill (CC0): kenney-interface/glass_002.ogg",
+   "asset_id": "asset-glass-002"
+  },
+  {
+   "id": "foley-glass-004",
+   "kind": "sfx",
+   "provenance": "Biblioteca de la skill (CC0): kenney-interface/glass_004.ogg",
+   "asset_id": "asset-glass-004"
+  },
+  {
+   "id": "foley-question-001",
+   "kind": "sfx",
+   "provenance": "Biblioteca de la skill (CC0): kenney-interface/question_001.ogg",
+   "asset_id": "asset-question-001"
+  },
+  {
+   "id": "foley-scratch-004",
+   "kind": "sfx",
+   "provenance": "Biblioteca de la skill (CC0): kenney-interface/scratch_004.ogg",
+   "asset_id": "asset-scratch-004"
+  },
+  {
+   "id": "foley-bookflip1",
+   "kind": "sfx",
+   "provenance": "Biblioteca de la skill (CC0): kenney-rpg/bookFlip1.ogg",
+   "asset_id": "asset-bookflip1"
+  },
+  {
+   "id": "foley-bookflip2",
+   "kind": "sfx",
+   "provenance": "Biblioteca de la skill (CC0): kenney-rpg/bookFlip2.ogg",
+   "asset_id": "asset-bookflip2"
+  },
+  {
+   "id": "foley-bookopen",
+   "kind": "sfx",
+   "provenance": "Biblioteca de la skill (CC0): kenney-rpg/bookOpen.ogg",
+   "asset_id": "asset-bookopen"
+  },
+  {
+   "id": "foley-cloth1",
+   "kind": "sfx",
+   "provenance": "Biblioteca de la skill (CC0): kenney-rpg/cloth1.ogg",
+   "asset_id": "asset-cloth1"
+  },
+  {
+   "id": "foley-cloth2",
+   "kind": "sfx",
+   "provenance": "Biblioteca de la skill (CC0): kenney-rpg/cloth2.ogg",
+   "asset_id": "asset-cloth2"
+  },
+  {
+   "id": "foley-creak1",
+   "kind": "sfx",
+   "provenance": "Biblioteca de la skill (CC0): kenney-rpg/creak1.ogg",
+   "asset_id": "asset-creak1"
+  },
+  {
+   "id": "foley-metalpot1",
+   "kind": "sfx",
+   "provenance": "Biblioteca de la skill (CC0): kenney-rpg/metalPot1.ogg",
+   "asset_id": "asset-metalpot1"
+  }
+ ],
+ "portrait_layout": {
+  "native_recomposition": true,
+  "recomposition_evidence": "director/render_b7.py: escenas compuestas de forma nativa en 180x320 (plaza con capilla, casa Tudor con puerta alta y casa de ventanas con postigos; salón del Parlamento con cuadro de las fiestas arriba y mesa larga; cocina con chimenea a la izquierda, ventana alta y mesa a la derecha; calendario de pared a pantalla completa; carruaje con caballo en la plaza); carteles y globos siempre arriba de las cabezas; actores en capa 2x como la referencia vertical V3",
+  "logical_canvas": {
+   "width": 180,
+   "height": 320
+  },
+  "integer_scale": 6,
+  "resampling": "nearest-neighbor",
+  "caption_safe_area": {
+   "left": 192,
+   "top": 1320,
+   "right": 888,
+   "bottom": 1458
+  },
+  "caption_measurement": {
+   "font": "Alfabeto B7 aprobado (7 filas) a escala 1 + mapa explícito del proyecto con 2 filas de tildes (Á É Í Ó Ú Ñ Ü ¿ ¡)",
+   "method": "Límites reales devueltos por draw_caption de las primitivas (glifo + sombra), por cue, en el render",
+   "includes_shadow": true
+  },
+  "required_action_regions": [
+   {
+    "beat_id": "crier",
+    "bounds": {
+     "left": 0,
+     "top": 120,
+     "right": 1080,
+     "bottom": 1278
+    }
+   },
+   {
+    "beat_id": "parliament",
+    "bounds": {
+     "left": 0,
+     "top": 36,
+     "right": 1080,
+     "bottom": 1278
+    }
+   },
+   {
+    "beat_id": "decor",
+    "bounds": {
+     "left": 0,
+     "top": 120,
+     "right": 1080,
+     "bottom": 1278
+    }
+   },
+   {
+    "beat_id": "choir",
+    "bounds": {
+     "left": 0,
+     "top": 360,
+     "right": 1080,
+     "bottom": 1278
+    }
+   },
+   {
+    "beat_id": "soldiers",
+    "bounds": {
+     "left": 0,
+     "top": 540,
+     "right": 1080,
+     "bottom": 1278
+    }
+   },
+   {
+    "beat_id": "kitchen",
+    "bounds": {
+     "left": 0,
+     "top": 36,
+     "right": 1080,
+     "bottom": 1278
+    }
+   },
+   {
+    "beat_id": "people",
+    "bounds": {
+     "left": 0,
+     "top": 600,
+     "right": 1080,
+     "bottom": 1278
+    }
+   },
+   {
+    "beat_id": "facade",
+    "bounds": {
+     "left": 240,
+     "top": 360,
+     "right": 1080,
+     "bottom": 1278
+    }
+   },
+   {
+    "beat_id": "inside",
+    "bounds": {
+     "left": 540,
+     "top": 300,
+     "right": 1080,
+     "bottom": 1278
+    }
+   },
+   {
+    "beat_id": "decade",
+    "bounds": {
+     "left": 180,
+     "top": 180,
+     "right": 1026,
+     "bottom": 1236
+    }
+   },
+   {
+    "beat_id": "king",
+    "bounds": {
+     "left": 0,
+     "top": 36,
+     "right": 1080,
+     "bottom": 1278
+    }
+   },
+   {
+    "beat_id": "return",
+    "bounds": {
+     "left": 0,
+     "top": 360,
+     "right": 1080,
+     "bottom": 1278
+    }
+   },
+   {
+    "beat_id": "toast",
+    "bounds": {
+     "left": 0,
+     "top": 180,
+     "right": 1080,
+     "bottom": 1278
+    }
+   },
+   {
+    "beat_id": "ending",
+    "bounds": {
+     "left": 120,
+     "top": 180,
+     "right": 1080,
+     "bottom": 1278
+    }
+   }
+  ]
+ }
+}
