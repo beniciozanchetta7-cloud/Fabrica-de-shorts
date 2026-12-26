@@ -3,7 +3,7 @@
  "fecha": "2026-12-26",
  "estilo": "B3",
  "estado": "listo_para_render",
- "titulo": "La bola de Año Nuevo se inspiró en un truco para barcos",
+ "titulo": "La bola de Año Nuevo se habría inspirado en un truco para barcos",
  "por_que_estilo": "Asignado por el orquestador (contexto.json: v1 → B3, idea-2). Encaja: es una historia con giro que se arma en paneles de TV retro con objetos claros (edificio con mástil y bola, fuegos, taller, balanza, torre del puerto, barco, reloj de bolsillo) en blanco y grises sobre la pantalla oscura; la pantalla dividida une las dos bolas y el cierre apaga la tele.",
  "formato": {
   "ratio": "9:16",
@@ -17,19 +17,19 @@
   ],
   "fps_proyecto": 30,
   "fps_entrega": 24,
-  "duracion_s": 48.264,
-  "fin_voz_s": 47.065,
+  "duracion_s": 51.654,
+  "fin_voz_s": 50.455,
   "lead": 0.3,
   "tail": 1.2,
   "gramatica_visual": "sin cambios respecto de plantillas/B3-build_project.py y del B3 aprobado runs/2026-12-24/v1-B3: misma paleta, tipografía, zona segura (x 77-1126, y 182-1680; regiones x 90-1120, y 190-1670), subtítulos de una línea (máx. 24 caracteres), acabado TV intensidad 0.45, safe_area, tidy/snap_alpha, mismo ambiente sintetizado"
  },
- "duracion_control": "Tope pedido < 58 s: voz 46,77 s + 0,3 + 1,2 = 48,26 s. Entró sin recortar: no se sacó «¿Y la idea?» y guion.json/narracion.txt quedaron como estaban.",
+ "duracion_control": "Tope pedido < 58 s. Ronda 1 (tras el NO del revisor): voz regrabada con Eric, 50,155 s + 0,3 + 1,2 = 51,65 s. Se mantiene «¿Y la idea?». La ronda 0 quedó en ronda0/.",
  "escenas": [
   {
    "toma": 1,
    "beat": "b1",
    "inicio": 0,
-   "fin": 5.95,
+   "fin": 5.346,
    "accion": "Desde el cuadro 0: edificio con mástil y la bola iluminada; la bola baja, aparecen AÑO NUEVO y NUEVA YORK y un recuadro con un barco que se mece.",
    "eventos_b3": [
     "s1-drop",
@@ -42,9 +42,9 @@
   {
    "toma": 2,
    "beat": "b2+b3",
-   "inicio": 5.95,
-   "fin": 13.996,
-   "accion": "Rótulo 1905; el dueño con galera señala su edificio nuevo, aparece su DIARIO en la mano; estallan tres fuegos sobre la azotea, se apagan uno a uno y él se rasca la cabeza (mano en la cabeza, con signo de duda: el gesto es duda, no festejo).",
+   "inicio": 5.346,
+   "fin": 14.948,
+   "accion": "Rótulo 1905; el dueño con galera señala su edificio nuevo, aparece su DIARIO en la mano; estallan tres fuegos sobre la azotea, se apagan uno a uno mientras el rótulo pasa a 1907 (duraron unos años) y él se rasca la cabeza con signo de duda.",
    "eventos_b3": [
     "s2-year-ev",
     "s2-point",
@@ -58,8 +58,8 @@
   {
    "toma": 3,
    "beat": "b4",
-   "inicio": 13.996,
-   "fin": 20.613,
+   "inicio": 14.948,
+   "fin": 21.484,
    "accion": "Taller: se arranca la hoja 31 DIC 1907 del calendario y queda 1 ENE 1908; el herrero arma la bola a martillazos (aro, varillas verticales, horizontales, tablas) con el martillo tocando el aro; rótulos HIERRO y MADERA.",
    "eventos_b3": [
     "s3-cal-ev",
@@ -73,8 +73,8 @@
   {
    "toma": 4,
    "beat": "b5",
-   "inicio": 20.613,
-   "fin": 26.651,
+   "inicio": 21.484,
+   "fin": 27.614,
    "accion": "Diagrama: la persona señala la bola; la regla crece y marca 1,5 M; la aguja de la balanza sube y aparece +300 KG; las lamparitas se encienden de a una y aparece 100.",
    "eventos_b3": [
     "s4-point-ev",
@@ -87,8 +87,8 @@
   {
    "toma": 5,
    "beat": "b6",
-   "inicio": 26.651,
-   "fin": 29.611,
+   "inicio": 27.614,
+   "fin": 29.855,
    "accion": "De noche: el reloj llega a las doce y la bola iluminada baja por el mástil hasta la azotea.",
    "eventos_b3": [
     "s5-midnight",
@@ -99,9 +99,9 @@
   {
    "toma": 6,
    "beat": "b7",
-   "inicio": 29.611,
-   "fin": 32.792,
-   "accion": "La bola de Año Nuevo y un gran signo de pregunta (¿y la idea?); entra un barco de vela al puerto y aparece PUERTO.",
+   "inicio": 29.855,
+   "fin": 32.944,
+   "accion": "La bola de Año Nuevo y un gran signo de pregunta (¿y la idea?); entra un barco de vela al puerto (habría venido de los puertos) y aparece PUERTO.",
    "eventos_b3": [
     "s6-q-ev",
     "s6-ship-ev",
@@ -112,13 +112,16 @@
   {
    "toma": 7,
    "beat": "b8",
-   "inicio": 32.792,
-   "fin": 37.982,
-   "accion": "Torre del puerto: aparece 1818 dígito a dígito; la bola sube al tope del poste y se deja caer; aparece un reloj que llega a la hora en punto.",
+   "inicio": 32.944,
+   "fin": 42.406,
+   "accion": "Aparece 1818 y un plano de la IDEA (bola que cae por un poste): en 1818 solo se inventó la señal; el año pasa a 1833, la torre real de GREENWICH reemplaza al plano y su bola sube y cae dos veces (todos los días); aparece un reloj que llega a la hora en punto.",
    "eventos_b3": [
     "s7-year",
-    "s7-raise",
+    "s7-idea",
+    "s7-1833",
+    "s7-gw-ev",
     "s7-fall",
+    "s7-daily",
     "s7-hour"
    ],
    "conectores": []
@@ -126,8 +129,8 @@
   {
    "toma": 8,
    "beat": "b9",
-   "inicio": 37.982,
-   "fin": 41.442,
+   "inicio": 42.406,
+   "fin": 45.505,
    "accion": "En la cubierta el marinero mira la torre (bola ya abajo), levanta su reloj de bolsillo; primer plano del reloj cuya aguja queda en hora; rótulo EN HORA.",
    "eventos_b3": [
     "s8-raise",
@@ -140,9 +143,9 @@
   {
    "toma": 9,
    "beat": "b10",
-   "inicio": 41.442,
-   "fin": 44.983,
-   "accion": "Pantalla dividida 1907 / 1818: cuenta 3, 2, 1 en un círculo, las dos bolas bajan a la par y aparece un signo igual.",
+   "inicio": 45.505,
+   "fin": 49.36,
+   "accion": "Pantalla dividida 1907 / 1818: cuenta 3, 2, 1 en un círculo, las dos bolas bajan a la par y aparece un signo igual (la voz lo dice como posible: «tendría su origen»).",
    "eventos_b3": [
     "s9-count",
     "s9-drop",
@@ -153,9 +156,9 @@
   {
    "toma": 10,
    "beat": "b11",
-   "inicio": 44.983,
-   "fin": 48.264,
-   "accion": "Rótulo ¿SABÍAS?; la pantallita con la bola y el barco se apaga como una TV vieja hasta un punto y queda un signo de pregunta que parpadea.",
+   "inicio": 49.36,
+   "fin": 51.654,
+   "accion": "Rótulo ¿SABÍAS? («¿Lo sabías?»); la pantallita con la bola y el barco se apaga como una TV vieja hasta un punto y queda un signo de pregunta que parpadea.",
    "eventos_b3": [
     "s10-ask-ev",
     "s10-off",
@@ -176,91 +179,7 @@
   "loadProject de la skill OK (audio, subtítulos, ambiente)",
   "checkBStylePortraitPaint de la skill sobre project.json (con acabado TV), por tandas de tomas en paralelo con nice -n 10 (diagnóstico, NO reemplaza validate): ver prechequeo_detalle"
  ],
- "prechequeo_detalle": [
-  {
-   "ok": true,
-   "idx": [
-    0,
-    5,
-    9
-   ],
-   "planos": [
-    "shot-0",
-    "shot-1",
-    "shot-2"
-   ],
-   "segundos": 1022,
-   "nota": "versión final de esas tomas"
-  },
-  {
-   "ok": true,
-   "idx": [
-    1,
-    2
-   ],
-   "planos": [
-    "shot-0",
-    "shot-1"
-   ],
-   "segundos": 976,
-   "nota": "versión final"
-  },
-  {
-   "ok": true,
-   "idx": [
-    6
-   ],
-   "planos": [
-    "shot-0"
-   ],
-   "segundos": 424,
-   "nota": "tras corregir el pivote del reloj (falla previa: s7-c-face sin tinta al aparecer)"
-  },
-  {
-   "ok": true,
-   "idx": [
-    7
-   ],
-   "planos": [
-    "shot-0"
-   ],
-   "segundos": 243,
-   "nota": "tras corregir el pivote del reloj (falla previa: s8-bw-face sin tinta al aparecer)"
-  },
-  {
-   "ok": true,
-   "idx": [
-    4
-   ],
-   "planos": [
-    "shot-0"
-   ],
-   "segundos": 123,
-   "nota": "versión final"
-  },
-  {
-   "ok": true,
-   "idx": [
-    8
-   ],
-   "planos": [
-    "shot-0"
-   ],
-   "segundos": 384,
-   "nota": "versión final"
-  },
-  {
-   "ok": true,
-   "idx": [
-    3
-   ],
-   "planos": [
-    "shot-0"
-   ],
-   "segundos": 1378,
-   "nota": "tras oscurecer las lamparitas apagadas (falla previa: s4-b-l0 tapada en toda la toma)"
-  }
- ],
+ "prechequeo_detalle": [],
  "musica": {
   "verdict": "user_waived",
   "user_override": {
@@ -283,7 +202,8 @@
   "La estática de TV del beat b7 no se usó como transición (no cuenta como acción en B3): el cambio lo hacen el signo de pregunta y el barco que entra al puerto.",
   "b2 y b3 comparten toma (los fuegos que estallan son los mismos que se apagan) para quedar en 10 tomas.",
   "No se dice por qué terminaron los fuegos ni la hora exacta de la señal del puerto (la fuente no lo dice): el reloj solo muestra la hora en punto.",
+  "Ronda 1: corregidos los dos bloqueantes del revisor (1818 = invención de la señal, 1833 = Greenwich; inspiración dicha como posible) y el menor de los fuegos.",
   "Los rótulos de texto llevan subrayado o marco dibujado porque el planificador B3 no cuenta el texto como movimiento principal."
  ],
- "proyecto_sha256": "1f33f1ff7b718d6d1e2f0f567c5d1c8ae311027dfd679e6bbf5748cfb69781b3"
+ "proyecto_sha256": "f244dadc6fdb53c8f4480e51e10f37dc0c54a72511a9f43bb02600ec8a2f2f60"
 }

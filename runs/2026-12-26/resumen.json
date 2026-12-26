@@ -1,0 +1,32 @@
+{
+ "fecha": "2026-12-26",
+ "estilos": [
+  "B3",
+  "B7"
+ ],
+ "videos": [
+  {
+   "id": "2026-12-26-B7",
+   "titulo": "El regalo de los Reyes: ella vendió su pelo, él vendió su reloj",
+   "estado": "pendiente",
+   "voz": "Sadachbia (Gemini)",
+   "duracion_s": 48.5,
+   "revisor": "SI a la primera (menores: '$1,87' con coma, cadena chica, brazos finos, 3 s de final sin voz)"
+  },
+  {
+   "id": "2026-12-26-B3",
+   "titulo": "La bola de Año Nuevo se habría inspirado en un truco para barcos",
+   "estado": "error",
+   "voz": "Eric (ElevenLabs)",
+   "duracion_s": null,
+   "revisor": "NO en la 1.ª vuelta: '1818' exageraba (en 1818 se ideó; la primera bola funcionó en 1833) y 'se inspiró' afirmaba algo que la fuente da como posible. El director corrigió y regrabó, pero el nuevo armado no llegó."
+  }
+ ],
+ "errores": [
+  "2026-12-26-B3: el armado corregido (validate+preview, ~1 h 20 min) no terminó antes de la hora tope 10:15 UTC; se frenó. Guion, voz y proyecto corregidos quedan en runs/2026-12-26/v1-B3 para rearmar otro día."
+ ],
+ "notas": [
+  "La ronda rechazada del B3 quedó en runs/2026-12-26/v1-B3/ronda0/.",
+  "Las muestras maestras de config/ no existen en disco; los revisores compararon con las referencias aprobadas de la skill."
+ ]
+}

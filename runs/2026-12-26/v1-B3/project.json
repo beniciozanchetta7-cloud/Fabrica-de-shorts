@@ -12,214 +12,239 @@
  "captions": [
   {
    "start": 0.3,
-   "end": 0.71,
+   "end": 0.721,
    "text": "LA BOLA"
   },
   {
-   "start": 0.73,
-   "end": 1.522,
+   "start": 0.741,
+   "end": 1.383,
    "text": "QUE BAJA CADA"
   },
   {
-   "start": 1.542,
-   "end": 2.219,
+   "start": 1.403,
+   "end": 1.905,
    "text": "AÑO NUEVO"
   },
   {
-   "start": 2.239,
-   "end": 3.322,
+   "start": 1.925,
+   "end": 2.567,
    "text": "EN NUEVA YORK"
   },
   {
-   "start": 3.342,
-   "end": 4.1,
-   "text": "SE INSPIRÓ"
+   "start": 2.587,
+   "end": 3.461,
+   "text": "SE HABRÍA INSPIRADO"
   },
   {
-   "start": 4.12,
-   "end": 6.05,
+   "start": 3.481,
+   "end": 5.446,
    "text": "EN UN TRUCO PARA BARCOS."
   },
   {
-   "start": 6.07,
-   "end": 6.724,
+   "start": 5.466,
+   "end": 6.294,
    "text": "PARA FESTEJAR"
   },
   {
-   "start": 6.744,
-   "end": 8.291,
+   "start": 6.314,
+   "end": 7.641,
    "text": "SU EDIFICIO NUEVO,"
   },
   {
-   "start": 8.311,
-   "end": 9.405,
+   "start": 7.661,
+   "end": 8.79,
    "text": "EL DUEÑO DE UN DIARIO"
   },
   {
-   "start": 9.425,
-   "end": 10.067,
+   "start": 8.81,
+   "end": 9.58,
    "text": "LANZÓ FUEGOS"
   },
   {
-   "start": 10.087,
-   "end": 11.89,
+   "start": 9.6,
+   "end": 11.82,
    "text": "ARTIFICIALES DESDE AHÍ."
   },
   {
-   "start": 11.91,
-   "end": 12.738,
+   "start": 11.84,
+   "end": 12.761,
    "text": "PERO LOS FUEGOS"
   },
   {
-   "start": 12.758,
-   "end": 14.096,
-   "text": "DURARON POCO."
+   "start": 12.781,
+   "end": 13.655,
+   "text": "SOLO DURARON"
   },
   {
-   "start": 14.116,
-   "end": 14.99,
+   "start": 13.675,
+   "end": 15.048,
+   "text": "UNOS AÑOS."
+  },
+  {
+   "start": 15.068,
+   "end": 16.035,
    "text": "Y PARA RECIBIR"
   },
   {
-   "start": 15.01,
-   "end": 17.056,
+   "start": 16.055,
+   "end": 17.66,
    "text": "MIL NOVECIENTOS OCHO,"
   },
   {
-   "start": 17.076,
-   "end": 18.554,
+   "start": 17.68,
+   "end": 19.251,
    "text": "PROBÓ ALGO RARO:"
   },
   {
-   "start": 18.574,
-   "end": 19.007,
+   "start": 19.271,
+   "end": 19.715,
    "text": "UNA BOLA"
   },
   {
-   "start": 19.027,
-   "end": 20.713,
+   "start": 19.735,
+   "end": 21.584,
    "text": "DE HIERRO Y MADERA."
   },
   {
-   "start": 20.733,
-   "end": 22.257,
+   "start": 21.604,
+   "end": 22.885,
    "text": "MEDÍA UN METRO Y MEDIO,"
   },
   {
-   "start": 22.277,
-   "end": 22.942,
+   "start": 22.905,
+   "end": 23.883,
    "text": "PESABA MÁS DE"
   },
   {
-   "start": 22.962,
-   "end": 24.417,
+   "start": 23.903,
+   "end": 25.091,
    "text": "TRESCIENTOS KILOS"
   },
   {
-   "start": 24.437,
-   "end": 26.751,
+   "start": 25.111,
+   "end": 27.714,
    "text": "Y TENÍA CIEN LAMPARITAS."
   },
   {
-   "start": 26.771,
-   "end": 28.097,
+   "start": 27.734,
+   "end": 28.69,
    "text": "A LA MEDIANOCHE,"
   },
   {
-   "start": 28.117,
-   "end": 29.711,
+   "start": 28.71,
+   "end": 29.955,
    "text": "BAJÓ POR UN MÁSTIL."
   },
   {
-   "start": 29.731,
-   "end": 31.209,
+   "start": 29.975,
+   "end": 31.279,
    "text": "¿Y LA IDEA?"
   },
   {
-   "start": 31.229,
-   "end": 32.892,
-   "text": "VENÍA DE LOS PUERTOS."
+   "start": 31.299,
+   "end": 31.987,
+   "text": "HABRÍA VENIDO"
   },
   {
-   "start": 32.912,
+   "start": 32.007,
+   "end": 33.044,
+   "text": "DE LOS PUERTOS."
+  },
+  {
+   "start": 33.064,
    "end": 33.438,
-   "text": "DESDE MIL"
+   "text": "EN MIL"
   },
   {
    "start": 33.458,
-   "end": 35.203,
-   "text": "OCHOCIENTOS DIECIOCHO,"
+   "end": 34.669,
+   "text": "OCHOCIENTOS DIECIOCHO"
   },
   {
-   "start": 35.223,
-   "end": 36.155,
-   "text": "SE DEJABA CAER"
+   "start": 34.689,
+   "end": 35.992,
+   "text": "SE INVENTÓ LA SEÑAL,"
   },
   {
-   "start": 36.175,
-   "end": 36.689,
-   "text": "UNA BOLA"
+   "start": 36.012,
+   "end": 37.003,
+   "text": "Y EN MIL OCHOCIENTOS"
   },
   {
-   "start": 36.709,
-   "end": 38.082,
+   "start": 37.023,
+   "end": 38.129,
+   "text": "TREINTA Y TRES,"
+  },
+  {
+   "start": 38.149,
+   "end": 39.104,
+   "text": "GREENWICH YA"
+  },
+  {
+   "start": 39.124,
+   "end": 40.335,
+   "text": "DEJABA CAER UNA BOLA"
+  },
+  {
+   "start": 40.355,
+   "end": 41.078,
+   "text": "TODOS LOS DÍAS"
+  },
+  {
+   "start": 41.098,
+   "end": 42.506,
    "text": "PARA MARCAR LA HORA."
   },
   {
-   "start": 38.102,
-   "end": 39.127,
+   "start": 42.526,
+   "end": 43.516,
    "text": "ASÍ, LOS MARINEROS"
   },
   {
-   "start": 39.147,
-   "end": 40.415,
+   "start": 43.536,
+   "end": 44.619,
    "text": "PONÍAN SUS RELOJES"
   },
   {
-   "start": 40.435,
-   "end": 41.542,
+   "start": 44.639,
+   "end": 45.605,
    "text": "EN HORA."
   },
   {
-   "start": 41.562,
-   "end": 41.96,
+   "start": 45.625,
+   "end": 46.047,
    "text": "O SEA QUE"
   },
   {
-   "start": 41.98,
-   "end": 42.668,
-   "text": "EL AÑO NUEVO"
+   "start": 46.067,
+   "end": 47.022,
+   "text": "LA BOLA DE AÑO NUEVO"
   },
   {
-   "start": 42.688,
-   "end": 43.353,
-   "text": "SE FESTEJA"
+   "start": 47.042,
+   "end": 47.962,
+   "text": "TENDRÍA SU ORIGEN"
   },
   {
-   "start": 43.373,
-   "end": 44.073,
-   "text": "CON UNA SEÑAL"
+   "start": 47.982,
+   "end": 48.612,
+   "text": "EN UNA SEÑAL"
   },
   {
-   "start": 44.093,
-   "end": 45.083,
+   "start": 48.632,
+   "end": 49.46,
    "text": "PARA BARCOS."
   },
   {
-   "start": 45.103,
-   "end": 45.907,
-   "text": "¿SABÍAS DE DÓNDE"
-  },
-  {
-   "start": 45.927,
-   "end": 48.064,
-   "text": "SALÍA ESA BOLA?"
+   "start": 49.48,
+   "end": 51.454,
+   "text": "¿LO SABÍAS?"
   }
  ],
  "shots": [
   {
    "start": 0,
-   "end": 5.95,
+   "end": 5.346,
    "layers": [
     {
      "type": "group",
@@ -1303,7 +1328,7 @@
          "y": 520
         },
         {
-         "t": 2.086,
+         "t": 1.958,
          "y": 700
         }
        ],
@@ -1348,19 +1373,19 @@
          "scaleY": 0.4
         },
         {
-         "t": 1.542,
+         "t": 1.403,
          "alpha": 0,
          "scaleX": 0.4,
          "scaleY": 0.4
         },
         {
-         "t": 1.544,
+         "t": 1.405,
          "alpha": 1,
          "scaleX": 0.4,
          "scaleY": 0.4
         },
         {
-         "t": 1.792,
+         "t": 1.653,
          "alpha": 1,
          "scaleX": 1,
          "scaleY": 1
@@ -1407,19 +1432,19 @@
          "scaleY": 0.4
         },
         {
-         "t": 2.425,
+         "t": 1.995,
          "alpha": 0,
          "scaleX": 0.4,
          "scaleY": 0.4
         },
         {
-         "t": 2.427,
+         "t": 1.997,
          "alpha": 1,
          "scaleX": 0.4,
          "scaleY": 0.4
         },
         {
-         "t": 2.675,
+         "t": 2.245,
          "alpha": 1,
          "scaleX": 1,
          "scaleY": 1
@@ -1575,31 +1600,31 @@
            "angle": 0.0
           },
           {
-           "t": 4.772,
+           "t": 4.075,
            "angle": 0.0
           },
           {
-           "t": 4.992,
+           "t": 4.295,
            "angle": 0.05
           },
           {
-           "t": 5.212,
+           "t": 4.515,
            "angle": -0.05
           },
           {
-           "t": 5.432,
+           "t": 4.735,
            "angle": 0.05
           },
           {
-           "t": 5.652,
+           "t": 4.955,
            "angle": -0.05
           },
           {
-           "t": 5.872,
+           "t": 5.175,
            "angle": 0.05
           },
           {
-           "t": 5.95,
+           "t": 5.346,
            "angle": 0.0
           }
          ],
@@ -1668,19 +1693,19 @@
          "scaleY": 0.4
         },
         {
-         "t": 4.422,
+         "t": 3.725,
          "alpha": 0,
          "scaleX": 0.4,
          "scaleY": 0.4
         },
         {
-         "t": 4.424,
+         "t": 3.727,
          "alpha": 1,
          "scaleX": 0.4,
          "scaleY": 0.4
         },
         {
-         "t": 4.722,
+         "t": 4.025,
          "alpha": 1,
          "scaleX": 1,
          "scaleY": 1
@@ -1728,7 +1753,7 @@
        "s1-ball"
       ],
       "start": 0.857,
-      "end": 2.086,
+      "end": 1.958,
       "before": "Bola arriba del mástil",
       "after": "Bola más abajo en el mástil",
       "purpose": "Mostrar la bola que baja cada Año Nuevo"
@@ -1740,8 +1765,8 @@
       "layer_ids": [
        "s1-title"
       ],
-      "start": 1.542,
-      "end": 1.792,
+      "start": 1.403,
+      "end": 1.653,
       "before": "Sin rótulo",
       "after": "AÑO NUEVO",
       "purpose": "Nombrar la fiesta"
@@ -1753,8 +1778,8 @@
       "layer_ids": [
        "s1-ny"
       ],
-      "start": 2.425,
-      "end": 2.675,
+      "start": 1.995,
+      "end": 2.245,
       "before": "Sin lugar",
       "after": "NUEVA YORK",
       "purpose": "Ubicar la bola"
@@ -1766,8 +1791,8 @@
       "layer_ids": [
        "s1-inset"
       ],
-      "start": 4.422,
-      "end": 5.9,
+      "start": 3.725,
+      "end": 5.296,
       "before": "Sin barco",
       "after": "Recuadro con un barco que se mece",
       "purpose": "Anunciar el truco para barcos"
@@ -1777,8 +1802,8 @@
    }
   },
   {
-   "start": 5.95,
-   "end": 13.996,
+   "start": 5.346,
+   "end": 14.948,
    "layers": [
     {
      "type": "group",
@@ -3109,37 +3134,37 @@
          "scaleY": 0.2
         },
         {
-         "t": 3.777,
+         "t": 3.847,
          "alpha": 0,
          "scaleX": 0.2,
          "scaleY": 0.2
         },
         {
-         "t": 3.779,
+         "t": 3.849,
          "alpha": 1,
          "scaleX": 0.2,
          "scaleY": 0.2
         },
         {
-         "t": 4.077,
+         "t": 4.147,
          "alpha": 1,
          "scaleX": 1,
          "scaleY": 1
         },
         {
-         "t": 6.808,
+         "t": 7.435,
          "alpha": 1,
          "scaleX": 1,
          "scaleY": 1
         },
         {
-         "t": 7.028,
+         "t": 7.655,
          "alpha": 1,
          "scaleX": 0.2,
          "scaleY": 0.2
         },
         {
-         "t": 7.038,
+         "t": 7.665,
          "alpha": 0,
          "scaleX": 0.2,
          "scaleY": 0.2
@@ -3732,37 +3757,37 @@
          "scaleY": 0.2
         },
         {
-         "t": 4.237,
+         "t": 4.354,
          "alpha": 0,
          "scaleX": 0.2,
          "scaleY": 0.2
         },
         {
-         "t": 4.239,
+         "t": 4.356,
          "alpha": 1,
          "scaleX": 0.2,
          "scaleY": 0.2
         },
         {
-         "t": 4.537,
+         "t": 4.654,
          "alpha": 1,
          "scaleX": 1,
          "scaleY": 1
         },
         {
-         "t": 7.058,
+         "t": 7.818,
          "alpha": 1,
          "scaleX": 1,
          "scaleY": 1
         },
         {
-         "t": 7.278,
+         "t": 8.038,
          "alpha": 1,
          "scaleX": 0.2,
          "scaleY": 0.2
         },
         {
-         "t": 7.288,
+         "t": 8.048,
          "alpha": 0,
          "scaleX": 0.2,
          "scaleY": 0.2
@@ -4355,37 +4380,37 @@
          "scaleY": 0.2
         },
         {
-         "t": 4.822,
+         "t": 5.136,
          "alpha": 0,
          "scaleX": 0.2,
          "scaleY": 0.2
         },
         {
-         "t": 4.824,
+         "t": 5.138,
          "alpha": 1,
          "scaleX": 0.2,
          "scaleY": 0.2
         },
         {
-         "t": 5.122,
+         "t": 5.436,
          "alpha": 1,
          "scaleX": 1,
          "scaleY": 1
         },
         {
-         "t": 7.237,
+         "t": 8.642,
          "alpha": 1,
          "scaleX": 1,
          "scaleY": 1
         },
         {
-         "t": 7.457,
+         "t": 8.862,
          "alpha": 1,
          "scaleX": 0.2,
          "scaleY": 0.2
         },
         {
-         "t": 7.467,
+         "t": 8.872,
          "alpha": 0,
          "scaleX": 0.2,
          "scaleY": 0.2
@@ -4450,11 +4475,84 @@
          "alpha": 1,
          "scaleX": 1,
          "scaleY": 1
+        },
+        {
+         "t": 8.319,
+         "alpha": 1,
+         "scaleX": 1,
+         "scaleY": 1
+        },
+        {
+         "t": 8.329,
+         "alpha": 0,
+         "scaleX": 1,
+         "scaleY": 1
         }
        ],
        "motion": {
         "role": "information",
         "reason": "Rótulo del año"
+       }
+      },
+      {
+       "type": "group",
+       "id": "s2-year7",
+       "x": 330,
+       "y": 450,
+       "children": [
+        {
+         "type": "rect",
+         "id": "s2-year7-box",
+         "x": -192.4,
+         "y": -96.0,
+         "w": 384.8,
+         "h": 180.0,
+         "radius": 14,
+         "fill": "none",
+         "stroke": "#858990",
+         "lineWidth": 7
+        },
+        {
+         "type": "text",
+         "id": "s2-year7-t",
+         "text": "1907",
+         "x": -158,
+         "y": -72,
+         "size": 120,
+         "color": "#e7e9eb",
+         "bold": true,
+         "w": 1000
+        }
+       ],
+       "keys": [
+        {
+         "t": 0,
+         "alpha": 0,
+         "scaleX": 0.4,
+         "scaleY": 0.4
+        },
+        {
+         "t": 8.329,
+         "alpha": 0,
+         "scaleX": 0.4,
+         "scaleY": 0.4
+        },
+        {
+         "t": 8.331,
+         "alpha": 1,
+         "scaleX": 0.4,
+         "scaleY": 0.4
+        },
+        {
+         "t": 8.579,
+         "alpha": 1,
+         "scaleX": 1,
+         "scaleY": 1
+        }
+       ],
+       "motion": {
+        "role": "information",
+        "reason": "El año pasa a 1907: los fuegos siguieron unos años"
        }
       },
       {
@@ -4593,32 +4691,36 @@
            "angle": -0.2
           },
           {
-           "t": 0.794,
+           "t": 0.968,
            "angle": -0.2
           },
           {
-           "t": 1.144,
+           "t": 1.318,
            "angle": -2.4
           },
           {
-           "t": 7.237,
+           "t": 8.642,
            "angle": -2.4
           },
           {
-           "t": 7.537,
+           "t": 8.942,
            "angle": -3.05
           },
           {
-           "t": 7.687,
+           "t": 9.092,
            "angle": -2.9499999999999997
           },
           {
-           "t": 7.837,
+           "t": 9.242,
            "angle": -3.15
           },
           {
-           "t": 7.987,
+           "t": 9.392,
            "angle": -2.9499999999999997
+          },
+          {
+           "t": 9.542,
+           "angle": -3.15
           }
          ],
          "motion": {
@@ -4746,19 +4848,19 @@
          "scaleY": 0.4
         },
         {
-         "t": 3.092,
+         "t": 3.069,
          "alpha": 0,
          "scaleX": 0.4,
          "scaleY": 0.4
         },
         {
-         "t": 3.094,
+         "t": 3.071,
          "alpha": 1,
          "scaleX": 0.4,
          "scaleY": 0.4
         },
         {
-         "t": 3.342,
+         "t": 3.319,
          "alpha": 1,
          "scaleX": 1,
          "scaleY": 1
@@ -4833,19 +4935,19 @@
          "scaleY": 0.27
         },
         {
-         "t": 7.587,
+         "t": 8.992,
          "alpha": 0,
          "scaleX": 0.27,
          "scaleY": 0.27
         },
         {
-         "t": 7.589,
+         "t": 8.994,
          "alpha": 1,
          "scaleX": 0.27,
          "scaleY": 0.27
         },
         {
-         "t": 7.837,
+         "t": 9.242,
          "alpha": 1,
          "scaleX": 0.9,
          "scaleY": 0.9
@@ -4890,8 +4992,8 @@
       "layer_ids": [
        "s2-year"
       ],
-      "start": 6.07,
-      "end": 6.32,
+      "start": 5.466,
+      "end": 5.716,
       "before": "Sin fecha",
       "after": "Año 1905",
       "purpose": "Fechar el festejo"
@@ -4903,8 +5005,8 @@
       "layer_ids": [
        "s2-p-arm"
       ],
-      "start": 6.744,
-      "end": 7.094,
+      "start": 6.314,
+      "end": 6.664,
       "before": "Brazo abajo",
       "after": "Señala su edificio nuevo",
       "purpose": "Su edificio nuevo"
@@ -4916,8 +5018,8 @@
       "layer_ids": [
        "s2-paper"
       ],
-      "start": 9.042,
-      "end": 9.292,
+      "start": 8.415,
+      "end": 8.665,
       "before": "Mano vacía",
       "after": "Diario en la mano",
       "purpose": "Es el dueño de un diario"
@@ -4931,37 +5033,39 @@
        "s2-f1",
        "s2-f2"
       ],
-      "start": 9.727,
-      "end": 11.072,
+      "start": 9.193,
+      "end": 10.782,
       "before": "Cielo oscuro",
       "after": "Tres fuegos sobre la azotea",
       "purpose": "Lanzó fuegos artificiales desde ahí"
      },
      {
       "id": "s2-out",
-      "cue_index": 12,
+      "cue_index": 13,
       "kind": "state_change",
       "layer_ids": [
        "s2-f0",
        "s2-f1",
-       "s2-f2"
+       "s2-f2",
+       "s2-year",
+       "s2-year7"
       ],
-      "start": 12.758,
-      "end": 13.407,
-      "before": "Tres fuegos encendidos",
-      "after": "Cielo oscuro otra vez",
-      "purpose": "Los fuegos duraron poco"
+      "start": 12.781,
+      "end": 14.208,
+      "before": "Tres fuegos encendidos y 1905",
+      "after": "Cielo oscuro otra vez y 1907",
+      "purpose": "Los fuegos solo duraron unos años"
      },
      {
       "id": "s2-scratch",
-      "cue_index": 12,
+      "cue_index": 13,
       "kind": "action",
       "layer_ids": [
        "s2-p-arm",
        "s2-q"
       ],
-      "start": 13.187,
-      "end": 13.946,
+      "start": 13.988,
+      "end": 14.898,
       "before": "Señalando el edificio",
       "after": "Se rasca la cabeza con un signo de duda",
       "purpose": "Se quedó sin festejo"
@@ -4971,8 +5075,8 @@
    }
   },
   {
-   "start": 13.996,
-   "end": 20.613,
+   "start": 14.948,
+   "end": 21.484,
    "layers": [
     {
      "type": "group",
@@ -5053,19 +5157,19 @@
            "scaleY": 0.7
           },
           {
-           "t": 2.14,
+           "t": 2.059,
            "alpha": 0,
            "scaleX": 0.7,
            "scaleY": 0.7
           },
           {
-           "t": 2.142,
+           "t": 2.061,
            "alpha": 1,
            "scaleX": 0.7,
            "scaleY": 0.7
           },
           {
-           "t": 2.34,
+           "t": 2.259,
            "alpha": 1,
            "scaleX": 1,
            "scaleY": 1
@@ -5122,17 +5226,17 @@
            "alpha": 1
           },
           {
-           "t": 1.292,
+           "t": 1.327,
            "scaleY": 1,
            "alpha": 1
           },
           {
-           "t": 2.14,
+           "t": 2.059,
            "scaleY": 0.1,
            "alpha": 1
           },
           {
-           "t": 2.15,
+           "t": 2.069,
            "scaleY": 0.1,
            "alpha": 0
           }
@@ -5239,19 +5343,19 @@
          "scaleY": 0.85
         },
         {
-         "t": 5.565,
+         "t": 5.31,
          "alpha": 0,
          "scaleX": 0.85,
          "scaleY": 0.85
         },
         {
-         "t": 5.567,
+         "t": 5.312,
          "alpha": 1,
          "scaleX": 0.85,
          "scaleY": 0.85
         },
         {
-         "t": 5.715,
+         "t": 5.46,
          "alpha": 1,
          "scaleX": 1,
          "scaleY": 1
@@ -5288,19 +5392,19 @@
          "scaleY": 0.85
         },
         {
-         "t": 3.08,
+         "t": 2.732,
          "alpha": 0,
          "scaleX": 0.85,
          "scaleY": 0.85
         },
         {
-         "t": 3.082,
+         "t": 2.734,
          "alpha": 1,
          "scaleX": 0.85,
          "scaleY": 0.85
         },
         {
-         "t": 3.23,
+         "t": 2.882,
          "alpha": 1,
          "scaleX": 1,
          "scaleY": 1
@@ -5369,19 +5473,19 @@
          "scaleY": 0.85
         },
         {
-         "t": 3.765,
+         "t": 3.522,
          "alpha": 0,
          "scaleX": 0.85,
          "scaleY": 0.85
         },
         {
-         "t": 3.767,
+         "t": 3.524,
          "alpha": 1,
          "scaleX": 0.85,
          "scaleY": 0.85
         },
         {
-         "t": 3.915,
+         "t": 3.672,
          "alpha": 1,
          "scaleX": 1,
          "scaleY": 1
@@ -5446,19 +5550,19 @@
          "scaleY": 0.85
         },
         {
-         "t": 4.787,
+         "t": 4.543,
          "alpha": 0,
          "scaleX": 0.85,
          "scaleY": 0.85
         },
         {
-         "t": 4.789,
+         "t": 4.545,
          "alpha": 1,
          "scaleX": 0.85,
          "scaleY": 0.85
         },
         {
-         "t": 4.937,
+         "t": 4.693,
          "alpha": 1,
          "scaleX": 1,
          "scaleY": 1
@@ -5614,63 +5718,63 @@
            "angle": -0.35
           },
           {
-           "t": 2.58,
+           "t": 2.232,
            "angle": -0.35
           },
           {
-           "t": 2.96,
+           "t": 2.612,
            "angle": -2.5
           },
           {
-           "t": 3.08,
+           "t": 2.732,
            "angle": -1.3
           },
           {
-           "t": 3.485,
+           "t": 3.242,
            "angle": -1.3
           },
           {
-           "t": 3.645,
+           "t": 3.402,
            "angle": -2.5
           },
           {
-           "t": 3.765,
+           "t": 3.522,
            "angle": -1.3
           },
           {
-           "t": 4.507,
+           "t": 4.263,
            "angle": -1.3
           },
           {
-           "t": 4.667,
+           "t": 4.423,
            "angle": -2.5
           },
           {
-           "t": 4.787,
+           "t": 4.543,
            "angle": -1.3
           },
           {
-           "t": 4.878,
+           "t": 4.635,
            "angle": -1.3
           },
           {
-           "t": 5.038,
+           "t": 4.795,
            "angle": -2.5
           },
           {
-           "t": 5.158,
+           "t": 4.915,
            "angle": -1.3
           },
           {
-           "t": 5.285,
+           "t": 5.03,
            "angle": -1.3
           },
           {
-           "t": 5.445,
+           "t": 5.19,
            "angle": -2.5
           },
           {
-           "t": 5.565,
+           "t": 5.31,
            "angle": -1.3
           }
          ],
@@ -5729,19 +5833,19 @@
          "scaleY": 0.4
         },
         {
-         "t": 5.158,
+         "t": 4.915,
          "alpha": 0,
          "scaleX": 0.4,
          "scaleY": 0.4
         },
         {
-         "t": 5.16,
+         "t": 4.917,
          "alpha": 1,
          "scaleX": 0.4,
          "scaleY": 0.4
         },
         {
-         "t": 5.408,
+         "t": 5.165,
          "alpha": 1,
          "scaleX": 1,
          "scaleY": 1
@@ -5788,19 +5892,19 @@
          "scaleY": 0.4
         },
         {
-         "t": 5.565,
+         "t": 5.31,
          "alpha": 0,
          "scaleX": 0.4,
          "scaleY": 0.4
         },
         {
-         "t": 5.567,
+         "t": 5.312,
          "alpha": 1,
          "scaleX": 0.4,
          "scaleY": 0.4
         },
         {
-         "t": 5.815,
+         "t": 5.56,
          "alpha": 1,
          "scaleX": 1,
          "scaleY": 1
@@ -5838,34 +5942,34 @@
     "events": [
      {
       "id": "s3-cal-ev",
-      "cue_index": 14,
+      "cue_index": 15,
       "kind": "state_change",
       "layer_ids": [
        "s3-cal-old",
        "s3-cal-new"
       ],
-      "start": 15.288,
-      "end": 16.336,
+      "start": 16.275,
+      "end": 17.207,
       "before": "Hoja 31 DIC 1907",
       "after": "Hoja 1 ENE 1908",
       "purpose": "Para recibir mil novecientos ocho"
      },
      {
       "id": "s3-hit",
-      "cue_index": 15,
+      "cue_index": 16,
       "kind": "action",
       "layer_ids": [
        "s3-p-arm"
       ],
-      "start": 16.576,
-      "end": 19.561,
+      "start": 17.18,
+      "end": 20.258,
       "before": "Martillo apoyado",
       "after": "Cinco martillazos sobre el armazón",
       "purpose": "Probó algo raro: construir una bola"
      },
      {
       "id": "s3-build",
-      "cue_index": 16,
+      "cue_index": 17,
       "kind": "state_change",
       "layer_ids": [
        "s3-ring",
@@ -5873,34 +5977,34 @@
        "s3-lat",
        "s3-wood"
       ],
-      "start": 17.076,
-      "end": 19.711,
+      "start": 17.68,
+      "end": 20.408,
       "before": "Base vacía",
       "after": "Bola de varillas de hierro y tablas de madera",
       "purpose": "Una bola de hierro y madera"
      },
      {
       "id": "s3-iron-ev",
-      "cue_index": 17,
+      "cue_index": 18,
       "kind": "state_change",
       "layer_ids": [
        "s3-iron"
       ],
-      "start": 19.154,
-      "end": 19.404,
+      "start": 19.863,
+      "end": 20.113,
       "before": "Sin rótulo",
       "after": "HIERRO",
       "purpose": "Material de hierro"
      },
      {
       "id": "s3-wood-ev",
-      "cue_index": 17,
+      "cue_index": 18,
       "kind": "state_change",
       "layer_ids": [
        "s3-woodl"
       ],
-      "start": 19.561,
-      "end": 19.811,
+      "start": 20.258,
+      "end": 20.508,
       "before": "Sin rótulo",
       "after": "MADERA",
       "purpose": "Y madera"
@@ -5910,8 +6014,8 @@
    }
   },
   {
-   "start": 20.613,
-   "end": 26.651,
+   "start": 21.484,
+   "end": 27.614,
    "layers": [
     {
      "type": "group",
@@ -5993,11 +6097,11 @@
          "angle": -1.2
         },
         {
-         "t": 1.664,
+         "t": 1.421,
          "angle": -1.2
         },
         {
-         "t": 2.649,
+         "t": 2.719,
          "angle": 1.15
         }
        ],
@@ -6232,19 +6336,19 @@
              "scaleY": 0.4
             },
             {
-             "t": 3.998,
+             "t": 3.766,
              "alpha": 0,
              "scaleX": 0.4,
              "scaleY": 0.4
             },
             {
-             "t": 4.0,
+             "t": 3.768,
              "alpha": 1,
              "scaleX": 0.4,
              "scaleY": 0.4
             },
             {
-             "t": 4.098,
+             "t": 3.866,
              "alpha": 1,
              "scaleX": 1,
              "scaleY": 1
@@ -6279,19 +6383,19 @@
              "scaleY": 0.4
             },
             {
-             "t": 4.07,
+             "t": 3.857,
              "alpha": 0,
              "scaleX": 0.4,
              "scaleY": 0.4
             },
             {
-             "t": 4.072,
+             "t": 3.859,
              "alpha": 1,
              "scaleX": 0.4,
              "scaleY": 0.4
             },
             {
-             "t": 4.17,
+             "t": 3.957,
              "alpha": 1,
              "scaleX": 1,
              "scaleY": 1
@@ -6326,19 +6430,19 @@
              "scaleY": 0.4
             },
             {
-             "t": 4.141,
+             "t": 3.948,
              "alpha": 0,
              "scaleX": 0.4,
              "scaleY": 0.4
             },
             {
-             "t": 4.143,
+             "t": 3.95,
              "alpha": 1,
              "scaleX": 0.4,
              "scaleY": 0.4
             },
             {
-             "t": 4.241,
+             "t": 4.048,
              "alpha": 1,
              "scaleX": 1,
              "scaleY": 1
@@ -6373,19 +6477,19 @@
              "scaleY": 0.4
             },
             {
-             "t": 4.213,
+             "t": 4.04,
              "alpha": 0,
              "scaleX": 0.4,
              "scaleY": 0.4
             },
             {
-             "t": 4.215,
+             "t": 4.042,
              "alpha": 1,
              "scaleX": 0.4,
              "scaleY": 0.4
             },
             {
-             "t": 4.313,
+             "t": 4.14,
              "alpha": 1,
              "scaleX": 1,
              "scaleY": 1
@@ -6420,19 +6524,19 @@
              "scaleY": 0.4
             },
             {
-             "t": 4.284,
+             "t": 4.131,
              "alpha": 0,
              "scaleX": 0.4,
              "scaleY": 0.4
             },
             {
-             "t": 4.286,
+             "t": 4.133,
              "alpha": 1,
              "scaleX": 0.4,
              "scaleY": 0.4
             },
             {
-             "t": 4.384,
+             "t": 4.231,
              "alpha": 1,
              "scaleX": 1,
              "scaleY": 1
@@ -6467,19 +6571,19 @@
              "scaleY": 0.4
             },
             {
-             "t": 4.356,
+             "t": 4.222,
              "alpha": 0,
              "scaleX": 0.4,
              "scaleY": 0.4
             },
             {
-             "t": 4.358,
+             "t": 4.224,
              "alpha": 1,
              "scaleX": 0.4,
              "scaleY": 0.4
             },
             {
-             "t": 4.456,
+             "t": 4.322,
              "alpha": 1,
              "scaleX": 1,
              "scaleY": 1
@@ -6514,19 +6618,19 @@
              "scaleY": 0.4
             },
             {
-             "t": 4.428,
+             "t": 4.313,
              "alpha": 0,
              "scaleX": 0.4,
              "scaleY": 0.4
             },
             {
-             "t": 4.43,
+             "t": 4.315,
              "alpha": 1,
              "scaleX": 0.4,
              "scaleY": 0.4
             },
             {
-             "t": 4.528,
+             "t": 4.413,
              "alpha": 1,
              "scaleX": 1,
              "scaleY": 1
@@ -6561,19 +6665,19 @@
              "scaleY": 0.4
             },
             {
-             "t": 4.499,
+             "t": 4.405,
              "alpha": 0,
              "scaleX": 0.4,
              "scaleY": 0.4
             },
             {
-             "t": 4.501,
+             "t": 4.407,
              "alpha": 1,
              "scaleX": 0.4,
              "scaleY": 0.4
             },
             {
-             "t": 4.599,
+             "t": 4.505,
              "alpha": 1,
              "scaleX": 1,
              "scaleY": 1
@@ -6608,19 +6712,19 @@
              "scaleY": 0.4
             },
             {
-             "t": 4.571,
+             "t": 4.496,
              "alpha": 0,
              "scaleX": 0.4,
              "scaleY": 0.4
             },
             {
-             "t": 4.573,
+             "t": 4.498,
              "alpha": 1,
              "scaleX": 0.4,
              "scaleY": 0.4
             },
             {
-             "t": 4.671,
+             "t": 4.596,
              "alpha": 1,
              "scaleX": 1,
              "scaleY": 1
@@ -6655,19 +6759,19 @@
              "scaleY": 0.4
             },
             {
-             "t": 4.643,
+             "t": 4.587,
              "alpha": 0,
              "scaleX": 0.4,
              "scaleY": 0.4
             },
             {
-             "t": 4.645,
+             "t": 4.589,
              "alpha": 1,
              "scaleX": 0.4,
              "scaleY": 0.4
             },
             {
-             "t": 4.743,
+             "t": 4.687,
              "alpha": 1,
              "scaleX": 1,
              "scaleY": 1
@@ -6702,19 +6806,19 @@
              "scaleY": 0.4
             },
             {
-             "t": 4.714,
+             "t": 4.678,
              "alpha": 0,
              "scaleX": 0.4,
              "scaleY": 0.4
             },
             {
-             "t": 4.716,
+             "t": 4.68,
              "alpha": 1,
              "scaleX": 0.4,
              "scaleY": 0.4
             },
             {
-             "t": 4.814,
+             "t": 4.778,
              "alpha": 1,
              "scaleX": 1,
              "scaleY": 1
@@ -6749,19 +6853,19 @@
              "scaleY": 0.4
             },
             {
-             "t": 4.786,
+             "t": 4.77,
              "alpha": 0,
              "scaleX": 0.4,
              "scaleY": 0.4
             },
             {
-             "t": 4.788,
+             "t": 4.772,
              "alpha": 1,
              "scaleX": 0.4,
              "scaleY": 0.4
             },
             {
-             "t": 4.886,
+             "t": 4.87,
              "alpha": 1,
              "scaleX": 1,
              "scaleY": 1
@@ -6796,19 +6900,19 @@
              "scaleY": 0.4
             },
             {
-             "t": 4.857,
+             "t": 4.861,
              "alpha": 0,
              "scaleX": 0.4,
              "scaleY": 0.4
             },
             {
-             "t": 4.859,
+             "t": 4.863,
              "alpha": 1,
              "scaleX": 0.4,
              "scaleY": 0.4
             },
             {
-             "t": 4.957,
+             "t": 4.961,
              "alpha": 1,
              "scaleX": 1,
              "scaleY": 1
@@ -6843,19 +6947,19 @@
              "scaleY": 0.4
             },
             {
-             "t": 4.929,
+             "t": 4.952,
              "alpha": 0,
              "scaleX": 0.4,
              "scaleY": 0.4
             },
             {
-             "t": 4.931,
+             "t": 4.954,
              "alpha": 1,
              "scaleX": 0.4,
              "scaleY": 0.4
             },
             {
-             "t": 5.029,
+             "t": 5.052,
              "alpha": 1,
              "scaleX": 1,
              "scaleY": 1
@@ -7056,17 +7160,17 @@
          "scaleY": 0.3
         },
         {
-         "t": 0.422,
+         "t": 0.411,
          "alpha": 0,
          "scaleY": 0.3
         },
         {
-         "t": 0.424,
+         "t": 0.413,
          "alpha": 1,
          "scaleY": 0.3
         },
         {
-         "t": 0.772,
+         "t": 0.761,
          "alpha": 1,
          "scaleY": 1
         }
@@ -7114,19 +7218,19 @@
          "scaleY": 0.4
         },
         {
-         "t": 0.503,
+         "t": 0.504,
          "alpha": 0,
          "scaleX": 0.4,
          "scaleY": 0.4
         },
         {
-         "t": 0.505,
+         "t": 0.506,
          "alpha": 1,
          "scaleX": 0.4,
          "scaleY": 0.4
         },
         {
-         "t": 0.753,
+         "t": 0.754,
          "alpha": 1,
          "scaleX": 1,
          "scaleY": 1
@@ -7173,19 +7277,19 @@
          "scaleY": 0.4
         },
         {
-         "t": 2.988,
+         "t": 3.151,
          "alpha": 0,
          "scaleX": 0.4,
          "scaleY": 0.4
         },
         {
-         "t": 2.99,
+         "t": 3.153,
          "alpha": 1,
          "scaleX": 0.4,
          "scaleY": 0.4
         },
         {
-         "t": 3.238,
+         "t": 3.401,
          "alpha": 1,
          "scaleX": 1,
          "scaleY": 1
@@ -7259,19 +7363,19 @@
          "scaleY": 0.4
         },
         {
-         "t": 4.323,
+         "t": 4.219,
          "alpha": 0,
          "scaleX": 0.4,
          "scaleY": 0.4
         },
         {
-         "t": 4.325,
+         "t": 4.221,
          "alpha": 1,
          "scaleX": 0.4,
          "scaleY": 0.4
         },
         {
-         "t": 4.573,
+         "t": 4.469,
          "alpha": 1,
          "scaleX": 1,
          "scaleY": 1
@@ -7311,55 +7415,55 @@
     "events": [
      {
       "id": "s4-point-ev",
-      "cue_index": 18,
+      "cue_index": 19,
       "kind": "action",
       "layer_ids": [
        "s4-p-arm"
       ],
-      "start": 20.733,
-      "end": 21.083,
+      "start": 21.604,
+      "end": 21.954,
       "before": "Brazo abajo",
       "after": "Señala la bola",
       "purpose": "Presentar la bola junto a una persona"
      },
      {
       "id": "s4-size",
-      "cue_index": 18,
+      "cue_index": 19,
       "kind": "state_change",
       "layer_ids": [
        "s4-brk",
        "s4-m"
       ],
-      "start": 21.035,
-      "end": 21.366,
+      "start": 21.895,
+      "end": 22.238,
       "before": "Sin medida",
       "after": "Regla y rótulo 1,5 M",
       "purpose": "Medía un metro y medio"
      },
      {
       "id": "s4-weigh",
-      "cue_index": 20,
+      "cue_index": 21,
       "kind": "action",
       "layer_ids": [
        "s4-needle",
        "s4-kg"
       ],
-      "start": 22.277,
-      "end": 23.851,
+      "start": 22.905,
+      "end": 24.885,
       "before": "Aguja en cero",
       "after": "Aguja al tope y +300 KG",
       "purpose": "Pesaba más de trescientos kilos"
      },
      {
       "id": "s4-lamps",
-      "cue_index": 21,
+      "cue_index": 22,
       "kind": "state_change",
       "layer_ids": [
        "s4-lit",
        "s4-100"
       ],
-      "start": 24.611,
-      "end": 25.642,
+      "start": 25.25,
+      "end": 26.536,
       "before": "Lamparitas apagadas",
       "after": "Lamparitas encendidas y el número 100",
       "purpose": "Tenía cien lamparitas"
@@ -7369,8 +7473,8 @@
    }
   },
   {
-   "start": 26.651,
-   "end": 29.611,
+   "start": 27.614,
+   "end": 29.855,
    "layers": [
     {
      "type": "group",
@@ -8358,11 +8462,11 @@
          "y": 480
         },
         {
-         "t": 1.466,
+         "t": 1.096,
          "y": 480
         },
         {
-         "t": 2.424,
+         "t": 2.111,
          "y": 916
         }
        ],
@@ -8563,7 +8667,7 @@
            "angle": -1.0
           },
           {
-           "t": 0.652,
+           "t": 0.641,
            "angle": 0
           }
          ],
@@ -8612,26 +8716,26 @@
     "events": [
      {
       "id": "s5-midnight",
-      "cue_index": 22,
+      "cue_index": 23,
       "kind": "action",
       "layer_ids": [
        "s5-c-min"
       ],
-      "start": 26.771,
-      "end": 27.303,
+      "start": 27.734,
+      "end": 28.255,
       "before": "Aguja antes de las doce",
       "after": "Aguja en las doce",
       "purpose": "A la medianoche"
      },
      {
       "id": "s5-drop",
-      "cue_index": 23,
+      "cue_index": 24,
       "kind": "action",
       "layer_ids": [
        "s5-ball"
       ],
-      "start": 28.117,
-      "end": 29.075,
+      "start": 28.71,
+      "end": 29.725,
       "before": "Bola arriba del mástil",
       "after": "Bola abajo, sobre la azotea",
       "purpose": "Bajó por un mástil"
@@ -8641,8 +8745,8 @@
    }
   },
   {
-   "start": 29.611,
-   "end": 32.792,
+   "start": 29.855,
+   "end": 32.944,
    "layers": [
     {
      "type": "group",
@@ -9098,35 +9202,35 @@
            "angle": 0.0
           },
           {
-           "t": 1.618,
+           "t": 1.444,
            "angle": 0.0
           },
           {
-           "t": 1.868,
+           "t": 1.694,
            "angle": 0.04
           },
           {
-           "t": 2.118,
+           "t": 1.944,
            "angle": -0.04
           },
           {
-           "t": 2.368,
+           "t": 2.194,
            "angle": 0.04
           },
           {
-           "t": 2.618,
+           "t": 2.444,
            "angle": -0.04
           },
           {
-           "t": 2.868,
+           "t": 2.694,
            "angle": 0.04
           },
           {
-           "t": 3.118,
+           "t": 2.944,
            "angle": -0.04
           },
           {
-           "t": 3.181,
+           "t": 3.089,
            "angle": 0.0
           }
          ],
@@ -9145,17 +9249,17 @@
          "x": 870
         },
         {
-         "t": 1.618,
+         "t": 1.444,
          "alpha": 0,
          "x": 870
         },
         {
-         "t": 1.62,
+         "t": 1.446,
          "alpha": 1,
          "x": 870
         },
         {
-         "t": 2.645,
+         "t": 2.807,
          "alpha": 1,
          "x": 660
         }
@@ -9309,19 +9413,19 @@
          "scaleY": 0.4
         },
         {
-         "t": 2.245,
+         "t": 2.407,
          "alpha": 0,
          "scaleX": 0.4,
          "scaleY": 0.4
         },
         {
-         "t": 2.247,
+         "t": 2.409,
          "alpha": 1,
          "scaleX": 0.4,
          "scaleY": 0.4
         },
         {
-         "t": 2.495,
+         "t": 2.657,
          "alpha": 1,
          "scaleX": 1,
          "scaleY": 1
@@ -9359,40 +9463,40 @@
     "events": [
      {
       "id": "s6-q-ev",
-      "cue_index": 24,
+      "cue_index": 25,
       "kind": "state_change",
       "layer_ids": [
        "s6-q"
       ],
-      "start": 29.731,
-      "end": 29.981,
+      "start": 29.975,
+      "end": 30.225,
       "before": "Bola sola",
       "after": "Signo de pregunta al lado",
       "purpose": "¿Y la idea?"
      },
      {
       "id": "s6-ship-ev",
-      "cue_index": 25,
+      "cue_index": 27,
       "kind": "action",
       "layer_ids": [
        "s6-ship",
        "s6-rock"
       ],
-      "start": 31.229,
-      "end": 32.256,
+      "start": 31.299,
+      "end": 32.662,
       "before": "Puerto vacío",
       "after": "El barco llegó al puerto",
       "purpose": "Venía de los puertos"
      },
      {
       "id": "s6-port-ev",
-      "cue_index": 25,
+      "cue_index": 27,
       "kind": "state_change",
       "layer_ids": [
        "s6-port"
       ],
-      "start": 31.856,
-      "end": 32.106,
+      "start": 32.262,
+      "end": 32.512,
       "before": "Sin rótulo",
       "after": "PUERTO",
       "purpose": "Nombrar el lugar"
@@ -9402,8 +9506,8 @@
    }
   },
   {
-   "start": 32.792,
-   "end": 37.982,
+   "start": 32.944,
+   "end": 42.406,
    "layers": [
     {
      "type": "group",
@@ -9412,218 +9516,566 @@
      "y": 0,
      "children": [
       {
-       "type": "rect",
-       "id": "s7-tw",
-       "x": 380,
-       "y": 900,
-       "w": 240,
-       "h": 570,
-       "radius": 4,
-       "fill": "#858990"
-      },
-      {
-       "type": "rect",
-       "id": "s7-tw-cap",
-       "x": 360,
-       "y": 880,
-       "w": 280,
-       "h": 30,
-       "radius": 6,
-       "fill": "#d0d2d4"
-      },
-      {
-       "type": "rect",
-       "id": "s7-tw-door",
-       "x": 470,
-       "y": 1340,
-       "w": 60,
-       "h": 130,
-       "radius": 6,
-       "fill": "#5b5f66"
-      },
-      {
-       "type": "path",
-       "id": "s7-tw-wins",
-       "commands": [
-        [
-         "M",
-         420,
-         960
-        ],
-        [
-         "L",
-         470,
-         960
-        ],
-        [
-         "L",
-         470,
-         1040
-        ],
-        [
-         "L",
-         420,
-         1040
-        ],
-        [
-         "Z"
-        ],
-        [
-         "M",
-         420,
-         1100
-        ],
-        [
-         "L",
-         470,
-         1100
-        ],
-        [
-         "L",
-         470,
-         1180
-        ],
-        [
-         "L",
-         420,
-         1180
-        ],
-        [
-         "Z"
-        ],
-        [
-         "M",
-         530,
-         960
-        ],
-        [
-         "L",
-         580,
-         960
-        ],
-        [
-         "L",
-         580,
-         1040
-        ],
-        [
-         "L",
-         530,
-         1040
-        ],
-        [
-         "Z"
-        ],
-        [
-         "M",
-         530,
-         1100
-        ],
-        [
-         "L",
-         580,
-         1100
-        ],
-        [
-         "L",
-         580,
-         1180
-        ],
-        [
-         "L",
-         530,
-         1180
-        ],
-        [
-         "Z"
-        ]
-       ],
-       "fill": "#5b5f66",
-       "stroke": "none",
-       "lineWidth": 1
-      },
-      {
-       "type": "rect",
-       "id": "s7-pole",
-       "x": 494,
-       "y": 520,
-       "w": 12,
-       "h": 362,
-       "radius": 4,
-       "fill": "#d0d2d4"
-      },
-      {
-       "type": "rect",
-       "id": "s7-bar",
-       "x": 450,
-       "y": 520,
-       "w": 100,
-       "h": 12,
-       "radius": 4,
-       "fill": "#d0d2d4"
-      },
-      {
        "type": "group",
-       "id": "s7-ball",
+       "id": "s7-bp",
        "x": 500,
-       "y": 0,
+       "y": 1120,
        "children": [
         {
-         "type": "ellipse",
-         "id": "s7-ball-e",
-         "x": -50,
-         "y": -50,
-         "w": 100,
-         "h": 100,
-         "fill": "#d0d2d4",
-         "stroke": "#e7e9eb",
+         "type": "rect",
+         "id": "s7-bp-sheet",
+         "x": -230,
+         "y": -250,
+         "w": 460,
+         "h": 480,
+         "radius": 10,
+         "fill": "#2f4a6b",
+         "stroke": "#d0d2d4",
          "lineWidth": 6
         },
         {
          "type": "path",
-         "id": "s7-ball-l",
+         "id": "s7-bp-grid",
          "commands": [
           [
            "M",
-           -46,
-           0
+           -210,
+           -200
           ],
           [
            "L",
-           46,
-           0
+           210,
+           -200
+          ],
+          [
+           "M",
+           -210,
+           -130
+          ],
+          [
+           "L",
+           210,
+           -130
+          ],
+          [
+           "M",
+           -210,
+           -60
+          ],
+          [
+           "L",
+           210,
+           -60
+          ],
+          [
+           "M",
+           -210,
+           10
+          ],
+          [
+           "L",
+           210,
+           10
+          ],
+          [
+           "M",
+           -210,
+           80
+          ],
+          [
+           "L",
+           210,
+           80
+          ],
+          [
+           "M",
+           -210,
+           150
+          ],
+          [
+           "L",
+           210,
+           150
           ]
          ],
          "fill": "none",
-         "stroke": "#858990",
-         "lineWidth": 6
+         "stroke": "#47678c",
+         "lineWidth": 3
+        },
+        {
+         "type": "group",
+         "id": "s7-bp-sk",
+         "x": 0,
+         "y": 0,
+         "children": [
+          {
+           "type": "path",
+           "id": "s7-bp-pole",
+           "commands": [
+            [
+             "M",
+             0,
+             150
+            ],
+            [
+             "L",
+             0,
+             -170
+            ],
+            [
+             "M",
+             -40,
+             -170
+            ],
+            [
+             "L",
+             40,
+             -170
+            ]
+           ],
+           "fill": "none",
+           "stroke": "#e7e9eb",
+           "lineWidth": 6
+          },
+          {
+           "type": "path",
+           "id": "s7-bp-ball",
+           "commands": [
+            [
+             "M",
+             44,
+             -110
+            ],
+            [
+             "C",
+             44,
+             -85.6988,
+             24.3012,
+             -66,
+             0,
+             -66
+            ],
+            [
+             "C",
+             -24.3012,
+             -66,
+             -44,
+             -85.6988,
+             -44,
+             -110
+            ],
+            [
+             "C",
+             -44,
+             -134.3012,
+             -24.3012,
+             -154,
+             0,
+             -154
+            ],
+            [
+             "C",
+             24.3012,
+             -154,
+             44,
+             -134.3012,
+             44,
+             -110
+            ],
+            [
+             "Z"
+            ]
+           ],
+           "fill": "none",
+           "stroke": "#e7e9eb",
+           "lineWidth": 6
+          },
+          {
+           "type": "path",
+           "id": "s7-bp-arrow",
+           "commands": [
+            [
+             "M",
+             90,
+             -130
+            ],
+            [
+             "L",
+             90,
+             40
+            ],
+            [
+             "M",
+             70,
+             16
+            ],
+            [
+             "L",
+             90,
+             40
+            ],
+            [
+             "L",
+             110,
+             16
+            ]
+           ],
+           "fill": "none",
+           "stroke": "#d0d2d4",
+           "lineWidth": 6
+          }
+         ],
+         "keys": [
+          {
+           "t": 0,
+           "alpha": 0,
+           "scaleX": 0.4,
+           "scaleY": 0.4
+          },
+          {
+           "t": 2.325,
+           "alpha": 0,
+           "scaleX": 0.4,
+           "scaleY": 0.4
+          },
+          {
+           "t": 2.327,
+           "alpha": 1,
+           "scaleX": 0.4,
+           "scaleY": 0.4
+          },
+          {
+           "t": 2.575,
+           "alpha": 1,
+           "scaleX": 1,
+           "scaleY": 1
+          }
+         ],
+         "motion": {
+          "role": "information",
+          "reason": "En el plano se dibuja la idea: una bola que cae por un poste"
+         }
+        },
+        {
+         "type": "text",
+         "id": "s7-bp-t",
+         "text": "IDEA",
+         "x": -70,
+         "y": 160,
+         "size": 56,
+         "color": "#e7e9eb",
+         "bold": true,
+         "w": 1000
         }
        ],
        "keys": [
         {
          "t": 0,
-         "y": 850
+         "alpha": 0,
+         "scaleX": 0.4,
+         "scaleY": 0.4
         },
         {
-         "t": 2.431,
-         "y": 850
+         "t": 1.838,
+         "alpha": 0,
+         "scaleX": 0.4,
+         "scaleY": 0.4
         },
         {
-         "t": 2.905,
-         "y": 580
+         "t": 1.84,
+         "alpha": 1,
+         "scaleX": 0.4,
+         "scaleY": 0.4
         },
         {
-         "t": 2.965,
-         "y": 580
+         "t": 2.088,
+         "alpha": 1,
+         "scaleX": 1,
+         "scaleY": 1
         },
         {
-         "t": 3.215,
-         "y": 850
+         "t": 4.069,
+         "alpha": 1,
+         "scaleX": 1,
+         "scaleY": 1
+        },
+        {
+         "t": 4.079,
+         "alpha": 0,
+         "scaleX": 1,
+         "scaleY": 1
         }
        ],
        "motion": {
         "role": "prop",
-        "reason": "La bola sube al tope del poste y se deja caer"
+        "reason": "Aparece el plano de la señal inventada en 1818"
+       }
+      },
+      {
+       "type": "group",
+       "id": "s7-tower",
+       "x": 0,
+       "y": 0,
+       "children": [
+        {
+         "type": "rect",
+         "id": "s7-tw",
+         "x": 380,
+         "y": 900,
+         "w": 240,
+         "h": 570,
+         "radius": 4,
+         "fill": "#858990"
+        },
+        {
+         "type": "rect",
+         "id": "s7-tw-cap",
+         "x": 360,
+         "y": 880,
+         "w": 280,
+         "h": 30,
+         "radius": 6,
+         "fill": "#d0d2d4"
+        },
+        {
+         "type": "rect",
+         "id": "s7-tw-door",
+         "x": 470,
+         "y": 1340,
+         "w": 60,
+         "h": 130,
+         "radius": 6,
+         "fill": "#5b5f66"
+        },
+        {
+         "type": "path",
+         "id": "s7-tw-wins",
+         "commands": [
+          [
+           "M",
+           420,
+           960
+          ],
+          [
+           "L",
+           470,
+           960
+          ],
+          [
+           "L",
+           470,
+           1040
+          ],
+          [
+           "L",
+           420,
+           1040
+          ],
+          [
+           "Z"
+          ],
+          [
+           "M",
+           420,
+           1100
+          ],
+          [
+           "L",
+           470,
+           1100
+          ],
+          [
+           "L",
+           470,
+           1180
+          ],
+          [
+           "L",
+           420,
+           1180
+          ],
+          [
+           "Z"
+          ],
+          [
+           "M",
+           530,
+           960
+          ],
+          [
+           "L",
+           580,
+           960
+          ],
+          [
+           "L",
+           580,
+           1040
+          ],
+          [
+           "L",
+           530,
+           1040
+          ],
+          [
+           "Z"
+          ],
+          [
+           "M",
+           530,
+           1100
+          ],
+          [
+           "L",
+           580,
+           1100
+          ],
+          [
+           "L",
+           580,
+           1180
+          ],
+          [
+           "L",
+           530,
+           1180
+          ],
+          [
+           "Z"
+          ]
+         ],
+         "fill": "#5b5f66",
+         "stroke": "none",
+         "lineWidth": 1
+        },
+        {
+         "type": "rect",
+         "id": "s7-pole",
+         "x": 494,
+         "y": 520,
+         "w": 12,
+         "h": 362,
+         "radius": 4,
+         "fill": "#d0d2d4"
+        },
+        {
+         "type": "rect",
+         "id": "s7-bar",
+         "x": 450,
+         "y": 520,
+         "w": 100,
+         "h": 12,
+         "radius": 4,
+         "fill": "#d0d2d4"
+        },
+        {
+         "type": "group",
+         "id": "s7-ball",
+         "x": 500,
+         "y": 0,
+         "children": [
+          {
+           "type": "ellipse",
+           "id": "s7-ball-e",
+           "x": -50,
+           "y": -50,
+           "w": 100,
+           "h": 100,
+           "fill": "#d0d2d4",
+           "stroke": "#e7e9eb",
+           "lineWidth": 6
+          },
+          {
+           "type": "path",
+           "id": "s7-ball-l",
+           "commands": [
+            [
+             "M",
+             -46,
+             0
+            ],
+            [
+             "L",
+             46,
+             0
+            ]
+           ],
+           "fill": "none",
+           "stroke": "#858990",
+           "lineWidth": 6
+          }
+         ],
+         "keys": [
+          {
+           "t": 0,
+           "y": 830
+          },
+          {
+           "t": 5.924,
+           "y": 830
+          },
+          {
+           "t": 6.38,
+           "y": 580
+          },
+          {
+           "t": 6.598,
+           "y": 580
+          },
+          {
+           "t": 6.848,
+           "y": 830
+          },
+          {
+           "t": 7.411,
+           "y": 830
+          },
+          {
+           "t": 7.711,
+           "y": 580
+          },
+          {
+           "t": 7.921,
+           "y": 580
+          },
+          {
+           "t": 8.171,
+           "y": 830
+          }
+         ],
+         "motion": {
+          "role": "prop",
+          "reason": "La bola sube al tope del poste y se deja caer, una y otra vez"
+         }
+        }
+       ],
+       "keys": [
+        {
+         "t": 0,
+         "alpha": 0,
+         "scaleY": 0.3
+        },
+        {
+         "t": 4.079,
+         "alpha": 0,
+         "scaleY": 0.3
+        },
+        {
+         "t": 4.081,
+         "alpha": 1,
+         "scaleY": 0.3
+        },
+        {
+         "t": 4.379,
+         "alpha": 1,
+         "scaleY": 1
+        }
+       ],
+       "pivotX": 500,
+       "pivotY": 1470,
+       "motion": {
+        "role": "prop",
+        "reason": "En 1833 la torre de verdad reemplaza al plano"
        }
       },
       {
@@ -9850,19 +10302,19 @@
          "scaleY": 0.3
         },
         {
-         "t": 0.434,
+         "t": 0.317,
          "alpha": 0,
          "scaleX": 0.3,
          "scaleY": 0.3
         },
         {
-         "t": 0.436,
+         "t": 0.319,
          "alpha": 1,
          "scaleX": 0.3,
          "scaleY": 0.3
         },
         {
-         "t": 0.634,
+         "t": 0.517,
          "alpha": 1,
          "scaleX": 1,
          "scaleY": 1
@@ -9909,19 +10361,19 @@
          "scaleY": 0.3
         },
         {
-         "t": 0.666,
+         "t": 0.514,
          "alpha": 0,
          "scaleX": 0.3,
          "scaleY": 0.3
         },
         {
-         "t": 0.668,
+         "t": 0.516,
          "alpha": 1,
          "scaleX": 0.3,
          "scaleY": 0.3
         },
         {
-         "t": 0.866,
+         "t": 0.714,
          "alpha": 1,
          "scaleX": 1,
          "scaleY": 1
@@ -9968,20 +10420,32 @@
          "scaleY": 0.3
         },
         {
-         "t": 1.016,
+         "t": 0.864,
          "alpha": 0,
          "scaleX": 0.3,
          "scaleY": 0.3
         },
         {
-         "t": 1.018,
+         "t": 0.866,
          "alpha": 1,
          "scaleX": 0.3,
          "scaleY": 0.3
         },
         {
-         "t": 1.216,
+         "t": 1.064,
          "alpha": 1,
+         "scaleX": 1,
+         "scaleY": 1
+        },
+        {
+         "t": 4.069,
+         "alpha": 1,
+         "scaleX": 1,
+         "scaleY": 1
+        },
+        {
+         "t": 4.079,
+         "alpha": 0,
          "scaleX": 1,
          "scaleY": 1
         }
@@ -10027,20 +10491,32 @@
          "scaleY": 0.3
         },
         {
-         "t": 1.386,
+         "t": 1.164,
          "alpha": 0,
          "scaleX": 0.3,
          "scaleY": 0.3
         },
         {
-         "t": 1.388,
+         "t": 1.166,
          "alpha": 1,
          "scaleX": 0.3,
          "scaleY": 0.3
         },
         {
-         "t": 1.586,
+         "t": 1.364,
          "alpha": 1,
+         "scaleX": 1,
+         "scaleY": 1
+        },
+        {
+         "t": 4.069,
+         "alpha": 1,
+         "scaleX": 1,
+         "scaleY": 1
+        },
+        {
+         "t": 4.079,
+         "alpha": 0,
          "scaleX": 1,
          "scaleY": 1
         }
@@ -10052,9 +10528,186 @@
       },
       {
        "type": "group",
+       "id": "s7-n0",
+       "x": 900,
+       "y": 400,
+       "children": [
+        {
+         "type": "text",
+         "id": "s7-n0-t",
+         "text": "3",
+         "x": -40,
+         "y": -70,
+         "size": 140,
+         "color": "#e7e9eb",
+         "bold": true,
+         "w": 1000
+        },
+        {
+         "type": "rect",
+         "id": "s7-n0-u",
+         "x": -42,
+         "y": 104,
+         "w": 84,
+         "h": 10,
+         "radius": 5,
+         "fill": "#d0d2d4"
+        }
+       ],
+       "keys": [
+        {
+         "t": 0,
+         "alpha": 0,
+         "scaleX": 0.3,
+         "scaleY": 0.3
+        },
+        {
+         "t": 4.079,
+         "alpha": 0,
+         "scaleX": 0.3,
+         "scaleY": 0.3
+        },
+        {
+         "t": 4.081,
+         "alpha": 1,
+         "scaleX": 0.3,
+         "scaleY": 0.3
+        },
+        {
+         "t": 4.279,
+         "alpha": 1,
+         "scaleX": 1,
+         "scaleY": 1
+        }
+       ],
+       "motion": {
+        "role": "information",
+        "reason": "El año pasa a 1833"
+       }
+      },
+      {
+       "type": "group",
+       "id": "s7-n1",
+       "x": 1005,
+       "y": 400,
+       "children": [
+        {
+         "type": "text",
+         "id": "s7-n1-t",
+         "text": "3",
+         "x": -40,
+         "y": -70,
+         "size": 140,
+         "color": "#e7e9eb",
+         "bold": true,
+         "w": 1000
+        },
+        {
+         "type": "rect",
+         "id": "s7-n1-u",
+         "x": -42,
+         "y": 104,
+         "w": 84,
+         "h": 10,
+         "radius": 5,
+         "fill": "#d0d2d4"
+        }
+       ],
+       "keys": [
+        {
+         "t": 0,
+         "alpha": 0,
+         "scaleX": 0.3,
+         "scaleY": 0.3
+        },
+        {
+         "t": 4.473,
+         "alpha": 0,
+         "scaleX": 0.3,
+         "scaleY": 0.3
+        },
+        {
+         "t": 4.475,
+         "alpha": 1,
+         "scaleX": 0.3,
+         "scaleY": 0.3
+        },
+        {
+         "t": 4.673,
+         "alpha": 1,
+         "scaleX": 1,
+         "scaleY": 1
+        }
+       ],
+       "motion": {
+        "role": "information",
+        "reason": "El año pasa a 1833"
+       }
+      },
+      {
+       "type": "group",
+       "id": "s7-gw",
+       "x": 800,
+       "y": 680,
+       "children": [
+        {
+         "type": "text",
+         "id": "s7-gw-t",
+         "text": "GREENWICH",
+         "x": -226,
+         "y": -46,
+         "size": 76,
+         "color": "#d0d2d4",
+         "bold": true,
+         "w": 1000
+        },
+        {
+         "type": "rect",
+         "id": "s7-gw-u",
+         "x": -225.72,
+         "y": 47.12,
+         "w": 451.44,
+         "h": 10,
+         "radius": 5,
+         "fill": "#858990"
+        }
+       ],
+       "keys": [
+        {
+         "t": 0,
+         "alpha": 0,
+         "scaleX": 0.4,
+         "scaleY": 0.4
+        },
+        {
+         "t": 5.205,
+         "alpha": 0,
+         "scaleX": 0.4,
+         "scaleY": 0.4
+        },
+        {
+         "t": 5.207,
+         "alpha": 1,
+         "scaleX": 0.4,
+         "scaleY": 0.4
+        },
+        {
+         "t": 5.455,
+         "alpha": 1,
+         "scaleX": 1,
+         "scaleY": 1
+        }
+       ],
+       "motion": {
+        "role": "information",
+        "reason": "Rótulo del lugar: Greenwich"
+       }
+      },
+      {
+       "type": "group",
        "id": "s7-clock",
        "x": 880,
-       "y": 900,
+       "y": 1000,
        "children": [
         {
          "type": "ellipse",
@@ -10238,11 +10891,11 @@
            "angle": -1.0
           },
           {
-           "t": 4.126,
+           "t": 8.339,
            "angle": -1.0
           },
           {
-           "t": 4.913,
+           "t": 9.115,
            "angle": 0
           }
          ],
@@ -10269,19 +10922,19 @@
          "scaleY": 0.4
         },
         {
-         "t": 3.917,
+         "t": 8.154,
          "alpha": 0,
          "scaleX": 0.4,
          "scaleY": 0.4
         },
         {
-         "t": 3.919,
+         "t": 8.156,
          "alpha": 1,
          "scaleX": 0.4,
          "scaleY": 0.4
         },
         {
-         "t": 4.167,
+         "t": 8.404,
          "alpha": 1,
          "scaleX": 1,
          "scaleY": 1
@@ -10298,7 +10951,7 @@
     }
    ],
    "portrait": {
-    "intent": "Una torre del puerto con un poste y una bola: arriba se escribe 1818, la bola sube al tope y se deja caer; aparece un reloj en punto y un barco espera en el agua.",
+    "intent": "Arriba se escribe 1818 y aparece el plano de la IDEA de la señal; el año pasa a 1833, la torre de Greenwich reemplaza al plano y su bola sube y cae dos veces; aparece un reloj en punto.",
     "background_ids": [],
     "regions": [
      {
@@ -10313,7 +10966,7 @@
        "w": 1030,
        "h": 1480
       },
-      "intent": "Torre entera con el poste y la bola, el año, el reloj y el barco."
+      "intent": "Año, plano o torre entera con el poste y la bola, rótulo GREENWICH, reloj y barco."
      }
     ]
    },
@@ -10321,7 +10974,7 @@
     "events": [
      {
       "id": "s7-year",
-      "cue_index": 27,
+      "cue_index": 29,
       "kind": "state_change",
       "layer_ids": [
        "s7-d0",
@@ -10329,48 +10982,93 @@
        "s7-d2",
        "s7-d3"
       ],
-      "start": 33.226,
-      "end": 34.378,
+      "start": 33.261,
+      "end": 34.308,
       "before": "Sin fecha",
       "after": "Año 1818",
-      "purpose": "Desde mil ochocientos dieciocho"
+      "purpose": "En mil ochocientos dieciocho"
      },
      {
-      "id": "s7-raise",
-      "cue_index": 28,
-      "kind": "action",
+      "id": "s7-idea",
+      "cue_index": 30,
+      "kind": "state_change",
       "layer_ids": [
-       "s7-ball"
+       "s7-bp",
+       "s7-bp-sk"
       ],
-      "start": 35.223,
-      "end": 35.697,
-      "before": "Bola abajo",
-      "after": "Bola en el tope del poste",
-      "purpose": "Preparar la señal"
+      "start": 34.782,
+      "end": 35.519,
+      "before": "Sin nada",
+      "after": "Plano con la idea de la bola que cae",
+      "purpose": "Se inventó la señal"
+     },
+     {
+      "id": "s7-1833",
+      "cue_index": 32,
+      "kind": "state_change",
+      "layer_ids": [
+       "s7-d2",
+       "s7-d3",
+       "s7-n0",
+       "s7-n1",
+       "s7-tower",
+       "s7-bp"
+      ],
+      "start": 37.023,
+      "end": 37.617,
+      "before": "Plano y año 1818",
+      "after": "Torre real y año 1833",
+      "purpose": "En mil ochocientos treinta y tres"
+     },
+     {
+      "id": "s7-gw-ev",
+      "cue_index": 33,
+      "kind": "state_change",
+      "layer_ids": [
+       "s7-gw"
+      ],
+      "start": 38.149,
+      "end": 38.399,
+      "before": "Sin lugar",
+      "after": "GREENWICH",
+      "purpose": "Greenwich"
      },
      {
       "id": "s7-fall",
-      "cue_index": 28,
+      "cue_index": 34,
       "kind": "action",
       "layer_ids": [
        "s7-ball"
       ],
-      "start": 35.757,
-      "end": 36.007,
-      "before": "Bola arriba",
-      "after": "Bola cayó al pie del poste",
-      "purpose": "Se dejaba caer una bola"
+      "start": 38.868,
+      "end": 39.792,
+      "before": "Bola abajo",
+      "after": "La bola subió y cayó al pie del poste",
+      "purpose": "Ya dejaba caer una bola"
+     },
+     {
+      "id": "s7-daily",
+      "cue_index": 35,
+      "kind": "action",
+      "layer_ids": [
+       "s7-ball"
+      ],
+      "start": 40.355,
+      "end": 41.115,
+      "before": "Bola abajo",
+      "after": "La bola volvió a subir y a caer",
+      "purpose": "Todos los días"
      },
      {
       "id": "s7-hour",
-      "cue_index": 30,
+      "cue_index": 36,
       "kind": "action",
       "layer_ids": [
        "s7-clock",
        "s7-c-min"
       ],
-      "start": 36.709,
-      "end": 37.705,
+      "start": 41.098,
+      "end": 42.059,
       "before": "Sin reloj",
       "after": "Reloj en punto",
       "purpose": "Para marcar la hora"
@@ -10380,8 +11078,8 @@
    }
   },
   {
-   "start": 37.982,
-   "end": 41.442,
+   "start": 42.406,
+   "end": 45.505,
    "layers": [
     {
      "type": "group",
@@ -10662,11 +11360,11 @@
            "angle": 0.25
           },
           {
-           "t": 0.654,
+           "t": 0.63,
            "angle": 0.25
           },
           {
-           "t": 1.004,
+           "t": 0.98,
            "angle": 1.75
           }
          ],
@@ -10867,11 +11565,11 @@
            "angle": 1.7
           },
           {
-           "t": 1.908,
+           "t": 1.687,
            "angle": 1.7
           },
           {
-           "t": 2.853,
+           "t": 2.633,
            "angle": 0
           }
          ],
@@ -10908,19 +11606,19 @@
          "scaleY": 0.3
         },
         {
-         "t": 1.165,
+         "t": 1.13,
          "alpha": 0,
          "scaleX": 0.3,
          "scaleY": 0.3
         },
         {
-         "t": 1.167,
+         "t": 1.132,
          "alpha": 1,
          "scaleX": 0.3,
          "scaleY": 0.3
         },
         {
-         "t": 1.415,
+         "t": 1.38,
          "alpha": 1,
          "scaleX": 1,
          "scaleY": 1
@@ -10971,19 +11669,19 @@
          "scaleY": 0.4
         },
         {
-         "t": 2.453,
+         "t": 2.233,
          "alpha": 0,
          "scaleX": 0.4,
          "scaleY": 0.4
         },
         {
-         "t": 2.455,
+         "t": 2.235,
          "alpha": 1,
          "scaleX": 0.4,
          "scaleY": 0.4
         },
         {
-         "t": 2.703,
+         "t": 2.483,
          "alpha": 1,
          "scaleX": 1,
          "scaleY": 1
@@ -11021,52 +11719,52 @@
     "events": [
      {
       "id": "s8-raise",
-      "cue_index": 31,
+      "cue_index": 37,
       "kind": "action",
       "layer_ids": [
        "s8-p-arm"
       ],
-      "start": 38.636,
-      "end": 38.986,
+      "start": 43.036,
+      "end": 43.386,
       "before": "Reloj colgando",
       "after": "Reloj en alto, frente a él",
       "purpose": "Los marineros"
      },
      {
       "id": "s8-zoom",
-      "cue_index": 32,
+      "cue_index": 38,
       "kind": "state_change",
       "layer_ids": [
        "s8-big"
       ],
-      "start": 39.147,
-      "end": 39.397,
+      "start": 43.536,
+      "end": 43.786,
       "before": "Sin primer plano",
       "after": "Reloj de bolsillo en grande",
       "purpose": "Mirar sus relojes"
      },
      {
       "id": "s8-set",
-      "cue_index": 32,
+      "cue_index": 38,
       "kind": "action",
       "layer_ids": [
        "s8-bw-min"
       ],
-      "start": 39.89,
-      "end": 40.835,
+      "start": 44.093,
+      "end": 45.039,
       "before": "Aguja atrasada",
       "after": "Aguja en la hora de la señal",
       "purpose": "Ponían sus relojes en hora"
      },
      {
       "id": "s8-lbl-ev",
-      "cue_index": 33,
+      "cue_index": 39,
       "kind": "state_change",
       "layer_ids": [
        "s8-lbl"
       ],
-      "start": 40.435,
-      "end": 40.685,
+      "start": 44.639,
+      "end": 44.889,
       "before": "Sin rótulo",
       "after": "EN HORA",
       "purpose": "Quedaron en hora"
@@ -11076,8 +11774,8 @@
    }
   },
   {
-   "start": 41.442,
-   "end": 44.983,
+   "start": 45.505,
+   "end": 49.36,
    "layers": [
     {
      "type": "group",
@@ -11763,11 +12461,11 @@
          "y": 710
         },
         {
-         "t": 1.346,
+         "t": 1.637,
          "y": 710
         },
         {
-         "t": 2.626,
+         "t": 3.126,
          "y": 1036
         }
        ],
@@ -11849,11 +12547,11 @@
          "y": 710
         },
         {
-         "t": 1.346,
+         "t": 1.637,
          "y": 710
         },
         {
-         "t": 2.626,
+         "t": 3.126,
          "y": 1042
         }
        ],
@@ -11917,13 +12615,13 @@
          "scaleY": 1
         },
         {
-         "t": 0.528,
+         "t": 0.645,
          "alpha": 1,
          "scaleX": 1,
          "scaleY": 1
         },
         {
-         "t": 0.538,
+         "t": 0.655,
          "alpha": 0,
          "scaleX": 1,
          "scaleY": 1
@@ -11960,31 +12658,31 @@
          "scaleY": 0.5
         },
         {
-         "t": 0.538,
+         "t": 0.655,
          "alpha": 0,
          "scaleX": 0.5,
          "scaleY": 0.5
         },
         {
-         "t": 0.54,
+         "t": 0.657,
          "alpha": 1,
          "scaleX": 0.5,
          "scaleY": 0.5
         },
         {
-         "t": 0.688,
+         "t": 0.805,
          "alpha": 1,
          "scaleX": 1,
          "scaleY": 1
         },
         {
-         "t": 1.236,
+         "t": 1.527,
          "alpha": 1,
          "scaleX": 1,
          "scaleY": 1
         },
         {
-         "t": 1.246,
+         "t": 1.537,
          "alpha": 0,
          "scaleX": 1,
          "scaleY": 1
@@ -12021,31 +12719,31 @@
          "scaleY": 0.5
         },
         {
-         "t": 1.246,
+         "t": 1.537,
          "alpha": 0,
          "scaleX": 0.5,
          "scaleY": 0.5
         },
         {
-         "t": 1.248,
+         "t": 1.539,
          "alpha": 1,
          "scaleX": 0.5,
          "scaleY": 0.5
         },
         {
-         "t": 1.396,
+         "t": 1.687,
          "alpha": 1,
          "scaleX": 1,
          "scaleY": 1
         },
         {
-         "t": 2.316,
+         "t": 2.816,
          "alpha": 1,
          "scaleX": 1,
          "scaleY": 1
         },
         {
-         "t": 2.326,
+         "t": 2.826,
          "alpha": 0,
          "scaleX": 1,
          "scaleY": 1
@@ -12091,19 +12789,19 @@
          "scaleY": 0.4
         },
         {
-         "t": 2.326,
+         "t": 2.826,
          "alpha": 0,
          "scaleX": 0.4,
          "scaleY": 0.4
         },
         {
-         "t": 2.328,
+         "t": 2.828,
          "alpha": 1,
          "scaleX": 0.4,
          "scaleY": 0.4
         },
         {
-         "t": 2.526,
+         "t": 3.026,
          "alpha": 1,
          "scaleX": 1,
          "scaleY": 1
@@ -12141,42 +12839,42 @@
     "events": [
      {
       "id": "s9-count",
-      "cue_index": 35,
+      "cue_index": 41,
       "kind": "state_change",
       "layer_ids": [
        "s9-n0",
        "s9-n1",
        "s9-n2"
       ],
-      "start": 41.562,
-      "end": 42.838,
+      "start": 45.625,
+      "end": 47.192,
       "before": "Sin cuenta",
       "after": "Cuenta 3, 2, 1",
       "purpose": "Cuenta regresiva de Año Nuevo"
      },
      {
       "id": "s9-drop",
-      "cue_index": 37,
+      "cue_index": 43,
       "kind": "action",
       "layer_ids": [
        "s9-ballny",
        "s9-ballport"
       ],
-      "start": 42.788,
-      "end": 44.068,
+      "start": 47.142,
+      "end": 48.631,
       "before": "Las dos bolas arriba",
       "after": "Las dos bolas abajo, a la par",
       "purpose": "El Año Nuevo se festeja con una señal"
      },
      {
       "id": "s9-eq-ev",
-      "cue_index": 37,
+      "cue_index": 43,
       "kind": "state_change",
       "layer_ids": [
        "s9-eq"
       ],
-      "start": 43.768,
-      "end": 43.968,
+      "start": 48.331,
+      "end": 48.531,
       "before": "Sin signo",
       "after": "Signo igual entre las dos",
       "purpose": "Es una señal para barcos"
@@ -12186,8 +12884,8 @@
    }
   },
   {
-   "start": 44.983,
-   "end": 48.264,
+   "start": 49.36,
+   "end": 51.654,
    "layers": [
     {
      "type": "group",
@@ -12613,25 +13311,25 @@
          "alpha": 1
         },
         {
-         "t": 0.944,
+         "t": 0.341,
          "scaleX": 1,
          "scaleY": 1,
          "alpha": 1
         },
         {
-         "t": 1.144,
+         "t": 0.541,
          "scaleX": 1,
          "scaleY": 0.03,
          "alpha": 1
         },
         {
-         "t": 1.394,
+         "t": 0.791,
          "scaleX": 0.03,
          "scaleY": 0.03,
          "alpha": 1
         },
         {
-         "t": 1.404,
+         "t": 0.801,
          "alpha": 0,
          "scaleX": 0.03,
          "scaleY": 0.03
@@ -12666,19 +13364,19 @@
          "alpha": 0
         },
         {
-         "t": 1.394,
+         "t": 0.791,
          "alpha": 0
         },
         {
-         "t": 1.404,
+         "t": 0.801,
          "alpha": 1
         },
         {
-         "t": 1.466,
+         "t": 0.911,
          "alpha": 1
         },
         {
-         "t": 1.476,
+         "t": 0.921,
          "alpha": 0
         }
        ]
@@ -12747,53 +13445,37 @@
          "scaleY": 0.4
         },
         {
-         "t": 1.466,
+         "t": 0.911,
          "alpha": 0,
          "scaleX": 0.4,
          "scaleY": 0.4
         },
         {
-         "t": 1.476,
+         "t": 0.921,
          "alpha": 1,
          "scaleX": 0.4,
          "scaleY": 0.4
         },
         {
-         "t": 1.766,
+         "t": 1.211,
          "alpha": 1,
          "scaleX": 1.8,
          "scaleY": 1.8
         },
         {
-         "t": 2.116,
+         "t": 1.561,
          "alpha": 1
         },
         {
-         "t": 2.126,
+         "t": 1.571,
          "alpha": 0.25
         },
         {
-         "t": 2.366,
+         "t": 1.811,
          "alpha": 0.25
         },
         {
-         "t": 2.376,
-         "alpha": 1
-        },
-        {
-         "t": 2.716,
-         "alpha": 1
-        },
-        {
-         "t": 2.726,
-         "alpha": 0.25
-        },
-        {
-         "t": 2.966,
-         "alpha": 0.25
-        },
-        {
-         "t": 2.976,
+         "t": 1.821,
          "alpha": 1
         }
        ],
@@ -12829,43 +13511,43 @@
     "events": [
      {
       "id": "s10-ask-ev",
-      "cue_index": 39,
+      "cue_index": 45,
       "kind": "state_change",
       "layer_ids": [
        "s10-ask"
       ],
-      "start": 45.103,
-      "end": 45.353,
+      "start": 49.48,
+      "end": 49.73,
       "before": "Sin pregunta",
       "after": "¿SABÍAS?",
       "purpose": "Preguntarle al espectador"
      },
      {
       "id": "s10-off",
-      "cue_index": 40,
+      "cue_index": 45,
       "kind": "state_change",
       "layer_ids": [
        "s10-screen",
        "s10-dot"
       ],
-      "start": 45.927,
-      "end": 46.387,
+      "start": 49.701,
+      "end": 50.161,
       "before": "Pantalla con la bola y el barco",
       "after": "Un punto de luz",
       "purpose": "Apagar la tele: fin de la historia"
      },
      {
       "id": "s10-q-ev",
-      "cue_index": 40,
+      "cue_index": 45,
       "kind": "state_change",
       "layer_ids": [
        "s10-q"
       ],
-      "start": 46.449,
-      "end": 48.214,
+      "start": 50.271,
+      "end": 51.604,
       "before": "Punto de luz",
       "after": "Signo de pregunta que parpadea",
-      "purpose": "¿Sabías de dónde salía esa bola?"
+      "purpose": "¿Lo sabías?"
      }
     ],
     "graphics": []
@@ -12882,229 +13564,235 @@
   {
    "kind": "file",
    "path": "sfx/biblioteca/audio/kenney-interface/tick_004.ogg",
-   "time": 1.542,
+   "time": 1.403,
    "gain": 0.26
   },
   {
    "kind": "file",
    "path": "sfx/biblioteca/audio/kenney-interface/click_002.ogg",
-   "time": 2.425,
+   "time": 1.995,
    "gain": 0.22
   },
   {
    "kind": "file",
    "path": "sfx/biblioteca/audio/kenney-interface/drop_002.ogg",
-   "time": 4.422,
+   "time": 3.725,
    "gain": 0.24
   },
   {
    "kind": "file",
    "path": "sfx/biblioteca/audio/kenney-interface/tick_004.ogg",
-   "time": 6.07,
+   "time": 5.466,
    "gain": 0.26
   },
   {
    "kind": "file",
    "path": "sfx/biblioteca/audio/artisticdude-swishes/swish-1.wav",
-   "time": 6.744,
+   "time": 6.314,
    "gain": 0.13
   },
   {
    "kind": "file",
    "path": "sfx/biblioteca/audio/kenney-rpg/bookFlip1.ogg",
-   "time": 9.042,
+   "time": 8.415,
    "gain": 0.35
   },
   {
    "kind": "file",
    "path": "sfx/biblioteca/audio/kenney-interface/drop_002.ogg",
-   "time": 9.727,
+   "time": 9.193,
    "gain": 0.3
   },
   {
    "kind": "file",
    "path": "sfx/biblioteca/audio/kenney-interface/drop_002.ogg",
-   "time": 10.187,
+   "time": 9.7,
    "gain": 0.3
   },
   {
    "kind": "file",
    "path": "sfx/biblioteca/audio/kenney-interface/drop_002.ogg",
-   "time": 10.772,
+   "time": 10.482,
    "gain": 0.3
   },
   {
    "kind": "file",
-   "path": "sfx/biblioteca/audio/kenney-interface/error_004.ogg",
-   "time": 12.758,
+   "path": "sfx/biblioteca/audio/kenney-interface/tick_004.ogg",
+   "time": 13.675,
    "gain": 0.22
   },
   {
    "kind": "file",
+   "path": "sfx/biblioteca/audio/kenney-interface/error_004.ogg",
+   "time": 13.988,
+   "gain": 0.2
+  },
+  {
+   "kind": "file",
    "path": "sfx/biblioteca/audio/kenney-interface/tick_002.ogg",
-   "time": 13.537,
+   "time": 14.338,
    "gain": 0.22
   },
   {
    "kind": "file",
    "path": "sfx/biblioteca/audio/kenney-rpg/bookFlip1.ogg",
-   "time": 15.288,
+   "time": 16.275,
    "gain": 0.35
   },
   {
    "kind": "file",
    "path": "sfx/biblioteca/audio/kenney-interface/tick_004.ogg",
-   "time": 16.136,
+   "time": 17.007,
    "gain": 0.24
   },
   {
    "kind": "file",
    "path": "sfx/biblioteca/audio/kenney-impact/impactBell_heavy_001.ogg",
-   "time": 17.076,
+   "time": 17.68,
    "gain": 0.12
   },
   {
    "kind": "file",
    "path": "sfx/biblioteca/audio/kenney-impact/impactBell_heavy_001.ogg",
-   "time": 17.761,
+   "time": 18.47,
    "gain": 0.12
   },
   {
    "kind": "file",
    "path": "sfx/biblioteca/audio/kenney-impact/impactBell_heavy_001.ogg",
-   "time": 18.783,
+   "time": 19.491,
    "gain": 0.12
   },
   {
    "kind": "file",
    "path": "sfx/biblioteca/audio/kenney-impact/impactBell_heavy_001.ogg",
-   "time": 19.154,
+   "time": 19.863,
    "gain": 0.12
   },
   {
    "kind": "file",
    "path": "sfx/biblioteca/audio/kenney-interface/click_002.ogg",
-   "time": 19.204,
+   "time": 19.913,
    "gain": 0.2
   },
   {
    "kind": "file",
    "path": "sfx/biblioteca/audio/kenney-impact/impactBell_heavy_001.ogg",
-   "time": 19.561,
+   "time": 20.258,
    "gain": 0.12
   },
   {
    "kind": "file",
    "path": "sfx/biblioteca/audio/artisticdude-swishes/swish-1.wav",
-   "time": 20.733,
+   "time": 21.604,
    "gain": 0.12
   },
   {
    "kind": "file",
    "path": "sfx/biblioteca/audio/kenney-interface/tick_002.ogg",
-   "time": 21.035,
+   "time": 21.895,
    "gain": 0.22
   },
   {
    "kind": "file",
    "path": "sfx/biblioteca/audio/kenney-interface/tick_004.ogg",
-   "time": 21.116,
+   "time": 21.988,
    "gain": 0.24
   },
   {
    "kind": "file",
    "path": "sfx/biblioteca/audio/kenney-interface/click_002.ogg",
-   "time": 22.277,
+   "time": 22.905,
    "gain": 0.2
   },
   {
    "kind": "file",
    "path": "sfx/biblioteca/audio/kenney-interface/drop_002.ogg",
-   "time": 23.262,
+   "time": 24.203,
    "gain": 0.26
   },
   {
    "kind": "file",
    "path": "sfx/biblioteca/audio/kenney-interface/tick_004.ogg",
-   "time": 23.601,
+   "time": 24.635,
    "gain": 0.24
   },
   {
    "kind": "file",
    "path": "sfx/biblioteca/audio/kenney-interface/tick_002.ogg",
-   "time": 24.611,
+   "time": 25.25,
    "gain": 0.12
   },
   {
    "kind": "file",
    "path": "sfx/biblioteca/audio/kenney-interface/tick_002.ogg",
-   "time": 24.826,
+   "time": 25.524,
    "gain": 0.12
   },
   {
    "kind": "file",
    "path": "sfx/biblioteca/audio/kenney-interface/glass_002.ogg",
-   "time": 24.936,
+   "time": 25.703,
    "gain": 0.28
   },
   {
    "kind": "file",
    "path": "sfx/biblioteca/audio/kenney-interface/tick_002.ogg",
-   "time": 25.041,
+   "time": 25.797,
    "gain": 0.12
   },
   {
    "kind": "file",
    "path": "sfx/biblioteca/audio/kenney-interface/tick_002.ogg",
-   "time": 25.256,
+   "time": 26.071,
    "gain": 0.12
   },
   {
    "kind": "file",
    "path": "sfx/biblioteca/audio/kenney-interface/tick_002.ogg",
-   "time": 25.47,
+   "time": 26.345,
    "gain": 0.12
   },
   {
    "kind": "file",
    "path": "sfx/biblioteca/audio/kenney-interface/tick_004.ogg",
-   "time": 27.303,
+   "time": 28.255,
    "gain": 0.26
   },
   {
    "kind": "file",
    "path": "sfx/biblioteca/audio/artisticdude-swishes/swish-1.wav",
-   "time": 28.117,
+   "time": 28.71,
    "gain": 0.15
   },
   {
    "kind": "file",
    "path": "sfx/biblioteca/audio/kenney-impact/impactBell_heavy_001.ogg",
-   "time": 29.075,
+   "time": 29.725,
    "gain": 0.26
   },
   {
    "kind": "file",
    "path": "sfx/biblioteca/audio/kenney-interface/tick_004.ogg",
-   "time": 29.731,
+   "time": 29.975,
    "gain": 0.26
   },
   {
    "kind": "file",
    "path": "sfx/biblioteca/audio/artisticdude-swishes/swish-1.wav",
-   "time": 31.229,
+   "time": 31.299,
    "gain": 0.16
   },
   {
    "kind": "file",
    "path": "sfx/biblioteca/audio/kenney-interface/click_002.ogg",
-   "time": 31.856,
+   "time": 32.262,
    "gain": 0.22
   },
   {
    "kind": "file",
    "path": "sfx/biblioteca/audio/kenney-interface/tick_004.ogg",
-   "time": 33.226,
+   "time": 33.261,
    "gain": 0.24
   },
   {
@@ -13122,115 +13810,139 @@
   {
    "kind": "file",
    "path": "sfx/biblioteca/audio/kenney-interface/tick_004.ogg",
-   "time": 34.178,
+   "time": 34.108,
    "gain": 0.24
   },
   {
    "kind": "file",
-   "path": "sfx/biblioteca/audio/artisticdude-swishes/swish-1.wav",
-   "time": 35.223,
-   "gain": 0.13
-  },
-  {
-   "kind": "file",
-   "path": "sfx/biblioteca/audio/kenney-interface/drop_002.ogg",
-   "time": 36.007,
-   "gain": 0.3
-  },
-  {
-   "kind": "file",
    "path": "sfx/biblioteca/audio/kenney-interface/click_002.ogg",
-   "time": 36.709,
-   "gain": 0.2
-  },
-  {
-   "kind": "file",
-   "path": "sfx/biblioteca/audio/kenney-interface/tick_002.ogg",
-   "time": 37.705,
-   "gain": 0.24
-  },
-  {
-   "kind": "file",
-   "path": "sfx/biblioteca/audio/artisticdude-swishes/swish-1.wav",
-   "time": 38.636,
-   "gain": 0.13
-  },
-  {
-   "kind": "file",
-   "path": "sfx/biblioteca/audio/kenney-interface/click_002.ogg",
-   "time": 39.147,
+   "time": 34.782,
    "gain": 0.22
   },
   {
    "kind": "file",
    "path": "sfx/biblioteca/audio/kenney-interface/tick_002.ogg",
-   "time": 39.89,
+   "time": 35.269,
+   "gain": 0.2
+  },
+  {
+   "kind": "file",
+   "path": "sfx/biblioteca/audio/artisticdude-swishes/swish-1.wav",
+   "time": 37.023,
+   "gain": 0.14
+  },
+  {
+   "kind": "file",
+   "path": "sfx/biblioteca/audio/kenney-interface/tick_004.ogg",
+   "time": 37.417,
+   "gain": 0.22
+  },
+  {
+   "kind": "file",
+   "path": "sfx/biblioteca/audio/kenney-interface/click_002.ogg",
+   "time": 38.149,
+   "gain": 0.2
+  },
+  {
+   "kind": "file",
+   "path": "sfx/biblioteca/audio/kenney-interface/drop_002.ogg",
+   "time": 39.792,
+   "gain": 0.3
+  },
+  {
+   "kind": "file",
+   "path": "sfx/biblioteca/audio/kenney-interface/drop_002.ogg",
+   "time": 41.115,
+   "gain": 0.26
+  },
+  {
+   "kind": "file",
+   "path": "sfx/biblioteca/audio/kenney-interface/tick_002.ogg",
+   "time": 42.059,
+   "gain": 0.24
+  },
+  {
+   "kind": "file",
+   "path": "sfx/biblioteca/audio/artisticdude-swishes/swish-1.wav",
+   "time": 43.036,
+   "gain": 0.13
+  },
+  {
+   "kind": "file",
+   "path": "sfx/biblioteca/audio/kenney-interface/click_002.ogg",
+   "time": 43.536,
+   "gain": 0.22
+  },
+  {
+   "kind": "file",
+   "path": "sfx/biblioteca/audio/kenney-interface/tick_002.ogg",
+   "time": 44.093,
    "gain": 0.2
   },
   {
    "kind": "file",
    "path": "sfx/biblioteca/audio/kenney-interface/tick_002.ogg",
-   "time": 40.14,
+   "time": 44.343,
    "gain": 0.2
   },
   {
    "kind": "file",
    "path": "sfx/biblioteca/audio/kenney-interface/glass_002.ogg",
-   "time": 40.835,
+   "time": 45.039,
    "gain": 0.26
   },
   {
    "kind": "file",
    "path": "sfx/biblioteca/audio/kenney-interface/tick_004.ogg",
-   "time": 41.562,
+   "time": 45.625,
    "gain": 0.26
   },
   {
    "kind": "file",
    "path": "sfx/biblioteca/audio/kenney-interface/tick_004.ogg",
-   "time": 41.98,
+   "time": 46.16,
    "gain": 0.26
   },
   {
    "kind": "file",
    "path": "sfx/biblioteca/audio/kenney-interface/tick_004.ogg",
-   "time": 42.688,
+   "time": 47.042,
    "gain": 0.26
   },
   {
    "kind": "file",
    "path": "sfx/biblioteca/audio/artisticdude-swishes/swish-1.wav",
-   "time": 42.788,
+   "time": 47.142,
    "gain": 0.14
   },
   {
    "kind": "file",
    "path": "sfx/biblioteca/audio/kenney-impact/impactBell_heavy_001.ogg",
-   "time": 44.068,
+   "time": 48.631,
    "gain": 0.26
   },
   {
    "kind": "file",
    "path": "sfx/biblioteca/audio/kenney-interface/tick_004.ogg",
-   "time": 45.103,
+   "time": 49.48,
    "gain": 0.26
   },
   {
    "kind": "file",
    "path": "sfx/biblioteca/audio/artisticdude-swishes/swish-1.wav",
-   "time": 45.927,
+   "time": 49.701,
    "gain": 0.15
   },
   {
    "kind": "file",
    "path": "sfx/biblioteca/audio/kenney-interface/click_002.ogg",
-   "time": 46.377,
+   "time": 50.151,
    "gain": 0.22
   },
   {
    "kind": "file",
    "path": "sfx/biblioteca/audio/kenney-interface/tick_004.ogg",
-   "time": 46.449,
+   "time": 50.271,
    "gain": 0.3
   }
  ],
@@ -13238,7 +13950,7 @@
   {
    "path": "sfx/tono-ambiente-sintetizado.wav",
    "start": 0,
-   "end": 48.264,
+   "end": 51.654,
    "gain": 0.03,
    "fadeIn": 1,
    "fadeOut": 1.5

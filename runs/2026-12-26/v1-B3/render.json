@@ -1,26 +1,31 @@
 {
   "video": "v1-B3",
   "estilo": "B3",
-  "titulo": "La bola de Año Nuevo se inspiró en un truco para barcos",
-  "estado": "ok",
-  "motivo": "validate y preview oficiales pasaron; final.mp4 convertido a entrega (24 fps, -14 LUFS, pico <= -1 dBTP)",
-  "final_mp4": "runs/2026-12-26/v1-B3/output/final.mp4",
-  "duracion_s": 48.274,
-  "duracion_proyecto_s": 48.264989,
-  "tamano_bytes": 2445383,
-  "sha256": "5f645e1304477df4ac908f79cb3bf3c92daa60c82fe911ab4b1dba2feccb3f7d",
-  "formato": {"ancho": 1080, "alto": 1920, "fps": 24, "frames": 1158, "video": "h264 (High, yuv420p)", "audio": "aac 48 kHz estéreo 192k", "musica": false},
-  "sonoridad": {"integrada_lufs": -14.0, "pico_true_dbtp": -1.9, "lra_lu": 2.2},
-  "fingerprint_proyecto": "ad82d224209a324f96bf59e053dc701811733a90ff43fb6a0053d81aa5443986",
+  "titulo": "La bola de Año Nuevo se habría inspirado en un truco para barcos",
+  "estado": "error",
+  "motivo": "Ronda 1: no llegó al plazo duro de las 10:15 UTC. validate y preview oficiales (en paralelo, nohup, desde 09:01 UTC) seguían corriendo sin terminar a las 10:14 y se frenaron. No hay final.mp4 nuevo.",
+  "duracion_proyecto_s": 51.654,
+  "voz_s": 50.155,
   "chequeos": [
-    {"chequeo": "prechequeo de pintura (tools/prechequeo-pintura.mjs)", "resultado": "pass", "detalle": "no se repitió: el director ya lo pasó en las 10 tomas"},
-    {"chequeo": "autopilot validate project.json (07:32–08:46 UTC)", "resultado": "pass", "detalle": "valid:true, portrait bounded_diagnostic_pass en las 10 tomas, checked_seconds 48.265; status technical_only (visual no revisado)", "log": "output/validate.log"},
-    {"chequeo": "autopilot preview --seconds 48.264989 (07:32–08:51 UTC, en paralelo con validate)", "resultado": "pass", "detalle": "portrait bounded_diagnostic_pass; 1448 frames a 30 fps, full_decode pass, 41 subtítulos, 60 sfx + 1 ambiente, sin música", "log": "output/preview.log", "reporte": "output/preview-report.json"},
-    {"chequeo": "conversión a entrega (ffmpeg)", "resultado": "pass", "detalle": "fps 30->24, audio mono 44.1 kHz -> estéreo 48 kHz, +6.2 dB con limitador (oversampling 192 kHz) -> -14.0 LUFS, pico -1.9 dBTP; sin metadatos/capítulos (bitexact); decodificación completa sin errores"}
+    {
+      "chequeo": "tools/huecos-b3.mjs",
+      "resultado": "pass",
+      "detalle": "sin huecos > 2,3 s"
+    },
+    {
+      "chequeo": "autopilot validate project.json (09:01–10:14 UTC)",
+      "resultado": "no_terminado",
+      "log": "output/validate.log"
+    },
+    {
+      "chequeo": "autopilot preview --seconds 51.654 (09:01–10:14 UTC)",
+      "resultado": "no_terminado",
+      "log": "output/preview.log"
+    }
   ],
   "notas": [
-    "Se usó la ruta ../../../vendor/skill/scripts/autopilot.mjs (render.md dice ../../vendor/skill, que no existe desde runs/<fecha>/<video>/).",
-    "validate + preview en paralelo tardaron ~1 h 19 min (10 tomas, 48,3 s), sin otros procesos pesados.",
-    "La revisión visual independiente (accept-visual / approve) no se hizo: queda para el revisor."
+    "La ronda 0 (final.mp4 de 48,27 s rechazado por el revisor) quedó en ronda0/output/.",
+    "El prechequeo de pintura por tandas no se repitió en la ronda 1; las tomas 2, 7 y 10 cambiaron de dibujo y todas cambiaron de tiempos.",
+    "La ronda 0 tardó ~1 h 19 min en validate+preview; esta, con 51,7 s, necesita algo más."
   ]
 }

@@ -3,8 +3,8 @@
   "proveedor": "elevenlabs",
   "modelo": "eleven_multilingual_v2",
   "id": "cjVigY5qzO86Huf0OWal",
-  "caracteres": 657,
-  "duracion_s": 46.765,
+  "caracteres": 756,
+  "duracion_s": 50.155,
   "alineacion": "elevenlabs with-timestamps (alineación por caracteres)",
   "intentos_fallidos": []
 }

@@ -70,5 +70,10 @@
   {
     "voz": "Sadachbia",
     "salida": "runs/2026-12-26/v2-B7/audio"
+  },
+  {
+    "voz": "Eric",
+    "salida": "runs/2026-12-26/v1-B3/audio",
+    "nota": "ronda 1: regrabada tras el NO del revisor"
   }
 ]

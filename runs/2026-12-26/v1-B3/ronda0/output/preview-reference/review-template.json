@@ -1,0 +1,1063 @@
+{
+  "schema": 1,
+  "style": "B3",
+  "author_id": "fabrica-director-claude",
+  "capability": {
+    "environment": "Contenedor Linux en la nube: Node 22, FFmpeg 6.1, @napi-rs/canvas, runtime B1-B4 de la skill, voz Eric (elevenlabs, eleven_multilingual_v2), alineación: elevenlabs with-timestamps (alineación por caracteres)",
+    "limitations": [],
+    "mode": "sample_target"
+  },
+  "reviewer": {
+    "id": "",
+    "kind": "agent",
+    "method": "",
+    "independent": false
+  },
+  "video_sha256": "b879faa9e7f3cd6721bdf90706a1bcd27f240337859d8ebb4d348a2445e4211e",
+  "evidence_sha256": "05bc17b8c36a14af99c03346fe5360d45301581b2a2162b947fa9eb6ca14e1b7",
+  "full_playback": {
+    "status": "unknown",
+    "viewed_ranges": [],
+    "observations": []
+  },
+  "baseline_comparisons": [
+    {
+      "reference_id": "b3-tv-night-signal",
+      "start": null,
+      "end": null,
+      "observations": []
+    },
+    {
+      "reference_id": "b3-tv-dog",
+      "start": null,
+      "end": null,
+      "observations": []
+    },
+    {
+      "reference_id": "b3-native-portrait-2026-11-13",
+      "start": null,
+      "end": null,
+      "observations": []
+    }
+  ],
+  "portrait_viewing": {
+    "status": "unknown",
+    "display_width": null,
+    "display_height": null,
+    "playback_speed": null,
+    "platform": "",
+    "real_device": {
+      "checked": null,
+      "limitation": ""
+    },
+    "viewed_ranges": [],
+    "observations": []
+  },
+  "shots": [
+    {
+      "id": "shot-0",
+      "checks": {
+        "silhouette_design": {
+          "status": "unknown",
+          "observations": [],
+          "comparisons": []
+        },
+        "semantic_action": {
+          "status": "unknown",
+          "observations": [],
+          "comparisons": []
+        },
+        "graphic_inventory": {
+          "status": "unknown",
+          "observations": [],
+          "comparisons": []
+        },
+        "contact_occlusion": {
+          "status": "unknown",
+          "observations": [],
+          "comparisons": []
+        },
+        "composition_editing": {
+          "status": "unknown",
+          "observations": [],
+          "comparisons": []
+        },
+        "television_finish": {
+          "status": "unknown",
+          "observations": [],
+          "comparisons": []
+        },
+        "typography_captions": {
+          "status": "unknown",
+          "observations": [],
+          "comparisons": []
+        },
+        "timing_pacing": {
+          "status": "unknown",
+          "observations": [],
+          "comparisons": []
+        },
+        "sound": {
+          "status": "unknown",
+          "observations": [],
+          "comparisons": []
+        }
+      },
+      "b3_semantics": {
+        "events": [
+          {
+            "id": "s1-drop",
+            "status": "unknown",
+            "spoken_meaning": "",
+            "contribution": "",
+            "observations": []
+          },
+          {
+            "id": "s1-title-ev",
+            "status": "unknown",
+            "spoken_meaning": "",
+            "contribution": "",
+            "observations": []
+          },
+          {
+            "id": "s1-ny-ev",
+            "status": "unknown",
+            "spoken_meaning": "",
+            "contribution": "",
+            "observations": []
+          },
+          {
+            "id": "s1-inset-ev",
+            "status": "unknown",
+            "spoken_meaning": "",
+            "contribution": "",
+            "observations": []
+          }
+        ],
+        "graphics": []
+      },
+      "portrait_checks": {
+        "native_composition": {
+          "status": "unknown",
+          "observations": []
+        },
+        "caption_readability": {
+          "status": "unknown",
+          "observations": []
+        },
+        "action_visibility": {
+          "status": "unknown",
+          "observations": []
+        },
+        "platform_safe_area": {
+          "status": "unknown",
+          "observations": []
+        }
+      }
+    },
+    {
+      "id": "shot-1",
+      "checks": {
+        "silhouette_design": {
+          "status": "unknown",
+          "observations": [],
+          "comparisons": []
+        },
+        "semantic_action": {
+          "status": "unknown",
+          "observations": [],
+          "comparisons": []
+        },
+        "graphic_inventory": {
+          "status": "unknown",
+          "observations": [],
+          "comparisons": []
+        },
+        "contact_occlusion": {
+          "status": "unknown",
+          "observations": [],
+          "comparisons": []
+        },
+        "composition_editing": {
+          "status": "unknown",
+          "observations": [],
+          "comparisons": []
+        },
+        "television_finish": {
+          "status": "unknown",
+          "observations": [],
+          "comparisons": []
+        },
+        "typography_captions": {
+          "status": "unknown",
+          "observations": [],
+          "comparisons": []
+        },
+        "timing_pacing": {
+          "status": "unknown",
+          "observations": [],
+          "comparisons": []
+        },
+        "sound": {
+          "status": "unknown",
+          "observations": [],
+          "comparisons": []
+        }
+      },
+      "b3_semantics": {
+        "events": [
+          {
+            "id": "s2-year-ev",
+            "status": "unknown",
+            "spoken_meaning": "",
+            "contribution": "",
+            "observations": []
+          },
+          {
+            "id": "s2-point",
+            "status": "unknown",
+            "spoken_meaning": "",
+            "contribution": "",
+            "observations": []
+          },
+          {
+            "id": "s2-paper-ev",
+            "status": "unknown",
+            "spoken_meaning": "",
+            "contribution": "",
+            "observations": []
+          },
+          {
+            "id": "s2-fire",
+            "status": "unknown",
+            "spoken_meaning": "",
+            "contribution": "",
+            "observations": []
+          },
+          {
+            "id": "s2-out",
+            "status": "unknown",
+            "spoken_meaning": "",
+            "contribution": "",
+            "observations": []
+          },
+          {
+            "id": "s2-scratch",
+            "status": "unknown",
+            "spoken_meaning": "",
+            "contribution": "",
+            "observations": []
+          }
+        ],
+        "graphics": []
+      },
+      "portrait_checks": {
+        "native_composition": {
+          "status": "unknown",
+          "observations": []
+        },
+        "caption_readability": {
+          "status": "unknown",
+          "observations": []
+        },
+        "action_visibility": {
+          "status": "unknown",
+          "observations": []
+        },
+        "platform_safe_area": {
+          "status": "unknown",
+          "observations": []
+        }
+      }
+    },
+    {
+      "id": "shot-2",
+      "checks": {
+        "silhouette_design": {
+          "status": "unknown",
+          "observations": [],
+          "comparisons": []
+        },
+        "semantic_action": {
+          "status": "unknown",
+          "observations": [],
+          "comparisons": []
+        },
+        "graphic_inventory": {
+          "status": "unknown",
+          "observations": [],
+          "comparisons": []
+        },
+        "contact_occlusion": {
+          "status": "unknown",
+          "observations": [],
+          "comparisons": []
+        },
+        "composition_editing": {
+          "status": "unknown",
+          "observations": [],
+          "comparisons": []
+        },
+        "television_finish": {
+          "status": "unknown",
+          "observations": [],
+          "comparisons": []
+        },
+        "typography_captions": {
+          "status": "unknown",
+          "observations": [],
+          "comparisons": []
+        },
+        "timing_pacing": {
+          "status": "unknown",
+          "observations": [],
+          "comparisons": []
+        },
+        "sound": {
+          "status": "unknown",
+          "observations": [],
+          "comparisons": []
+        }
+      },
+      "b3_semantics": {
+        "events": [
+          {
+            "id": "s3-cal-ev",
+            "status": "unknown",
+            "spoken_meaning": "",
+            "contribution": "",
+            "observations": []
+          },
+          {
+            "id": "s3-hit",
+            "status": "unknown",
+            "spoken_meaning": "",
+            "contribution": "",
+            "observations": []
+          },
+          {
+            "id": "s3-build",
+            "status": "unknown",
+            "spoken_meaning": "",
+            "contribution": "",
+            "observations": []
+          },
+          {
+            "id": "s3-iron-ev",
+            "status": "unknown",
+            "spoken_meaning": "",
+            "contribution": "",
+            "observations": []
+          },
+          {
+            "id": "s3-wood-ev",
+            "status": "unknown",
+            "spoken_meaning": "",
+            "contribution": "",
+            "observations": []
+          }
+        ],
+        "graphics": []
+      },
+      "portrait_checks": {
+        "native_composition": {
+          "status": "unknown",
+          "observations": []
+        },
+        "caption_readability": {
+          "status": "unknown",
+          "observations": []
+        },
+        "action_visibility": {
+          "status": "unknown",
+          "observations": []
+        },
+        "platform_safe_area": {
+          "status": "unknown",
+          "observations": []
+        }
+      }
+    },
+    {
+      "id": "shot-3",
+      "checks": {
+        "silhouette_design": {
+          "status": "unknown",
+          "observations": [],
+          "comparisons": []
+        },
+        "semantic_action": {
+          "status": "unknown",
+          "observations": [],
+          "comparisons": []
+        },
+        "graphic_inventory": {
+          "status": "unknown",
+          "observations": [],
+          "comparisons": []
+        },
+        "contact_occlusion": {
+          "status": "unknown",
+          "observations": [],
+          "comparisons": []
+        },
+        "composition_editing": {
+          "status": "unknown",
+          "observations": [],
+          "comparisons": []
+        },
+        "television_finish": {
+          "status": "unknown",
+          "observations": [],
+          "comparisons": []
+        },
+        "typography_captions": {
+          "status": "unknown",
+          "observations": [],
+          "comparisons": []
+        },
+        "timing_pacing": {
+          "status": "unknown",
+          "observations": [],
+          "comparisons": []
+        },
+        "sound": {
+          "status": "unknown",
+          "observations": [],
+          "comparisons": []
+        }
+      },
+      "b3_semantics": {
+        "events": [
+          {
+            "id": "s4-point-ev",
+            "status": "unknown",
+            "spoken_meaning": "",
+            "contribution": "",
+            "observations": []
+          },
+          {
+            "id": "s4-size",
+            "status": "unknown",
+            "spoken_meaning": "",
+            "contribution": "",
+            "observations": []
+          },
+          {
+            "id": "s4-weigh",
+            "status": "unknown",
+            "spoken_meaning": "",
+            "contribution": "",
+            "observations": []
+          },
+          {
+            "id": "s4-lamps",
+            "status": "unknown",
+            "spoken_meaning": "",
+            "contribution": "",
+            "observations": []
+          }
+        ],
+        "graphics": []
+      },
+      "portrait_checks": {
+        "native_composition": {
+          "status": "unknown",
+          "observations": []
+        },
+        "caption_readability": {
+          "status": "unknown",
+          "observations": []
+        },
+        "action_visibility": {
+          "status": "unknown",
+          "observations": []
+        },
+        "platform_safe_area": {
+          "status": "unknown",
+          "observations": []
+        }
+      }
+    },
+    {
+      "id": "shot-4",
+      "checks": {
+        "silhouette_design": {
+          "status": "unknown",
+          "observations": [],
+          "comparisons": []
+        },
+        "semantic_action": {
+          "status": "unknown",
+          "observations": [],
+          "comparisons": []
+        },
+        "graphic_inventory": {
+          "status": "unknown",
+          "observations": [],
+          "comparisons": []
+        },
+        "contact_occlusion": {
+          "status": "unknown",
+          "observations": [],
+          "comparisons": []
+        },
+        "composition_editing": {
+          "status": "unknown",
+          "observations": [],
+          "comparisons": []
+        },
+        "television_finish": {
+          "status": "unknown",
+          "observations": [],
+          "comparisons": []
+        },
+        "typography_captions": {
+          "status": "unknown",
+          "observations": [],
+          "comparisons": []
+        },
+        "timing_pacing": {
+          "status": "unknown",
+          "observations": [],
+          "comparisons": []
+        },
+        "sound": {
+          "status": "unknown",
+          "observations": [],
+          "comparisons": []
+        }
+      },
+      "b3_semantics": {
+        "events": [
+          {
+            "id": "s5-midnight",
+            "status": "unknown",
+            "spoken_meaning": "",
+            "contribution": "",
+            "observations": []
+          },
+          {
+            "id": "s5-drop",
+            "status": "unknown",
+            "spoken_meaning": "",
+            "contribution": "",
+            "observations": []
+          }
+        ],
+        "graphics": []
+      },
+      "portrait_checks": {
+        "native_composition": {
+          "status": "unknown",
+          "observations": []
+        },
+        "caption_readability": {
+          "status": "unknown",
+          "observations": []
+        },
+        "action_visibility": {
+          "status": "unknown",
+          "observations": []
+        },
+        "platform_safe_area": {
+          "status": "unknown",
+          "observations": []
+        }
+      }
+    },
+    {
+      "id": "shot-5",
+      "checks": {
+        "silhouette_design": {
+          "status": "unknown",
+          "observations": [],
+          "comparisons": []
+        },
+        "semantic_action": {
+          "status": "unknown",
+          "observations": [],
+          "comparisons": []
+        },
+        "graphic_inventory": {
+          "status": "unknown",
+          "observations": [],
+          "comparisons": []
+        },
+        "contact_occlusion": {
+          "status": "unknown",
+          "observations": [],
+          "comparisons": []
+        },
+        "composition_editing": {
+          "status": "unknown",
+          "observations": [],
+          "comparisons": []
+        },
+        "television_finish": {
+          "status": "unknown",
+          "observations": [],
+          "comparisons": []
+        },
+        "typography_captions": {
+          "status": "unknown",
+          "observations": [],
+          "comparisons": []
+        },
+        "timing_pacing": {
+          "status": "unknown",
+          "observations": [],
+          "comparisons": []
+        },
+        "sound": {
+          "status": "unknown",
+          "observations": [],
+          "comparisons": []
+        }
+      },
+      "b3_semantics": {
+        "events": [
+          {
+            "id": "s6-q-ev",
+            "status": "unknown",
+            "spoken_meaning": "",
+            "contribution": "",
+            "observations": []
+          },
+          {
+            "id": "s6-ship-ev",
+            "status": "unknown",
+            "spoken_meaning": "",
+            "contribution": "",
+            "observations": []
+          },
+          {
+            "id": "s6-port-ev",
+            "status": "unknown",
+            "spoken_meaning": "",
+            "contribution": "",
+            "observations": []
+          }
+        ],
+        "graphics": []
+      },
+      "portrait_checks": {
+        "native_composition": {
+          "status": "unknown",
+          "observations": []
+        },
+        "caption_readability": {
+          "status": "unknown",
+          "observations": []
+        },
+        "action_visibility": {
+          "status": "unknown",
+          "observations": []
+        },
+        "platform_safe_area": {
+          "status": "unknown",
+          "observations": []
+        }
+      }
+    },
+    {
+      "id": "shot-6",
+      "checks": {
+        "silhouette_design": {
+          "status": "unknown",
+          "observations": [],
+          "comparisons": []
+        },
+        "semantic_action": {
+          "status": "unknown",
+          "observations": [],
+          "comparisons": []
+        },
+        "graphic_inventory": {
+          "status": "unknown",
+          "observations": [],
+          "comparisons": []
+        },
+        "contact_occlusion": {
+          "status": "unknown",
+          "observations": [],
+          "comparisons": []
+        },
+        "composition_editing": {
+          "status": "unknown",
+          "observations": [],
+          "comparisons": []
+        },
+        "television_finish": {
+          "status": "unknown",
+          "observations": [],
+          "comparisons": []
+        },
+        "typography_captions": {
+          "status": "unknown",
+          "observations": [],
+          "comparisons": []
+        },
+        "timing_pacing": {
+          "status": "unknown",
+          "observations": [],
+          "comparisons": []
+        },
+        "sound": {
+          "status": "unknown",
+          "observations": [],
+          "comparisons": []
+        }
+      },
+      "b3_semantics": {
+        "events": [
+          {
+            "id": "s7-year",
+            "status": "unknown",
+            "spoken_meaning": "",
+            "contribution": "",
+            "observations": []
+          },
+          {
+            "id": "s7-raise",
+            "status": "unknown",
+            "spoken_meaning": "",
+            "contribution": "",
+            "observations": []
+          },
+          {
+            "id": "s7-fall",
+            "status": "unknown",
+            "spoken_meaning": "",
+            "contribution": "",
+            "observations": []
+          },
+          {
+            "id": "s7-hour",
+            "status": "unknown",
+            "spoken_meaning": "",
+            "contribution": "",
+            "observations": []
+          }
+        ],
+        "graphics": []
+      },
+      "portrait_checks": {
+        "native_composition": {
+          "status": "unknown",
+          "observations": []
+        },
+        "caption_readability": {
+          "status": "unknown",
+          "observations": []
+        },
+        "action_visibility": {
+          "status": "unknown",
+          "observations": []
+        },
+        "platform_safe_area": {
+          "status": "unknown",
+          "observations": []
+        }
+      }
+    },
+    {
+      "id": "shot-7",
+      "checks": {
+        "silhouette_design": {
+          "status": "unknown",
+          "observations": [],
+          "comparisons": []
+        },
+        "semantic_action": {
+          "status": "unknown",
+          "observations": [],
+          "comparisons": []
+        },
+        "graphic_inventory": {
+          "status": "unknown",
+          "observations": [],
+          "comparisons": []
+        },
+        "contact_occlusion": {
+          "status": "unknown",
+          "observations": [],
+          "comparisons": []
+        },
+        "composition_editing": {
+          "status": "unknown",
+          "observations": [],
+          "comparisons": []
+        },
+        "television_finish": {
+          "status": "unknown",
+          "observations": [],
+          "comparisons": []
+        },
+        "typography_captions": {
+          "status": "unknown",
+          "observations": [],
+          "comparisons": []
+        },
+        "timing_pacing": {
+          "status": "unknown",
+          "observations": [],
+          "comparisons": []
+        },
+        "sound": {
+          "status": "unknown",
+          "observations": [],
+          "comparisons": []
+        }
+      },
+      "b3_semantics": {
+        "events": [
+          {
+            "id": "s8-raise",
+            "status": "unknown",
+            "spoken_meaning": "",
+            "contribution": "",
+            "observations": []
+          },
+          {
+            "id": "s8-zoom",
+            "status": "unknown",
+            "spoken_meaning": "",
+            "contribution": "",
+            "observations": []
+          },
+          {
+            "id": "s8-set",
+            "status": "unknown",
+            "spoken_meaning": "",
+            "contribution": "",
+            "observations": []
+          },
+          {
+            "id": "s8-lbl-ev",
+            "status": "unknown",
+            "spoken_meaning": "",
+            "contribution": "",
+            "observations": []
+          }
+        ],
+        "graphics": []
+      },
+      "portrait_checks": {
+        "native_composition": {
+          "status": "unknown",
+          "observations": []
+        },
+        "caption_readability": {
+          "status": "unknown",
+          "observations": []
+        },
+        "action_visibility": {
+          "status": "unknown",
+          "observations": []
+        },
+        "platform_safe_area": {
+          "status": "unknown",
+          "observations": []
+        }
+      }
+    },
+    {
+      "id": "shot-8",
+      "checks": {
+        "silhouette_design": {
+          "status": "unknown",
+          "observations": [],
+          "comparisons": []
+        },
+        "semantic_action": {
+          "status": "unknown",
+          "observations": [],
+          "comparisons": []
+        },
+        "graphic_inventory": {
+          "status": "unknown",
+          "observations": [],
+          "comparisons": []
+        },
+        "contact_occlusion": {
+          "status": "unknown",
+          "observations": [],
+          "comparisons": []
+        },
+        "composition_editing": {
+          "status": "unknown",
+          "observations": [],
+          "comparisons": []
+        },
+        "television_finish": {
+          "status": "unknown",
+          "observations": [],
+          "comparisons": []
+        },
+        "typography_captions": {
+          "status": "unknown",
+          "observations": [],
+          "comparisons": []
+        },
+        "timing_pacing": {
+          "status": "unknown",
+          "observations": [],
+          "comparisons": []
+        },
+        "sound": {
+          "status": "unknown",
+          "observations": [],
+          "comparisons": []
+        }
+      },
+      "b3_semantics": {
+        "events": [
+          {
+            "id": "s9-count",
+            "status": "unknown",
+            "spoken_meaning": "",
+            "contribution": "",
+            "observations": []
+          },
+          {
+            "id": "s9-drop",
+            "status": "unknown",
+            "spoken_meaning": "",
+            "contribution": "",
+            "observations": []
+          },
+          {
+            "id": "s9-eq-ev",
+            "status": "unknown",
+            "spoken_meaning": "",
+            "contribution": "",
+            "observations": []
+          }
+        ],
+        "graphics": []
+      },
+      "portrait_checks": {
+        "native_composition": {
+          "status": "unknown",
+          "observations": []
+        },
+        "caption_readability": {
+          "status": "unknown",
+          "observations": []
+        },
+        "action_visibility": {
+          "status": "unknown",
+          "observations": []
+        },
+        "platform_safe_area": {
+          "status": "unknown",
+          "observations": []
+        }
+      }
+    },
+    {
+      "id": "shot-9",
+      "checks": {
+        "silhouette_design": {
+          "status": "unknown",
+          "observations": [],
+          "comparisons": []
+        },
+        "semantic_action": {
+          "status": "unknown",
+          "observations": [],
+          "comparisons": []
+        },
+        "graphic_inventory": {
+          "status": "unknown",
+          "observations": [],
+          "comparisons": []
+        },
+        "contact_occlusion": {
+          "status": "unknown",
+          "observations": [],
+          "comparisons": []
+        },
+        "composition_editing": {
+          "status": "unknown",
+          "observations": [],
+          "comparisons": []
+        },
+        "television_finish": {
+          "status": "unknown",
+          "observations": [],
+          "comparisons": []
+        },
+        "typography_captions": {
+          "status": "unknown",
+          "observations": [],
+          "comparisons": []
+        },
+        "timing_pacing": {
+          "status": "unknown",
+          "observations": [],
+          "comparisons": []
+        },
+        "sound": {
+          "status": "unknown",
+          "observations": [],
+          "comparisons": []
+        }
+      },
+      "b3_semantics": {
+        "events": [
+          {
+            "id": "s10-ask-ev",
+            "status": "unknown",
+            "spoken_meaning": "",
+            "contribution": "",
+            "observations": []
+          },
+          {
+            "id": "s10-off",
+            "status": "unknown",
+            "spoken_meaning": "",
+            "contribution": "",
+            "observations": []
+          },
+          {
+            "id": "s10-q-ev",
+            "status": "unknown",
+            "spoken_meaning": "",
+            "contribution": "",
+            "observations": []
+          }
+        ],
+        "graphics": []
+      },
+      "portrait_checks": {
+        "native_composition": {
+          "status": "unknown",
+          "observations": []
+        },
+        "caption_readability": {
+          "status": "unknown",
+          "observations": []
+        },
+        "action_visibility": {
+          "status": "unknown",
+          "observations": []
+        },
+        "platform_safe_area": {
+          "status": "unknown",
+          "observations": []
+        }
+      }
+    }
+  ],
+  "blocking_issues": [],
+  "limits": [
+    "Hashes, decoded artifacts and complete coverage establish current-media provenance, not aesthetic equivalence.",
+    "Reviewer identity, independence, actual viewing/listening and capability limitations are declarations, not authenticated facts.",
+    "Independent agent review does not imply human approval or user acceptance.",
+    "Sample-target review compares the available approved examples, not identical plots, voices, pixels or unavailable originals.",
+    "B3 endpoint geometry and authored intentions are diagnostics. Each graphic and motion event still needs actual-MP4 independent review; wrong relationships and meaningless motion cannot receive a limited-capability waiver.",
+    "The primary private study video is not bundled; public implementations do not establish exact original-source replication."
+  ]
+}

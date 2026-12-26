@@ -1,13 +1,13 @@
 {
  "idea_elegida": "idea-2",
  "por_que": "Es la idea asignada a v1 (B3) en contexto.json. Es una historia de fin de año con giro (una tradición de fiesta que viene de una señal para barcos), en la línea que aprobó el usuario, y se arma naturalmente en tomas de TV retro: el edificio con fuegos, el taller, la bola de 1907 y el flashback al puerto de 1818. idea-1 queda para B7 (v2).",
- "titulo": "La bola de Año Nuevo se inspiró en un truco para barcos",
- "narracion": "La bola que baja cada Año Nuevo en Nueva York se inspiró en un truco para barcos. Para festejar su edificio nuevo, el dueño de un diario lanzó fuegos artificiales desde ahí. Pero los fuegos duraron poco. Y para recibir mil novecientos ocho, probó algo raro: una bola de hierro y madera. Medía un metro y medio, pesaba más de trescientos kilos y tenía cien lamparitas. A la medianoche, bajó por un mástil. ¿Y la idea? Venía de los puertos. Desde mil ochocientos dieciocho, se dejaba caer una bola para marcar la hora. Así, los marineros ponían sus relojes en hora. O sea que el Año Nuevo se festeja con una señal para barcos. ¿Sabías de dónde salía esa bola?",
+ "titulo": "La bola de Año Nuevo se habría inspirado en un truco para barcos",
+ "narracion": "La bola que baja cada Año Nuevo en Nueva York se habría inspirado en un truco para barcos. Para festejar su edificio nuevo, el dueño de un diario lanzó fuegos artificiales desde ahí. Pero los fuegos solo duraron unos años. Y para recibir mil novecientos ocho, probó algo raro: una bola de hierro y madera. Medía un metro y medio, pesaba más de trescientos kilos y tenía cien lamparitas. A la medianoche, bajó por un mástil. ¿Y la idea? Habría venido de los puertos. En mil ochocientos dieciocho se inventó la señal, y en mil ochocientos treinta y tres, Greenwich ya dejaba caer una bola todos los días para marcar la hora. Así, los marineros ponían sus relojes en hora. O sea que la bola de Año Nuevo tendría su origen en una señal para barcos. ¿Lo sabías?",
  "beats": [
   {
    "id": "b1",
    "parte": "gancho",
-   "texto": "La bola que baja cada Año Nuevo en Nueva York se inspiró en un truco para barcos.",
+   "texto": "La bola que baja cada Año Nuevo en Nueva York se habría inspirado en un truco para barcos.",
    "idea_visual": "Pantalla de TV retro en blanco y negro: un edificio alto con un mástil y una bola con lamparitas arriba; en un recuadro chico, la silueta de un barco."
   },
   {
@@ -19,8 +19,8 @@
   {
    "id": "b3",
    "parte": "desarrollo",
-   "texto": "Pero los fuegos duraron poco.",
-   "idea_visual": "Los fuegos se apagan uno a uno; el stickman se rasca la cabeza."
+   "texto": "Pero los fuegos solo duraron unos años.",
+   "idea_visual": "Los fuegos se apagan, el rótulo pasa de 1905 a 1907 y el stickman se rasca la cabeza."
   },
   {
    "id": "b4",
@@ -43,14 +43,14 @@
   {
    "id": "b7",
    "parte": "desarrollo",
-   "texto": "¿Y la idea? Venía de los puertos.",
+   "texto": "¿Y la idea? Habría venido de los puertos.",
    "idea_visual": "Estática de TV y cambio de canal: flashback al puerto, con un barco de vela."
   },
   {
    "id": "b8",
    "parte": "desarrollo",
-   "texto": "Desde mil ochocientos dieciocho, se dejaba caer una bola para marcar la hora.",
-   "idea_visual": "Toma 3: una torre en el puerto; una bola cae por un poste. Rótulo: «1818»."
+   "texto": "En mil ochocientos dieciocho se inventó la señal, y en mil ochocientos treinta y tres, Greenwich ya dejaba caer una bola todos los días para marcar la hora.",
+   "idea_visual": "Rótulo 1818 con el plano de la IDEA; pasa a 1833 y aparece la torre de Greenwich cuya bola sube y cae dos veces; reloj en punto."
   },
   {
    "id": "b9",
@@ -61,22 +61,22 @@
   {
    "id": "b10",
    "parte": "cierre",
-   "texto": "O sea que el Año Nuevo se festeja con una señal para barcos.",
+   "texto": "O sea que la bola de Año Nuevo tendría su origen en una señal para barcos.",
    "idea_visual": "Pantalla dividida: la bola de 1907 bajando y la bola del puerto cayendo, al mismo ritmo; cuenta regresiva 3, 2, 1."
   },
   {
    "id": "b11",
    "parte": "cierre",
-   "texto": "¿Sabías de dónde salía esa bola?",
+   "texto": "¿Lo sabías?",
    "idea_visual": "La pantalla de TV retro se achica hasta un punto, con un signo de pregunta."
   }
  ],
- "palabras": 120,
+ "palabras": 138,
  "duracion_estimada_s": 48,
  "fuentes": [
   "https://www.smithsonianmag.com/smart-news/the-first-ever-times-square-ball-drop-was-held-atop-the-new-york-times-headquarters-on-this-day-in-1907-starting-a-cherished-tradition-180985753/"
  ],
- "caption": "La bola de Año Nuevo de Nueva York se inspiró en una señal para barcos de 1818. ¿Lo sabías?",
+ "caption": "La bola de Año Nuevo de Nueva York se habría inspirado en una señal para barcos. ¿Lo sabías?",
  "hashtags": [
   "#AñoNuevo",
   "#findeaño",
@@ -86,5 +86,6 @@
   "#curiosidades"
  ],
  "creditos": [],
- "verificacion": "Todo verificado hoy (2026-12-26) en Smithsonian Magazine (artículo abierto): (1) 'as 1904 passed into 1905, workers launched a pyrotechnic show from the building' para festejar el edificio nuevo del diario → 'el dueño de un diario lanzó fuegos artificiales desde ahí' (no se nombra al diario por ser marca). (2) 'The fireworks only lasted two more years' → 'duraron poco'; la fuente no dice por qué terminaron ni que se prohibieran, así que no se da motivo. (3) El dueño encargó 'an iron and wood ball weighing 700 pounds, five feet in diameter and covered in 100 lightbulbs' → hierro y madera, un metro y medio (5 pies = 1,52 m), más de trescientos kilos (700 lb = 318 kg), cien lamparitas. (4) Primera bajada: noche del 31/12/1907, es decir para recibir 1908; 'the ball dropped down the pole at midnight' → 'A la medianoche, bajó por un mástil'. (5) La historia de las bolas del tiempo empieza en 1818 con una señal visible para que las tripulaciones de los barcos pudieran saber la hora con precisión → 'Desde mil ochocientos dieciocho, se dejaba caer una bola para marcar la hora' y 'los marineros ponían sus relojes en hora' (que estaban en los puertos sale del resumen de tendencias; dicho sin detalle técnico). Suavizado: el gancho original ('nació porque los fuegos no alcanzaban') no está en la fuente; se cambió a 'se inspiró en un truco para barcos', y el título también dice 'se inspiró' en lugar de 'vino de'. No se usó la fuente de NPR (no abierta) ni ningún año de cambio de bola posterior. Sin música."
+ "verificacion": "Todo verificado hoy (2026-12-26) en Smithsonian Magazine (artículo abierto): (1) 'as 1904 passed into 1905, workers launched a pyrotechnic show from the building' para festejar el edificio nuevo del diario → 'el dueño de un diario lanzó fuegos artificiales desde ahí' (no se nombra al diario por ser marca). (2) 'The fireworks only lasted two more years' → 'duraron poco'; la fuente no dice por qué terminaron ni que se prohibieran, así que no se da motivo. (3) El dueño encargó 'an iron and wood ball weighing 700 pounds, five feet in diameter and covered in 100 lightbulbs' → hierro y madera, un metro y medio (5 pies = 1,52 m), más de trescientos kilos (700 lb = 318 kg), cien lamparitas. (4) Primera bajada: noche del 31/12/1907, es decir para recibir 1908; 'the ball dropped down the pole at midnight' → 'A la medianoche, bajó por un mástil'. (5) La historia de las bolas del tiempo empieza en 1818 con una señal visible para que las tripulaciones de los barcos pudieran saber la hora con precisión → 'Desde mil ochocientos dieciocho, se dejaba caer una bola para marcar la hora' y 'los marineros ponían sus relojes en hora' (que estaban en los puertos sale del resumen de tendencias; dicho sin detalle técnico). Suavizado: el gancho original ('nació porque los fuegos no alcanzaban') no está en la fuente; se cambió a 'se inspiró en un truco para barcos', y el título también dice 'se inspiró' en lugar de 'vino de'. No se usó la fuente de NPR (no abierta) ni ningún año de cambio de bola posterior. Sin música.",
+ "correccion_ronda_1": "Revisor (NO, 2026-12-26): (1) en 1818 Wauchope ideó la señal y la primera bola funcionando que cita Smithsonian es la de Greenwich en 1833 → «En 1818 se inventó la señal, y en 1833, Greenwich ya dejaba caer una bola todos los días»; (2) la fuente dice «may have found inspiration» → «se habría inspirado», «habría venido», «tendría su origen»; (3) menor: los fuegos «only lasted two more years» → «solo duraron unos años» (rótulo 1905 → 1907). Pregunta final acortada a «¿Lo sabías?»."
 }

@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Proyecto B3 (TV retro), 9:16 nativo: "La bola de Año Nuevo se inspiró en un truco para barcos".
+"""Proyecto B3 (TV retro), 9:16 nativo: "La bola de Año Nuevo se habría inspirado en un truco para barcos".
 Armado a partir de plantillas/B3-build_project.py y del B3 aprobado de runs/2026-12-24/v1-B3: misma paleta, tipografía,
 márgenes, zona segura, utilidades, acabado TV y estructura de proyecto; solo cambian escenas, textos y tiempos
 (tiempos reales de la voz). Plano de diseño: 1280 x 2275.56. Zona segura: x 77-1126, y 182-1680 (encima de los subtítulos)."""
@@ -19,17 +19,17 @@ WE = lambda i: words[i]['end'] + LEAD
 DUR = math.floor((voice['duracion_s'] - 0.0005 + LEAD + TAIL) * 1000) / 1000   # voz.json redondea a ms: nunca pasarse del audio real
 
 # ---------- subtítulos semánticos (rangos de palabras, en orden; una línea cada uno, <= 24 caracteres) ----------
-CUES = [(0, 1), (2, 4), (5, 6), (7, 9), (10, 11), (12, 16),
-        (17, 18), (19, 21), (22, 26), (27, 28), (29, 31),
-        (32, 34), (35, 36),
-        (37, 39), (40, 42), (43, 45), (46, 47), (48, 51),
-        (52, 56), (57, 59), (60, 61), (62, 65),
-        (66, 68), (69, 72),
-        (73, 75), (76, 79),
-        (80, 81), (82, 83), (84, 86), (87, 88), (89, 92),
-        (93, 95), (96, 98), (99, 100),
-        (101, 103), (104, 106), (107, 108), (109, 111), (112, 113),
-        (114, 116), (117, 119)]
+CUES = [(0, 1), (2, 4), (5, 6), (7, 9), (10, 12), (13, 17),
+        (18, 19), (20, 22), (23, 27), (28, 29), (30, 32),
+        (33, 35), (36, 37), (38, 39),
+        (40, 42), (43, 45), (46, 48), (49, 50), (51, 54),
+        (55, 59), (60, 62), (63, 64), (65, 68),
+        (69, 71), (72, 75),
+        (76, 78), (79, 80), (81, 83),
+        (84, 85), (86, 87), (88, 91), (92, 95), (96, 98), (99, 100), (101, 104), (105, 107), (108, 111),
+        (112, 114), (115, 117), (118, 119),
+        (120, 122), (123, 127), (128, 130), (131, 133), (134, 135),
+        (136, 137)]
 captions = []
 for k, (a, b) in enumerate(CUES):
     start = W(a)
@@ -217,7 +217,7 @@ TICK, TICK4, CLICK, SWISH, DROP, GLASS, ERR, BELL, PAGE = (LIB + 'kenney-interfa
                                                          LIB + 'kenney-interface/error_004.ogg', LIB + 'kenney-impact/impactBell_heavy_001.ogg', LIB + 'kenney-rpg/bookFlip1.ogg')
 
 # Límites de toma: al inicio de cada frase (beat) del guion; b2 y b3 (fuegos que se apagan) comparten toma
-B = [0, W(17) - 0.12, W(37) - 0.12, W(52) - 0.12, W(66) - 0.12, W(73) - 0.12, W(80) - 0.12, W(93) - 0.12, W(101) - 0.12, W(114) - 0.12, DUR]
+B = [0, W(18) - 0.12, W(40) - 0.12, W(55) - 0.12, W(69) - 0.12, W(76) - 0.12, W(84) - 0.12, W(112) - 0.12, W(120) - 0.12, W(136) - 0.12, DUR]
 B = [round(b, 3) for b in B]
 rel = lambda shot_start, t: round(t - shot_start, 3)
 CX = 600
@@ -232,7 +232,7 @@ ball1 = group('s1-ball', 350, 0, ball('s1-b', 62), keys=[{'t': 0, 'y': 520}, {'t
 bldg1 = [rect('s1-bl-body', 180, 790, 340, 830, fill=GRAY, r=4), rect('s1-bl-cap', 160, 762, 380, 34, fill=LIGHT, r=6),
          path('s1-bl-wins', sum((box_cmds(212 + 78 * c, 850 + 120 * r, 42, 70) for c in range(4) for r in range(6)), []), fill=MID, stroke='none', lw=1),
          rect('s1-mast', 343, 440, 14, 324, fill=LIGHT, r=4)]
-T_IN = R(W(14))
+T_IN = R(W(15))
 inset = group('s1-inset', 0, 0, [rect('s1-in-box', 620, 960, 470, 400, fill=PANEL, stroke=LIGHT, lineWidth=8, r=18),
                                  group('s1-in-ship', 855, 1290, ship('s1-sh', 0.8), keys=shake(T_IN + 0.35, R(e0) - 0.05, 0.05, 0.22),
                                        pivotX=0, pivotY=0, motion=motion('prop', 'El barco se mece en el agua')),
@@ -251,14 +251,16 @@ sh = {'start': s0, 'end': e0, 'layers': [
         ev('s1-drop', 3, 'action', ['s1-ball'], W(3), s0 + T_D1, 'Bola arriba del mástil', 'Bola más abajo en el mástil', 'Mostrar la bola que baja cada Año Nuevo'),
         ev('s1-title-ev', 5, 'state_change', ['s1-title'], W(5), W(5) + 0.25, 'Sin rótulo', 'AÑO NUEVO', 'Nombrar la fiesta'),
         ev('s1-ny-ev', 8, 'state_change', ['s1-ny'], W(8), W(8) + 0.25, 'Sin lugar', 'NUEVA YORK', 'Ubicar la bola'),
-        ev('s1-inset-ev', 14, 'state_change', ['s1-inset'], W(14), e0 - 0.05, 'Sin barco', 'Recuadro con un barco que se mece', 'Anunciar el truco para barcos')],
+        ev('s1-inset-ev', 15, 'state_change', ['s1-inset'], W(15), e0 - 0.05, 'Sin barco', 'Recuadro con un barco que se mece', 'Anunciar el truco para barcos')],
         'graphics': []}}
 shots.append(sh)
-sfx += [S(SWISH, W(3), 0.14), S(TICK4, W(5), 0.26), S(CLICK, W(8), 0.22), S(DROP, W(14), 0.24)]
+sfx += [S(SWISH, W(3), 0.14), S(TICK4, W(5), 0.26), S(CLICK, W(8), 0.22), S(DROP, W(15), 0.24)]
 
 # ===== TOMA 2 · 1905: el dueño de un diario festeja su edificio con fuegos; se apagan y se rasca la cabeza (b2 + b3) =====
 s1, e1 = B[1], B[2]; R = lambda t: rel(s1, t)
-T_PT, T_SC = R(W(19)), R(W(36))
+T_PT, T_SC = R(W(20)), R(W(39))
+y1905 = label('s2-year', '1905', 330, 450, 120, R(W(18)), 'Rótulo del año', frame=True)
+y1905['keys'] += [{'t': R(W(38)) - 0.01, 'alpha': 1, 'scaleX': 1, 'scaleY': 1}, {'t': R(W(38)), 'alpha': 0, 'scaleX': 1, 'scaleY': 1}]
 arm2 = [{'t': 0, 'angle': -0.2}, {'t': T_PT, 'angle': -0.2}, {'t': T_PT + 0.35, 'angle': -2.4}, {'t': T_SC, 'angle': -2.4}, {'t': T_SC + 0.3, 'angle': HAND_TO_HEAD}]
 tt = T_SC + 0.3; sg = 1
 while tt + 0.15 < R(e1) - 0.05:
@@ -267,11 +269,11 @@ owner = person('s2-p', 330, 1350, coat=LIGHT, hat=True, arm_keys=arm2, arm_reaso
 paper2 = group('s2-paper', 230, 1330, [rect('s2-paper-s', -130, -90, 260, 180, fill=WHITE, stroke=MID, lineWidth=5, r=6),
                                       text('s2-paper-t', 'DIARIO', -112, -84, size=60, color=DARK),
                                       path('s2-paper-l', sum((box_cmds(-108, 6 + 26 * k, 216, 10) for k in range(3)), []), fill=MID, stroke='none', lw=1)],
-               keys=pop(R(W(26)), 0.25, 0.4), motion=motion('prop', 'En la mano le aparece su diario: es el dueño de un diario'))
+               keys=pop(R(W(27)), 0.25, 0.4), motion=motion('prop', 'En la mano le aparece su diario: es el dueño de un diario'))
 bldg2 = [rect('s2-bl-body', 640, 850, 360, 710, fill=GRAY, r=4), rect('s2-bl-cap', 620, 822, 400, 34, fill=LIGHT, r=6),
          path('s2-bl-wins', sum((box_cmds(670 + 80 * c, 900 + 120 * r, 44, 72) for c in range(4) for r in range(5)), []), fill=MID, stroke='none', lw=1)]
-T_F = [R(W(28)), R(W(29)) + 0.1, R(W(30))]
-T_O = [R(W(35)), R(W(35)) + 0.25, R(W(36))]
+T_F = [R(W(29)), R(W(30)) + 0.1, R(W(31))]
+T_O = [R(W(36)), R(W(37)), R(W(39))]
 fires = [burst('s2-f0', 760, 600, 130, T_F[0], T_O[0], 'Estalla un fuego artificial sobre la azotea y después se apaga'),
          burst('s2-f1', 950, 400, 105, T_F[1], T_O[1], 'Estalla otro fuego y después se apaga'),
          burst('s2-f2', 590, 360, 95, T_F[2], T_O[2], 'Estalla un tercer fuego y después se apaga')]
@@ -281,26 +283,26 @@ q2['keys'] = [dict(k, scaleX=round(k.get('scaleX', 1) * 0.9, 4), scaleY=round(k.
 sh = {'start': s1, 'end': e1, 'layers': [
     stars('s2-stars', 26, (100, 220, 1100, 800), 12),
     group('s2-scene', 0, 0, [rect('s2-floor', 110, 1560, 980, 8, fill=MID, r=4), *bldg2, *fires,
-                             label('s2-year', '1905', 330, 450, 120, R(W(17)), 'Rótulo del año', frame=True),
+                             y1905, label('s2-year7', '1907', 330, 450, 120, R(W(38)), 'El año pasa a 1907: los fuegos siguieron unos años', frame=True),
                              owner, paper2, q2])],
     'portrait': {'intent': 'A la izquierda el dueño con galera y su diario señala su edificio nuevo; sobre la azotea estallan tres fuegos que después se apagan y él se rasca la cabeza.',
                  'background_ids': ['s2-stars'],
                  'regions': [region('s2-r', 'actor', ['s2-scene'], *FULL, 'Persona de cuerpo entero, edificio entero, los fuegos y el rótulo 1905.')]},
     'b3_semantics': {'events': [
-        ev('s2-year-ev', 17, 'state_change', ['s2-year'], W(17), W(17) + 0.25, 'Sin fecha', 'Año 1905', 'Fechar el festejo'),
-        ev('s2-point', 20, 'action', ['s2-p-arm'], W(19), W(19) + 0.35, 'Brazo abajo', 'Señala su edificio nuevo', 'Su edificio nuevo'),
-        ev('s2-paper-ev', 26, 'state_change', ['s2-paper'], W(26), W(26) + 0.25, 'Mano vacía', 'Diario en la mano', 'Es el dueño de un diario'),
-        ev('s2-fire', 28, 'state_change', [f['id'] for f in fires], W(28), W(30) + 0.3, 'Cielo oscuro', 'Tres fuegos sobre la azotea', 'Lanzó fuegos artificiales desde ahí'),
-        ev('s2-out', 35, 'state_change', [f['id'] for f in fires], W(35), W(36) + 0.22, 'Tres fuegos encendidos', 'Cielo oscuro otra vez', 'Los fuegos duraron poco'),
-        ev('s2-scratch', 36, 'action', ['s2-p-arm', 's2-q'], W(36), e1 - 0.05, 'Señalando el edificio', 'Se rasca la cabeza con un signo de duda', 'Se quedó sin festejo')],
+        ev('s2-year-ev', 18, 'state_change', ['s2-year'], W(18), W(18) + 0.25, 'Sin fecha', 'Año 1905', 'Fechar el festejo'),
+        ev('s2-point', 21, 'action', ['s2-p-arm'], W(20), W(20) + 0.35, 'Brazo abajo', 'Señala su edificio nuevo', 'Su edificio nuevo'),
+        ev('s2-paper-ev', 27, 'state_change', ['s2-paper'], W(27), W(27) + 0.25, 'Mano vacía', 'Diario en la mano', 'Es el dueño de un diario'),
+        ev('s2-fire', 29, 'state_change', [f['id'] for f in fires], W(29), W(31) + 0.3, 'Cielo oscuro', 'Tres fuegos sobre la azotea', 'Lanzó fuegos artificiales desde ahí'),
+        ev('s2-out', 38, 'state_change', [f['id'] for f in fires] + ['s2-year', 's2-year7'], W(36), W(39) + 0.22, 'Tres fuegos encendidos y 1905', 'Cielo oscuro otra vez y 1907', 'Los fuegos solo duraron unos años'),
+        ev('s2-scratch', 39, 'action', ['s2-p-arm', 's2-q'], W(39), e1 - 0.05, 'Señalando el edificio', 'Se rasca la cabeza con un signo de duda', 'Se quedó sin festejo')],
         'graphics': []}}
 shots.append(sh)
-sfx += [S(TICK4, W(17), 0.26), S(SWISH, W(19), 0.13), S(PAGE, W(26), 0.35)] + [S(DROP, s1 + t, 0.3) for t in T_F] + [S(ERR, W(35), 0.22), S(TICK, W(36) + 0.35, 0.22)]
+sfx += [S(TICK4, W(18), 0.26), S(SWISH, W(20), 0.13), S(PAGE, W(27), 0.35)] + [S(DROP, s1 + t, 0.3) for t in T_F] + [S(TICK4, W(38), 0.22), S(ERR, W(39), 0.2), S(TICK, W(39) + 0.35, 0.22)]
 
 # ===== TOMA 3 · Taller, 31 de diciembre de 1907: el herrero arma la bola de hierro y madera (b4) =====
 s2, e2 = B[2], B[3]; R = lambda t: rel(s2, t)
 PY = 1250; BCX, BCY, BR = 780, 1191, 200
-HITS = [R(W(43)), R(W(45)), R(W(47)), R(W(49)), R(W(51))]
+HITS = [R(W(46)), R(W(48)), R(W(50)), R(W(52)), R(W(54))]
 hk = [{'t': 0, 'angle': -0.35}, {'t': round(HITS[0] - 0.5, 3), 'angle': -0.35}, {'t': round(HITS[0] - 0.12, 3), 'angle': -2.5}, {'t': HITS[0], 'angle': -1.3}]
 for h in HITS[1:]: hk += [{'t': round(h - 0.28, 3), 'angle': -1.3}, {'t': round(h - 0.12, 3), 'angle': -2.5}, {'t': h, 'angle': -1.3}]
 hammer = [path('s3-ham-h', [['M', 0, 120], ['L', 0, 212]], stroke=GRAY, lw=14), rect('s3-ham-k', -36, 204, 72, 36, fill=LIGHT, r=6)]
@@ -316,14 +318,14 @@ pieces = [piece('s3-wood', [ell('s3-wood-e', -BR + 10, -BR + 10, 2 * BR - 20, 2 
           piece('s3-lat', [path('s3-lat-p', [['M', -BR + 6, 0], ['L', BR - 6, 0], ['M', -172, -100], ['L', 172, -100], ['M', -172, 100], ['L', 172, 100]], stroke=LIGHT, lw=12)],
                 HITS[2], 'Tercer golpe: las varillas horizontales cierran la bola')]
 stand = [rect('s3-stand', BCX - 30, BCY + BR - 6, 60, 1460 - BCY - BR + 6, fill=MID, r=4), rect('s3-stand-b', BCX - 110, 1440, 220, 20, fill=MID, r=4)]
-T_FL = R(W(40))
-T_TEAR = R(W(41))
+T_FL = R(W(43))
+T_TEAR = R(W(44))
 cal_old = group('s3-cal-old', 0, -124, [rect('s3-co-bg', -196, 0, 392, 282, fill=WHITE, r=8), ctext('s3-co-d', '31 DIC', 94, 70, cx=0, color=DARK),
                                         ctext('s3-co-y', '1907', 204, 110, cx=0, color=DARK)],
-                keys=[{'t': 0, 'scaleY': 1, 'alpha': 1}, {'t': T_TEAR, 'scaleY': 1, 'alpha': 1}, {'t': R(W(42)), 'scaleY': 0.1, 'alpha': 1}, {'t': R(W(42)) + 0.01, 'scaleY': 0.1, 'alpha': 0}],
+                keys=[{'t': 0, 'scaleY': 1, 'alpha': 1}, {'t': T_TEAR, 'scaleY': 1, 'alpha': 1}, {'t': R(W(45)), 'scaleY': 0.1, 'alpha': 1}, {'t': R(W(45)) + 0.01, 'scaleY': 0.1, 'alpha': 0}],
                 pivotX=0, pivotY=0, motion=motion('information', 'Se arranca la hoja del 31 de diciembre de 1907'))
 cal_new = group('s3-cal-new', 0, 0, [ctext('s3-cn-d', '1 ENE', -30, 70, cx=0, color=RED), ctext('s3-cn-y', '1908', 80, 110, cx=0, color=DARK)],
-                keys=pop(R(W(42)), 0.2, 0.7), motion=motion('information', 'La hoja del calendario pasa a 1908'))
+                keys=pop(R(W(45)), 0.2, 0.7), motion=motion('information', 'La hoja del calendario pasa a 1908'))
 cal = group('s3-cal', 860, 440, [rect('s3-cal-s', -200, -170, 400, 330, fill=LIGHT, r=12), rect('s3-cal-top', -200, -170, 400, 46, fill=GRAY, r=12),
                                  cal_new, cal_old])
 sh = {'start': s2, 'end': e2, 'layers': [
@@ -334,56 +336,56 @@ sh = {'start': s2, 'end': e2, 'layers': [
                  'background_ids': [],
                  'regions': [region('s3-r', 'contact', ['s3-scene'], *FULL, 'Calendario, herrero de cuerpo entero, martillo tocando el aro y la bola entera con sus rótulos.')]},
     'b3_semantics': {'events': [
-        ev('s3-cal-ev', 41, 'state_change', ['s3-cal-old', 's3-cal-new'], W(41), W(42) + 0.2, 'Hoja 31 DIC 1907', 'Hoja 1 ENE 1908', 'Para recibir mil novecientos ocho'),
-        ev('s3-hit', 43, 'action', ['s3-p-arm'], W(43) - 0.5, W(51), 'Martillo apoyado', 'Cinco martillazos sobre el armazón', 'Probó algo raro: construir una bola'),
-        ev('s3-build', 47, 'state_change', ['s3-ring', 's3-mer', 's3-lat', 's3-wood'], W(43), W(51) + 0.15, 'Base vacía', 'Bola de varillas de hierro y tablas de madera', 'Una bola de hierro y madera'),
-        ev('s3-iron-ev', 49, 'state_change', ['s3-iron'], W(49), W(49) + 0.25, 'Sin rótulo', 'HIERRO', 'Material de hierro'),
-        ev('s3-wood-ev', 51, 'state_change', ['s3-woodl'], W(51), W(51) + 0.25, 'Sin rótulo', 'MADERA', 'Y madera')],
+        ev('s3-cal-ev', 44, 'state_change', ['s3-cal-old', 's3-cal-new'], W(44), W(45) + 0.2, 'Hoja 31 DIC 1907', 'Hoja 1 ENE 1908', 'Para recibir mil novecientos ocho'),
+        ev('s3-hit', 46, 'action', ['s3-p-arm'], W(46) - 0.5, W(54), 'Martillo apoyado', 'Cinco martillazos sobre el armazón', 'Probó algo raro: construir una bola'),
+        ev('s3-build', 50, 'state_change', ['s3-ring', 's3-mer', 's3-lat', 's3-wood'], W(46), W(54) + 0.15, 'Base vacía', 'Bola de varillas de hierro y tablas de madera', 'Una bola de hierro y madera'),
+        ev('s3-iron-ev', 52, 'state_change', ['s3-iron'], W(52), W(52) + 0.25, 'Sin rótulo', 'HIERRO', 'Material de hierro'),
+        ev('s3-wood-ev', 54, 'state_change', ['s3-woodl'], W(54), W(54) + 0.25, 'Sin rótulo', 'MADERA', 'Y madera')],
         'graphics': []}}
 shots.append(sh)
-sfx += [S(PAGE, W(41), 0.35), S(TICK4, W(42), 0.24)] + [S(BELL, s2 + h, 0.12) for h in HITS] + [S(CLICK, W(49) + 0.05, 0.2)]
+sfx += [S(PAGE, W(44), 0.35), S(TICK4, W(45), 0.24)] + [S(BELL, s2 + h, 0.12) for h in HITS] + [S(CLICK, W(52) + 0.05, 0.2)]
 
 # ===== TOMA 4 · Diagrama: 1,5 m, más de 300 kg y cien lamparitas (b5) =====
 s3, e3 = B[3], B[4]; R = lambda t: rel(s3, t)
-L0, L1 = R(W(63)), R(W(65)) + 0.35
+L0, L1 = R(W(66)), R(W(68)) + 0.35
 ball4 = group('s4-ball', 400, 1050, ball('s4-b', 190, lamp_fill=DARK, n_lamps=14) +
               [group('s4-lit', 0, 0, ball('s4-bl', 190, lamp_fill=WHITE, lamp_keys=lambda k: pop(L0 + (L1 - L0) * k / 13, 0.1, 0.4))[2:])])
 pointer = person('s4-p', 830, 1290, coat=LIGHT, flip=True,
-                 arm_keys=[{'t': 0, 'angle': -0.2}, {'t': R(W(52)), 'angle': -0.2}, {'t': R(W(52)) + 0.35, 'angle': -1.45}],
+                 arm_keys=[{'t': 0, 'angle': -0.2}, {'t': R(W(55)), 'angle': -0.2}, {'t': R(W(55)) + 0.35, 'angle': -1.45}],
                  arm_reason='La persona señala la bola: mide casi lo mismo que ella')
 brk = group('s4-brk', 150, 1240, [path('s4-brk-p', [['M', -24, -380], ['L', 24, -380], ['M', 0, -380], ['L', 0, 0], ['M', -24, 0], ['L', 24, 0]], stroke=WHITE, lw=8)],
-            keys=grow_up(R(W(53)), 0.35), pivotX=0, pivotY=0, motion=motion('information', 'La regla marca la altura de la bola'))
+            keys=grow_up(R(W(56)), 0.35), pivotX=0, pivotY=0, motion=motion('information', 'La regla marca la altura de la bola'))
 needle = group('s4-needle', 400, 1415, [rect('s4-needle-r', -5, -54, 10, 60, fill=RED, r=4)],
-               keys=[{'t': 0, 'angle': -1.2}, {'t': R(W(57)), 'angle': -1.2}, {'t': R(W(60)) + 0.3, 'angle': 1.15}], motion=motion('information', 'La aguja de la balanza sube hasta el tope'))
+               keys=[{'t': 0, 'angle': -1.2}, {'t': R(W(60)), 'angle': -1.2}, {'t': R(W(63)) + 0.3, 'angle': 1.15}], motion=motion('information', 'La aguja de la balanza sube hasta el tope'))
 scale4 = [rect('s4-plat', 170, 1240, 460, 26, fill=LIGHT, r=6), rect('s4-col', 385, 1266, 30, 70, fill=MID), rect('s4-base', 230, 1330, 340, 170, fill=GRAY, r=10),
           ell('s4-dial', 338, 1353, 124, 124, fill=LIGHT, stroke=WHITE, lineWidth=6), needle]
 bulb = group('s4-bulb', 0, 0, [ell('s4-bulb-g', 640, 700, 90, 90, fill=WHITE), rect('s4-bulb-b', 663, 784, 44, 34, fill=GRAY, r=4)])
 hundred = group('s4-100', 0, 0, [bulb, text('s4-100-t', '100', 750, 690, size=110, color=WHITE), rect('s4-100-u', 750, 830, 210, 10, fill=GRAY, r=5)],
-                keys=pop(R(W(64)), 0.25, 0.4), pivotX=800, pivotY=760, motion=motion('information', 'Cien lamparitas'))
+                keys=pop(R(W(67)), 0.25, 0.4), pivotX=800, pivotY=760, motion=motion('information', 'Cien lamparitas'))
 sh = {'start': s3, 'end': e3, 'layers': [
     group('s4-scene', 0, 0, [rect('s4-floor', 110, 1500, 980, 8, fill=MID, r=4), *scale4, ball4, pointer, brk,
-                             label('s4-m', '1,5 M', 330, 780, 88, R(W(54)), 'La medida: un metro y medio'),
-                             label('s4-kg', '+300 KG', 400, 1590, 80, R(W(61)), 'El peso: más de trescientos kilos'),
+                             label('s4-m', '1,5 M', 330, 780, 88, R(W(57)), 'La medida: un metro y medio'),
+                             label('s4-kg', '+300 KG', 400, 1590, 80, R(W(64)), 'El peso: más de trescientos kilos'),
                              hundred])],
     'portrait': {'intent': 'Diagrama: la bola sobre una balanza junto a una persona para la escala; la regla marca 1,5 M, la aguja sube a +300 KG y las lamparitas se encienden hasta 100.',
                  'background_ids': [],
                  'regions': [region('s4-r', 'information', ['s4-scene'], *FULL, 'Bola, balanza con su aguja, persona de cuerpo entero, regla y los tres rótulos.')]},
     'b3_semantics': {'events': [
-        ev('s4-point-ev', 52, 'action', ['s4-p-arm'], W(52), W(52) + 0.35, 'Brazo abajo', 'Señala la bola', 'Presentar la bola junto a una persona'),
-        ev('s4-size', 54, 'state_change', ['s4-brk', 's4-m'], W(53), W(54) + 0.25, 'Sin medida', 'Regla y rótulo 1,5 M', 'Medía un metro y medio'),
-        ev('s4-weigh', 60, 'action', ['s4-needle', 's4-kg'], W(57), W(61) + 0.25, 'Aguja en cero', 'Aguja al tope y +300 KG', 'Pesaba más de trescientos kilos'),
-        ev('s4-lamps', 64, 'state_change', ['s4-lit', 's4-100'], W(63), s3 + L1 + 0.1, 'Lamparitas apagadas', 'Lamparitas encendidas y el número 100', 'Tenía cien lamparitas')],
+        ev('s4-point-ev', 55, 'action', ['s4-p-arm'], W(55), W(55) + 0.35, 'Brazo abajo', 'Señala la bola', 'Presentar la bola junto a una persona'),
+        ev('s4-size', 57, 'state_change', ['s4-brk', 's4-m'], W(56), W(57) + 0.25, 'Sin medida', 'Regla y rótulo 1,5 M', 'Medía un metro y medio'),
+        ev('s4-weigh', 63, 'action', ['s4-needle', 's4-kg'], W(60), W(64) + 0.25, 'Aguja en cero', 'Aguja al tope y +300 KG', 'Pesaba más de trescientos kilos'),
+        ev('s4-lamps', 67, 'state_change', ['s4-lit', 's4-100'], W(66), s3 + L1 + 0.1, 'Lamparitas apagadas', 'Lamparitas encendidas y el número 100', 'Tenía cien lamparitas')],
         'graphics': []}}
 shots.append(sh)
-sfx += [S(SWISH, W(52), 0.12), S(TICK, W(53), 0.22), S(TICK4, W(54), 0.24), S(CLICK, W(57), 0.2), S(DROP, W(60) + 0.3, 0.26), S(TICK4, W(61), 0.24)] + \
-       [S(TICK, s3 + L0 + (L1 - L0) * k / 13, 0.12) for k in range(0, 14, 3)] + [S(GLASS, W(64), 0.28)]
+sfx += [S(SWISH, W(55), 0.12), S(TICK, W(56), 0.22), S(TICK4, W(57), 0.24), S(CLICK, W(60), 0.2), S(DROP, W(63) + 0.3, 0.26), S(TICK4, W(64), 0.24)] + \
+       [S(TICK, s3 + L0 + (L1 - L0) * k / 13, 0.12) for k in range(0, 14, 3)] + [S(GLASS, W(67), 0.28)]
 
 # ===== TOMA 5 · A la medianoche bajó por el mástil (b6) =====
 s4, e4 = B[4], B[5]; R = lambda t: rel(s4, t)
-T_B0, T_B1 = R(W(69)), R(W(72)) + 0.4
+T_B0, T_B1 = R(W(72)), R(W(75)) + 0.4
 ball5 = group('s5-ball', 600, 0, ball('s5-b', 64), keys=[{'t': 0, 'y': 480}, {'t': T_B0, 'y': 480}, {'t': T_B1, 'y': 916}],
               motion=motion('prop', 'La bola baja por el mástil'))
-clk5 = group('s5-clock', 250, 560, clock('s5-c', 130, [{'t': 0, 'angle': -1.0}, {'t': R(W(66)), 'angle': -1.0}, {'t': R(W(68)) + 0.3, 'angle': 0}],
+clk5 = group('s5-clock', 250, 560, clock('s5-c', 130, [{'t': 0, 'angle': -1.0}, {'t': R(W(69)), 'angle': -1.0}, {'t': R(W(71)) + 0.3, 'angle': 0}],
                                           'La aguja del reloj llega a las doce'))
 sh = {'start': s4, 'end': e4, 'layers': [
     stars('s5-stars', 30, (100, 220, 1100, 960), 15),
@@ -394,16 +396,16 @@ sh = {'start': s4, 'end': e4, 'layers': [
                  'background_ids': ['s5-stars'],
                  'regions': [region('s5-r', 'prop', ['s5-scene'], *FULL, 'Reloj entero, mástil completo con la bola y el edificio.')]},
     'b3_semantics': {'events': [
-        ev('s5-midnight', 68, 'action', ['s5-c-min'], W(66), W(68) + 0.3, 'Aguja antes de las doce', 'Aguja en las doce', 'A la medianoche'),
-        ev('s5-drop', 69, 'action', ['s5-ball'], W(69), s4 + T_B1, 'Bola arriba del mástil', 'Bola abajo, sobre la azotea', 'Bajó por un mástil')],
+        ev('s5-midnight', 71, 'action', ['s5-c-min'], W(69), W(71) + 0.3, 'Aguja antes de las doce', 'Aguja en las doce', 'A la medianoche'),
+        ev('s5-drop', 72, 'action', ['s5-ball'], W(72), s4 + T_B1, 'Bola arriba del mástil', 'Bola abajo, sobre la azotea', 'Bajó por un mástil')],
         'graphics': []}}
 shots.append(sh)
-sfx += [S(TICK4, W(68) + 0.3, 0.26), S(SWISH, W(69), 0.15), S(BELL, s4 + T_B1, 0.26)]
+sfx += [S(TICK4, W(71) + 0.3, 0.26), S(SWISH, W(72), 0.15), S(BELL, s4 + T_B1, 0.26)]
 
 # ===== TOMA 6 · ¿Y la idea? Venía de los puertos: entra un barco de vela (b7) =====
 s5, e5 = B[5], B[6]; R = lambda t: rel(s5, t)
-T_S0, T_S1 = R(W(76)), R(W(79)) + 0.4
-q6 = group('s6-q', 600, 560, qmark_kids('s6-qk', WHITE, 26), keys=pop(R(W(73)), 0.25, 0.3), motion=motion('information', 'Gran signo de pregunta: ¿y la idea?'))
+T_S0, T_S1 = R(W(79)), R(W(83)) + 0.4
+q6 = group('s6-q', 600, 560, qmark_kids('s6-qk', WHITE, 26), keys=pop(R(W(76)), 0.25, 0.3), motion=motion('information', 'Gran signo de pregunta: ¿y la idea?'))
 ship6 = group('s6-ship', 0, 1470, [group('s6-rock', 0, 0, ship('s6-sh', 1.4), keys=shake(T_S0, R(e5) - 0.05, 0.04, 0.25), pivotX=0, pivotY=0,
                                          motion=motion('prop', 'El barco se mece'))],
               keys=[{'t': 0, 'alpha': 0, 'x': 870}, {'t': T_S0, 'alpha': 0, 'x': 870}, {'t': T_S0 + 0.002, 'alpha': 1, 'x': 870}, {'t': T_S1, 'alpha': 1, 'x': 660}],
@@ -412,89 +414,110 @@ sh = {'start': s5, 'end': e5, 'layers': [
     group('s6-scene', 0, 0, [group('s6-oldball', 300, 560, ball('s6-ob', 96)), q6,
                              rect('s6-pier', 110, 1380, 260, 40, fill=GRAY, r=4), rect('s6-pier-p', 150, 1420, 20, 120, fill=MID), rect('s6-pier-p2', 310, 1420, 20, 120, fill=MID),
                              ship6, rect('s6-water', 110, 1470, 980, 60, fill=MID, r=4), waves('s6-wave', 120, 1080, 1470, 12, 80, LIGHT),
-                             label('s6-port', 'PUERTO', 640, 900, 96, R(W(79)), 'Rótulo: la idea venía del puerto')])],
+                             label('s6-port', 'PUERTO', 640, 900, 96, R(W(83)), 'Rótulo: la idea venía del puerto')])],
     'portrait': {'intent': 'Arriba la bola de Año Nuevo y un gran signo de pregunta; abajo el agua de un puerto con su muelle, entra un barco de vela y aparece PUERTO.',
                  'background_ids': [],
                  'regions': [region('s6-r', 'actor', ['s6-scene'], *FULL, 'Bola y pregunta arriba; muelle, agua y el barco entero abajo.')]},
     'b3_semantics': {'events': [
-        ev('s6-q-ev', 74, 'state_change', ['s6-q'], W(73), W(73) + 0.25, 'Bola sola', 'Signo de pregunta al lado', '¿Y la idea?'),
-        ev('s6-ship-ev', 77, 'action', ['s6-ship', 's6-rock'], W(76), s5 + T_S1, 'Puerto vacío', 'El barco llegó al puerto', 'Venía de los puertos'),
-        ev('s6-port-ev', 79, 'state_change', ['s6-port'], W(79), W(79) + 0.25, 'Sin rótulo', 'PUERTO', 'Nombrar el lugar')],
+        ev('s6-q-ev', 77, 'state_change', ['s6-q'], W(76), W(76) + 0.25, 'Bola sola', 'Signo de pregunta al lado', '¿Y la idea?'),
+        ev('s6-ship-ev', 81, 'action', ['s6-ship', 's6-rock'], W(79), s5 + T_S1, 'Puerto vacío', 'El barco llegó al puerto', 'Venía de los puertos'),
+        ev('s6-port-ev', 83, 'state_change', ['s6-port'], W(83), W(83) + 0.25, 'Sin rótulo', 'PUERTO', 'Nombrar el lugar')],
         'graphics': []}}
 shots.append(sh)
-sfx += [S(TICK4, W(73), 0.26), S(SWISH, W(76), 0.16), S(CLICK, W(79), 0.22)]
+sfx += [S(TICK4, W(76), 0.26), S(SWISH, W(79), 0.16), S(CLICK, W(83), 0.22)]
 
-# ===== TOMA 7 · 1818: en la torre del puerto se deja caer una bola para marcar la hora (b8) =====
+# ===== TOMA 7 · 1818 se inventó la señal (un plano); 1833 Greenwich ya dejaba caer una bola todos los días (b8) =====
 s6, e6 = B[6], B[7]; R = lambda t: rel(s6, t)
-T_UP0, T_UP1, T_FALL = R(W(84)), R(W(85)) + 0.3, R(W(86))
+T_BP, T_BPB, T_33 = R(W(89)), R(W(91)), R(W(96))
+YD = ['1', '8', '1', '8']
+yd_t = [R(W(85)), R(W(86)), R(W(86)) + 0.35, R(W(87))]
+ydig = [group(f's7-d{k}', 690 + 105 * k, 400, [text(f's7-d{k}-t', d, -40, -70, size=140, color=WHITE), rect(f's7-d{k}-u', -42, 104, 84, 10, fill=GRAY, r=5)],
+              keys=pop(yd_t[k], 0.2, 0.3) + ([{'t': T_33 - 0.01, 'alpha': 1, 'scaleX': 1, 'scaleY': 1}, {'t': T_33, 'alpha': 0, 'scaleX': 1, 'scaleY': 1}] if k >= 2 else []),
+              motion=motion('information', 'Aparece un dígito del año')) for k, d in enumerate(YD)]
+n33_t = [T_33, R(W(98))]
+n33 = [group(f's7-n{k}', 690 + 105 * (k + 2), 400, [text(f's7-n{k}-t', '3', -40, -70, size=140, color=WHITE), rect(f's7-n{k}-u', -42, 104, 84, 10, fill=LIGHT, r=5)],
+             keys=pop(n33_t[k], 0.2, 0.3), motion=motion('information', 'El año pasa a 1833')) for k in range(2)]
+bp_sketch = group('s7-bp-sk', 0, 0, [path('s7-bp-pole', [['M', 0, 150], ['L', 0, -170], ['M', -40, -170], ['L', 40, -170]], stroke=WHITE, lw=6),
+                                     path('s7-bp-ball', circle_cmds(0, -110, 44), stroke=WHITE, lw=6),
+                                     path('s7-bp-arrow', [['M', 90, -130], ['L', 90, 40], ['M', 70, 16], ['L', 90, 40], ['L', 110, 16]], stroke=LIGHT, lw=6)],
+                  keys=pop(T_BPB, 0.25, 0.4), motion=motion('information', 'En el plano se dibuja la idea: una bola que cae por un poste'))
+blueprint = group('s7-bp', 500, 1120, [rect('s7-bp-sheet', -230, -250, 460, 480, fill='#2f4a6b', stroke=LIGHT, lineWidth=6, r=10),
+                                      path('s7-bp-grid', sum(([['M', -210, y], ['L', 210, y]] for y in range(-200, 220, 70)), []), stroke='#47678c', lw=3),
+                                      bp_sketch, text('s7-bp-t', 'IDEA', -70, 160, size=56, color=WHITE)],
+                  keys=pop(T_BP, 0.25, 0.4) + [{'t': T_33 - 0.01, 'alpha': 1, 'scaleX': 1, 'scaleY': 1}, {'t': T_33, 'alpha': 0, 'scaleX': 1, 'scaleY': 1}],
+                  motion=motion('prop', 'Aparece el plano de la señal inventada en 1818'))
+U0, U1, F0 = R(W(100)), R(W(101)) + 0.2, R(W(102))
+U2, F1 = R(W(105)), R(W(107))
 tball = group('s7-ball', 500, 0, [ell('s7-ball-e', -50, -50, 100, 100, fill=LIGHT, stroke=WHITE, lineWidth=6), path('s7-ball-l', [['M', -46, 0], ['L', 46, 0]], stroke=GRAY, lw=6)],
-              keys=[{'t': 0, 'y': 850}, {'t': T_UP0, 'y': 850}, {'t': T_UP1, 'y': 580}, {'t': T_FALL, 'y': 580}, {'t': T_FALL + 0.25, 'y': 850}],
-              motion=motion('prop', 'La bola sube al tope del poste y se deja caer'))
-YD = [('1', 81), ('8', 82), ('1', None), ('8', 83)]
-yd_t = [R(W(81)), R(W(82)), R(W(82)) + 0.35, R(W(83))]
-ydig = [group(f's7-d{k}', 690 + 105 * k, 400, [text(f's7-d{k}-t', d, -40, -70, size=140, color=WHITE), rect(f's7-d{k}-u', -42, 104, 84, 10, fill=GRAY, r=5)], keys=pop(yd_t[k], 0.2, 0.3),
-                motion=motion('information', 'Aparece un dígito del año')) for k, (d, _) in enumerate(YD)]
-clk7 = group('s7-clock', 880, 900, clock('s7-c', 110, [{'t': 0, 'angle': -1.0}, {'t': R(W(90)), 'angle': -1.0}, {'t': R(W(92)) + 0.3, 'angle': 0}],
-                                         'El reloj marca la hora en punto'), keys=pop(R(W(89)), 0.25, 0.4), pivotX=0, pivotY=0, motion=motion('information', 'Aparece un reloj: la hora'))
+              keys=[{'t': 0, 'y': 830}, {'t': U0, 'y': 830}, {'t': U1, 'y': 580}, {'t': F0, 'y': 580}, {'t': F0 + 0.25, 'y': 830},
+                    {'t': U2, 'y': 830}, {'t': U2 + 0.3, 'y': 580}, {'t': F1, 'y': 580}, {'t': F1 + 0.25, 'y': 830}],
+              motion=motion('prop', 'La bola sube al tope del poste y se deja caer, una y otra vez'))
+tower = group('s7-tower', 0, 0, [rect('s7-tw', 380, 900, 240, 570, fill=GRAY, r=4), rect('s7-tw-cap', 360, 880, 280, 30, fill=LIGHT, r=6), rect('s7-tw-door', 470, 1340, 60, 130, fill=MID, r=6),
+                                 path('s7-tw-wins', sum((box_cmds(420 + 110 * c, 960 + 140 * r, 50, 80) for c in range(2) for r in range(2)), []), fill=MID, stroke='none', lw=1),
+                                 rect('s7-pole', 494, 520, 12, 362, fill=LIGHT, r=4), rect('s7-bar', 450, 520, 100, 12, fill=LIGHT, r=4), tball],
+              keys=grow_up(T_33, 0.3), pivotX=500, pivotY=1470, motion=motion('prop', 'En 1833 la torre de verdad reemplaza al plano'))
+clk7 = group('s7-clock', 880, 1000, clock('s7-c', 110, [{'t': 0, 'angle': -1.0}, {'t': R(W(109)), 'angle': -1.0}, {'t': R(W(111)) + 0.3, 'angle': 0}],
+                                         'El reloj marca la hora en punto'), keys=pop(R(W(108)), 0.25, 0.4), pivotX=0, pivotY=0, motion=motion('information', 'Aparece un reloj: la hora'))
 ship7 = group('s7-ship', 900, 1470, ship('s7-sh', 0.55))
 sh = {'start': s6, 'end': e6, 'layers': [
-    group('s7-scene', 0, 0, [rect('s7-tw', 380, 900, 240, 570, fill=GRAY, r=4), rect('s7-tw-cap', 360, 880, 280, 30, fill=LIGHT, r=6), rect('s7-tw-door', 470, 1340, 60, 130, fill=MID, r=6),
-                             path('s7-tw-wins', sum((box_cmds(420 + 110 * c, 960 + 140 * r, 50, 80) for c in range(2) for r in range(2)), []), fill=MID, stroke='none', lw=1),
-                             rect('s7-pole', 494, 520, 12, 362, fill=LIGHT, r=4), rect('s7-bar', 450, 520, 100, 12, fill=LIGHT, r=4), tball,
-                             ship7, rect('s7-water', 110, 1470, 980, 60, fill=MID, r=4), waves('s7-wave', 640, 1080, 1470, 10, 70, LIGHT),
-                             *ydig, clk7])],
-    'portrait': {'intent': 'Una torre del puerto con un poste y una bola: arriba se escribe 1818, la bola sube al tope y se deja caer; aparece un reloj en punto y un barco espera en el agua.',
+    group('s7-scene', 0, 0, [blueprint, tower, ship7, rect('s7-water', 110, 1470, 980, 60, fill=MID, r=4), waves('s7-wave', 640, 1080, 1470, 10, 70, LIGHT),
+                             *ydig, *n33, label('s7-gw', 'GREENWICH', 800, 680, 76, R(W(99)), 'Rótulo del lugar: Greenwich', color=LIGHT), clk7])],
+    'portrait': {'intent': 'Arriba se escribe 1818 y aparece el plano de la IDEA de la señal; el año pasa a 1833, la torre de Greenwich reemplaza al plano y su bola sube y cae dos veces; aparece un reloj en punto.',
                  'background_ids': [],
-                 'regions': [region('s7-r', 'prop', ['s7-scene'], *FULL, 'Torre entera con el poste y la bola, el año, el reloj y el barco.')]},
+                 'regions': [region('s7-r', 'prop', ['s7-scene'], *FULL, 'Año, plano o torre entera con el poste y la bola, rótulo GREENWICH, reloj y barco.')]},
     'b3_semantics': {'events': [
-        ev('s7-year', 82, 'state_change', [d['id'] for d in ydig], W(81), s6 + yd_t[-1] + 0.2, 'Sin fecha', 'Año 1818', 'Desde mil ochocientos dieciocho'),
-        ev('s7-raise', 84, 'action', ['s7-ball'], W(84), s6 + T_UP1, 'Bola abajo', 'Bola en el tope del poste', 'Preparar la señal'),
-        ev('s7-fall', 86, 'action', ['s7-ball'], W(86), W(86) + 0.25, 'Bola arriba', 'Bola cayó al pie del poste', 'Se dejaba caer una bola'),
-        ev('s7-hour', 90, 'action', ['s7-clock', 's7-c-min'], W(89), W(92) + 0.3, 'Sin reloj', 'Reloj en punto', 'Para marcar la hora')],
+        ev('s7-year', 86, 'state_change', [d['id'] for d in ydig], W(85), s6 + yd_t[-1] + 0.2, 'Sin fecha', 'Año 1818', 'En mil ochocientos dieciocho'),
+        ev('s7-idea', 89, 'state_change', ['s7-bp', 's7-bp-sk'], W(89), W(91) + 0.25, 'Sin nada', 'Plano con la idea de la bola que cae', 'Se inventó la señal'),
+        ev('s7-1833', 96, 'state_change', [d['id'] for d in ydig[2:]] + [n['id'] for n in n33] + ['s7-tower', 's7-bp'], W(96), W(98) + 0.2, 'Plano y año 1818', 'Torre real y año 1833', 'En mil ochocientos treinta y tres'),
+        ev('s7-gw-ev', 99, 'state_change', ['s7-gw'], W(99), W(99) + 0.25, 'Sin lugar', 'GREENWICH', 'Greenwich'),
+        ev('s7-fall', 102, 'action', ['s7-ball'], W(100), W(102) + 0.25, 'Bola abajo', 'La bola subió y cayó al pie del poste', 'Ya dejaba caer una bola'),
+        ev('s7-daily', 105, 'action', ['s7-ball'], W(105), W(107) + 0.25, 'Bola abajo', 'La bola volvió a subir y a caer', 'Todos los días'),
+        ev('s7-hour', 109, 'action', ['s7-clock', 's7-c-min'], W(108), W(111) + 0.3, 'Sin reloj', 'Reloj en punto', 'Para marcar la hora')],
         'graphics': []}}
 shots.append(sh)
-sfx += [S(TICK4, s6 + t, 0.24) for t in yd_t] + [S(SWISH, W(84), 0.13), S(DROP, W(86) + 0.25, 0.3), S(CLICK, W(89), 0.2), S(TICK, W(92) + 0.3, 0.24)]
+sfx += [S(TICK4, s6 + t, 0.24) for t in yd_t] + [S(CLICK, W(89), 0.22), S(TICK, W(91), 0.2), S(SWISH, W(96), 0.14), S(TICK4, W(98), 0.22), S(CLICK, W(99), 0.2),
+        S(DROP, W(102) + 0.25, 0.3), S(DROP, W(107) + 0.25, 0.26), S(TICK, W(111) + 0.3, 0.24)]
 
 # ===== TOMA 8 · El marinero mira la torre y pone su reloj de bolsillo en hora (b9) =====
 s7, e7 = B[7], B[8]; R = lambda t: rel(s7, t)
-T_R = R(W(95))
+T_R = R(W(114))
 watch_item = [path('s8-chain', [['M', 0, 124], ['Q', 18, 150, 0, 168]], stroke=LIGHT, lw=4), ell('s8-watch', -22, 150, 44, 44, fill=LIGHT, stroke=WHITE, lineWidth=4)]
 sailor = person('s8-p', 760, 1170, coat=WHITE, flip=True, hat='gorra', hand_item=watch_item,
                 arm_keys=[{'t': 0, 'angle': -0.25}, {'t': T_R, 'angle': -0.25}, {'t': T_R + 0.35, 'angle': -1.75}],
                 arm_reason='El marinero levanta su reloj de bolsillo')
-big = group('s8-big', 850, 560, clock('s8-bw', 165, [{'t': 0, 'angle': 1.7}, {'t': R(W(98)), 'angle': 1.7}, {'t': R(W(99)) + 0.4, 'angle': 0}],
+big = group('s8-big', 850, 560, clock('s8-bw', 165, [{'t': 0, 'angle': 1.7}, {'t': R(W(117)), 'angle': 1.7}, {'t': R(W(118)) + 0.4, 'angle': 0}],
                                       'El marinero mueve la aguja de su reloj hasta la hora de la señal') +
             [rect('s8-crown', -16, -200, 32, 34, fill=LIGHT, r=6)],
-            keys=pop(R(W(96)), 0.25, 0.3), pivotX=0, pivotY=0, motion=motion('information', 'Primer plano del reloj de bolsillo'))
+            keys=pop(R(W(115)), 0.25, 0.3), pivotX=0, pivotY=0, motion=motion('information', 'Primer plano del reloj de bolsillo'))
 sh = {'start': s7, 'end': e7, 'layers': [
     group('s8-scene', 0, 0, [rect('s8-tw', 170, 880, 150, 470, fill=GRAY, r=4), rect('s8-tw-cap', 156, 862, 178, 24, fill=LIGHT, r=5),
                              rect('s8-pole', 239, 640, 12, 226, fill=LIGHT, r=3), ell('s8-tball', 214, 806, 62, 62, fill=LIGHT),
                              rect('s8-water', 110, 1340, 980, 50, fill=MID, r=4),
                              path('s8-hull', [['M', 400, 1380], ['L', 1090, 1380], ['L', 1040, 1560], ['L', 450, 1560], ['Z']], fill=GRAY, stroke='none', lw=1),
                              rect('s8-deck', 390, 1372, 700, 14, fill=LIGHT, r=4), sailor, big,
-                             label('s8-lbl', 'EN HORA', 850, 840, 80, R(W(99)), 'Rótulo: el reloj quedó en hora', frame=True)])],
+                             label('s8-lbl', 'EN HORA', 850, 840, 80, R(W(118)), 'Rótulo: el reloj quedó en hora', frame=True)])],
     'portrait': {'intent': 'En la cubierta, el marinero mira la torre de la izquierda, donde ya cayó la bola, levanta su reloj de bolsillo y en el primer plano la aguja queda en hora.',
                  'background_ids': [],
                  'regions': [region('s8-r', 'actor', ['s8-scene'], *FULL, 'Torre con la bola abajo, marinero de cuerpo entero en la cubierta, reloj grande y rótulo.')]},
     'b3_semantics': {'events': [
-        ev('s8-raise', 95, 'action', ['s8-p-arm'], W(95), W(95) + 0.35, 'Reloj colgando', 'Reloj en alto, frente a él', 'Los marineros'),
-        ev('s8-zoom', 96, 'state_change', ['s8-big'], W(96), W(96) + 0.25, 'Sin primer plano', 'Reloj de bolsillo en grande', 'Mirar sus relojes'),
-        ev('s8-set', 98, 'action', ['s8-bw-min'], W(98), W(99) + 0.4, 'Aguja atrasada', 'Aguja en la hora de la señal', 'Ponían sus relojes en hora'),
-        ev('s8-lbl-ev', 99, 'state_change', ['s8-lbl'], W(99), W(99) + 0.25, 'Sin rótulo', 'EN HORA', 'Quedaron en hora')],
+        ev('s8-raise', 114, 'action', ['s8-p-arm'], W(114), W(114) + 0.35, 'Reloj colgando', 'Reloj en alto, frente a él', 'Los marineros'),
+        ev('s8-zoom', 115, 'state_change', ['s8-big'], W(115), W(115) + 0.25, 'Sin primer plano', 'Reloj de bolsillo en grande', 'Mirar sus relojes'),
+        ev('s8-set', 117, 'action', ['s8-bw-min'], W(117), W(118) + 0.4, 'Aguja atrasada', 'Aguja en la hora de la señal', 'Ponían sus relojes en hora'),
+        ev('s8-lbl-ev', 118, 'state_change', ['s8-lbl'], W(118), W(118) + 0.25, 'Sin rótulo', 'EN HORA', 'Quedaron en hora')],
         'graphics': []}}
 shots.append(sh)
-sfx += [S(SWISH, W(95), 0.13), S(CLICK, W(96), 0.22), S(TICK, W(98), 0.2), S(TICK, W(98) + 0.25, 0.2), S(GLASS, W(99) + 0.4, 0.26)]
+sfx += [S(SWISH, W(114), 0.13), S(CLICK, W(115), 0.22), S(TICK, W(117), 0.2), S(TICK, W(117) + 0.25, 0.2), S(GLASS, W(118) + 0.4, 0.26)]
 
 # ===== TOMA 9 · Pantalla dividida: la bola de 1907 y la del puerto de 1818 bajan juntas; 3, 2, 1 (b10) =====
 s8, e8 = B[8], B[9]; R = lambda t: rel(s8, t)
-CT = [R(W(101)), R(W(104)), R(W(107))]
-T_DD0, T_DD1 = R(W(107)) + 0.1, R(W(111)) + 0.3
+CT = [R(W(120)), R(W(124)), R(W(128))]
+T_DD0, T_DD1 = R(W(128)) + 0.1, R(W(133)) + 0.3
 dropk = lambda y0, y1: [{'t': 0, 'y': y0}, {'t': T_DD0, 'y': y0}, {'t': T_DD1, 'y': y1}]
 nums = [group(f's9-n{k}', 600, 600, [text(f's9-n{k}-t', d, -46, -90, size=170, color=WHITE)],
               keys=pop(CT[k], 0.15, 0.5) + ([{'t': CT[k + 1] - 0.01, 'alpha': 1, 'scaleX': 1, 'scaleY': 1}, {'t': CT[k + 1], 'alpha': 0, 'scaleX': 1, 'scaleY': 1}] if k < 2 else
-                                            [{'t': R(W(111)) - 0.01, 'alpha': 1, 'scaleX': 1, 'scaleY': 1}, {'t': R(W(111)), 'alpha': 0, 'scaleX': 1, 'scaleY': 1}]),
+                                            [{'t': R(W(133)) - 0.01, 'alpha': 1, 'scaleX': 1, 'scaleY': 1}, {'t': R(W(133)), 'alpha': 0, 'scaleX': 1, 'scaleY': 1}]),
               motion=motion('information', 'Cuenta regresiva')) for k, d in enumerate('321')]
-eq = group('s9-eq', 600, 600, [rect('s9-eq-a', -60, -36, 120, 22, fill=WHITE, r=8), rect('s9-eq-b', -60, 14, 120, 22, fill=WHITE, r=8)], keys=pop(R(W(111)), 0.2, 0.4),
+eq = group('s9-eq', 600, 600, [rect('s9-eq-a', -60, -36, 120, 22, fill=WHITE, r=8), rect('s9-eq-b', -60, 14, 120, 22, fill=WHITE, r=8)], keys=pop(R(W(133)), 0.2, 0.4),
            motion=motion('information', 'Signo igual: es la misma señal'))
 sh = {'start': s8, 'end': e8, 'layers': [
     group('s9-scene', 0, 0, [
@@ -514,16 +537,16 @@ sh = {'start': s8, 'end': e8, 'layers': [
                  'background_ids': [],
                  'regions': [region('s9-r', 'information', ['s9-scene'], *FULL, 'Las dos mitades enteras con sus mástiles, bolas, años y la cuenta.')]},
     'b3_semantics': {'events': [
-        ev('s9-count', 104, 'state_change', [n['id'] for n in nums], W(101), W(107) + 0.15, 'Sin cuenta', 'Cuenta 3, 2, 1', 'Cuenta regresiva de Año Nuevo'),
-        ev('s9-drop', 109, 'action', ['s9-ballny', 's9-ballport'], s8 + T_DD0, s8 + T_DD1, 'Las dos bolas arriba', 'Las dos bolas abajo, a la par', 'El Año Nuevo se festeja con una señal'),
-        ev('s9-eq-ev', 111, 'state_change', ['s9-eq'], W(111), W(111) + 0.2, 'Sin signo', 'Signo igual entre las dos', 'Es una señal para barcos')],
+        ev('s9-count', 124, 'state_change', [n['id'] for n in nums], W(120), W(128) + 0.15, 'Sin cuenta', 'Cuenta 3, 2, 1', 'Cuenta regresiva de Año Nuevo'),
+        ev('s9-drop', 131, 'action', ['s9-ballny', 's9-ballport'], s8 + T_DD0, s8 + T_DD1, 'Las dos bolas arriba', 'Las dos bolas abajo, a la par', 'El Año Nuevo se festeja con una señal'),
+        ev('s9-eq-ev', 133, 'state_change', ['s9-eq'], W(133), W(133) + 0.2, 'Sin signo', 'Signo igual entre las dos', 'Es una señal para barcos')],
         'graphics': []}}
 shots.append(sh)
 sfx += [S(TICK4, s8 + t, 0.26) for t in CT] + [S(SWISH, s8 + T_DD0, 0.14), S(BELL, s8 + T_DD1, 0.26)]
 
 # ===== TOMA 10 · Cierre: la pantalla de TV se achica hasta un punto y queda un signo de pregunta (b11) =====
 s9, e9 = B[9], B[10]; R = lambda t: rel(s9, t)
-T_K0 = R(W(117)); T_K1 = T_K0 + 0.45
+T_K0 = R(W(137)); T_K1 = T_K0 + 0.45; T_Q = T_K1 + 0.12
 screen = group('s10-screen', 0, 0, [rect('s10-scr', 210, 560, 780, 700, fill=PANEL, stroke=LIGHT, lineWidth=10, r=30),
                                     group('s10-ball', 600, 860, ball('s10-b', 170)), rect('s10-mast', 594, 600, 12, 90, fill=LIGHT, r=4),
                                     group('s10-ship', 600, 1225, ship('s10-sh', 0.42))],
@@ -531,8 +554,8 @@ screen = group('s10-screen', 0, 0, [rect('s10-scr', 210, 560, 780, 700, fill=PAN
                      {'t': T_K1, 'scaleX': 0.03, 'scaleY': 0.03, 'alpha': 1}, {'t': T_K1 + 0.01, 'alpha': 0, 'scaleX': 0.03, 'scaleY': 0.03}],
                pivotX=600, pivotY=910, motion=motion('information', 'La pantalla de TV se apaga: se achica hasta un punto'))
 dot = group('s10-dot', 600, 910, [ell('s10-dot-e', -14, -14, 28, 28, fill=WHITE)], keys=[{'t': 0, 'alpha': 0}, {'t': T_K1, 'alpha': 0}, {'t': T_K1 + 0.01, 'alpha': 1},
-                                                                                          {'t': R(W(119)), 'alpha': 1}, {'t': R(W(119)) + 0.01, 'alpha': 0}])
-T_Q = R(W(119))
+                                                                                          {'t': T_Q, 'alpha': 1}, {'t': T_Q + 0.01, 'alpha': 0}])
+
 q_keys = [{'t': 0, 'alpha': 0, 'scaleX': 0.4, 'scaleY': 0.4}, {'t': T_Q, 'alpha': 0, 'scaleX': 0.4, 'scaleY': 0.4}, {'t': T_Q + 0.01, 'alpha': 1, 'scaleX': 0.4, 'scaleY': 0.4},
           {'t': T_Q + 0.3, 'alpha': 1, 'scaleX': 1.8, 'scaleY': 1.8}]
 tq = T_Q + 0.3
@@ -541,17 +564,17 @@ while tq < R(e9) - 0.7:
     tq += 0.6
 qmark = group('s10-q', 600, 900, qmark_kids('s10-qk'), keys=q_keys, motion=motion('information', 'Un signo de pregunta parpadea: la pregunta al espectador'))
 sh = {'start': s9, 'end': e9, 'layers': [
-    group('s10-scene', 0, 0, [label('s10-ask', '¿SABÍAS?', 600, 380, 100, R(W(114)), 'La pregunta al espectador', frame=True), screen, dot, qmark])],
+    group('s10-scene', 0, 0, [label('s10-ask', '¿SABÍAS?', 600, 380, 100, R(W(136)), 'La pregunta al espectador', frame=True), screen, dot, qmark])],
     'portrait': {'intent': 'Arriba ¿SABÍAS?; una pantallita con la bola y el barco se apaga como una TV vieja hasta un punto, y en su lugar parpadea un gran signo de pregunta.',
                  'background_ids': [],
                  'regions': [region('s10-r', 'information', ['s10-scene'], *FULL, 'Rótulo, pantalla entera con la bola y el barco, y el signo de pregunta.')]},
     'b3_semantics': {'events': [
-        ev('s10-ask-ev', 114, 'state_change', ['s10-ask'], W(114), W(114) + 0.25, 'Sin pregunta', '¿SABÍAS?', 'Preguntarle al espectador'),
-        ev('s10-off', 117, 'state_change', ['s10-screen', 's10-dot'], W(117), s9 + T_K1 + 0.01, 'Pantalla con la bola y el barco', 'Un punto de luz', 'Apagar la tele: fin de la historia'),
-        ev('s10-q-ev', 119, 'state_change', ['s10-q'], W(119), DUR - 0.05, 'Punto de luz', 'Signo de pregunta que parpadea', '¿Sabías de dónde salía esa bola?')],
+        ev('s10-ask-ev', 136, 'state_change', ['s10-ask'], W(136), W(136) + 0.25, 'Sin pregunta', '¿SABÍAS?', 'Preguntarle al espectador'),
+        ev('s10-off', 137, 'state_change', ['s10-screen', 's10-dot'], W(137), s9 + T_K1 + 0.01, 'Pantalla con la bola y el barco', 'Un punto de luz', 'Apagar la tele: fin de la historia'),
+        ev('s10-q-ev', 137, 'state_change', ['s10-q'], s9 + T_Q, DUR - 0.05, 'Punto de luz', 'Signo de pregunta que parpadea', '¿Lo sabías?')],
         'graphics': []}}
 shots.append(sh)
-sfx += [S(TICK4, W(114), 0.26), S(SWISH, W(117), 0.15), S(CLICK, s9 + T_K1, 0.22), S(TICK4, W(119), 0.3)]
+sfx += [S(TICK4, W(136), 0.26), S(SWISH, W(137), 0.15), S(CLICK, s9 + T_K1, 0.22), S(TICK4, s9 + T_Q, 0.3)]
 def tidy(layers, span):
     """Ajusta claves a [0, duración de la toma] y estrictamente crecientes (si dos coinciden, gana la última)."""
     for l in layers:
