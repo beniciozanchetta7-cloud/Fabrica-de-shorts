@@ -1,0 +1,289 @@
+{
+ "video": "v1-B3",
+ "fecha": "2026-12-26",
+ "estilo": "B3",
+ "estado": "listo_para_render",
+ "titulo": "La bola de Año Nuevo se inspiró en un truco para barcos",
+ "por_que_estilo": "Asignado por el orquestador (contexto.json: v1 → B3, idea-2). Encaja: es una historia con giro que se arma en paneles de TV retro con objetos claros (edificio con mástil y bola, fuegos, taller, balanza, torre del puerto, barco, reloj de bolsillo) en blanco y grises sobre la pantalla oscura; la pantalla dividida une las dos bolas y el cierre apaga la tele.",
+ "formato": {
+  "ratio": "9:16",
+  "salida": [
+   1080,
+   1920
+  ],
+  "plano_diseno": [
+   1280,
+   2275.56
+  ],
+  "fps_proyecto": 30,
+  "fps_entrega": 24,
+  "duracion_s": 48.264,
+  "fin_voz_s": 47.065,
+  "lead": 0.3,
+  "tail": 1.2,
+  "gramatica_visual": "sin cambios respecto de plantillas/B3-build_project.py y del B3 aprobado runs/2026-12-24/v1-B3: misma paleta, tipografía, zona segura (x 77-1126, y 182-1680; regiones x 90-1120, y 190-1670), subtítulos de una línea (máx. 24 caracteres), acabado TV intensidad 0.45, safe_area, tidy/snap_alpha, mismo ambiente sintetizado"
+ },
+ "duracion_control": "Tope pedido < 58 s: voz 46,77 s + 0,3 + 1,2 = 48,26 s. Entró sin recortar: no se sacó «¿Y la idea?» y guion.json/narracion.txt quedaron como estaban.",
+ "escenas": [
+  {
+   "toma": 1,
+   "beat": "b1",
+   "inicio": 0,
+   "fin": 5.95,
+   "accion": "Desde el cuadro 0: edificio con mástil y la bola iluminada; la bola baja, aparecen AÑO NUEVO y NUEVA YORK y un recuadro con un barco que se mece.",
+   "eventos_b3": [
+    "s1-drop",
+    "s1-title-ev",
+    "s1-ny-ev",
+    "s1-inset-ev"
+   ],
+   "conectores": []
+  },
+  {
+   "toma": 2,
+   "beat": "b2+b3",
+   "inicio": 5.95,
+   "fin": 13.996,
+   "accion": "Rótulo 1905; el dueño con galera señala su edificio nuevo, aparece su DIARIO en la mano; estallan tres fuegos sobre la azotea, se apagan uno a uno y él se rasca la cabeza (mano en la cabeza, con signo de duda: el gesto es duda, no festejo).",
+   "eventos_b3": [
+    "s2-year-ev",
+    "s2-point",
+    "s2-paper-ev",
+    "s2-fire",
+    "s2-out",
+    "s2-scratch"
+   ],
+   "conectores": []
+  },
+  {
+   "toma": 3,
+   "beat": "b4",
+   "inicio": 13.996,
+   "fin": 20.613,
+   "accion": "Taller: se arranca la hoja 31 DIC 1907 del calendario y queda 1 ENE 1908; el herrero arma la bola a martillazos (aro, varillas verticales, horizontales, tablas) con el martillo tocando el aro; rótulos HIERRO y MADERA.",
+   "eventos_b3": [
+    "s3-cal-ev",
+    "s3-hit",
+    "s3-build",
+    "s3-iron-ev",
+    "s3-wood-ev"
+   ],
+   "conectores": []
+  },
+  {
+   "toma": 4,
+   "beat": "b5",
+   "inicio": 20.613,
+   "fin": 26.651,
+   "accion": "Diagrama: la persona señala la bola; la regla crece y marca 1,5 M; la aguja de la balanza sube y aparece +300 KG; las lamparitas se encienden de a una y aparece 100.",
+   "eventos_b3": [
+    "s4-point-ev",
+    "s4-size",
+    "s4-weigh",
+    "s4-lamps"
+   ],
+   "conectores": []
+  },
+  {
+   "toma": 5,
+   "beat": "b6",
+   "inicio": 26.651,
+   "fin": 29.611,
+   "accion": "De noche: el reloj llega a las doce y la bola iluminada baja por el mástil hasta la azotea.",
+   "eventos_b3": [
+    "s5-midnight",
+    "s5-drop"
+   ],
+   "conectores": []
+  },
+  {
+   "toma": 6,
+   "beat": "b7",
+   "inicio": 29.611,
+   "fin": 32.792,
+   "accion": "La bola de Año Nuevo y un gran signo de pregunta (¿y la idea?); entra un barco de vela al puerto y aparece PUERTO.",
+   "eventos_b3": [
+    "s6-q-ev",
+    "s6-ship-ev",
+    "s6-port-ev"
+   ],
+   "conectores": []
+  },
+  {
+   "toma": 7,
+   "beat": "b8",
+   "inicio": 32.792,
+   "fin": 37.982,
+   "accion": "Torre del puerto: aparece 1818 dígito a dígito; la bola sube al tope del poste y se deja caer; aparece un reloj que llega a la hora en punto.",
+   "eventos_b3": [
+    "s7-year",
+    "s7-raise",
+    "s7-fall",
+    "s7-hour"
+   ],
+   "conectores": []
+  },
+  {
+   "toma": 8,
+   "beat": "b9",
+   "inicio": 37.982,
+   "fin": 41.442,
+   "accion": "En la cubierta el marinero mira la torre (bola ya abajo), levanta su reloj de bolsillo; primer plano del reloj cuya aguja queda en hora; rótulo EN HORA.",
+   "eventos_b3": [
+    "s8-raise",
+    "s8-zoom",
+    "s8-set",
+    "s8-lbl-ev"
+   ],
+   "conectores": []
+  },
+  {
+   "toma": 9,
+   "beat": "b10",
+   "inicio": 41.442,
+   "fin": 44.983,
+   "accion": "Pantalla dividida 1907 / 1818: cuenta 3, 2, 1 en un círculo, las dos bolas bajan a la par y aparece un signo igual.",
+   "eventos_b3": [
+    "s9-count",
+    "s9-drop",
+    "s9-eq-ev"
+   ],
+   "conectores": []
+  },
+  {
+   "toma": 10,
+   "beat": "b11",
+   "inicio": 44.983,
+   "fin": 48.264,
+   "accion": "Rótulo ¿SABÍAS?; la pantallita con la bola y el barco se apaga como una TV vieja hasta un punto y queda un signo de pregunta que parpadea.",
+   "eventos_b3": [
+    "s10-ask-ev",
+    "s10-off",
+    "s10-q-ev"
+   ],
+   "conectores": []
+  }
+ ],
+ "lecciones_aplicadas": [
+  "Arranque: el edificio, el mástil y la bola iluminada se ven desde el cuadro 0 y la bola empieza a bajar con \"baja\" (0,86 s).",
+  "Rótulos más grandes que en el B3 del 24/12: 80-120 unidades (AÑO NUEVO 112, 1905 120, 1818 140, ¿SABÍAS? 100, DIARIO 60 dentro del diario).",
+  "Gestos: el único gesto de mano en la cabeza es \"rascarse la cabeza\" (duda) cuando se apagan los fuegos, con signo de pregunta; no hay manos en la boca ni brazos en alto que parezcan festejo.",
+  "Contactos: el martillo toca el aro en cada golpe; el diario y el reloj de bolsillo están en la mano; las bolas van por su mástil/poste."
+ ],
+ "prechequeos": [
+  "tools/huecos-b3.mjs: sin huecos > 2,3 s",
+  "tools/conectores.mjs: sin conectores en este video",
+  "loadProject de la skill OK (audio, subtítulos, ambiente)",
+  "checkBStylePortraitPaint de la skill sobre project.json (con acabado TV), por tandas de tomas en paralelo con nice -n 10 (diagnóstico, NO reemplaza validate): ver prechequeo_detalle"
+ ],
+ "prechequeo_detalle": [
+  {
+   "ok": true,
+   "idx": [
+    0,
+    5,
+    9
+   ],
+   "planos": [
+    "shot-0",
+    "shot-1",
+    "shot-2"
+   ],
+   "segundos": 1022,
+   "nota": "versión final de esas tomas"
+  },
+  {
+   "ok": true,
+   "idx": [
+    1,
+    2
+   ],
+   "planos": [
+    "shot-0",
+    "shot-1"
+   ],
+   "segundos": 976,
+   "nota": "versión final"
+  },
+  {
+   "ok": true,
+   "idx": [
+    6
+   ],
+   "planos": [
+    "shot-0"
+   ],
+   "segundos": 424,
+   "nota": "tras corregir el pivote del reloj (falla previa: s7-c-face sin tinta al aparecer)"
+  },
+  {
+   "ok": true,
+   "idx": [
+    7
+   ],
+   "planos": [
+    "shot-0"
+   ],
+   "segundos": 243,
+   "nota": "tras corregir el pivote del reloj (falla previa: s8-bw-face sin tinta al aparecer)"
+  },
+  {
+   "ok": true,
+   "idx": [
+    4
+   ],
+   "planos": [
+    "shot-0"
+   ],
+   "segundos": 123,
+   "nota": "versión final"
+  },
+  {
+   "ok": true,
+   "idx": [
+    8
+   ],
+   "planos": [
+    "shot-0"
+   ],
+   "segundos": 384,
+   "nota": "versión final"
+  },
+  {
+   "ok": true,
+   "idx": [
+    3
+   ],
+   "planos": [
+    "shot-0"
+   ],
+   "segundos": 1378,
+   "nota": "tras oscurecer las lamparitas apagadas (falla previa: s4-b-l0 tapada en toda la toma)"
+  }
+ ],
+ "musica": {
+  "verdict": "user_waived",
+  "user_override": {
+   "kind": "explicit_user_instruction",
+   "instruction": "no le agregues musica, despues la pongo yo por separado",
+   "evidence": {
+    "file": "docs/evidencia/usuario-sin-musica.md",
+    "sha256": "6d89135333294aa97e21c9dfb1ba2c2e541a5c072036ac53d276c6eeb9bea3a6"
+   }
+  }
+ },
+ "creditos": {
+  "voz": "Eric (elevenlabs, eleven_multilingual_v2, voice_id cjVigY5qzO86Huf0OWal) — cupo gratis, generada con tools/voz.py",
+  "efectos": "Kenney Interface Sounds (CC0), Kenney Impact Sounds (campana, CC0), Kenney RPG Audio (hoja, CC0) y artisticdude Swishes (CC0), exportados con audio-library.mjs de la skill; ver sfx/biblioteca/CREDITS.md",
+  "ambiente": "tono sintetizado por el proyecto (director/sintetizar_ambiente.py), sin licencia de terceros",
+  "imagenes": "ninguna generada: todo dibujado con formas del motor B3"
+ },
+ "notas": [
+  "Sin nombre ni logo de diario (marca): el cartel del diario dice solo DIARIO.",
+  "La estática de TV del beat b7 no se usó como transición (no cuenta como acción en B3): el cambio lo hacen el signo de pregunta y el barco que entra al puerto.",
+  "b2 y b3 comparten toma (los fuegos que estallan son los mismos que se apagan) para quedar en 10 tomas.",
+  "No se dice por qué terminaron los fuegos ni la hora exacta de la señal del puerto (la fuente no lo dice): el reloj solo muestra la hora en punto.",
+  "Los rótulos de texto llevan subrayado o marco dibujado porque el planificador B3 no cuenta el texto como movimiento principal."
+ ],
+ "proyecto_sha256": "1f33f1ff7b718d6d1e2f0f567c5d1c8ae311027dfd679e6bbf5748cfb69781b3"
+}

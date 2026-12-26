@@ -1,0 +1,605 @@
+{
+  "words": [
+    {
+      "word": "La",
+      "start": 0.0,
+      "end": 0.151
+    },
+    {
+      "word": "bola",
+      "start": 0.186,
+      "end": 0.383
+    },
+    {
+      "word": "que",
+      "start": 0.43,
+      "end": 0.522
+    },
+    {
+      "word": "baja",
+      "start": 0.557,
+      "end": 0.894
+    },
+    {
+      "word": "cada",
+      "start": 0.952,
+      "end": 1.207
+    },
+    {
+      "word": "Año",
+      "start": 1.242,
+      "end": 1.451
+    },
+    {
+      "word": "Nuevo",
+      "start": 1.486,
+      "end": 1.869
+    },
+    {
+      "word": "en",
+      "start": 1.939,
+      "end": 2.09
+    },
+    {
+      "word": "Nueva",
+      "start": 2.125,
+      "end": 2.357
+    },
+    {
+      "word": "York",
+      "start": 2.415,
+      "end": 2.659
+    },
+    {
+      "word": "se",
+      "start": 3.042,
+      "end": 3.181
+    },
+    {
+      "word": "inspiró",
+      "start": 3.228,
+      "end": 3.727
+    },
+    {
+      "word": "en",
+      "start": 3.82,
+      "end": 3.913
+    },
+    {
+      "word": "un",
+      "start": 3.994,
+      "end": 4.052
+    },
+    {
+      "word": "truco",
+      "start": 4.122,
+      "end": 4.412
+    },
+    {
+      "word": "para",
+      "start": 4.458,
+      "end": 4.621
+    },
+    {
+      "word": "barcos.",
+      "start": 4.656,
+      "end": 5.259
+    },
+    {
+      "word": "Para",
+      "start": 5.77,
+      "end": 5.956
+    },
+    {
+      "word": "festejar",
+      "start": 6.002,
+      "end": 6.385
+    },
+    {
+      "word": "su",
+      "start": 6.444,
+      "end": 6.525
+    },
+    {
+      "word": "edificio",
+      "start": 6.548,
+      "end": 7.036
+    },
+    {
+      "word": "nuevo,",
+      "start": 7.082,
+      "end": 7.628
+    },
+    {
+      "word": "el",
+      "start": 8.011,
+      "end": 8.127
+    },
+    {
+      "word": "dueño",
+      "start": 8.173,
+      "end": 8.452
+    },
+    {
+      "word": "de",
+      "start": 8.487,
+      "end": 8.545
+    },
+    {
+      "word": "un",
+      "start": 8.615,
+      "end": 8.696
+    },
+    {
+      "word": "diario",
+      "start": 8.742,
+      "end": 9.079
+    },
+    {
+      "word": "lanzó",
+      "start": 9.125,
+      "end": 9.369
+    },
+    {
+      "word": "fuegos",
+      "start": 9.427,
+      "end": 9.729
+    },
+    {
+      "word": "artificiales",
+      "start": 9.787,
+      "end": 10.437
+    },
+    {
+      "word": "desde",
+      "start": 10.472,
+      "end": 10.704
+    },
+    {
+      "word": "ahí.",
+      "start": 10.739,
+      "end": 11.169
+    },
+    {
+      "word": "Pero",
+      "start": 11.61,
+      "end": 11.831
+    },
+    {
+      "word": "los",
+      "start": 11.877,
+      "end": 12.005
+    },
+    {
+      "word": "fuegos",
+      "start": 12.063,
+      "end": 12.411
+    },
+    {
+      "word": "duraron",
+      "start": 12.458,
+      "end": 12.817
+    },
+    {
+      "word": "poco.",
+      "start": 12.887,
+      "end": 13.433
+    },
+    {
+      "word": "Y",
+      "start": 13.816,
+      "end": 13.897
+    },
+    {
+      "word": "para",
+      "start": 13.99,
+      "end": 14.153
+    },
+    {
+      "word": "recibir",
+      "start": 14.234,
+      "end": 14.629
+    },
+    {
+      "word": "mil",
+      "start": 14.71,
+      "end": 14.93
+    },
+    {
+      "word": "novecientos",
+      "start": 14.988,
+      "end": 15.662
+    },
+    {
+      "word": "ocho,",
+      "start": 15.836,
+      "end": 16.451
+    },
+    {
+      "word": "probó",
+      "start": 16.776,
+      "end": 17.113
+    },
+    {
+      "word": "algo",
+      "start": 17.171,
+      "end": 17.38
+    },
+    {
+      "word": "raro:",
+      "start": 17.461,
+      "end": 18.1
+    },
+    {
+      "word": "una",
+      "start": 18.274,
+      "end": 18.436
+    },
+    {
+      "word": "bola",
+      "start": 18.483,
+      "end": 18.68
+    },
+    {
+      "word": "de",
+      "start": 18.727,
+      "end": 18.808
+    },
+    {
+      "word": "hierro",
+      "start": 18.854,
+      "end": 19.156
+    },
+    {
+      "word": "y",
+      "start": 19.191,
+      "end": 19.214
+    },
+    {
+      "word": "madera.",
+      "start": 19.261,
+      "end": 19.83
+    },
+    {
+      "word": "Medía",
+      "start": 20.433,
+      "end": 20.689
+    },
+    {
+      "word": "un",
+      "start": 20.735,
+      "end": 20.782
+    },
+    {
+      "word": "metro",
+      "start": 20.816,
+      "end": 21.06
+    },
+    {
+      "word": "y",
+      "start": 21.084,
+      "end": 21.107
+    },
+    {
+      "word": "medio,",
+      "start": 21.153,
+      "end": 21.768
+    },
+    {
+      "word": "pesaba",
+      "start": 21.977,
+      "end": 22.326
+    },
+    {
+      "word": "más",
+      "start": 22.372,
+      "end": 22.535
+    },
+    {
+      "word": "de",
+      "start": 22.558,
+      "end": 22.604
+    },
+    {
+      "word": "trescientos",
+      "start": 22.662,
+      "end": 23.231
+    },
+    {
+      "word": "kilos",
+      "start": 23.301,
+      "end": 23.754
+    },
+    {
+      "word": "y",
+      "start": 24.137,
+      "end": 24.218
+    },
+    {
+      "word": "tenía",
+      "start": 24.311,
+      "end": 24.59
+    },
+    {
+      "word": "cien",
+      "start": 24.636,
+      "end": 24.834
+    },
+    {
+      "word": "lamparitas.",
+      "start": 24.892,
+      "end": 25.774
+    },
+    {
+      "word": "A",
+      "start": 26.471,
+      "end": 26.529
+    },
+    {
+      "word": "la",
+      "start": 26.598,
+      "end": 26.656
+    },
+    {
+      "word": "medianoche,",
+      "start": 26.703,
+      "end": 27.643
+    },
+    {
+      "word": "bajó",
+      "start": 27.817,
+      "end": 28.049
+    },
+    {
+      "word": "por",
+      "start": 28.096,
+      "end": 28.224
+    },
+    {
+      "word": "un",
+      "start": 28.282,
+      "end": 28.34
+    },
+    {
+      "word": "mástil.",
+      "start": 28.375,
+      "end": 28.99
+    },
+    {
+      "word": "¿Y",
+      "start": 29.431,
+      "end": 29.605
+    },
+    {
+      "word": "la",
+      "start": 29.686,
+      "end": 29.733
+    },
+    {
+      "word": "idea?",
+      "start": 29.768,
+      "end": 30.325
+    },
+    {
+      "word": "Venía",
+      "start": 30.929,
+      "end": 31.242
+    },
+    {
+      "word": "de",
+      "start": 31.289,
+      "end": 31.347
+    },
+    {
+      "word": "los",
+      "start": 31.382,
+      "end": 31.498
+    },
+    {
+      "word": "puertos.",
+      "start": 31.556,
+      "end": 32.229
+    },
+    {
+      "word": "Desde",
+      "start": 32.612,
+      "end": 32.879
+    },
+    {
+      "word": "mil",
+      "start": 32.926,
+      "end": 33.088
+    },
+    {
+      "word": "ochocientos",
+      "start": 33.158,
+      "end": 33.831
+    },
+    {
+      "word": "dieciocho,",
+      "start": 33.878,
+      "end": 34.748
+    },
+    {
+      "word": "se",
+      "start": 34.923,
+      "end": 35.05
+    },
+    {
+      "word": "dejaba",
+      "start": 35.097,
+      "end": 35.41
+    },
+    {
+      "word": "caer",
+      "start": 35.457,
+      "end": 35.817
+    },
+    {
+      "word": "una",
+      "start": 35.875,
+      "end": 36.026
+    },
+    {
+      "word": "bola",
+      "start": 36.072,
+      "end": 36.362
+    },
+    {
+      "word": "para",
+      "start": 36.409,
+      "end": 36.571
+    },
+    {
+      "word": "marcar",
+      "start": 36.618,
+      "end": 36.931
+    },
+    {
+      "word": "la",
+      "start": 36.989,
+      "end": 37.059
+    },
+    {
+      "word": "hora.",
+      "start": 37.105,
+      "end": 37.523
+    },
+    {
+      "word": "Así,",
+      "start": 37.802,
+      "end": 38.115
+    },
+    {
+      "word": "los",
+      "start": 38.139,
+      "end": 38.278
+    },
+    {
+      "word": "marineros",
+      "start": 38.336,
+      "end": 38.8
+    },
+    {
+      "word": "ponían",
+      "start": 38.847,
+      "end": 39.207
+    },
+    {
+      "word": "sus",
+      "start": 39.253,
+      "end": 39.474
+    },
+    {
+      "word": "relojes",
+      "start": 39.59,
+      "end": 40.077
+    },
+    {
+      "word": "en",
+      "start": 40.135,
+      "end": 40.205
+    },
+    {
+      "word": "hora.",
+      "start": 40.252,
+      "end": 40.658
+    },
+    {
+      "word": "O",
+      "start": 41.262,
+      "end": 41.331
+    },
+    {
+      "word": "sea",
+      "start": 41.424,
+      "end": 41.517
+    },
+    {
+      "word": "que",
+      "start": 41.563,
+      "end": 41.645
+    },
+    {
+      "word": "el",
+      "start": 41.68,
+      "end": 41.749
+    },
+    {
+      "word": "Año",
+      "start": 41.807,
+      "end": 42.005
+    },
+    {
+      "word": "Nuevo",
+      "start": 42.051,
+      "end": 42.341
+    },
+    {
+      "word": "se",
+      "start": 42.388,
+      "end": 42.457
+    },
+    {
+      "word": "festeja",
+      "start": 42.504,
+      "end": 43.003
+    },
+    {
+      "word": "con",
+      "start": 43.073,
+      "end": 43.212
+    },
+    {
+      "word": "una",
+      "start": 43.293,
+      "end": 43.421
+    },
+    {
+      "word": "señal",
+      "start": 43.468,
+      "end": 43.735
+    },
+    {
+      "word": "para",
+      "start": 43.793,
+      "end": 43.944
+    },
+    {
+      "word": "barcos.",
+      "start": 43.978,
+      "end": 44.559
+    },
+    {
+      "word": "¿Sabías",
+      "start": 44.803,
+      "end": 45.255
+    },
+    {
+      "word": "de",
+      "start": 45.29,
+      "end": 45.36
+    },
+    {
+      "word": "dónde",
+      "start": 45.383,
+      "end": 45.592
+    },
+    {
+      "word": "salía",
+      "start": 45.627,
+      "end": 45.917
+    },
+    {
+      "word": "esa",
+      "start": 45.952,
+      "end": 46.115
+    },
+    {
+      "word": "bola?",
+      "start": 46.149,
+      "end": 46.765
+    }
+  ],
+  "method": "elevenlabs with-timestamps (alineación por caracteres)"
+}
