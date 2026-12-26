@@ -1,0 +1,33 @@
+{
+  "veredicto": "NO",
+  "bloqueantes": [
+    "Dato exagerado (voz 32,9–38,1 s y rótulo «1818»): la voz dice «Desde mil ochocientos dieciocho, se dejaba caer una bola para marcar la hora» y el dibujo muestra una bola cayendo en una torre de puerto con el rótulo 1818. La fuente (Smithsonian, releída hoy) dice otra cosa: en 1818 Robert Wauchope «developed a visible signal», o sea que en 1818 se ideó la señal. La primera bola que la nota ubica funcionando es la de Greenwich, en 1833. El video presenta como hecho algo que en 1818 todavía no pasaba. Arreglo posible: «En mil ochocientos dieciocho se inventó una señal: una bola que caía para marcar la hora» (o «desde principios del 1800»), y ajustar el rótulo.",
+    "Premisa sobreafirmada (título, gancho 0–6 s y cierre 41,6–45,1 s): la fuente solo dice que el dueño del diario «may have found inspiration» (tal vez se inspiró) en la bola del edificio Western Union, que bajaba todos los días al mediodía. El título y la voz dicen «se inspiró» como hecho, y el cierre va todavía más lejos: «O sea que el Año Nuevo se festeja con una señal para barcos». En guion.json la verificación dice que el gancho fue «suavizado», pero así sigue afirmando más que la fuente. Arreglo posible: «se habría inspirado» o «probablemente se inspiró» en el título y en el gancho, y un cierre que no lo dé por seguro (por ejemplo «...se festeja con una idea que nació para los barcos»)."
+  ],
+  "menores": [
+    "«Pero los fuegos duraron poco» (11,9–14,1 s): la fuente dice que los fuegos siguieron dos años más. El dibujo muestra fuegos que se apagan en una sola noche y un signo de pregunta, y eso puede hacer pensar que fue un show corto de una noche. No llega a contradecir, porque «duraron poco» es ambiguo, pero sería más claro mostrar los años pasando (1905 → 1907).",
+    "El guion pedía estática de TV y cambio de canal en «¿Y la idea?» (b7, ~29,7 s). En el video hay un corte limpio sin estática. La ausencia no molesta, pero el estilo de TV retro casi no se nota en todo el video (el tratamiento CRT está activado al 0,45 y no se ve en los cuadros sueltos).",
+    "Comparado con la referencia B3 vertical aprobada, los dibujos son más chicos y quedan en la mitad de arriba, con mucho espacio negro vacío. La referencia llena más el cuadro y tiene subtítulos un poco más gruesos. El estilo sigue siendo coherente: fondo oscuro, figuras blancas y grises, cabezas redondas sin cara.",
+    "Muchas frases de subtítulo duran menos de 0,7 s («LA BOLA», «UNA BOLA», «O SEA QUE», «DESDE MIL»). Se leen, pero pasan muy rápido en el teléfono.",
+    "En la pantalla dividida (41,5–44,5 s) la cuenta 3-2-1 queda en «1» durante más de un segundo antes del «=». No confunde."
+  ],
+  "no_verificado": [
+    "No pude ver el video a velocidad 1x ni escucharlo: la revisión se hizo con cuadros sueltos (hojas cada 0,5 s y tramos a 4–10 cuadros por segundo). No pude juzgar la suavidad del movimiento, la voz, la pronunciación ni si los efectos de sonido caen a tiempo.",
+    "No escuché el audio. Que no haya música lo saqué de project.json (sin pista de música; hay 60 efectos y un tono de ambiente sintetizado a ganancia 0,03), no de oírlo.",
+    "Que los subtítulos vayan sincronizados con la voz lo deduje de preview.srt y de los cuadros, no escuchando.",
+    "No revisé cómo se ve en un teléfono real ni si la interfaz de cada plataforma tapa algo.",
+    "No hice la revisión evento por evento de b3_semantics que pide la skill con clips continuos."
+  ],
+  "chequeos_hechos": [
+    "ffprobe: 48,27 s (menos de 60), 1080x1920, 24 fps, 1158 cuadros, h264 + AAC estéreo 48 kHz.",
+    "blackdetect: sin cuadros negros. El último cuadro (48,2 s) está completo: el «¿SABÍAS?» y el signo de pregunta se ven enteros.",
+    "Audio: pico -1,9 dB (astats/volumedetect) y flat factor 0, sin recorte. Según render.json, -14 LUFS.",
+    "Hojas de cuadros cada 0,5 s de todo el video (qa/hoja-0..3.jpg), más tramos finos: caída de la bola de 1818 (qa/caida-1818.jpg), marinero (qa/marinero.jpg), corte al puerto (qa/corte-puerto.jpg), cuadro a tamaño medio (qa/cuadro-20s.jpg) y último cuadro (qa/ultimo-cuadro.jpg).",
+    "Comparé cada frase de la voz con su dibujo: cada una tiene uno que la acompaña (edificio con bola, dueño con galera y diario, fuegos, herrero armando la bola, 1,5 m / +300 kg / 100 lamparitas, bajada a medianoche con reloj, puerto y barco, torre 1818 con bola que sube y cae, marinero que ajusta el reloj «EN HORA», pantalla dividida 1907/1818 con 3-2-1 y «=», final con «?»). No encontré un dibujo que contradiga a la voz; el problema está en lo que dicen la voz y el rótulo de 1818.",
+    "Revisé los 41 subtítulos de preview.srt: ortografía y tildes correctas (INSPIRÓ, DUEÑO, LANZÓ, AHÍ, PROBÓ, MEDÍA, TENÍA, BAJÓ, MÁSTIL, VENÍA, PONÍAN, SEÑAL, ¿SABÍAS DE DÓNDE SALÍA...?). En los cuadros quedan dentro de los márgenes y no se cortan.",
+    "Volví a abrir hoy la fuente de Smithsonian y comparé: los fuegos de 1904→1905, que «only lasted two more years»; la bola de hierro y madera de 700 lb (318 kg, así que «más de 300 kg» está bien), 5 pies (1,52 m) y 100 lamparitas; la bajada a la medianoche del 31/12/1907. Todo eso está bien. Los datos de 1818 y de la inspiración quedaron mal, como explico en bloqueantes.",
+    "Comparé con la referencia vendor/skill/assets/b3/portrait-approved-2026-11-13.mp4 (hoja qa/referencia-b3.jpg): misma paleta oscura y blanca/gris, figuras simples y subtítulos en mayúsculas.",
+    "Leí SKILL.md, b3-television.md, b3-semantic-motion.md y b1-b2-b3-native-portrait.md (sin modificar nada en vendor/skill)."
+  ],
+  "resumen_para_el_usuario": "El video está bien hecho técnicamente: dura 48 s, es vertical, no tiene cuadros negros, los subtítulos están bien escritos y cada frase tiene su dibujo. Pero tiene dos datos que dicen más que la fuente: en 1818 solo se inventó la señal de la bola (no se 'dejaba caer' desde entonces), y la fuente dice que la bola de Año Nuevo 'tal vez' se inspiró en una bola del puerto, no que seguro se inspiró. Hay que regrabar esas frases y cambiar el título a algo como 'se habría inspirado' antes de publicar."
+}
