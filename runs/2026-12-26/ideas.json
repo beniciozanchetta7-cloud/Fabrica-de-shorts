@@ -1,0 +1,105 @@
+{
+  "fecha": "2026-12-26",
+  "fuentes_consultadas": [
+    {"url": "https://ads.tiktok.com/business/creativecenter/inspiration/popular/hashtag/pc/es?countryCode=AR&period=7", "consultado": "2026-12-26", "hallazgo": "Igual que los días anteriores: sin login solo muestra el menú. No hay hashtags ni métricas. Tendencia: sin dato."},
+    {"url": "https://gutenberg.org/cache/epub/7256/pg7256-images.html", "consultado": "2026-12-26", "hallazgo": "Verificado (idea nueva, texto original de dominio público): Della tiene 1,87 dólares, vende su pelo por 20 dólares y compra una cadena de platino para el reloj de Jim; Jim vendió el reloj para comprarle unas peinetas. El último párrafo dice que los Reyes Magos 'inventaron el arte de hacer regalos de Navidad' y que esos dos 'tontos' son los más sabios: los verdaderos magos."},
+    {"url": "https://en.wikipedia.org/wiki/The_Gift_of_the_Magi", "consultado": "2026-12-26", "hallazgo": "Solo en el resultado de búsqueda (no se abrió): se publicó en un diario el 10/12/1905 y en el libro 'The Four Million' en 1906. Britannica no se pudo abrir (fetch bloqueado)."},
+    {"url": "https://www.smithsonianmag.com/smart-news/the-first-ever-times-square-ball-drop-was-held-atop-the-new-york-times-headquarters-on-this-day-in-1907-starting-a-cherished-tradition-180985753/", "consultado": "2026-12-26", "hallazgo": "Verificado (idea nueva): de 1904 a 1905 se festejó con fuegos artificiales desde el edificio; duraron solo dos años más y en 1907 se cambiaron por una bola de hierro y madera de 5 pies (unos 1,5 m), 700 libras (unos 320 kg) y 100 lamparitas. La idea venía de las 'bolas del tiempo' (1818) que se dejaban caer para que los barcos pusieran en hora los relojes. El artículo NO dice que los fuegos se hayan prohibido."},
+    {"url": "https://www.npr.org/2024/12/31/nx-s1-5235245/new-years-eve-ball-drop-times-square", "consultado": "2026-12-26", "hallazgo": "Solo en el resultado de búsqueda (no se abrió): explica el origen de la bola del 31 de diciembre. Otros resultados no coinciden en la fecha del cambio de bola (1920 o 1940): no usar ese dato."},
+    {"url": "https://newtonproject.ox.ac.uk/his-life-and-work-at-a-glance", "consultado": "2026-12-26", "hallazgo": "Reverificado (idea sobrante): nació en Woolsthorpe el 25/12/1642 según el calendario juliano que usaba Gran Bretaña; en el gregoriano era el 4/1/1643 (diez días adelante)."},
+    {"url": "https://earthsky.org/human-world/this-date-in-science-isaac-newtons-birthday", "consultado": "2026-12-25", "hallazgo": "Verificado ayer, no reconsultado: confirma las dos fechas."},
+    {"url": "https://www.arts.gov/stories/blog/2020/ten-things-know-about-charles-dickens-christmas-carol", "consultado": "2026-12-26", "hallazgo": "Reverificado (idea sobrante): lo escribió en seis semanas con apuro económico; salió el 19/12/1843; la primera edición se agotó para Nochebuena; el precio de los materiales se comió buena parte de la ganancia."},
+    {"url": "https://news.arizona.edu/news/whats-buzz-10-things-you-probably-didnt-know-about-cicadas", "consultado": "2026-12-26", "hallazgo": "Reverificado (idea sobrante): solo cantan los machos, con el tímbalo; el cuerpo tiene espacios huecos que amplifican el sonido; están activos en las horas de más calor; se enfrían sacando agua de la sangre por poros del tórax."}
+  ],
+  "señales_del_usuario": "No hay comentarios nuevos en el contexto. Según el orquestador, el usuario aprobó las historias navideñas o de fin de año cortas con giro y las curiosidades simples. Esta noche los dos estilos (B3 y B7) son de historia, así que las primeras ideas son historias con giro. Hay que evitar lo reciente: la tregua, Noche de Paz, el Apolo 8, los copos, las luces del arbolito, Jingle Bells, los renos, la primera tarjeta, el coronel de NORAD, las 12 uvas, los fuegos artificiales, la luciérnaga, la estática de la tele, el perihelio, el calendario gregoriano y la prohibición de la Navidad en Inglaterra (pendiente del 25/12).",
+  "ideas": [
+    {
+      "id": "idea-1",
+      "titulo": "El regalo de los Reyes: ella vendió su pelo, él vendió su reloj",
+      "tipo": "historia",
+      "gancho": "Ella vendió su pelo para regalarle algo… y él hizo exactamente lo mismo, pero al revés.",
+      "resumen": "Es el cuento 'El regalo de los Reyes Magos', de O. Henry (1905). Della tiene un dólar con ochenta y siete y vende su pelo larguísimo para comprarle a Jim una cadena para su reloj. Cuando él llega, le da su regalo: unas peinetas para ese pelo… porque vendió el reloj para pagarlas. Los dos regalos ya no sirven, y el cuento cierra diciendo que esos dos 'tontos' son los más sabios: los verdaderos Reyes Magos.",
+      "por_que_ahora": "Estamos entre Navidad y Reyes (6 de enero), y el cuento une las dos fechas. Es una historia corta con un giro perfecto, la línea que aprobó el usuario. Es un clásico que vuelve cada diciembre. Tendencia en TikTok: sin dato.",
+      "fuentes_del_dato": ["https://gutenberg.org/cache/epub/7256/pg7256-images.html", "https://en.wikipedia.org/wiki/The_Gift_of_the_Magi"],
+      "hashtags_sugeridos": ["#Navidad", "#Reyes", "#cuentos", "#historiasconfinal", "#OHenry"],
+      "estilos_que_le_quedan": [
+        {"estilo": "B7", "motivo": "Es teatro puro: dos personajes, un departamento chiquito, la peluquería y la joyería como escenas, y el remate cara a cara con los dos regalos en la mano."},
+        {"estilo": "B3", "motivo": "Funciona en paneles en paralelo: la toma de ella vendiendo el pelo y la de él vendiendo el reloj, alternadas, hasta la toma final en que se encuentran. El tono antiguo de la TV retro le queda a un cuento de 1905."}
+      ],
+      "riesgos": "Es ficción: hay que decir desde el principio que es un cuento de O. Henry, no un hecho real. El texto es de dominio público. La fecha de publicación cambia según la fuente (1905 en diario, 1906 en libro): decir 'hace más de cien años' o 'de 1905'. No hay marcas ni gente real.",
+      "puntaje": {"gancho": 9, "tendencia": 8, "afinidad_usuario": 9, "facilidad_visual": 9, "total": 8.75}
+    },
+    {
+      "id": "idea-2",
+      "titulo": "La bola de Año Nuevo vino de un truco para los barcos",
+      "tipo": "historia",
+      "gancho": "La bola que baja cada Año Nuevo en Nueva York nació porque los fuegos artificiales no alcanzaban.",
+      "resumen": "Para festejar su edificio nuevo, el dueño de un diario de Nueva York tiraba fuegos artificiales cada fin de año, pero la idea duró pocos años. En 1907 los cambió por algo raro: una bola de hierro y madera de un metro y medio, más de 300 kilos y 100 lamparitas, que bajaba a medianoche. El truco venía de los puertos: desde 1818 se dejaba caer una bola a una hora fija para que los barcos pusieran sus relojes en hora.",
+      "por_que_ahora": "Falta una semana para Año Nuevo y la bola se ve en todas las transmisiones. Es una historia de fin de año con giro, como las que aprobó el usuario. Tendencia en TikTok: sin dato.",
+      "fuentes_del_dato": ["https://www.smithsonianmag.com/smart-news/the-first-ever-times-square-ball-drop-was-held-atop-the-new-york-times-headquarters-on-this-day-in-1907-starting-a-cherished-tradition-180985753/", "https://www.npr.org/2024/12/31/nx-s1-5235245/new-years-eve-ball-drop-times-square"],
+      "hashtags_sugeridos": ["#AñoNuevo", "#findeaño", "#historia", "#sabiasque", "#NuevaYork"],
+      "estilos_que_le_quedan": [
+        {"estilo": "B3", "motivo": "Las tomas de TV retro le quedan perfectas: un 'noticiero' de 1907, un flashback al puerto con un barco y la bola del tiempo, y la cuenta regresiva final en blanco y negro."},
+        {"estilo": "B7", "motivo": "Se puede actuar: el dueño del diario que mira los fuegos aburrido, el herrero que arma la bola y un marinero que pone el reloj en hora."}
+      ],
+      "riesgos": "El diario es una marca: no nombrarlo ni mostrar su logo, decir 'el dueño de un diario'. No decir que los fuegos se prohibieron (Smithsonian no lo afirma): decir que 'duraron poco'. No dar el año del cambio de bola (las fuentes no coinciden). La fuente de NPR no se abrió. Se parece en tema al video de fuegos artificiales del 24/12: el foco tiene que ser la bola y los barcos, no la química de los colores.",
+      "puntaje": {"gancho": 8, "tendencia": 8, "afinidad_usuario": 8, "facilidad_visual": 8, "total": 8.0}
+    },
+    {
+      "id": "idea-3",
+      "titulo": "Newton nació un día de Navidad… o no",
+      "tipo": "historia",
+      "gancho": "Isaac Newton nació un 25 de diciembre… pero su cumpleaños es el 4 de enero.",
+      "resumen": "Newton nació en un pueblito de Inglaterra el día de Navidad de 1642, cuando su padre ya había muerto. Pero Inglaterra todavía usaba el calendario viejo, el juliano, mientras gran parte de Europa iba diez días adelante. Para el resto del mundo y para los historiadores de hoy, nació el 4 de enero de 1643: un bebé con dos cumpleaños y dos años de nacimiento.",
+      "por_que_ahora": "Pasó ayer, el 25/12, y el 4 de enero está cerca: el video sirve para toda la semana entre fiestas. Es un dato que circula cada Navidad. Es una idea sobrante del 25/12, reverificada hoy. Tendencia: sin dato.",
+      "fuentes_del_dato": ["https://newtonproject.ox.ac.uk/his-life-and-work-at-a-glance", "https://earthsky.org/human-world/this-date-in-science-isaac-newtons-birthday"],
+      "hashtags_sugeridos": ["#Navidad", "#Newton", "#ciencia", "#historia", "#sabiasque"],
+      "estilos_que_le_quedan": [
+        {"estilo": "B7", "motivo": "Escenas con personajes: el bebé en la cuna de Navidad, un inglés y un europeo que discuten con calendarios distintos y, al final, Newton grande con la manzana."},
+        {"estilo": "B3", "motivo": "Paneles de 'noticiero' que anuncian el nacimiento dos veces, con dos fechas distintas, como un error de transmisión."}
+      ],
+      "riesgos": "Se parece a 'Los 10 días que nunca existieron' (18/12): el foco es Newton y la Navidad, no la reforma del calendario. No decir que era prematuro ni otras anécdotas que no están en las fuentes. Se dibuja como stickman, sin cara. La fuente de EarthSky no se reconsultó hoy.",
+      "puntaje": {"gancho": 9, "tendencia": 7, "afinidad_usuario": 8, "facilidad_visual": 8, "total": 8.0}
+    },
+    {
+      "id": "idea-4",
+      "titulo": "Dickens escribió Cuento de Navidad en 6 semanas… y casi no ganó plata",
+      "tipo": "historia",
+      "gancho": "El libro que inventó la Navidad moderna se escribió en seis semanas… por deudas.",
+      "resumen": "En 1843, con apuro económico, Dickens escribió 'Cuento de Navidad' en seis semanas. Salió el 19 de diciembre y la primera edición se agotó para Nochebuena. Pero él había pedido materiales caros y el costo se comió buena parte de la ganancia: el libro del avaro Scrooge casi no le dejó plata.",
+      "por_que_ahora": "Son las fiestas y Scrooge es un clásico de estas fechas. Es una historia con giro irónico. Es una idea sobrante, reverificada hoy. Tendencia: sin dato.",
+      "fuentes_del_dato": ["https://www.arts.gov/stories/blog/2020/ten-things-know-about-charles-dickens-christmas-carol"],
+      "hashtags_sugeridos": ["#Navidad", "#Dickens", "#libros", "#historia", "#sabiasque"],
+      "estilos_que_le_quedan": [
+        {"estilo": "B7", "motivo": "Tiene personajes en escena: Dickens escribiendo a contrarreloj, la imprenta, la fila de compradores, el cartel de 'AGOTADO' y la cuenta final que da casi cero."},
+        {"estilo": "B3", "motivo": "Paneles con un calendario que pasa las seis semanas y un 'informe' final de la cuenta, en tono de noticiero viejo."}
+      ],
+      "riesgos": "Las cifras de ganancia no coinciden entre fuentes: no dar un número. Es una sola fuente (un organismo oficial de EE. UU.). El autor se dibuja como stickman, sin cara.",
+      "puntaje": {"gancho": 7, "tendencia": 7, "afinidad_usuario": 8, "facilidad_visual": 8, "total": 7.5}
+    },
+    {
+      "id": "idea-5",
+      "titulo": "Por qué las chicharras cantan cuando más calor hace",
+      "tipo": "explicacion",
+      "gancho": "Si escuchás a la chicharra, ya sabés que hace un calor de locos… y tiene un motivo.",
+      "resumen": "Solo canta el macho, para buscar pareja: hace vibrar unas membranas (el tímbalo) y su cuerpo, lleno de huecos con aire, amplifica el sonido como una guitarra. Canta en las horas de más calor, cuando sus enemigos se esconden, y aguanta sacando agua por unos poros para enfriarse.",
+      "por_que_ahora": "Es pleno verano austral y las chicharras son el sonido de estos días. Es ciencia simple. Es una idea sobrante, reverificada hoy. Tendencia: sin dato.",
+      "fuentes_del_dato": ["https://news.arizona.edu/news/whats-buzz-10-things-you-probably-didnt-know-about-cicadas"],
+      "hashtags_sugeridos": ["#chicharras", "#verano", "#sabiasque", "#ciencia"],
+      "estilos_que_le_quedan": [
+        {"estilo": "B7", "motivo": "La chicharra puede ser un personaje que da un concierto a la hora de la siesta mientras los pájaros se esconden, aunque tiene poca historia."},
+        {"estilo": "B3", "motivo": "Un 'documental' retro en paneles con el tímbalo y un termómetro que sube, pero no es una historia con giro."}
+      ],
+      "riesgos": "No es una historia, y los dos estilos de hoy son de historia: es la de reserva. Es una sola fuente (universidad). Las especies de la fuente son de EE. UU.: hablar en general. Es otro insecto de verano después de la luciérnaga (25/12).",
+      "puntaje": {"gancho": 7, "tendencia": 6, "afinidad_usuario": 7, "facilidad_visual": 7, "total": 6.75}
+    }
+  ],
+  "descartadas": [
+    {"tema": "Cuando Inglaterra prohibió la Navidad", "motivo": "Se hizo el 25/12 (pendiente)."},
+    {"tema": "La luciérnaga", "motivo": "Se hizo el 25/12 (pendiente)."},
+    {"tema": "Los Reyes Magos no eran tres ni eran reyes", "motivo": "Es un tema religioso que puede molestar y es difícil de verificar con fuentes neutrales en el tiempo disponible. Se usó Reyes a través del cuento de O. Henry."},
+    {"tema": "Las 12 uvas, fuegos artificiales, NORAD, tregua, Noche de Paz, copos, luces, renos, Jingle Bells y primera tarjeta", "motivo": "Son temas recientes."},
+    {"tema": "El pino de Navidad pierde hojas en cámara lenta", "motivo": "Hay un máximo de 5 ideas. Es más débil, tiene una sola fuente y no es una historia."},
+    {"tema": "Solsticio de verano / por qué en Navidad hace calor en Argentina", "motivo": "Es muy parecido al video del perihelio (13/12)."}
+  ]
+}

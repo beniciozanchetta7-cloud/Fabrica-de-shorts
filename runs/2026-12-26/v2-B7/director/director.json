@@ -1,0 +1,610 @@
+{
+ "video": "v2",
+ "fecha": "2026-12-26",
+ "estilo": "B7",
+ "estado": "listo_para_render",
+ "titulo": "El regalo de los Reyes: ella vendió su pelo, él vendió su reloj",
+ "por_que_estilo": "Asignado por el orquestador (contexto.json: v2 → B7, idea-1). Encaja: es un cuento de teatro puro con dos personajes, tres lugares (departamento, peluquería, joyería) y objetos que cambian de manos y de estado por acciones visibles (trenza cortada con tijeras, billete de 20, cadena sacada de la vitrina, cajita que se abre con dos peinetas, bolsillo vacío, cadena sin reloj). El marco de teatro pixel (telón que se abre al principio y se cierra al final) cuenta que es un cuento.",
+ "formato": {
+  "ratio": "9:16",
+  "lienzo_logico": [
+   180,
+   320
+  ],
+  "escala": 6,
+  "salida": [
+   1080,
+   1920
+  ],
+  "fps": 24,
+  "duracion_s": 48.51,
+  "fin_voz_s": 42.66,
+  "inicio_final_tipeado_s": 43.11,
+  "tope_pedido": "< 58 s (cumple: 48.51 s)",
+  "actores": "capa 90x160 ampliada 2x (sin cambios de la plantilla), huesos fijos, contactos con reach() que falla si no llega; caminata de Jim de perfil con pie de apoyo fijo (clase Walk), 4 pasos de 0.36 s",
+  "gramatica_visual": "sin cambios: alfabeto B7 aprobado + mapa de tildes del proyecto + '$' explícito, banda de subtítulo y=220-242, margen 32 (máx. 116/180)"
+ },
+ "reparto": {
+  "Della": "pelo castaño (trenza larga hasta debajo de las rodillas; después pelo corto) + pollerita lila",
+  "Jim": "bombín (con nieve al llegar) + chaleco azul con la cadena del reloj (desaparece cuando lo vende)",
+  "Madame (peluquera)": "rodete gris + delantal blanco",
+  "Joyero": "monóculo dorado + moñito negro"
+ },
+ "reglas_fabrica": {
+  "sin_musica": "mix_b7.py ya no tiene rama de música (se quitó CON_MUSICA): la pista musica.wav sale en silencio. Nadie toca ni canta. Prueba de mezcla descartada: stem musica.wav max -91 dB, mezcla -14.1 LUFS, pico -1.3 dBTP.",
+  "caras_libres": "render_b7.py registra la cara de cada actor y la caja de cada cartel/globo/?/recuadro final/subtítulo por cuadro y falla si se tocan (check y video). check: 1164 cuadros sin choques. Carteles arriba (y≤70), globo de pensamiento y=24-116; cabezas desde y≈122. El cartel JOYERÍA sube y sale antes de que aparezca el globo; los carteles 1905 y $1,87 bajan desde atrás del primero.",
+  "objetos_legibles": "Peinetas de carey 11x10 px lógicos con 6 dientes separados, que asoman enteras de la cajita (22x20 px en el primer plano 2x); cadena de eslabones de 3 px con sombra y mosquetón vacío bien visible (10 eslabones en la mano); reloj r=8 en el gancho y r=13 en el globo; billete verde con '20' a escala 1 (más grande en el plano 2x de la peluquería); monedas r=3/4. En la mesa de 'no sirven' la cámara se acerca 2x para que los dos regalos se lean a tamaño celular. Revisado a 360x640.",
+  "planos_de_detalle": "Cuatro, todos recortes 2x dentro del decorado dibujado (zoom2/zoom_mix recortan dentro del lienzo, centrados en y=180 para que el piso quede justo sobre la banda): corte de la trenza en la peluquería, cajita con peinetas y bolsillo vacío en el departamento, y regalos sobre la mesa. Nada fuera del escenario.",
+  "pasos": "Caminata de Jim: 4 pasos en 1.45 s (0.36 s por paso). Paso de acercamiento al abrazo: 1 paso de 0.5 s cada uno. Nada de pasitos rápidos.",
+  "acciones_dentro_del_beat": "plan_b7.py falla si anticipación/disparo/respuesta/asentado o una acción principal salen del beat: los 11 beats pasan sin recorte. Inactividad principal máxima declarada 1.76 s (36.31-38.07, abrazo con balanceo hasta que se enciende la primera corona).",
+  "final_sin_tildes": "Reflexión tipeada 'EL MEJOR REGALO' / 'ERA EL OTRO.': palabras sin tilde porque el ayudante del final usa el alfabeto base."
+ },
+ "subtitulos": {
+  "cantidad": 41,
+  "una_linea": true,
+  "ancho_max_px": 648,
+  "ancho_max_pct": 60.0,
+  "margen_min_px": 216,
+  "alineados_a": "audio/words.json (120/120 palabras de la voz)",
+  "nota": "Grupos cortos por sentido y pausas; 'de mil novecientos' / 'cinco.' para no hacer parpadear 'de mil'."
+ },
+ "final": {
+  "reflexion": [
+   "EL MEJOR REGALO",
+   "ERA EL OTRO."
+  ],
+  "tipeo": "2 cuadros por letra desde 43.11 s (completo a 45.28 s), pulso suave y fundido a negro a 48.51 s; el telón queda casi cerrado con la pareja de la mano en una franja de luz y Della apoya la cabeza en Jim y vuelve (pies fijos)",
+  "nota": "Sin tildes a propósito (el ayudante no las tiene)."
+ },
+ "voz": {
+  "nombre": "Sadachbia",
+  "proveedor": "gemini",
+  "modelo": "gemini-3.1-flash-tts-preview",
+  "duracion_s": 43.04,
+  "archivo": "audio/narration.wav",
+  "sha256": "3b8645cb1df0a4c4f29641c4df83ba707456b61874cbf490c0ead315f0795f39",
+  "alineacion": "whisper small (local) alineado al texto exacto (120/120 palabras)",
+  "intentos_fallidos": [],
+  "distinta_a": "Achird (última del historial al empezar, 2026-12-25 v1-B7) y Eric (B3 de hoy). Asignada por el orquestador.",
+  "historial": "voz.py se corrió con --voz Sadachbia y una copia del historial en el scratchpad (para no pisar la entrada del director B3); la entrada {Sadachbia, runs/2026-12-26/v2-B7/audio} se agregó al final de runs/historial-voces.json releyéndolo con bloqueo; la de Eric (v1-B3) quedó intacta.",
+  "credito": "Narración: voz \"Sadachbia\" de Google Gemini TTS (gemini-3.1-flash-tts-preview), generada para este video; sin atribución obligatoria"
+ },
+ "musica": {
+  "estado": "user_waived",
+  "evidencia": "docs/evidencia/usuario-sin-musica.md",
+  "sha256_evidencia": "6d89135333294aa97e21c9dfb1ba2c2e541a5c072036ac53d276c6eeb9bea3a6",
+  "instruccion": "no le agregues musica, despues la pongo yo por separado",
+  "nota": "Sin música ni melodías diegéticas."
+ },
+ "ambiente": "fuego de la estufa del departamento (antum fire-1 en loop a -29/-30 dB) en Nochebuena y en la llegada de Jim; nieve visual en ventanas y puerta; el resto, Foley causal",
+ "efectos": {
+  "origen": "Biblioteca de la skill exportada con audio-library.mjs export a sfx/biblioteca/ (CREDITS.md, audio-selection.json, evidencia y licencias). Sin sonidos sintetizados propios. El 'tijeretazo' es metalClick de Kenney (no hay tijeras en la biblioteca).",
+  "licencia": [
+   "CC0-1.0"
+  ],
+  "biblioteca": [
+   {
+    "id": "owlish-home-202-cloth-cloth-01",
+    "titulo": "Cloth 01",
+    "autor": "OwlishMedia",
+    "licencia": "CC0-1.0",
+    "fuente": "https://opengameart.org/content/202-more-sound-effects",
+    "archivo": "sfx/biblioteca/audio/owlish-home-202/Cloth/Cloth_01.wav",
+    "usado": true
+   },
+   {
+    "id": "kenney-rpg-cloth1",
+    "titulo": "Cloth1",
+    "autor": "Kenney",
+    "licencia": "CC0-1.0",
+    "fuente": "https://kenney.nl/assets/rpg-audio",
+    "archivo": "sfx/biblioteca/audio/kenney-rpg/cloth1.ogg",
+    "usado": true
+   },
+   {
+    "id": "kenney-rpg-cloth2",
+    "titulo": "Cloth2",
+    "autor": "Kenney",
+    "licencia": "CC0-1.0",
+    "fuente": "https://kenney.nl/assets/rpg-audio",
+    "archivo": "sfx/biblioteca/audio/kenney-rpg/cloth2.ogg",
+    "usado": true
+   },
+   {
+    "id": "kenney-rpg-metal-click",
+    "titulo": "Metal Click",
+    "autor": "Kenney",
+    "licencia": "CC0-1.0",
+    "fuente": "https://kenney.nl/assets/rpg-audio",
+    "archivo": "sfx/biblioteca/audio/kenney-rpg/metalClick.ogg",
+    "usado": true
+   },
+   {
+    "id": "kenney-rpg-handle-coins",
+    "titulo": "Handle Coins",
+    "autor": "Kenney",
+    "licencia": "CC0-1.0",
+    "fuente": "https://kenney.nl/assets/rpg-audio",
+    "archivo": "sfx/biblioteca/audio/kenney-rpg/handleCoins.ogg",
+    "usado": false
+   },
+   {
+    "id": "kenney-rpg-handle-coins2",
+    "titulo": "Handle Coins2",
+    "autor": "Kenney",
+    "licencia": "CC0-1.0",
+    "fuente": "https://kenney.nl/assets/rpg-audio",
+    "archivo": "sfx/biblioteca/audio/kenney-rpg/handleCoins2.ogg",
+    "usado": true
+   },
+   {
+    "id": "kenney-rpg-book-open",
+    "titulo": "Book Open",
+    "autor": "Kenney",
+    "licencia": "CC0-1.0",
+    "fuente": "https://kenney.nl/assets/rpg-audio",
+    "archivo": "sfx/biblioteca/audio/kenney-rpg/bookOpen.ogg",
+    "usado": true
+   },
+   {
+    "id": "kenney-rpg-book-flip1",
+    "titulo": "Book Flip1",
+    "autor": "Kenney",
+    "licencia": "CC0-1.0",
+    "fuente": "https://kenney.nl/assets/rpg-audio",
+    "archivo": "sfx/biblioteca/audio/kenney-rpg/bookFlip1.ogg",
+    "usado": true
+   },
+   {
+    "id": "kenney-rpg-book-flip2",
+    "titulo": "Book Flip2",
+    "autor": "Kenney",
+    "licencia": "CC0-1.0",
+    "fuente": "https://kenney.nl/assets/rpg-audio",
+    "archivo": "sfx/biblioteca/audio/kenney-rpg/bookFlip2.ogg",
+    "usado": false
+   },
+   {
+    "id": "kenney-rpg-book-flip3",
+    "titulo": "Book Flip3",
+    "autor": "Kenney",
+    "licencia": "CC0-1.0",
+    "fuente": "https://kenney.nl/assets/rpg-audio",
+    "archivo": "sfx/biblioteca/audio/kenney-rpg/bookFlip3.ogg",
+    "usado": true
+   },
+   {
+    "id": "kenney-impact-impact-soft-medium-000",
+    "titulo": "Impact Soft Medium 000",
+    "autor": "Kenney",
+    "licencia": "CC0-1.0",
+    "fuente": "https://kenney.nl/assets/impact-sounds",
+    "archivo": "sfx/biblioteca/audio/kenney-impact/impactSoft_medium_000.ogg",
+    "usado": true
+   },
+   {
+    "id": "kenney-impact-footstep-wood-000",
+    "titulo": "Footstep Wood 000",
+    "autor": "Kenney",
+    "licencia": "CC0-1.0",
+    "fuente": "https://kenney.nl/assets/impact-sounds",
+    "archivo": "sfx/biblioteca/audio/kenney-impact/footstep_wood_000.ogg",
+    "usado": true
+   },
+   {
+    "id": "kenney-impact-footstep-wood-001",
+    "titulo": "Footstep Wood 001",
+    "autor": "Kenney",
+    "licencia": "CC0-1.0",
+    "fuente": "https://kenney.nl/assets/impact-sounds",
+    "archivo": "sfx/biblioteca/audio/kenney-impact/footstep_wood_001.ogg",
+    "usado": true
+   },
+   {
+    "id": "kenney-impact-footstep-wood-002",
+    "titulo": "Footstep Wood 002",
+    "autor": "Kenney",
+    "licencia": "CC0-1.0",
+    "fuente": "https://kenney.nl/assets/impact-sounds",
+    "archivo": "sfx/biblioteca/audio/kenney-impact/footstep_wood_002.ogg",
+    "usado": true
+   },
+   {
+    "id": "kenney-impact-footstep-snow-000",
+    "titulo": "Footstep Snow 000",
+    "autor": "Kenney",
+    "licencia": "CC0-1.0",
+    "fuente": "https://kenney.nl/assets/impact-sounds",
+    "archivo": "sfx/biblioteca/audio/kenney-impact/footstep_snow_000.ogg",
+    "usado": true
+   },
+   {
+    "id": "kenney-rpg-creak1",
+    "titulo": "Creak1",
+    "autor": "Kenney",
+    "licencia": "CC0-1.0",
+    "fuente": "https://kenney.nl/assets/rpg-audio",
+    "archivo": "sfx/biblioteca/audio/kenney-rpg/creak1.ogg",
+    "usado": true
+   },
+   {
+    "id": "kenney-rpg-door-close-1",
+    "titulo": "Door Close 1",
+    "autor": "Kenney",
+    "licencia": "CC0-1.0",
+    "fuente": "https://kenney.nl/assets/rpg-audio",
+    "archivo": "sfx/biblioteca/audio/kenney-rpg/doorClose_1.ogg",
+    "usado": true
+   },
+   {
+    "id": "kenney-interface-glass-004",
+    "titulo": "Glass 004",
+    "autor": "Kenney",
+    "licencia": "CC0-1.0",
+    "fuente": "https://kenney.nl/assets/interface-sounds",
+    "archivo": "sfx/biblioteca/audio/kenney-interface/glass_004.ogg",
+    "usado": true
+   },
+   {
+    "id": "kenney-interface-glass-002",
+    "titulo": "Glass 002",
+    "autor": "Kenney",
+    "licencia": "CC0-1.0",
+    "fuente": "https://kenney.nl/assets/interface-sounds",
+    "archivo": "sfx/biblioteca/audio/kenney-interface/glass_002.ogg",
+    "usado": true
+   },
+   {
+    "id": "kenney-impact-impact-metal-light-000",
+    "titulo": "Impact Metal Light 000",
+    "autor": "Kenney",
+    "licencia": "CC0-1.0",
+    "fuente": "https://kenney.nl/assets/impact-sounds",
+    "archivo": "sfx/biblioteca/audio/kenney-impact/impactMetal_light_000.ogg",
+    "usado": true
+   },
+   {
+    "id": "kenney-impact-impact-metal-light-001",
+    "titulo": "Impact Metal Light 001",
+    "autor": "Kenney",
+    "licencia": "CC0-1.0",
+    "fuente": "https://kenney.nl/assets/impact-sounds",
+    "archivo": "sfx/biblioteca/audio/kenney-impact/impactMetal_light_001.ogg",
+    "usado": true
+   },
+   {
+    "id": "kenney-rpg-metal-latch",
+    "titulo": "Metal Latch",
+    "autor": "Kenney",
+    "licencia": "CC0-1.0",
+    "fuente": "https://kenney.nl/assets/rpg-audio",
+    "archivo": "sfx/biblioteca/audio/kenney-rpg/metalLatch.ogg",
+    "usado": true
+   },
+   {
+    "id": "kenney-interface-question-001",
+    "titulo": "Question 001",
+    "autor": "Kenney",
+    "licencia": "CC0-1.0",
+    "fuente": "https://kenney.nl/assets/interface-sounds",
+    "archivo": "sfx/biblioteca/audio/kenney-interface/question_001.ogg",
+    "usado": true
+   },
+   {
+    "id": "kenney-interface-tick-002",
+    "titulo": "Tick 002",
+    "autor": "Kenney",
+    "licencia": "CC0-1.0",
+    "fuente": "https://kenney.nl/assets/interface-sounds",
+    "archivo": "sfx/biblioteca/audio/kenney-interface/tick_002.ogg",
+    "usado": true
+   },
+   {
+    "id": "antum-fire-fire-1",
+    "titulo": "fire 1",
+    "autor": "AntumDeluge",
+    "licencia": "CC0-1.0",
+    "fuente": "https://opengameart.org/content/fire-crackling",
+    "archivo": "sfx/biblioteca/audio/antum-fire/fire-1.wav",
+    "usado": true
+   }
+  ]
+ },
+ "creditos_texto": "Voz: Sadachbia (Google Gemini TTS). Efectos (CC0): AntumDeluge (opengameart.org); Kenney (kenney.nl); OwlishMedia (opengameart.org). Cuento: \"The Gift of the Magi\", O. Henry (dominio público), contado con palabras propias.",
+ "fuentes_guion": [
+  "https://gutenberg.org/cache/epub/7256/pg7256-images.html",
+  "https://en.wikipedia.org/wiki/The_Gift_of_the_Magi"
+ ],
+ "escenas": [
+  {
+   "id": "hook",
+   "inicio": 0.0,
+   "fin": 5.02,
+   "voz": "Ella vendió su pelo para hacerle un regalo. Él hizo lo mismo con su reloj.",
+   "accion": "Gancho: se abre el telón; Della, con su trenza larguísima, muestra unas tijeras junto a la trenza; Jim saca el reloj de bolsillo del chaleco y lo levanta",
+   "eventos_sfx": [
+    "curtain-open",
+    "scissors-click",
+    "watch-out",
+    "watch-tick-1",
+    "watch-tick-2"
+   ],
+   "anticipacion": [
+    0.0,
+    0.05
+   ],
+   "disparo": 0.05,
+   "respuesta": [
+    0.05,
+    4.9
+   ],
+   "asentado": 5.0
+  },
+  {
+   "id": "book",
+   "inicio": 5.02,
+   "fin": 8.56,
+   "voz": "con su reloj. Es un cuento de O. Henry, de mil novecientos cinco.",
+   "accion": "Un cuento de O. Henry, 1905: Della levanta la tapa del libro en el atril, se pasa una hoja y bajan los carteles O. HENRY y 1905",
+   "eventos_sfx": [
+    "book-open",
+    "sign-henry",
+    "page-flip",
+    "sign-1905"
+   ],
+   "anticipacion": [
+    5.12,
+    5.44
+   ],
+   "disparo": 5.59,
+   "respuesta": [
+    5.59,
+    8.23
+   ],
+   "asentado": 8.4
+  },
+  {
+   "id": "coins",
+   "inicio": 8.56,
+   "fin": 13.1,
+   "voz": "cinco. Es Nochebuena. Della tiene apenas un dólar con ochenta y siete.",
+   "accion": "Nochebuena: en el departamento, Della pone en fila sus monedas (un dólar de plata y tres chicas), baja el cartel $1,87 y suspira",
+   "eventos_sfx": [
+    "fire-bed-1",
+    "sign-nochebuena",
+    "coin-1",
+    "coin-2",
+    "coin-3",
+    "coin-4",
+    "sign-money",
+    "sigh"
+   ],
+   "anticipacion": [
+    9.92,
+    10.12
+   ],
+   "disparo": 10.47,
+   "respuesta": [
+    10.47,
+    13.0
+   ],
+   "asentado": 13.05
+  },
+  {
+   "id": "salon",
+   "inicio": 13.1,
+   "fin": 19.16,
+   "voz": "ochenta y siete. Su tesoro es su pelo, que le llega debajo de las rodillas. Lo vende por veinte dólares.",
+   "accion": "Su tesoro, el pelo: brilla la trenza, Madame la admira y señala que llega abajo de las rodillas; la cámara se acerca (recorte 2x dentro del decorado), Della se da vuelta, Madame corta la trenza (dos tijeretazos), la levanta y le paga un billete de 20; Della se toca el pelo corto",
+   "eventos_sfx": [
+    "braid-sparkle",
+    "madame-admire",
+    "snip-1",
+    "snip-2",
+    "braid-off",
+    "bill-offer",
+    "bill-take",
+    "hair-touch-1"
+   ],
+   "anticipacion": [
+    16.82,
+    17.32
+   ],
+   "disparo": 17.42,
+   "respuesta": [
+    17.42,
+    18.59
+   ],
+   "asentado": 18.9
+  },
+  {
+   "id": "jewelry",
+   "inicio": 19.16,
+   "fin": 24.58,
+   "voz": "por veinte dólares. Con eso le compra a Jim una cadena para su reloj, herencia de su padre y su abuelo.",
+   "accion": "Joyería: Della paga con el billete, el joyero saca la cadena de la vitrina y se la da; globo de pensamiento con el reloj de Jim y los retratos del padre y del abuelo",
+   "eventos_sfx": [
+    "sign-joyeria",
+    "pay",
+    "chain-lift",
+    "chain-give",
+    "bubble-pop",
+    "portrait-father",
+    "portrait-grandfather"
+   ],
+   "anticipacion": [
+    19.57,
+    19.97
+   ],
+   "disparo": 19.97,
+   "respuesta": [
+    19.97,
+    23.61
+   ],
+   "asentado": 23.8
+  },
+  {
+   "id": "arrival",
+   "inicio": 24.58,
+   "fin": 30.69,
+   "voz": "padre y su abuelo. Jim llega, la ve con el pelo corto y le da su regalo: unas peinetas para ese pelo.",
+   "accion": "Jim llega: se abre la puerta a la noche nevada, entra con nieve en el bombín, se queda congelado al verla con el pelo corto; saca una cajita, se acerca la cámara (recorte 2x dentro del decorado) y la cajita se abre con dos peinetas de carey",
+   "eventos_sfx": [
+    "fire-bed-2",
+    "door-creak",
+    "threshold-snow",
+    "jim-step-1",
+    "jim-step-2",
+    "jim-step-3",
+    "jim-step-4",
+    "door-close",
+    "hair-touch-2",
+    "box-out",
+    "box-open",
+    "combs-shine"
+   ],
+   "anticipacion": [
+    24.58,
+    24.63
+   ],
+   "disparo": 24.63,
+   "respuesta": [
+    24.63,
+    30.63
+   ],
+   "asentado": 30.65
+  },
+  {
+   "id": "empty",
+   "inicio": 30.69,
+   "fin": 33.34,
+   "voz": "para ese pelo. Vendió el reloj para comprarlas.",
+   "accion": "Primer plano: Jim da vuelta el bolsillo vacío del chaleco; Della levanta la cadena con el mosquetón vacío; Jim se encoge de hombros (escena casi en silencio)",
+   "eventos_sfx": [
+    "pocket-out",
+    "chain-show"
+   ],
+   "anticipacion": [
+    30.69,
+    30.99
+   ],
+   "disparo": 30.99,
+   "respuesta": [
+    30.99,
+    32.78
+   ],
+   "asentado": 32.9
+  },
+  {
+   "id": "useless",
+   "inicio": 33.34,
+   "fin": 35.46,
+   "voz": "para comprarlas. Los dos regalos no sirven.",
+   "accion": "Los dos regalos no sirven: la cámara se acerca a la mesa (recorte 2x dentro del decorado) con las peinetas y la cadena; los dos los tocan, se encogen de hombros y se sonríen",
+   "eventos_sfx": [
+    "point-gifts",
+    "shrug"
+   ],
+   "anticipacion": [
+    33.68,
+    33.98
+   ],
+   "disparo": 33.98,
+   "respuesta": [
+    33.98,
+    35.44
+   ],
+   "asentado": 35.45
+  },
+  {
+   "id": "hug",
+   "inicio": 35.46,
+   "fin": 41.12,
+   "voz": "no sirven. Pero el cuento dice que esos dos son los más sabios: los verdaderos Reyes Magos.",
+   "accion": "Los más sabios, los verdaderos Reyes Magos: vuelven al escenario, dan un paso y se abrazan; detrás se encienden una por una tres coronas doradas y la luz los baña; quedan de la mano",
+   "eventos_sfx": [
+    "della-in-step-1",
+    "jim-in-step-1",
+    "hug",
+    "crown-1",
+    "crown-2",
+    "crown-3"
+   ],
+   "anticipacion": [
+    35.61,
+    35.96
+   ],
+   "disparo": 36.31,
+   "respuesta": [
+    36.31,
+    40.31
+   ],
+   "asentado": 41.0
+  },
+  {
+   "id": "question",
+   "inicio": 41.12,
+   "fin": 43.11,
+   "voz": "Reyes Magos. ¿Qué habrías hecho en su lugar?",
+   "accion": "¿Qué habrías hecho?: el telón se cierra hasta dejar a la pareja en una franja de luz y aparece un ? dorado",
+   "eventos_sfx": [
+    "curtain-close",
+    "question-pop"
+   ],
+   "anticipacion": [
+    41.12,
+    41.17
+   ],
+   "disparo": 41.17,
+   "respuesta": [
+    41.17,
+    42.52
+   ],
+   "asentado": 42.7
+  },
+  {
+   "id": "ending",
+   "inicio": 43.11,
+   "fin": 48.51,
+   "voz": "(sin voz: reflexión final tipeada)",
+   "accion": "Reflexión final tipeada después de la última frase",
+   "eventos_sfx": [],
+   "anticipacion": [
+    43.11,
+    43.16
+   ],
+   "disparo": 43.16,
+   "respuesta": [
+    43.16,
+    45.277
+   ],
+   "asentado": 45.477
+  }
+ ],
+ "codigo": {
+  "carpeta": "director/",
+  "copiado_de": "plantillas/B7/lib (sin cambios, idéntica a la de runs/2026-12-25/v1-B7) + infraestructura de render_b7.py/plan_b7.py/mix_b7.py de runs/2026-12-25/v1-B7 (la aprobada, con modo video y control de caras)",
+  "cambios": [
+   "render_b7.py: escenas, decorados, accesorios, textos, tiempos (anclados a audio/words.json), eventos y subtítulos nuevos; hanging_sign2 (cuerda desde otro cartel y salida hacia arriba); '$' en el mapa de glifos",
+   "plan_b7.py: beats, regiones y voz de este video; valida sin recortar que todo quede dentro de cada beat",
+   "mix_b7.py: igual al de v1-B7 del 25/12 pero sin la rama opcional de música"
+  ]
+ },
+ "para_render": [
+  "cd runs/2026-12-26/v2-B7",
+  "nice -n 10 python3 director/render_b7.py check   # opcional: 1164 cuadros, contactos, subtítulos y caras",
+  "nice -n 10 python3 director/render_b7.py video output/final.mp4   # deja output/final.picture.mp4 y qa/caption-bounds-logical.json; falla si un texto toca una cara",
+  "nice -n 10 python3 director/mix_b7.py output/final.picture.mp4 output/final.mp4   # sin música, -14 LUFS; stems en audio/stems/",
+  "nice -n 10 python3 director/plan_b7.py   # reescribe b7-plan.json con los límites medidos (falla si un beat se desborda)",
+  "node ../../../vendor/skill/scripts/b7-review.mjs init --video $PWD/output/final.mp4 --plan $PWD/b7-plan.json --out $PWD/qa/b7-final-v2",
+  "node ../../../vendor/skill/scripts/b7-review.mjs check --evidence $PWD/qa/b7-final-v2/evidence.json --review $PWD/qa/b7-final-v2/review.json   # queda bloqueado hasta la revisión humana a 1x",
+  "node ../../../vendor/skill/scripts/b-delivery-completeness.mjs init --style B7 --ratio 9:16 --media $PWD/output/final.mp4 --output $PWD/qa/completeness-review.json ; luego check (scope final_delivery; música user_waived con docs/evidencia/usuario-sin-musica.md)"
+ ],
+ "qa_director": "render_b7.py check: 1164 cuadros sin errores (contactos reach dentro del brazo, piernas IK, 41 subtítulos dentro del margen, caras despejadas). Hojas qa/hoja-1.png (0-23.5 s) y qa/hoja-2.png (24-48 s) revisadas, más cuadros a 360x640; corregido: globo que pisaba el cartel JOYERÍA, carteles 1905/$1,87 que bajaban por encima del primero, tijeras sobre la cara de Della (ahora corta a la altura del cuello), tapa de la cajita que cruzaba las peinetas, peinetas que parecían bollos (ahora dientes largos separados), cabezas pegadas en el abrazo, regalos chicos en la mesa (ahora acercamiento 2x), primeros planos que mostraban piernas bajo la banda (recorte centrado para que el piso quede sobre la banda). Prueba completa en el scratchpad (descartada, no está en output/): video → mix (-14.1 LUFS, pico -1.3 dBTP, música -91 dB, 48.50 s, 1080x1920 24 fps H.264+AAC) → plan → b7-review init technical_status pass; b7-review check bloquea solo por la revisión humana; b-delivery-completeness init ok (not_checked).",
+ "pendiente": [
+  "Render final + mezcla (agente de render)",
+  "Revisión humana a 1x con sonido de todo el MP4 (b7-review review.json y completitud): el director no la marca como pasada",
+  "Mirar a 1x en celular: peinetas y cadena (legibles a 360x640 en los planos 2x; en el plano ancho de la joyería la cadena es más chica), el abrazo (brazos cruzados finos) y que el '$1,87' se lea con coma (a escala 3 la coma se parece a un punto)",
+  "Escuchar que el tijeretazo (metalClick, no hay tijeras en la biblioteca), los pasos y el fuego no tapen la voz"
+ ]
+}

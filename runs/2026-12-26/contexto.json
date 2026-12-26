@@ -1,0 +1,132 @@
+{
+ "fecha": "2026-12-26",
+ "estilos": [
+  "B3",
+  "B7"
+ ],
+ "asignacion": {
+  "v1": {
+   "estilo": "B3",
+   "voz": "Eric",
+   "idea": "idea-2"
+  },
+  "v2": {
+   "estilo": "B7",
+   "voz": "Sadachbia",
+   "idea": "idea-1"
+  }
+ },
+ "temas_recientes": [
+  {
+   "id": "muestra-b7",
+   "titulo": "La nieve de la tele vieja tenía un pedacito del Big Bang",
+   "estado": "subido"
+  },
+  {
+   "id": "muestra-b9",
+   "titulo": "La nieve de la tele vieja tenía un pedacito del Big Bang",
+   "estado": "descartado"
+  },
+  {
+   "id": "2026-12-13-B7",
+   "titulo": "La Navidad en que dos ejércitos enemigos dejaron de disparar",
+   "estado": "subido"
+  },
+  {
+   "id": "2026-12-13-B9",
+   "titulo": "En enero la Tierra está más cerca del Sol… y en Europa es pleno invierno",
+   "estado": "subido"
+  },
+  {
+   "id": "2026-12-16-B3",
+   "titulo": "Por qué todos los copos de nieve tienen 6 puntas",
+   "estado": "error"
+  },
+  {
+   "id": "2026-12-16-B7",
+   "titulo": "Noche de Paz se estrenó con una guitarra",
+   "estado": "subido"
+  },
+  {
+   "id": "2026-12-18-B3",
+   "titulo": "Por qué todos los copos de nieve tienen 6 puntas",
+   "estado": "error"
+  },
+  {
+   "id": "2026-12-18-B9",
+   "titulo": "Los 10 días que nunca existieron",
+   "estado": "subido"
+  },
+  {
+   "id": "2026-12-19-B7",
+   "titulo": "El primer vuelo fue más corto que un ala",
+   "estado": "subido"
+  },
+  {
+   "id": "2026-12-19-B9",
+   "titulo": "Por qué los pájaros no se electrocutan en los cables",
+   "estado": "subido"
+  },
+  {
+   "id": "2026-12-20-B3",
+   "titulo": "Por qué todos los copos de nieve tienen 6 puntas",
+   "estado": "subido"
+  },
+  {
+   "id": "2026-12-20-B7",
+   "titulo": "La Nochebuena en que la Tierra salió",
+   "estado": "subido"
+  },
+  {
+   "id": "2026-12-21-B3",
+   "titulo": "La primera tarjeta de Navidad causó escándalo",
+   "estado": "error"
+  },
+  {
+   "id": "2026-12-21-B9",
+   "titulo": "Por qué antes se quemaba un foquito y se apagaba todo el arbolito",
+   "estado": "subido"
+  },
+  {
+   "id": "2026-12-22-B7",
+   "titulo": "Jingle Bells no era de Navidad… y sonó en el espacio",
+   "estado": "pendiente"
+  },
+  {
+   "id": "2026-12-22-B9",
+   "titulo": "Los renos cambian el color de los ojos en invierno",
+   "estado": "pendiente"
+  },
+  {
+   "id": "2026-12-23-B3",
+   "titulo": "La primera tarjeta de Navidad causó escándalo",
+   "estado": "pendiente"
+  },
+  {
+   "id": "2026-12-23-B7",
+   "titulo": "Un nene llamó a Papá Noel… y lo atendió un coronel",
+   "estado": "pendiente"
+  },
+  {
+   "id": "2026-12-24-B3",
+   "titulo": "Las 12 uvas de Año Nuevo habrían empezado como una burla",
+   "estado": "pendiente"
+  },
+  {
+   "id": "2026-12-24-B9",
+   "titulo": "Por qué los fuegos artificiales tienen colores (y por qué el azul es el más difícil)",
+   "estado": "pendiente"
+  },
+  {
+   "id": "2026-12-25-B7",
+   "titulo": "Cuando Inglaterra prohibió la Navidad",
+   "estado": "pendiente"
+  },
+  {
+   "id": "2026-12-25-B9",
+   "titulo": "Cómo prende la luz una luciérnaga (sin enchufe y casi sin calor)",
+   "estado": "pendiente"
+  }
+ ],
+ "comentarios": []
+}

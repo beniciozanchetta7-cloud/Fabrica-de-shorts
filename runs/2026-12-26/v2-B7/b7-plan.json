@@ -1,0 +1,2101 @@
+{
+ "schema": 1,
+ "style": "B7",
+ "author_id": "fabrica-director-claude",
+ "duration": 48.51,
+ "require_user_acceptance": false,
+ "narration": "Ella vendió su pelo para hacerle un regalo. Él hizo lo mismo con su reloj. Es un cuento de O. Henry, de mil novecientos cinco. Es Nochebuena. Della tiene apenas un dólar con ochenta y siete. Su tesoro es su pelo, que le llega debajo de las rodillas. Lo vende por veinte dólares. Con eso le compra a Jim una cadena para su reloj, herencia de su padre y su abuelo. Jim llega, la ve con el pelo corto y le da su regalo: unas peinetas para ese pelo. Vendió el reloj para comprarlas. Los dos regalos no sirven. Pero el cuento dice que esos dos son los más sabios: los verdaderos Reyes Magos. ¿Qué habrías hecho en su lugar?",
+ "beats": [
+  {
+   "id": "hook",
+   "start": 0.0,
+   "end": 5.02,
+   "intent": "Gancho: se abre el telón; Della, con su trenza larguísima, muestra unas tijeras junto a la trenza; Jim saca el reloj de bolsillo del chaleco y lo levanta",
+   "actor_object": "Telón, Della (trenza, pollerita lila, tijeras), Jim (bombín, chaleco, reloj con cadena)",
+   "before": "Telón cerrado",
+   "after": "Della ofrece la mano hacia Jim; Jim con el reloj en alto, colgando de su cadena",
+   "cue": {
+    "text": "Ella vendió su pelo para hacerle un regalo. Él hizo lo mismo con su reloj.",
+    "start": 0.0,
+    "end": 5.02
+   },
+   "anticipation": [
+    0.0,
+    0.05
+   ],
+   "trigger": 0.05,
+   "response": [
+    0.05,
+    4.9
+   ],
+   "settle": 5.0,
+   "principal_action": [
+    [
+     0.05,
+     1.05
+    ],
+    [
+     0.51,
+     1.46
+    ],
+    [
+     1.92,
+     2.32
+    ],
+    [
+     3.16,
+     5.0
+    ]
+   ],
+   "sfx": [
+    {
+     "id": "sfx-curtain-open",
+     "event_id": "hook",
+     "resource_id": "foley-cloth-01",
+     "offset": 0.0,
+     "time": 0.05,
+     "purpose": "Sonido causal del evento curtain-open"
+    },
+    {
+     "id": "sfx-scissors-click",
+     "event_id": "hook",
+     "resource_id": "foley-metalclick",
+     "offset": 1.21,
+     "time": 1.26,
+     "purpose": "Sonido causal del evento scissors-click"
+    },
+    {
+     "id": "sfx-watch-out",
+     "event_id": "hook",
+     "resource_id": "foley-cloth2",
+     "offset": 3.36,
+     "time": 3.41,
+     "purpose": "Sonido causal del evento watch-out"
+    },
+    {
+     "id": "sfx-watch-tick-1",
+     "event_id": "hook",
+     "resource_id": "foley-tick-002",
+     "offset": 4.45,
+     "time": 4.5,
+     "purpose": "Sonido causal del evento watch-tick-1"
+    },
+    {
+     "id": "sfx-watch-tick-2",
+     "event_id": "hook",
+     "resource_id": "foley-tick-002",
+     "offset": 4.95,
+     "time": 5.0,
+     "purpose": "Sonido causal del evento watch-tick-2"
+    }
+   ]
+  },
+  {
+   "id": "book",
+   "start": 5.02,
+   "end": 8.56,
+   "intent": "Un cuento de O. Henry, 1905: Della levanta la tapa del libro en el atril, se pasa una hoja y bajan los carteles O. HENRY y 1905",
+   "actor_object": "Della, Jim, libro en el atril, carteles O. HENRY y 1905",
+   "before": "Libro cerrado",
+   "after": "Libro abierto, carteles colgados, Jim asiente",
+   "cue": {
+    "text": "con su reloj. Es un cuento de O. Henry, de mil novecientos cinco.",
+    "start": 5.02,
+    "end": 8.56
+   },
+   "anticipation": [
+    5.12,
+    5.44
+   ],
+   "trigger": 5.59,
+   "response": [
+    5.59,
+    8.23
+   ],
+   "settle": 8.4,
+   "principal_action": [
+    [
+     5.12,
+     6.04
+    ],
+    [
+     6.02,
+     6.62
+    ],
+    [
+     6.99,
+     7.34
+    ],
+    [
+     7.38,
+     8.23
+    ]
+   ],
+   "sfx": [
+    {
+     "id": "sfx-book-open",
+     "event_id": "book",
+     "resource_id": "foley-bookopen",
+     "offset": 0.0,
+     "time": 5.59,
+     "purpose": "Sonido causal del evento book-open"
+    },
+    {
+     "id": "sfx-sign-henry",
+     "event_id": "book",
+     "resource_id": "foley-impactsoft-medium-000",
+     "offset": 0.78,
+     "time": 6.37,
+     "purpose": "Sonido causal del evento sign-henry"
+    },
+    {
+     "id": "sfx-page-flip",
+     "event_id": "book",
+     "resource_id": "foley-bookflip1",
+     "offset": 1.4,
+     "time": 6.99,
+     "purpose": "Sonido causal del evento page-flip"
+    },
+    {
+     "id": "sfx-sign-1905",
+     "event_id": "book",
+     "resource_id": "foley-impactsoft-medium-000",
+     "offset": 2.14,
+     "time": 7.73,
+     "purpose": "Sonido causal del evento sign-1905"
+    }
+   ]
+  },
+  {
+   "id": "coins",
+   "start": 8.56,
+   "end": 13.1,
+   "intent": "Nochebuena: en el departamento, Della pone en fila sus monedas (un dólar de plata y tres chicas), baja el cartel $1,87 y suspira",
+   "actor_object": "Della, mesa, monedas, estufa encendida, ventana nevada, carteles NOCHEBUENA y $1,87",
+   "before": "Monedas apiladas",
+   "after": "Monedas en fila, Della triste",
+   "cue": {
+    "text": "cinco. Es Nochebuena. Della tiene apenas un dólar con ochenta y siete.",
+    "start": 8.56,
+    "end": 13.1
+   },
+   "anticipation": [
+    9.92,
+    10.12
+   ],
+   "trigger": 10.47,
+   "response": [
+    10.47,
+    13.0
+   ],
+   "settle": 13.05,
+   "principal_action": [
+    [
+     8.71,
+     9.31
+    ],
+    [
+     9.92,
+     12.62
+    ],
+    [
+     11.78,
+     12.38
+    ],
+    [
+     12.69,
+     13.09
+    ]
+   ],
+   "sfx": [
+    {
+     "id": "sfx-fire-bed-1",
+     "event_id": "coins",
+     "resource_id": "foley-fire-1",
+     "offset": -1.91,
+     "time": 8.56,
+     "purpose": "Sonido causal del evento fire-bed-1"
+    },
+    {
+     "id": "sfx-sign-nochebuena",
+     "event_id": "coins",
+     "resource_id": "foley-impactsoft-medium-000",
+     "offset": -1.41,
+     "time": 9.06,
+     "purpose": "Sonido causal del evento sign-nochebuena"
+    },
+    {
+     "id": "sfx-coin-1",
+     "event_id": "coins",
+     "resource_id": "foley-handlecoins2",
+     "offset": 0.0,
+     "time": 10.47,
+     "purpose": "Sonido causal del evento coin-1"
+    },
+    {
+     "id": "sfx-coin-2",
+     "event_id": "coins",
+     "resource_id": "foley-handlecoins2",
+     "offset": 0.55,
+     "time": 11.02,
+     "purpose": "Sonido causal del evento coin-2"
+    },
+    {
+     "id": "sfx-coin-3",
+     "event_id": "coins",
+     "resource_id": "foley-handlecoins2",
+     "offset": 1.1,
+     "time": 11.57,
+     "purpose": "Sonido causal del evento coin-3"
+    },
+    {
+     "id": "sfx-coin-4",
+     "event_id": "coins",
+     "resource_id": "foley-handlecoins2",
+     "offset": 1.65,
+     "time": 12.12,
+     "purpose": "Sonido causal del evento coin-4"
+    },
+    {
+     "id": "sfx-sign-money",
+     "event_id": "coins",
+     "resource_id": "foley-impactsoft-medium-000",
+     "offset": 1.66,
+     "time": 12.13,
+     "purpose": "Sonido causal del evento sign-money"
+    },
+    {
+     "id": "sfx-sigh",
+     "event_id": "coins",
+     "resource_id": "foley-cloth1",
+     "offset": 2.22,
+     "time": 12.69,
+     "purpose": "Sonido causal del evento sigh"
+    }
+   ]
+  },
+  {
+   "id": "salon",
+   "start": 13.1,
+   "end": 19.16,
+   "intent": "Su tesoro, el pelo: brilla la trenza, Madame la admira y señala que llega abajo de las rodillas; la cámara se acerca (recorte 2x dentro del decorado), Della se da vuelta, Madame corta la trenza (dos tijeretazos), la levanta y le paga un billete de 20; Della se toca el pelo corto",
+   "actor_object": "Della, Madame (rodete gris, delantal), tijeras, trenza, billete de 20, espejo, cartel PELUQUERÍA",
+   "before": "Della con la trenza larga",
+   "after": "Della con pelo corto y el billete; la trenza en la mano de Madame",
+   "cue": {
+    "text": "ochenta y siete. Su tesoro es su pelo, que le llega debajo de las rodillas. Lo vende por veinte dólares.",
+    "start": 13.1,
+    "end": 19.16
+   },
+   "anticipation": [
+    16.82,
+    17.32
+   ],
+   "trigger": 17.42,
+   "response": [
+    17.42,
+    18.59
+   ],
+   "settle": 18.9,
+   "principal_action": [
+    [
+     13.1,
+     13.7
+    ],
+    [
+     13.51,
+     14.41
+    ],
+    [
+     14.21,
+     14.46
+    ],
+    [
+     14.97,
+     16.68
+    ],
+    [
+     16.82,
+     18.08
+    ],
+    [
+     17.7,
+     18.6
+    ],
+    [
+     18.29,
+     18.59
+    ]
+   ],
+   "sfx": [
+    {
+     "id": "sfx-braid-sparkle",
+     "event_id": "salon",
+     "resource_id": "foley-glass-004",
+     "offset": -3.91,
+     "time": 13.51,
+     "purpose": "Sonido causal del evento braid-sparkle"
+    },
+    {
+     "id": "sfx-madame-admire",
+     "event_id": "salon",
+     "resource_id": "foley-cloth2",
+     "offset": -3.21,
+     "time": 14.21,
+     "purpose": "Sonido causal del evento madame-admire"
+    },
+    {
+     "id": "sfx-snip-1",
+     "event_id": "salon",
+     "resource_id": "foley-metalclick",
+     "offset": 0.0,
+     "time": 17.42,
+     "purpose": "Sonido causal del evento snip-1"
+    },
+    {
+     "id": "sfx-snip-2",
+     "event_id": "salon",
+     "resource_id": "foley-metalclick",
+     "offset": 0.26,
+     "time": 17.68,
+     "purpose": "Sonido causal del evento snip-2"
+    },
+    {
+     "id": "sfx-braid-off",
+     "event_id": "salon",
+     "resource_id": "foley-cloth1",
+     "offset": 0.36,
+     "time": 17.78,
+     "purpose": "Sonido causal del evento braid-off"
+    },
+    {
+     "id": "sfx-bill-offer",
+     "event_id": "salon",
+     "resource_id": "foley-bookflip3",
+     "offset": 0.53,
+     "time": 17.95,
+     "purpose": "Sonido causal del evento bill-offer"
+    },
+    {
+     "id": "sfx-bill-take",
+     "event_id": "salon",
+     "resource_id": "foley-bookflip3",
+     "offset": 0.83,
+     "time": 18.25,
+     "purpose": "Sonido causal del evento bill-take"
+    },
+    {
+     "id": "sfx-hair-touch-1",
+     "event_id": "salon",
+     "resource_id": "foley-cloth2",
+     "offset": 1.12,
+     "time": 18.54,
+     "purpose": "Sonido causal del evento hair-touch-1"
+    }
+   ]
+  },
+  {
+   "id": "jewelry",
+   "start": 19.16,
+   "end": 24.58,
+   "intent": "Joyería: Della paga con el billete, el joyero saca la cadena de la vitrina y se la da; globo de pensamiento con el reloj de Jim y los retratos del padre y del abuelo",
+   "actor_object": "Della (pelo corto), joyero (monóculo, moñito), vitrina, billete, cadena dorada, globo con reloj y dos retratos ovalados",
+   "before": "Cadena en la vitrina",
+   "after": "Della con la cadena en alto; globo con reloj, padre y abuelo",
+   "cue": {
+    "text": "por veinte dólares. Con eso le compra a Jim una cadena para su reloj, herencia de su padre y su abuelo.",
+    "start": 19.16,
+    "end": 24.58
+   },
+   "anticipation": [
+    19.57,
+    19.97
+   ],
+   "trigger": 19.97,
+   "response": [
+    19.97,
+    23.61
+   ],
+   "settle": 23.8,
+   "principal_action": [
+    [
+     19.16,
+     19.51
+    ],
+    [
+     19.57,
+     20.42
+    ],
+    [
+     20.02,
+     22.0
+    ],
+    [
+     21.15,
+     21.8
+    ],
+    [
+     22.85,
+     23.05
+    ],
+    [
+     23.41,
+     23.61
+    ]
+   ],
+   "sfx": [
+    {
+     "id": "sfx-sign-joyeria",
+     "event_id": "jewelry",
+     "resource_id": "foley-impactsoft-medium-000",
+     "offset": -0.46,
+     "time": 19.51,
+     "purpose": "Sonido causal del evento sign-joyeria"
+    },
+    {
+     "id": "sfx-pay",
+     "event_id": "jewelry",
+     "resource_id": "foley-bookflip3",
+     "offset": 0.0,
+     "time": 19.97,
+     "purpose": "Sonido causal del evento pay"
+    },
+    {
+     "id": "sfx-chain-lift",
+     "event_id": "jewelry",
+     "resource_id": "foley-impactmetal-light-000",
+     "offset": 0.8,
+     "time": 20.77,
+     "purpose": "Sonido causal del evento chain-lift"
+    },
+    {
+     "id": "sfx-chain-give",
+     "event_id": "jewelry",
+     "resource_id": "foley-impactmetal-light-001",
+     "offset": 1.58,
+     "time": 21.55,
+     "purpose": "Sonido causal del evento chain-give"
+    },
+    {
+     "id": "sfx-bubble-pop",
+     "event_id": "jewelry",
+     "resource_id": "foley-glass-002",
+     "offset": 1.68,
+     "time": 21.65,
+     "purpose": "Sonido causal del evento bubble-pop"
+    },
+    {
+     "id": "sfx-portrait-father",
+     "event_id": "jewelry",
+     "resource_id": "foley-glass-002",
+     "offset": 2.98,
+     "time": 22.95,
+     "purpose": "Sonido causal del evento portrait-father"
+    },
+    {
+     "id": "sfx-portrait-grandfather",
+     "event_id": "jewelry",
+     "resource_id": "foley-glass-002",
+     "offset": 3.54,
+     "time": 23.51,
+     "purpose": "Sonido causal del evento portrait-grandfather"
+    }
+   ]
+  },
+  {
+   "id": "arrival",
+   "start": 24.58,
+   "end": 30.69,
+   "intent": "Jim llega: se abre la puerta a la noche nevada, entra con nieve en el bombín, se queda congelado al verla con el pelo corto; saca una cajita, se acerca la cámara (recorte 2x dentro del decorado) y la cajita se abre con dos peinetas de carey",
+   "actor_object": "Jim, Della (cadena escondida detrás), puerta, cajita roja, dos peinetas de carey",
+   "before": "Della sola esperando",
+   "after": "Primer plano 2x: peinetas a la vista, Della emocionada",
+   "cue": {
+    "text": "padre y su abuelo. Jim llega, la ve con el pelo corto y le da su regalo: unas peinetas para ese pelo.",
+    "start": 24.58,
+    "end": 30.69
+   },
+   "anticipation": [
+    24.58,
+    24.63
+   ],
+   "trigger": 24.63,
+   "response": [
+    24.63,
+    30.63
+   ],
+   "settle": 30.65,
+   "principal_action": [
+    [
+     24.63,
+     24.93
+    ],
+    [
+     24.93,
+     26.38
+    ],
+    [
+     26.43,
+     26.63
+    ],
+    [
+     26.42,
+     26.72
+    ],
+    [
+     27.32,
+     28.02
+    ],
+    [
+     28.75,
+     29.25
+    ],
+    [
+     29.05,
+     29.3
+    ],
+    [
+     30.03,
+     30.63
+    ]
+   ],
+   "sfx": [
+    {
+     "id": "sfx-fire-bed-2",
+     "event_id": "arrival",
+     "resource_id": "foley-fire-1",
+     "offset": -0.05,
+     "time": 24.58,
+     "purpose": "Sonido causal del evento fire-bed-2"
+    },
+    {
+     "id": "sfx-door-creak",
+     "event_id": "arrival",
+     "resource_id": "foley-creak1",
+     "offset": 0.0,
+     "time": 24.63,
+     "purpose": "Sonido causal del evento door-creak"
+    },
+    {
+     "id": "sfx-threshold-snow",
+     "event_id": "arrival",
+     "resource_id": "foley-footstep-snow-000",
+     "offset": 0.35,
+     "time": 24.98,
+     "purpose": "Sonido causal del evento threshold-snow"
+    },
+    {
+     "id": "sfx-jim-step-1",
+     "event_id": "arrival",
+     "resource_id": "foley-footstep-wood-000",
+     "offset": 0.663,
+     "time": 25.293,
+     "purpose": "Sonido causal del evento jim-step-1"
+    },
+    {
+     "id": "sfx-jim-step-2",
+     "event_id": "arrival",
+     "resource_id": "foley-footstep-wood-001",
+     "offset": 1.025,
+     "time": 25.655,
+     "purpose": "Sonido causal del evento jim-step-2"
+    },
+    {
+     "id": "sfx-jim-step-3",
+     "event_id": "arrival",
+     "resource_id": "foley-footstep-wood-002",
+     "offset": 1.387,
+     "time": 26.017,
+     "purpose": "Sonido causal del evento jim-step-3"
+    },
+    {
+     "id": "sfx-jim-step-4",
+     "event_id": "arrival",
+     "resource_id": "foley-footstep-wood-000",
+     "offset": 1.75,
+     "time": 26.38,
+     "purpose": "Sonido causal del evento jim-step-4"
+    },
+    {
+     "id": "sfx-door-close",
+     "event_id": "arrival",
+     "resource_id": "foley-doorclose-1",
+     "offset": 1.85,
+     "time": 26.48,
+     "purpose": "Sonido causal del evento door-close"
+    },
+    {
+     "id": "sfx-hair-touch-2",
+     "event_id": "arrival",
+     "resource_id": "foley-cloth2",
+     "offset": 2.04,
+     "time": 26.67,
+     "purpose": "Sonido causal del evento hair-touch-2"
+    },
+    {
+     "id": "sfx-box-out",
+     "event_id": "arrival",
+     "resource_id": "foley-cloth1",
+     "offset": 2.99,
+     "time": 27.62,
+     "purpose": "Sonido causal del evento box-out"
+    },
+    {
+     "id": "sfx-box-open",
+     "event_id": "arrival",
+     "resource_id": "foley-metallatch",
+     "offset": 4.42,
+     "time": 29.05,
+     "purpose": "Sonido causal del evento box-open"
+    },
+    {
+     "id": "sfx-combs-shine",
+     "event_id": "arrival",
+     "resource_id": "foley-glass-004",
+     "offset": 5.4,
+     "time": 30.03,
+     "purpose": "Sonido causal del evento combs-shine"
+    }
+   ]
+  },
+  {
+   "id": "empty",
+   "start": 30.69,
+   "end": 33.34,
+   "intent": "Primer plano: Jim da vuelta el bolsillo vacío del chaleco; Della levanta la cadena con el mosquetón vacío; Jim se encoge de hombros (escena casi en silencio)",
+   "actor_object": "Jim (bolsillo afuera), Della, cadena sin reloj, cajita con peinetas",
+   "before": "Della con la cadena escondida",
+   "after": "Bolsillo vacío a la vista, cadena sin reloj en alto, sonrisa triste",
+   "cue": {
+    "text": "para ese pelo. Vendió el reloj para comprarlas.",
+    "start": 30.69,
+    "end": 33.34
+   },
+   "anticipation": [
+    30.69,
+    30.99
+   ],
+   "trigger": 30.99,
+   "response": [
+    30.99,
+    32.78
+   ],
+   "settle": 32.9,
+   "principal_action": [
+    [
+     30.69,
+     31.24
+    ],
+    [
+     31.15,
+     31.5
+    ],
+    [
+     32.08,
+     32.78
+    ]
+   ],
+   "sfx": [
+    {
+     "id": "sfx-pocket-out",
+     "event_id": "empty",
+     "resource_id": "foley-cloth1",
+     "offset": 0.0,
+     "time": 30.99,
+     "purpose": "Sonido causal del evento pocket-out"
+    },
+    {
+     "id": "sfx-chain-show",
+     "event_id": "empty",
+     "resource_id": "foley-impactmetal-light-000",
+     "offset": 0.51,
+     "time": 31.5,
+     "purpose": "Sonido causal del evento chain-show"
+    }
+   ]
+  },
+  {
+   "id": "useless",
+   "start": 33.34,
+   "end": 35.46,
+   "intent": "Los dos regalos no sirven: la cámara se acerca a la mesa (recorte 2x dentro del decorado) con las peinetas y la cadena; los dos los tocan, se encogen de hombros y se sonríen",
+   "actor_object": "Della, Jim, mesa, cajita con peinetas, cadena sin reloj",
+   "before": "Regalos sobre la mesa",
+   "after": "Se miran y sonríen",
+   "cue": {
+    "text": "para comprarlas. Los dos regalos no sirven.",
+    "start": 33.34,
+    "end": 35.46
+   },
+   "anticipation": [
+    33.68,
+    33.98
+   ],
+   "trigger": 33.98,
+   "response": [
+    33.98,
+    35.44
+   ],
+   "settle": 35.45,
+   "principal_action": [
+    [
+     33.68,
+     33.98
+    ],
+    [
+     34.38,
+     34.68
+    ],
+    [
+     35.21,
+     35.45
+    ]
+   ],
+   "sfx": [
+    {
+     "id": "sfx-point-gifts",
+     "event_id": "useless",
+     "resource_id": "foley-cloth2",
+     "offset": 0.0,
+     "time": 33.98,
+     "purpose": "Sonido causal del evento point-gifts"
+    },
+    {
+     "id": "sfx-shrug",
+     "event_id": "useless",
+     "resource_id": "foley-cloth1",
+     "offset": 0.55,
+     "time": 34.53,
+     "purpose": "Sonido causal del evento shrug"
+    }
+   ]
+  },
+  {
+   "id": "hug",
+   "start": 35.46,
+   "end": 41.12,
+   "intent": "Los más sabios, los verdaderos Reyes Magos: vuelven al escenario, dan un paso y se abrazan; detrás se encienden una por una tres coronas doradas y la luz los baña; quedan de la mano",
+   "actor_object": "Della, Jim, tres coronas de pixeles, luz dorada",
+   "before": "Coronas apagadas, separados",
+   "after": "Abrazados bajo tres coronas encendidas, de la mano",
+   "cue": {
+    "text": "no sirven. Pero el cuento dice que esos dos son los más sabios: los verdaderos Reyes Magos.",
+    "start": 35.46,
+    "end": 41.12
+   },
+   "anticipation": [
+    35.61,
+    35.96
+   ],
+   "trigger": 36.31,
+   "response": [
+    36.31,
+    40.31
+   ],
+   "settle": 41.0,
+   "principal_action": [
+    [
+     35.61,
+     36.21
+    ],
+    [
+     35.96,
+     36.31
+    ],
+    [
+     38.07,
+     38.57
+    ],
+    [
+     39.16,
+     39.66
+    ],
+    [
+     39.81,
+     40.31
+    ],
+    [
+     40.57,
+     40.97
+    ]
+   ],
+   "sfx": [
+    {
+     "id": "sfx-della-in-step-1",
+     "event_id": "hug",
+     "resource_id": "foley-footstep-wood-000",
+     "offset": -0.2,
+     "time": 36.11,
+     "purpose": "Sonido causal del evento della-in-step-1"
+    },
+    {
+     "id": "sfx-jim-in-step-1",
+     "event_id": "hug",
+     "resource_id": "foley-footstep-wood-001",
+     "offset": -0.1,
+     "time": 36.21,
+     "purpose": "Sonido causal del evento jim-in-step-1"
+    },
+    {
+     "id": "sfx-hug",
+     "event_id": "hug",
+     "resource_id": "foley-cloth1",
+     "offset": 0.0,
+     "time": 36.31,
+     "purpose": "Sonido causal del evento hug"
+    },
+    {
+     "id": "sfx-crown-1",
+     "event_id": "hug",
+     "resource_id": "foley-glass-004",
+     "offset": 1.76,
+     "time": 38.07,
+     "purpose": "Sonido causal del evento crown-1"
+    },
+    {
+     "id": "sfx-crown-2",
+     "event_id": "hug",
+     "resource_id": "foley-glass-004",
+     "offset": 2.85,
+     "time": 39.16,
+     "purpose": "Sonido causal del evento crown-2"
+    },
+    {
+     "id": "sfx-crown-3",
+     "event_id": "hug",
+     "resource_id": "foley-glass-004",
+     "offset": 3.5,
+     "time": 39.81,
+     "purpose": "Sonido causal del evento crown-3"
+    }
+   ]
+  },
+  {
+   "id": "question",
+   "start": 41.12,
+   "end": 43.11,
+   "intent": "¿Qué habrías hecho?: el telón se cierra hasta dejar a la pareja en una franja de luz y aparece un ? dorado",
+   "actor_object": "Telón, pareja de la mano, signo ?",
+   "before": "Telón abierto",
+   "after": "Telón casi cerrado, ? arriba",
+   "cue": {
+    "text": "Reyes Magos. ¿Qué habrías hecho en su lugar?",
+    "start": 41.12,
+    "end": 43.11
+   },
+   "anticipation": [
+    41.12,
+    41.17
+   ],
+   "trigger": 41.17,
+   "response": [
+    41.17,
+    42.52
+   ],
+   "settle": 42.7,
+   "principal_action": [
+    [
+     41.17,
+     42.07
+    ],
+    [
+     42.27,
+     42.52
+    ]
+   ],
+   "sfx": [
+    {
+     "id": "sfx-curtain-close",
+     "event_id": "question",
+     "resource_id": "foley-cloth-01",
+     "offset": 0.0,
+     "time": 41.17,
+     "purpose": "Sonido causal del evento curtain-close"
+    },
+    {
+     "id": "sfx-question-pop",
+     "event_id": "question",
+     "resource_id": "foley-question-001",
+     "offset": 1.2,
+     "time": 42.37,
+     "purpose": "Sonido causal del evento question-pop"
+    }
+   ]
+  },
+  {
+   "id": "ending",
+   "start": 43.11,
+   "end": 48.51,
+   "intent": "Reflexión final tipeada después de la última frase",
+   "actor_object": "Texto pixel arriba, pareja en la franja de luz",
+   "before": "Pregunta hecha",
+   "after": "Reflexión completa pulsando; Della apoya la cabeza en Jim y vuelve",
+   "cue": {
+    "text": "(sin voz: reflexión final tipeada)",
+    "start": 43.11,
+    "end": 48.51
+   },
+   "anticipation": [
+    43.11,
+    43.16
+   ],
+   "trigger": 43.16,
+   "response": [
+    43.16,
+    45.277
+   ],
+   "settle": 45.477,
+   "principal_action": [
+    [
+     43.16,
+     45.277
+    ],
+    [
+     44.11,
+     44.61
+    ],
+    [
+     46.71,
+     47.21
+    ]
+   ],
+   "sfx": [],
+   "no_sfx_reason": "El final tipeado lleva su propio tecleo (b7_reflective_ending.key_samples)"
+  }
+ ],
+ "captions": [
+  {
+   "id": "c01",
+   "start": 0.0,
+   "end": 1.32,
+   "text": "Ella vendió su pelo",
+   "line_count": 1,
+   "drawn_width": 636,
+   "safe_width": 696,
+   "bounds": {
+    "left": 222,
+    "top": 1356,
+    "right": 858,
+    "bottom": 1416
+   },
+   "left_margin": 222,
+   "right_margin": 222
+  },
+  {
+   "id": "c02",
+   "start": 1.32,
+   "end": 2.02,
+   "text": "para hacerle",
+   "line_count": 1,
+   "drawn_width": 420,
+   "safe_width": 696,
+   "bounds": {
+    "left": 330,
+    "top": 1356,
+    "right": 750,
+    "bottom": 1416
+   },
+   "left_margin": 330,
+   "right_margin": 330
+  },
+  {
+   "id": "c03",
+   "start": 2.02,
+   "end": 2.92,
+   "text": "un regalo.",
+   "line_count": 1,
+   "drawn_width": 324,
+   "safe_width": 696,
+   "bounds": {
+    "left": 378,
+    "top": 1356,
+    "right": 702,
+    "bottom": 1416
+   },
+   "left_margin": 378,
+   "right_margin": 378
+  },
+  {
+   "id": "c04",
+   "start": 2.92,
+   "end": 3.94,
+   "text": "Él hizo lo mismo",
+   "line_count": 1,
+   "drawn_width": 516,
+   "safe_width": 696,
+   "bounds": {
+    "left": 282,
+    "top": 1356,
+    "right": 798,
+    "bottom": 1416
+   },
+   "left_margin": 282,
+   "right_margin": 282
+  },
+  {
+   "id": "c05",
+   "start": 3.94,
+   "end": 5.22,
+   "text": "con su reloj.",
+   "line_count": 1,
+   "drawn_width": 420,
+   "safe_width": 696,
+   "bounds": {
+    "left": 330,
+    "top": 1356,
+    "right": 750,
+    "bottom": 1416
+   },
+   "left_margin": 330,
+   "right_margin": 330
+  },
+  {
+   "id": "c06",
+   "start": 5.22,
+   "end": 5.8,
+   "text": "Es un cuento",
+   "line_count": 1,
+   "drawn_width": 408,
+   "safe_width": 696,
+   "bounds": {
+    "left": 336,
+    "top": 1356,
+    "right": 744,
+    "bottom": 1416
+   },
+   "left_margin": 336,
+   "right_margin": 336
+  },
+  {
+   "id": "c07",
+   "start": 5.8,
+   "end": 6.8,
+   "text": "de O. Henry,",
+   "line_count": 1,
+   "drawn_width": 366,
+   "safe_width": 696,
+   "bounds": {
+    "left": 354,
+    "top": 1356,
+    "right": 720,
+    "bottom": 1416
+   },
+   "left_margin": 354,
+   "right_margin": 360
+  },
+  {
+   "id": "c08",
+   "start": 6.8,
+   "end": 7.68,
+   "text": "de mil novecientos",
+   "line_count": 1,
+   "drawn_width": 600,
+   "safe_width": 696,
+   "bounds": {
+    "left": 240,
+    "top": 1356,
+    "right": 840,
+    "bottom": 1416
+   },
+   "left_margin": 240,
+   "right_margin": 240
+  },
+  {
+   "id": "c09",
+   "start": 7.68,
+   "end": 8.76,
+   "text": "cinco.",
+   "line_count": 1,
+   "drawn_width": 180,
+   "safe_width": 696,
+   "bounds": {
+    "left": 450,
+    "top": 1356,
+    "right": 630,
+    "bottom": 1416
+   },
+   "left_margin": 450,
+   "right_margin": 450
+  },
+  {
+   "id": "c10",
+   "start": 8.76,
+   "end": 10.12,
+   "text": "Es Nochebuena.",
+   "line_count": 1,
+   "drawn_width": 468,
+   "safe_width": 696,
+   "bounds": {
+    "left": 306,
+    "top": 1356,
+    "right": 774,
+    "bottom": 1416
+   },
+   "left_margin": 306,
+   "right_margin": 306
+  },
+  {
+   "id": "c11",
+   "start": 10.12,
+   "end": 11.06,
+   "text": "Della tiene apenas",
+   "line_count": 1,
+   "drawn_width": 612,
+   "safe_width": 696,
+   "bounds": {
+    "left": 234,
+    "top": 1356,
+    "right": 846,
+    "bottom": 1416
+   },
+   "left_margin": 234,
+   "right_margin": 234
+  },
+  {
+   "id": "c12",
+   "start": 11.06,
+   "end": 11.98,
+   "text": "un dólar con",
+   "line_count": 1,
+   "drawn_width": 408,
+   "safe_width": 696,
+   "bounds": {
+    "left": 336,
+    "top": 1356,
+    "right": 744,
+    "bottom": 1416
+   },
+   "left_margin": 336,
+   "right_margin": 336
+  },
+  {
+   "id": "c13",
+   "start": 11.98,
+   "end": 13.3,
+   "text": "ochenta y siete.",
+   "line_count": 1,
+   "drawn_width": 516,
+   "safe_width": 696,
+   "bounds": {
+    "left": 282,
+    "top": 1356,
+    "right": 798,
+    "bottom": 1416
+   },
+   "left_margin": 282,
+   "right_margin": 282
+  },
+  {
+   "id": "c14",
+   "start": 13.3,
+   "end": 13.84,
+   "text": "Su tesoro",
+   "line_count": 1,
+   "drawn_width": 312,
+   "safe_width": 696,
+   "bounds": {
+    "left": 384,
+    "top": 1356,
+    "right": 696,
+    "bottom": 1416
+   },
+   "left_margin": 384,
+   "right_margin": 384
+  },
+  {
+   "id": "c15",
+   "start": 13.84,
+   "end": 14.74,
+   "text": "es su pelo,",
+   "line_count": 1,
+   "drawn_width": 354,
+   "safe_width": 696,
+   "bounds": {
+    "left": 360,
+    "top": 1356,
+    "right": 714,
+    "bottom": 1416
+   },
+   "left_margin": 360,
+   "right_margin": 366
+  },
+  {
+   "id": "c16",
+   "start": 14.74,
+   "end": 15.68,
+   "text": "que le llega debajo",
+   "line_count": 1,
+   "drawn_width": 648,
+   "safe_width": 696,
+   "bounds": {
+    "left": 216,
+    "top": 1356,
+    "right": 864,
+    "bottom": 1416
+   },
+   "left_margin": 216,
+   "right_margin": 216
+  },
+  {
+   "id": "c17",
+   "start": 15.68,
+   "end": 17.26,
+   "text": "de las rodillas.",
+   "line_count": 1,
+   "drawn_width": 516,
+   "safe_width": 696,
+   "bounds": {
+    "left": 282,
+    "top": 1356,
+    "right": 798,
+    "bottom": 1416
+   },
+   "left_margin": 282,
+   "right_margin": 282
+  },
+  {
+   "id": "c18",
+   "start": 17.26,
+   "end": 17.66,
+   "text": "Lo vende",
+   "line_count": 1,
+   "drawn_width": 276,
+   "safe_width": 696,
+   "bounds": {
+    "left": 402,
+    "top": 1356,
+    "right": 678,
+    "bottom": 1416
+   },
+   "left_margin": 402,
+   "right_margin": 402
+  },
+  {
+   "id": "c19",
+   "start": 17.66,
+   "end": 19.36,
+   "text": "por veinte dólares.",
+   "line_count": 1,
+   "drawn_width": 624,
+   "safe_width": 696,
+   "bounds": {
+    "left": 228,
+    "top": 1356,
+    "right": 852,
+    "bottom": 1416
+   },
+   "left_margin": 228,
+   "right_margin": 228
+  },
+  {
+   "id": "c20",
+   "start": 19.36,
+   "end": 20.22,
+   "text": "Con eso le compra",
+   "line_count": 1,
+   "drawn_width": 576,
+   "safe_width": 696,
+   "bounds": {
+    "left": 252,
+    "top": 1356,
+    "right": 828,
+    "bottom": 1416
+   },
+   "left_margin": 252,
+   "right_margin": 252
+  },
+  {
+   "id": "c21",
+   "start": 20.22,
+   "end": 21.24,
+   "text": "a Jim una cadena",
+   "line_count": 1,
+   "drawn_width": 528,
+   "safe_width": 696,
+   "bounds": {
+    "left": 276,
+    "top": 1356,
+    "right": 804,
+    "bottom": 1416
+   },
+   "left_margin": 276,
+   "right_margin": 276
+  },
+  {
+   "id": "c22",
+   "start": 21.24,
+   "end": 22.3,
+   "text": "para su reloj,",
+   "line_count": 1,
+   "drawn_width": 462,
+   "safe_width": 696,
+   "bounds": {
+    "left": 306,
+    "top": 1356,
+    "right": 768,
+    "bottom": 1416
+   },
+   "left_margin": 306,
+   "right_margin": 312
+  },
+  {
+   "id": "c23",
+   "start": 22.3,
+   "end": 23.0,
+   "text": "herencia de su",
+   "line_count": 1,
+   "drawn_width": 468,
+   "safe_width": 696,
+   "bounds": {
+    "left": 306,
+    "top": 1356,
+    "right": 774,
+    "bottom": 1416
+   },
+   "left_margin": 306,
+   "right_margin": 306
+  },
+  {
+   "id": "c24",
+   "start": 23.0,
+   "end": 24.78,
+   "text": "padre y su abuelo.",
+   "line_count": 1,
+   "drawn_width": 588,
+   "safe_width": 696,
+   "bounds": {
+    "left": 246,
+    "top": 1356,
+    "right": 834,
+    "bottom": 1416
+   },
+   "left_margin": 246,
+   "right_margin": 246
+  },
+  {
+   "id": "c25",
+   "start": 24.78,
+   "end": 25.96,
+   "text": "Jim llega,",
+   "line_count": 1,
+   "drawn_width": 318,
+   "safe_width": 696,
+   "bounds": {
+    "left": 378,
+    "top": 1356,
+    "right": 696,
+    "bottom": 1416
+   },
+   "left_margin": 378,
+   "right_margin": 384
+  },
+  {
+   "id": "c26",
+   "start": 25.96,
+   "end": 26.32,
+   "text": "la ve con",
+   "line_count": 1,
+   "drawn_width": 300,
+   "safe_width": 696,
+   "bounds": {
+    "left": 390,
+    "top": 1356,
+    "right": 690,
+    "bottom": 1416
+   },
+   "left_margin": 390,
+   "right_margin": 390
+  },
+  {
+   "id": "c27",
+   "start": 26.32,
+   "end": 27.12,
+   "text": "el pelo corto",
+   "line_count": 1,
+   "drawn_width": 444,
+   "safe_width": 696,
+   "bounds": {
+    "left": 318,
+    "top": 1356,
+    "right": 762,
+    "bottom": 1416
+   },
+   "left_margin": 318,
+   "right_margin": 318
+  },
+  {
+   "id": "c28",
+   "start": 27.12,
+   "end": 28.8,
+   "text": "y le da su regalo:",
+   "line_count": 1,
+   "drawn_width": 576,
+   "safe_width": 696,
+   "bounds": {
+    "left": 252,
+    "top": 1356,
+    "right": 828,
+    "bottom": 1416
+   },
+   "left_margin": 252,
+   "right_margin": 252
+  },
+  {
+   "id": "c29",
+   "start": 28.8,
+   "end": 29.66,
+   "text": "unas peinetas",
+   "line_count": 1,
+   "drawn_width": 444,
+   "safe_width": 696,
+   "bounds": {
+    "left": 318,
+    "top": 1356,
+    "right": 762,
+    "bottom": 1416
+   },
+   "left_margin": 318,
+   "right_margin": 318
+  },
+  {
+   "id": "c30",
+   "start": 29.66,
+   "end": 31.05,
+   "text": "para ese pelo.",
+   "line_count": 1,
+   "drawn_width": 456,
+   "safe_width": 696,
+   "bounds": {
+    "left": 312,
+    "top": 1356,
+    "right": 768,
+    "bottom": 1416
+   },
+   "left_margin": 312,
+   "right_margin": 312
+  },
+  {
+   "id": "c31",
+   "start": 31.05,
+   "end": 32.04,
+   "text": "Vendió el reloj",
+   "line_count": 1,
+   "drawn_width": 504,
+   "safe_width": 696,
+   "bounds": {
+    "left": 288,
+    "top": 1356,
+    "right": 792,
+    "bottom": 1416
+   },
+   "left_margin": 288,
+   "right_margin": 288
+  },
+  {
+   "id": "c32",
+   "start": 32.04,
+   "end": 33.54,
+   "text": "para comprarlas.",
+   "line_count": 1,
+   "drawn_width": 540,
+   "safe_width": 696,
+   "bounds": {
+    "left": 270,
+    "top": 1356,
+    "right": 810,
+    "bottom": 1416
+   },
+   "left_margin": 270,
+   "right_margin": 270
+  },
+  {
+   "id": "c33",
+   "start": 33.54,
+   "end": 34.58,
+   "text": "Los dos regalos",
+   "line_count": 1,
+   "drawn_width": 516,
+   "safe_width": 696,
+   "bounds": {
+    "left": 282,
+    "top": 1356,
+    "right": 798,
+    "bottom": 1416
+   },
+   "left_margin": 282,
+   "right_margin": 282
+  },
+  {
+   "id": "c34",
+   "start": 34.58,
+   "end": 35.66,
+   "text": "no sirven.",
+   "line_count": 1,
+   "drawn_width": 312,
+   "safe_width": 696,
+   "bounds": {
+    "left": 384,
+    "top": 1356,
+    "right": 696,
+    "bottom": 1416
+   },
+   "left_margin": 384,
+   "right_margin": 384
+  },
+  {
+   "id": "c35",
+   "start": 35.66,
+   "end": 36.58,
+   "text": "Pero el cuento dice",
+   "line_count": 1,
+   "drawn_width": 636,
+   "safe_width": 696,
+   "bounds": {
+    "left": 222,
+    "top": 1356,
+    "right": 858,
+    "bottom": 1416
+   },
+   "left_margin": 222,
+   "right_margin": 222
+  },
+  {
+   "id": "c36",
+   "start": 36.58,
+   "end": 37.6,
+   "text": "que esos dos son",
+   "line_count": 1,
+   "drawn_width": 540,
+   "safe_width": 696,
+   "bounds": {
+    "left": 270,
+    "top": 1356,
+    "right": 810,
+    "bottom": 1416
+   },
+   "left_margin": 270,
+   "right_margin": 270
+  },
+  {
+   "id": "c37",
+   "start": 37.6,
+   "end": 38.96,
+   "text": "los más sabios:",
+   "line_count": 1,
+   "drawn_width": 480,
+   "safe_width": 696,
+   "bounds": {
+    "left": 300,
+    "top": 1356,
+    "right": 780,
+    "bottom": 1416
+   },
+   "left_margin": 300,
+   "right_margin": 300
+  },
+  {
+   "id": "c38",
+   "start": 38.96,
+   "end": 39.76,
+   "text": "los verdaderos",
+   "line_count": 1,
+   "drawn_width": 492,
+   "safe_width": 696,
+   "bounds": {
+    "left": 294,
+    "top": 1356,
+    "right": 786,
+    "bottom": 1416
+   },
+   "left_margin": 294,
+   "right_margin": 294
+  },
+  {
+   "id": "c39",
+   "start": 39.76,
+   "end": 41.32,
+   "text": "Reyes Magos.",
+   "line_count": 1,
+   "drawn_width": 396,
+   "safe_width": 696,
+   "bounds": {
+    "left": 342,
+    "top": 1356,
+    "right": 738,
+    "bottom": 1416
+   },
+   "left_margin": 342,
+   "right_margin": 342
+  },
+  {
+   "id": "c40",
+   "start": 41.32,
+   "end": 42.18,
+   "text": "¿Qué habrías hecho",
+   "line_count": 1,
+   "drawn_width": 612,
+   "safe_width": 696,
+   "bounds": {
+    "left": 234,
+    "top": 1356,
+    "right": 846,
+    "bottom": 1416
+   },
+   "left_margin": 234,
+   "right_margin": 234
+  },
+  {
+   "id": "c41",
+   "start": 42.18,
+   "end": 43.11,
+   "text": "en su lugar?",
+   "line_count": 1,
+   "drawn_width": 408,
+   "safe_width": 696,
+   "bounds": {
+    "left": 336,
+    "top": 1356,
+    "right": 744,
+    "bottom": 1416
+   },
+   "left_margin": 336,
+   "right_margin": 336
+  }
+ ],
+ "assets": [
+  {
+   "id": "asset-render-b7-src",
+   "path": "director/render_b7.py",
+   "role": "renderer/source"
+  },
+  {
+   "id": "asset-mix-b7-src",
+   "path": "director/mix_b7.py",
+   "role": "renderer/source"
+  },
+  {
+   "id": "asset-plan-b7-src",
+   "path": "director/plan_b7.py",
+   "role": "renderer/source"
+  },
+  {
+   "id": "asset-b7-pixel-primitives-src",
+   "path": "director/lib/b7_pixel_primitives.py",
+   "role": "renderer/source"
+  },
+  {
+   "id": "asset-b7-pure-pixel-kit-src",
+   "path": "director/lib/b7_pure_pixel_kit.py",
+   "role": "renderer/source"
+  },
+  {
+   "id": "asset-b7-reflective-ending-src",
+   "path": "director/lib/b7_reflective_ending.py",
+   "role": "renderer/source"
+  },
+  {
+   "id": "asset-narration",
+   "path": "audio/narration.wav",
+   "role": "production input"
+  },
+  {
+   "id": "asset-words",
+   "path": "audio/words.json",
+   "role": "production input"
+  },
+  {
+   "id": "asset-caption-bounds-logical",
+   "path": "qa/caption-bounds-logical.json",
+   "role": "production input"
+  },
+  {
+   "id": "asset-fire-1",
+   "path": "sfx/biblioteca/audio/antum-fire/fire-1.wav",
+   "role": "production input"
+  },
+  {
+   "id": "asset-footstep-snow-000",
+   "path": "sfx/biblioteca/audio/kenney-impact/footstep_snow_000.ogg",
+   "role": "production input"
+  },
+  {
+   "id": "asset-footstep-wood-000",
+   "path": "sfx/biblioteca/audio/kenney-impact/footstep_wood_000.ogg",
+   "role": "production input"
+  },
+  {
+   "id": "asset-footstep-wood-001",
+   "path": "sfx/biblioteca/audio/kenney-impact/footstep_wood_001.ogg",
+   "role": "production input"
+  },
+  {
+   "id": "asset-footstep-wood-002",
+   "path": "sfx/biblioteca/audio/kenney-impact/footstep_wood_002.ogg",
+   "role": "production input"
+  },
+  {
+   "id": "asset-impactmetal-light-000",
+   "path": "sfx/biblioteca/audio/kenney-impact/impactMetal_light_000.ogg",
+   "role": "production input"
+  },
+  {
+   "id": "asset-impactmetal-light-001",
+   "path": "sfx/biblioteca/audio/kenney-impact/impactMetal_light_001.ogg",
+   "role": "production input"
+  },
+  {
+   "id": "asset-impactsoft-medium-000",
+   "path": "sfx/biblioteca/audio/kenney-impact/impactSoft_medium_000.ogg",
+   "role": "production input"
+  },
+  {
+   "id": "asset-glass-002",
+   "path": "sfx/biblioteca/audio/kenney-interface/glass_002.ogg",
+   "role": "production input"
+  },
+  {
+   "id": "asset-glass-004",
+   "path": "sfx/biblioteca/audio/kenney-interface/glass_004.ogg",
+   "role": "production input"
+  },
+  {
+   "id": "asset-question-001",
+   "path": "sfx/biblioteca/audio/kenney-interface/question_001.ogg",
+   "role": "production input"
+  },
+  {
+   "id": "asset-tick-002",
+   "path": "sfx/biblioteca/audio/kenney-interface/tick_002.ogg",
+   "role": "production input"
+  },
+  {
+   "id": "asset-bookflip1",
+   "path": "sfx/biblioteca/audio/kenney-rpg/bookFlip1.ogg",
+   "role": "production input"
+  },
+  {
+   "id": "asset-bookflip3",
+   "path": "sfx/biblioteca/audio/kenney-rpg/bookFlip3.ogg",
+   "role": "production input"
+  },
+  {
+   "id": "asset-bookopen",
+   "path": "sfx/biblioteca/audio/kenney-rpg/bookOpen.ogg",
+   "role": "production input"
+  },
+  {
+   "id": "asset-cloth1",
+   "path": "sfx/biblioteca/audio/kenney-rpg/cloth1.ogg",
+   "role": "production input"
+  },
+  {
+   "id": "asset-cloth2",
+   "path": "sfx/biblioteca/audio/kenney-rpg/cloth2.ogg",
+   "role": "production input"
+  },
+  {
+   "id": "asset-creak1",
+   "path": "sfx/biblioteca/audio/kenney-rpg/creak1.ogg",
+   "role": "production input"
+  },
+  {
+   "id": "asset-doorclose-1",
+   "path": "sfx/biblioteca/audio/kenney-rpg/doorClose_1.ogg",
+   "role": "production input"
+  },
+  {
+   "id": "asset-handlecoins2",
+   "path": "sfx/biblioteca/audio/kenney-rpg/handleCoins2.ogg",
+   "role": "production input"
+  },
+  {
+   "id": "asset-metalclick",
+   "path": "sfx/biblioteca/audio/kenney-rpg/metalClick.ogg",
+   "role": "production input"
+  },
+  {
+   "id": "asset-metallatch",
+   "path": "sfx/biblioteca/audio/kenney-rpg/metalLatch.ogg",
+   "role": "production input"
+  },
+  {
+   "id": "asset-cloth-01",
+   "path": "sfx/biblioteca/audio/owlish-home-202/Cloth/Cloth_01.wav",
+   "role": "production input"
+  }
+ ],
+ "audio_resources": [
+  {
+   "id": "narrator",
+   "kind": "speech",
+   "provenance": "Gemini TTS (gemini-3.1-flash-tts-preview), voz aprobada Sadachbia, generada con tools/voz.py para este video (tiempos: Whisper small local alineado al texto exacto, 120/120 palabras)",
+   "asset_id": "asset-narration"
+  },
+  {
+   "id": "ending-keys",
+   "kind": "sfx",
+   "provenance": "Tecleo determinístico de b7_reflective_ending.key_samples",
+   "asset_id": "asset-b7-reflective-ending-src"
+  },
+  {
+   "id": "foley-fire-1",
+   "kind": "sfx",
+   "provenance": "Biblioteca de la skill (CC0): antum-fire/fire-1.wav",
+   "asset_id": "asset-fire-1"
+  },
+  {
+   "id": "foley-footstep-snow-000",
+   "kind": "sfx",
+   "provenance": "Biblioteca de la skill (CC0): kenney-impact/footstep_snow_000.ogg",
+   "asset_id": "asset-footstep-snow-000"
+  },
+  {
+   "id": "foley-footstep-wood-000",
+   "kind": "sfx",
+   "provenance": "Biblioteca de la skill (CC0): kenney-impact/footstep_wood_000.ogg",
+   "asset_id": "asset-footstep-wood-000"
+  },
+  {
+   "id": "foley-footstep-wood-001",
+   "kind": "sfx",
+   "provenance": "Biblioteca de la skill (CC0): kenney-impact/footstep_wood_001.ogg",
+   "asset_id": "asset-footstep-wood-001"
+  },
+  {
+   "id": "foley-footstep-wood-002",
+   "kind": "sfx",
+   "provenance": "Biblioteca de la skill (CC0): kenney-impact/footstep_wood_002.ogg",
+   "asset_id": "asset-footstep-wood-002"
+  },
+  {
+   "id": "foley-impactmetal-light-000",
+   "kind": "sfx",
+   "provenance": "Biblioteca de la skill (CC0): kenney-impact/impactMetal_light_000.ogg",
+   "asset_id": "asset-impactmetal-light-000"
+  },
+  {
+   "id": "foley-impactmetal-light-001",
+   "kind": "sfx",
+   "provenance": "Biblioteca de la skill (CC0): kenney-impact/impactMetal_light_001.ogg",
+   "asset_id": "asset-impactmetal-light-001"
+  },
+  {
+   "id": "foley-impactsoft-medium-000",
+   "kind": "sfx",
+   "provenance": "Biblioteca de la skill (CC0): kenney-impact/impactSoft_medium_000.ogg",
+   "asset_id": "asset-impactsoft-medium-000"
+  },
+  {
+   "id": "foley-glass-002",
+   "kind": "sfx",
+   "provenance": "Biblioteca de la skill (CC0): kenney-interface/glass_002.ogg",
+   "asset_id": "asset-glass-002"
+  },
+  {
+   "id": "foley-glass-004",
+   "kind": "sfx",
+   "provenance": "Biblioteca de la skill (CC0): kenney-interface/glass_004.ogg",
+   "asset_id": "asset-glass-004"
+  },
+  {
+   "id": "foley-question-001",
+   "kind": "sfx",
+   "provenance": "Biblioteca de la skill (CC0): kenney-interface/question_001.ogg",
+   "asset_id": "asset-question-001"
+  },
+  {
+   "id": "foley-tick-002",
+   "kind": "sfx",
+   "provenance": "Biblioteca de la skill (CC0): kenney-interface/tick_002.ogg",
+   "asset_id": "asset-tick-002"
+  },
+  {
+   "id": "foley-bookflip1",
+   "kind": "sfx",
+   "provenance": "Biblioteca de la skill (CC0): kenney-rpg/bookFlip1.ogg",
+   "asset_id": "asset-bookflip1"
+  },
+  {
+   "id": "foley-bookflip3",
+   "kind": "sfx",
+   "provenance": "Biblioteca de la skill (CC0): kenney-rpg/bookFlip3.ogg",
+   "asset_id": "asset-bookflip3"
+  },
+  {
+   "id": "foley-bookopen",
+   "kind": "sfx",
+   "provenance": "Biblioteca de la skill (CC0): kenney-rpg/bookOpen.ogg",
+   "asset_id": "asset-bookopen"
+  },
+  {
+   "id": "foley-cloth1",
+   "kind": "sfx",
+   "provenance": "Biblioteca de la skill (CC0): kenney-rpg/cloth1.ogg",
+   "asset_id": "asset-cloth1"
+  },
+  {
+   "id": "foley-cloth2",
+   "kind": "sfx",
+   "provenance": "Biblioteca de la skill (CC0): kenney-rpg/cloth2.ogg",
+   "asset_id": "asset-cloth2"
+  },
+  {
+   "id": "foley-creak1",
+   "kind": "sfx",
+   "provenance": "Biblioteca de la skill (CC0): kenney-rpg/creak1.ogg",
+   "asset_id": "asset-creak1"
+  },
+  {
+   "id": "foley-doorclose-1",
+   "kind": "sfx",
+   "provenance": "Biblioteca de la skill (CC0): kenney-rpg/doorClose_1.ogg",
+   "asset_id": "asset-doorclose-1"
+  },
+  {
+   "id": "foley-handlecoins2",
+   "kind": "sfx",
+   "provenance": "Biblioteca de la skill (CC0): kenney-rpg/handleCoins2.ogg",
+   "asset_id": "asset-handlecoins2"
+  },
+  {
+   "id": "foley-metalclick",
+   "kind": "sfx",
+   "provenance": "Biblioteca de la skill (CC0): kenney-rpg/metalClick.ogg",
+   "asset_id": "asset-metalclick"
+  },
+  {
+   "id": "foley-metallatch",
+   "kind": "sfx",
+   "provenance": "Biblioteca de la skill (CC0): kenney-rpg/metalLatch.ogg",
+   "asset_id": "asset-metallatch"
+  },
+  {
+   "id": "foley-cloth-01",
+   "kind": "sfx",
+   "provenance": "Biblioteca de la skill (CC0): owlish-home-202/Cloth/Cloth_01.wav",
+   "asset_id": "asset-cloth-01"
+  }
+ ],
+ "portrait_layout": {
+  "native_recomposition": true,
+  "recomposition_evidence": "director/render_b7.py: escenas compuestas de forma nativa en 180x320 (teatro con proscenio, bambalina, telón que se abre y se cierra y platea debajo de la banda; departamento con estufa a la izquierda, ventana nevada alta y puerta a la derecha; peluquería con espejo ovalado y repisa de pelucas; joyería con vitrina larga y globo de pensamiento arriba; primeros planos como recortes 2x dentro del departamento con el piso justo sobre la banda); carteles y globos siempre arriba de las cabezas; actores en capa 2x como la referencia vertical V3",
+  "logical_canvas": {
+   "width": 180,
+   "height": 320
+  },
+  "integer_scale": 6,
+  "resampling": "nearest-neighbor",
+  "caption_safe_area": {
+   "left": 192,
+   "top": 1320,
+   "right": 888,
+   "bottom": 1458
+  },
+  "caption_measurement": {
+   "font": "Alfabeto B7 aprobado (7 filas) a escala 1 + mapa explícito del proyecto con 2 filas de tildes (Á É Í Ó Ú Ñ Ü ¿ ¡)",
+   "method": "Límites reales devueltos por draw_caption de las primitivas (glifo + sombra), por cue, en el render",
+   "includes_shadow": true
+  },
+  "required_action_regions": [
+   {
+    "beat_id": "hook",
+    "bounds": {
+     "left": 36,
+     "top": 120,
+     "right": 1044,
+     "bottom": 1278
+    }
+   },
+   {
+    "beat_id": "book",
+    "bounds": {
+     "left": 120,
+     "top": 60,
+     "right": 1026,
+     "bottom": 1278
+    }
+   },
+   {
+    "beat_id": "coins",
+    "bounds": {
+     "left": 0,
+     "top": 60,
+     "right": 1026,
+     "bottom": 1278
+    }
+   },
+   {
+    "beat_id": "salon",
+    "bounds": {
+     "left": 0,
+     "top": 60,
+     "right": 1080,
+     "bottom": 1278
+    }
+   },
+   {
+    "beat_id": "jewelry",
+    "bounds": {
+     "left": 0,
+     "top": 60,
+     "right": 1080,
+     "bottom": 1278
+    }
+   },
+   {
+    "beat_id": "arrival",
+    "bounds": {
+     "left": 0,
+     "top": 0,
+     "right": 1080,
+     "bottom": 1278
+    }
+   },
+   {
+    "beat_id": "empty",
+    "bounds": {
+     "left": 0,
+     "top": 0,
+     "right": 1080,
+     "bottom": 1278
+    }
+   },
+   {
+    "beat_id": "useless",
+    "bounds": {
+     "left": 0,
+     "top": 0,
+     "right": 1080,
+     "bottom": 1278
+    }
+   },
+   {
+    "beat_id": "hug",
+    "bounds": {
+     "left": 120,
+     "top": 120,
+     "right": 966,
+     "bottom": 1278
+    }
+   },
+   {
+    "beat_id": "question",
+    "bounds": {
+     "left": 240,
+     "top": 240,
+     "right": 846,
+     "bottom": 1278
+    }
+   },
+   {
+    "beat_id": "ending",
+    "bounds": {
+     "left": 180,
+     "top": 120,
+     "right": 906,
+     "bottom": 1278
+    }
+   }
+  ]
+ }
+}

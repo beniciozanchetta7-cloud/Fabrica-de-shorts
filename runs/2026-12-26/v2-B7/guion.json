@@ -1,0 +1,72 @@
+{
+  "idea_elegida": "idea-1",
+  "por_que": "Idea asignada por el orquestador para B7. Es teatro puro: dos personajes, pocas escenas (departamento, peluquería, joyería) y un giro final cara a cara. Une Navidad y Reyes, y es la línea de historias cortas con giro que aprobó el usuario.",
+  "titulo": "El regalo de los Reyes: ella vendió su pelo, él vendió su reloj",
+  "narracion": "Ella vendió su pelo para hacerle un regalo. Él hizo lo mismo con su reloj. Es un cuento de O. Henry, de mil novecientos cinco. Es Nochebuena. Della tiene apenas un dólar con ochenta y siete. Su tesoro es su pelo, que le llega debajo de las rodillas. Lo vende por veinte dólares. Con eso le compra a Jim una cadena para su reloj, herencia de su padre y su abuelo. Jim llega, la ve con el pelo corto y le da su regalo: unas peinetas para ese pelo. Vendió el reloj para comprarlas. Los dos regalos no sirven. Pero el cuento dice que esos dos son los más sabios: los verdaderos Reyes Magos. ¿Qué habrías hecho en su lugar?",
+  "beats": [
+    {
+      "id": "b1",
+      "parte": "gancho",
+      "texto": "Ella vendió su pelo para hacerle un regalo. Él hizo lo mismo con su reloj.",
+      "idea_visual": "Telón pixelado que se abre: a la izquierda ella con una trenza larguísima y unas tijeras; a la derecha él con un reloj de bolsillo. Los dos miran al público."
+    },
+    {
+      "id": "b2",
+      "parte": "desarrollo",
+      "texto": "Es un cuento de O. Henry, de mil novecientos cinco.",
+      "idea_visual": "Cartel de teatro en pixeles: 'Un cuento de O. Henry, 1905', con un libro que se abre sobre el escenario."
+    },
+    {
+      "id": "b3",
+      "parte": "desarrollo",
+      "texto": "Es Nochebuena. Della tiene apenas un dólar con ochenta y siete.",
+      "idea_visual": "Departamento chiquito con una ventana nevada; Della, sola, cuenta monedas sobre la mesa y suspira. Rótulo '$1,87'."
+    },
+    {
+      "id": "b4",
+      "parte": "desarrollo",
+      "texto": "Su tesoro es su pelo, que le llega debajo de las rodillas. Lo vende por veinte dólares.",
+      "idea_visual": "Escena de peluquería: la señora corta la trenza y le da un billete de veinte; Della se toca la cabeza corta."
+    },
+    {
+      "id": "b5",
+      "parte": "desarrollo",
+      "texto": "Con eso le compra a Jim una cadena para su reloj, herencia de su padre y su abuelo.",
+      "idea_visual": "Joyería: Della elige una cadena brillante en la vitrina. Globo de pensamiento con el reloj de Jim y dos siluetas antiguas (padre y abuelo)."
+    },
+    {
+      "id": "b6",
+      "parte": "desarrollo",
+      "texto": "Jim llega, la ve con el pelo corto y le da su regalo: unas peinetas para ese pelo.",
+      "idea_visual": "Jim entra con la nieve en el sombrero, se queda congelado al verla y abre una cajita con dos peinetas de carey."
+    },
+    {
+      "id": "b7",
+      "parte": "desarrollo",
+      "texto": "Vendió el reloj para comprarlas.",
+      "idea_visual": "Primer plano de Jim, que muestra el bolsillo vacío del chaleco; Della levanta la cadena sin reloj. Silencio en escena."
+    },
+    {
+      "id": "b8",
+      "parte": "cierre",
+      "texto": "Los dos regalos no sirven. Pero el cuento dice que esos dos son los más sabios: los verdaderos Reyes Magos. ¿Qué habrías hecho en su lugar?",
+      "idea_visual": "Se abrazan en el centro del escenario; detrás se iluminan tres coronas doradas de pixeles. Cae el telón y aparece un signo de pregunta."
+    }
+  ],
+  "palabras": 120,
+  "duracion_estimada_s": 48,
+  "fuentes": [
+    "https://gutenberg.org/cache/epub/7256/pg7256-images.html",
+    "https://en.wikipedia.org/wiki/The_Gift_of_the_Magi"
+  ],
+  "caption": "Ella vendió su pelo y él vendió su reloj para regalarse algo. Un cuento de O. Henry. ¿Qué habrías hecho vos?",
+  "hashtags": [
+    "#Navidad",
+    "#Reyes",
+    "#cuentos",
+    "#historiasconfinal",
+    "#OHenry"
+  ],
+  "creditos": [],
+  "verificacion": "Es FICCIÓN: el guion lo presenta como cuento de O. Henry (beat 2), contado con palabras propias; texto original de dominio público. Datos del cuento verificados hoy (2026-12-26) en el texto de Project Gutenberg: - Nombres Della y Jim: Gutenberg. - Es Nochebuena: Gutenberg ('It's Christmas Eve'). - Della tiene un dólar con ochenta y siete centavos: Gutenberg ('One dollar and eighty-seven cents'). - El pelo le llegaba debajo de la rodilla: Gutenberg ('It reached below her knee'). - Lo vende por veinte dólares: Gutenberg ('Twenty dollars,' said Madame). - Compra una cadena para el reloj (en el original es de platino; el guion no lo menciona): Gutenberg ('a platinum fob chain'). - El reloj había sido del padre y del abuelo de Jim: Gutenberg ('Jim's gold watch that had been his father's and his grandfather's'). - Jim le regala peinetas (de carey) para el pelo: Gutenberg ('The Combs... pure tortoise shell'). - Jim vendió el reloj para comprarlas: Gutenberg ('I sold the watch to get the money to buy your combs'). - Cierre: de todos los que hacen regalos, esos dos son los más sabios; son los magos: Gutenberg ('of all who give gifts these two were the wisest... They are the magi'). Se traduce 'magi' como 'Reyes Magos', como en el título habitual en español. - Año mil novecientos cinco: Wikipedia (solo resultado de búsqueda, no abierta; publicado en un diario el 10/12/1905, en libro en 1906), consistente con lo informado por tendencias. Omitido: la frase 'tontos' del original, para no confundir; el detalle de 'Madame Sofronie'."
+}

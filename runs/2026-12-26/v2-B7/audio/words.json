@@ -1,0 +1,725 @@
+{
+  "words": [
+    {
+      "word": "Ella",
+      "start": 0.0,
+      "end": 0.48,
+      "matched": true
+    },
+    {
+      "word": "vendió",
+      "start": 0.48,
+      "end": 0.86,
+      "matched": true
+    },
+    {
+      "word": "su",
+      "start": 0.86,
+      "end": 1.06,
+      "matched": true
+    },
+    {
+      "word": "pelo",
+      "start": 1.06,
+      "end": 1.32,
+      "matched": true
+    },
+    {
+      "word": "para",
+      "start": 1.32,
+      "end": 1.62,
+      "matched": true
+    },
+    {
+      "word": "hacerle",
+      "start": 1.62,
+      "end": 2.02,
+      "matched": true
+    },
+    {
+      "word": "un",
+      "start": 2.02,
+      "end": 2.12,
+      "matched": true
+    },
+    {
+      "word": "regalo.",
+      "start": 2.12,
+      "end": 2.5,
+      "matched": true
+    },
+    {
+      "word": "Él",
+      "start": 2.92,
+      "end": 3.32,
+      "matched": true
+    },
+    {
+      "word": "hizo",
+      "start": 3.32,
+      "end": 3.54,
+      "matched": true
+    },
+    {
+      "word": "lo",
+      "start": 3.54,
+      "end": 3.66,
+      "matched": true
+    },
+    {
+      "word": "mismo",
+      "start": 3.66,
+      "end": 3.94,
+      "matched": true
+    },
+    {
+      "word": "con",
+      "start": 3.94,
+      "end": 4.16,
+      "matched": true
+    },
+    {
+      "word": "su",
+      "start": 4.16,
+      "end": 4.3,
+      "matched": true
+    },
+    {
+      "word": "reloj.",
+      "start": 4.3,
+      "end": 4.7,
+      "matched": true
+    },
+    {
+      "word": "Es",
+      "start": 5.22,
+      "end": 5.4,
+      "matched": true
+    },
+    {
+      "word": "un",
+      "start": 5.4,
+      "end": 5.54,
+      "matched": true
+    },
+    {
+      "word": "cuento",
+      "start": 5.54,
+      "end": 5.8,
+      "matched": true
+    },
+    {
+      "word": "de",
+      "start": 5.8,
+      "end": 5.98,
+      "matched": true
+    },
+    {
+      "word": "O.",
+      "start": 5.98,
+      "end": 6.12,
+      "matched": true
+    },
+    {
+      "word": "Henry,",
+      "start": 6.22,
+      "end": 6.52,
+      "matched": true
+    },
+    {
+      "word": "de",
+      "start": 6.8,
+      "end": 6.94,
+      "matched": true
+    },
+    {
+      "word": "mil",
+      "start": 6.94,
+      "end": 7.06,
+      "matched": true
+    },
+    {
+      "word": "novecientos",
+      "start": 7.06,
+      "end": 7.68,
+      "matched": true
+    },
+    {
+      "word": "cinco.",
+      "start": 7.68,
+      "end": 7.92,
+      "matched": true
+    },
+    {
+      "word": "Es",
+      "start": 8.76,
+      "end": 8.96,
+      "matched": true
+    },
+    {
+      "word": "Nochebuena.",
+      "start": 8.96,
+      "end": 9.48,
+      "matched": true
+    },
+    {
+      "word": "Della",
+      "start": 10.12,
+      "end": 10.48,
+      "matched": true
+    },
+    {
+      "word": "tiene",
+      "start": 10.48,
+      "end": 10.76,
+      "matched": true
+    },
+    {
+      "word": "apenas",
+      "start": 10.76,
+      "end": 11.06,
+      "matched": true
+    },
+    {
+      "word": "un",
+      "start": 11.06,
+      "end": 11.44,
+      "matched": true
+    },
+    {
+      "word": "dólar",
+      "start": 11.44,
+      "end": 11.8,
+      "matched": true
+    },
+    {
+      "word": "con",
+      "start": 11.8,
+      "end": 11.98,
+      "matched": true
+    },
+    {
+      "word": "ochenta",
+      "start": 11.98,
+      "end": 12.28,
+      "matched": true
+    },
+    {
+      "word": "y",
+      "start": 12.28,
+      "end": 12.38,
+      "matched": true
+    },
+    {
+      "word": "siete.",
+      "start": 12.38,
+      "end": 12.64,
+      "matched": true
+    },
+    {
+      "word": "Su",
+      "start": 13.3,
+      "end": 13.46,
+      "matched": true
+    },
+    {
+      "word": "tesoro",
+      "start": 13.46,
+      "end": 13.84,
+      "matched": true
+    },
+    {
+      "word": "es",
+      "start": 13.84,
+      "end": 14.02,
+      "matched": true
+    },
+    {
+      "word": "su",
+      "start": 14.02,
+      "end": 14.16,
+      "matched": true
+    },
+    {
+      "word": "pelo,",
+      "start": 14.16,
+      "end": 14.38,
+      "matched": true
+    },
+    {
+      "word": "que",
+      "start": 14.74,
+      "end": 14.86,
+      "matched": true
+    },
+    {
+      "word": "le",
+      "start": 14.86,
+      "end": 15.0,
+      "matched": true
+    },
+    {
+      "word": "llega",
+      "start": 15.0,
+      "end": 15.22,
+      "matched": true
+    },
+    {
+      "word": "debajo",
+      "start": 15.22,
+      "end": 15.68,
+      "matched": true
+    },
+    {
+      "word": "de",
+      "start": 15.68,
+      "end": 15.84,
+      "matched": true
+    },
+    {
+      "word": "las",
+      "start": 15.84,
+      "end": 15.98,
+      "matched": true
+    },
+    {
+      "word": "rodillas.",
+      "start": 15.98,
+      "end": 16.38,
+      "matched": true
+    },
+    {
+      "word": "Lo",
+      "start": 17.26,
+      "end": 17.44,
+      "matched": true
+    },
+    {
+      "word": "vende",
+      "start": 17.44,
+      "end": 17.66,
+      "matched": true
+    },
+    {
+      "word": "por",
+      "start": 17.66,
+      "end": 17.9,
+      "matched": true
+    },
+    {
+      "word": "veinte",
+      "start": 17.9,
+      "end": 18.2,
+      "matched": true
+    },
+    {
+      "word": "dólares.",
+      "start": 18.2,
+      "end": 18.54,
+      "matched": true
+    },
+    {
+      "word": "Con",
+      "start": 19.36,
+      "end": 19.54,
+      "matched": true
+    },
+    {
+      "word": "eso",
+      "start": 19.54,
+      "end": 19.76,
+      "matched": true
+    },
+    {
+      "word": "le",
+      "start": 19.76,
+      "end": 19.92,
+      "matched": true
+    },
+    {
+      "word": "compra",
+      "start": 19.92,
+      "end": 20.22,
+      "matched": true
+    },
+    {
+      "word": "a",
+      "start": 20.22,
+      "end": 20.46,
+      "matched": true
+    },
+    {
+      "word": "Jim",
+      "start": 20.46,
+      "end": 20.54,
+      "matched": true
+    },
+    {
+      "word": "una",
+      "start": 20.54,
+      "end": 20.82,
+      "matched": true
+    },
+    {
+      "word": "cadena",
+      "start": 20.82,
+      "end": 21.24,
+      "matched": true
+    },
+    {
+      "word": "para",
+      "start": 21.24,
+      "end": 21.44,
+      "matched": true
+    },
+    {
+      "word": "su",
+      "start": 21.44,
+      "end": 21.6,
+      "matched": true
+    },
+    {
+      "word": "reloj,",
+      "start": 21.6,
+      "end": 22.0,
+      "matched": true
+    },
+    {
+      "word": "herencia",
+      "start": 22.3,
+      "end": 22.68,
+      "matched": true
+    },
+    {
+      "word": "de",
+      "start": 22.68,
+      "end": 22.86,
+      "matched": true
+    },
+    {
+      "word": "su",
+      "start": 22.86,
+      "end": 23.0,
+      "matched": true
+    },
+    {
+      "word": "padre",
+      "start": 23.0,
+      "end": 23.28,
+      "matched": true
+    },
+    {
+      "word": "y",
+      "start": 23.28,
+      "end": 23.46,
+      "matched": true
+    },
+    {
+      "word": "su",
+      "start": 23.46,
+      "end": 23.56,
+      "matched": true
+    },
+    {
+      "word": "abuelo.",
+      "start": 23.56,
+      "end": 23.92,
+      "matched": true
+    },
+    {
+      "word": "Jim",
+      "start": 24.78,
+      "end": 25.12,
+      "matched": true
+    },
+    {
+      "word": "llega,",
+      "start": 25.12,
+      "end": 25.42,
+      "matched": true
+    },
+    {
+      "word": "la",
+      "start": 25.96,
+      "end": 26.04,
+      "matched": true
+    },
+    {
+      "word": "ve",
+      "start": 26.04,
+      "end": 26.16,
+      "matched": true
+    },
+    {
+      "word": "con",
+      "start": 26.16,
+      "end": 26.32,
+      "matched": true
+    },
+    {
+      "word": "el",
+      "start": 26.32,
+      "end": 26.44,
+      "matched": true
+    },
+    {
+      "word": "pelo",
+      "start": 26.44,
+      "end": 26.62,
+      "matched": true
+    },
+    {
+      "word": "corto",
+      "start": 26.62,
+      "end": 27.12,
+      "matched": true
+    },
+    {
+      "word": "y",
+      "start": 27.12,
+      "end": 27.36,
+      "matched": true
+    },
+    {
+      "word": "le",
+      "start": 27.36,
+      "end": 27.44,
+      "matched": true
+    },
+    {
+      "word": "da",
+      "start": 27.44,
+      "end": 27.58,
+      "matched": true
+    },
+    {
+      "word": "su",
+      "start": 27.58,
+      "end": 27.72,
+      "matched": true
+    },
+    {
+      "word": "regalo:",
+      "start": 27.72,
+      "end": 28.1,
+      "matched": true
+    },
+    {
+      "word": "unas",
+      "start": 28.8,
+      "end": 29.1,
+      "matched": true
+    },
+    {
+      "word": "peinetas",
+      "start": 29.1,
+      "end": 29.66,
+      "matched": true
+    },
+    {
+      "word": "para",
+      "start": 29.66,
+      "end": 29.86,
+      "matched": true
+    },
+    {
+      "word": "ese",
+      "start": 29.86,
+      "end": 29.98,
+      "matched": true
+    },
+    {
+      "word": "pelo.",
+      "start": 29.98,
+      "end": 30.94,
+      "matched": false
+    },
+    {
+      "word": "Vendió",
+      "start": 30.94,
+      "end": 31.5,
+      "matched": true
+    },
+    {
+      "word": "el",
+      "start": 31.5,
+      "end": 31.6,
+      "matched": true
+    },
+    {
+      "word": "reloj",
+      "start": 31.6,
+      "end": 32.04,
+      "matched": true
+    },
+    {
+      "word": "para",
+      "start": 32.04,
+      "end": 32.18,
+      "matched": true
+    },
+    {
+      "word": "comprarlas.",
+      "start": 32.18,
+      "end": 32.76,
+      "matched": true
+    },
+    {
+      "word": "Los",
+      "start": 33.54,
+      "end": 33.9,
+      "matched": true
+    },
+    {
+      "word": "dos",
+      "start": 33.9,
+      "end": 34.08,
+      "matched": true
+    },
+    {
+      "word": "regalos",
+      "start": 34.08,
+      "end": 34.58,
+      "matched": true
+    },
+    {
+      "word": "no",
+      "start": 34.58,
+      "end": 34.72,
+      "matched": true
+    },
+    {
+      "word": "sirven.",
+      "start": 34.72,
+      "end": 35.16,
+      "matched": true
+    },
+    {
+      "word": "Pero",
+      "start": 35.66,
+      "end": 35.92,
+      "matched": true
+    },
+    {
+      "word": "el",
+      "start": 35.92,
+      "end": 36.06,
+      "matched": true
+    },
+    {
+      "word": "cuento",
+      "start": 36.06,
+      "end": 36.3,
+      "matched": true
+    },
+    {
+      "word": "dice",
+      "start": 36.3,
+      "end": 36.58,
+      "matched": true
+    },
+    {
+      "word": "que",
+      "start": 36.58,
+      "end": 36.78,
+      "matched": true
+    },
+    {
+      "word": "esos",
+      "start": 36.78,
+      "end": 37.06,
+      "matched": true
+    },
+    {
+      "word": "dos",
+      "start": 37.06,
+      "end": 37.32,
+      "matched": true
+    },
+    {
+      "word": "son",
+      "start": 37.32,
+      "end": 37.6,
+      "matched": true
+    },
+    {
+      "word": "los",
+      "start": 37.6,
+      "end": 37.74,
+      "matched": true
+    },
+    {
+      "word": "más",
+      "start": 37.74,
+      "end": 38.02,
+      "matched": true
+    },
+    {
+      "word": "sabios:",
+      "start": 38.02,
+      "end": 38.42,
+      "matched": true
+    },
+    {
+      "word": "los",
+      "start": 38.96,
+      "end": 39.06,
+      "matched": true
+    },
+    {
+      "word": "verdaderos",
+      "start": 39.06,
+      "end": 39.76,
+      "matched": true
+    },
+    {
+      "word": "Reyes",
+      "start": 39.76,
+      "end": 40.18,
+      "matched": true
+    },
+    {
+      "word": "Magos.",
+      "start": 40.18,
+      "end": 40.62,
+      "matched": true
+    },
+    {
+      "word": "¿Qué",
+      "start": 41.32,
+      "end": 41.56,
+      "matched": true
+    },
+    {
+      "word": "habrías",
+      "start": 41.56,
+      "end": 41.92,
+      "matched": true
+    },
+    {
+      "word": "hecho",
+      "start": 41.92,
+      "end": 42.18,
+      "matched": true
+    },
+    {
+      "word": "en",
+      "start": 42.18,
+      "end": 42.3,
+      "matched": true
+    },
+    {
+      "word": "su",
+      "start": 42.3,
+      "end": 42.42,
+      "matched": true
+    },
+    {
+      "word": "lugar?",
+      "start": 42.42,
+      "end": 42.66,
+      "matched": true
+    }
+  ],
+  "method": "whisper small (local) alineado al texto exacto"
+}
