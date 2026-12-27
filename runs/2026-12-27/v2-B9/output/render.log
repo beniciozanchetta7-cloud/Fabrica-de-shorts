@@ -1,0 +1,9 @@
+tormenta: lapicera 0.00-5.88 (corte 6.59) ritmo x1.00
+calor: lapicera 6.59-14.13 (corte 14.35) ritmo x1.06
+trueno: lapicera 14.35-19.43 (corte 19.740000000000002) ritmo x1.03
+carrera: lapicera 19.74-33.63 (corte 34.03) ritmo x1.00
+refugio: lapicera 34.03-40.87 (corte 42.8) ritmo x1.00
+   AVISO rótulo tarde: tormenta/lbl-cuenta +0.53s
+   AVISO rótulo tarde: carrera/d-lbl-luz +0.36s
+   AVISO rótulo tarde: carrera/d-km2 +0.42s
+   AVISO rótulo tarde: carrera/d-km3 +0.84s

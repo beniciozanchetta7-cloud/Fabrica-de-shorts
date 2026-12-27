@@ -1,0 +1,69 @@
+{
+ "video": "v2-B9",
+ "estilo": "B9",
+ "titulo": "Por qué el trueno llega después del rayo (y cómo calcular, más o menos, a qué distancia cayó)",
+ "estado": "ok",
+ "motivo": "Render y mezcla completos con para_render, sin vueltas de corrección; lapicera única en pass; final.mp4 cumple la entrega (1080x1920, 24 fps, 42.792 s < 60 s, -14.2 LUFS, pico -1.3 dBFS). Falta la escucha a 1x y la completitud de entrega B9 (revisor/usuario).",
+ "final_mp4": "runs/2026-12-27/v2-B9/output/final.mp4",
+ "duracion_s": 42.792,
+ "duracion_proyecto_s": 42.8,
+ "tamano_bytes": 1789374,
+ "sha256": "80e5f2673d4d1ad524a842794fd182c75d3983e037432e98f7fda98d7bc756bb",
+ "formato": {
+  "ancho": 1080,
+  "alto": 1920,
+  "fps": 24,
+  "frames": 1027,
+  "video": "h264 (High, yuv420p)",
+  "audio": "aac 48 kHz estéreo ~188k",
+  "musica": false
+ },
+ "sonoridad": {
+  "integrada_lufs": -14.2,
+  "pico_dbfs_ebur128": -1.3,
+  "lra_lu": 2.8
+ },
+ "voz": {
+  "nombre": "Puck",
+  "proveedor": "gemini",
+  "duracion_s": 41.92
+ },
+ "chequeos": [
+  {
+   "chequeo": "render_b9.py sheet qa/sheet-render.png",
+   "resultado": "pass",
+   "detalle": "hoja de 24 cuadros mirada: todo dentro del lienzo, rótulos sin pisarse, subtítulos de una línea; 4 avisos de rótulo tarde (+0.36 a +0.84 s), no bloqueantes"
+  },
+  {
+   "chequeo": "render_b9.py strokes + b9_check_stroke_schedule.py (skill)",
+   "resultado": "pass",
+   "detalle": "308 trazos, 5 escenas, pico simultáneo 1, 0 solapamientos",
+   "reporte": "qa/stroke-schedule-review.json"
+  },
+  {
+   "chequeo": "render_b9.py video",
+   "resultado": "pass",
+   "detalle": "output/v2-B9.picture.mp4, 1027 cuadros a 24 fps",
+   "log": "output/render.log"
+  },
+  {
+   "chequeo": "mix_b9.py (sin música)",
+   "resultado": "pass",
+   "detalle": "voz Puck ya grabada + efectos de sfx/, loudnorm de dos pasadas; deja audio/mezcla.wav; sin llamadas de voz"
+  },
+  {
+   "chequeo": "ffprobe + ebur128 + decodificación completa",
+   "resultado": "pass",
+   "detalle": "1080x1920, 24 fps, h264+aac, 42.792 s; -14.2 LUFS, pico -1.3 dBFS; decodifica sin errores"
+  },
+  {
+   "chequeo": "b-delivery-completeness (skill)",
+   "resultado": "pendiente",
+   "detalle": "falta la escucha/visionado a 1x; no se llenó nada sin verlo"
+  }
+ ],
+ "notas": [
+  "La voz no se tocó; no hubo vueltas de corrección.",
+  "Avisos de rótulo tarde en la hoja: tormenta/lbl-cuenta +0.53 s, carrera/d-lbl-luz +0.36 s, carrera/d-km2 +0.42 s, carrera/d-km3 +0.84 s."
+ ]
+}
