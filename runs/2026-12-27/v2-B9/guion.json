@@ -1,0 +1,90 @@
+{
+ "idea_elegida": "idea-1",
+ "por_que": "Idea asignada por el orquestador para el v2 B9 (puntaje más alto: 8,5). Es un 'cómo funciona' de temporada de tormentas de verano, con una regla que el público puede probar, y se dibuja con una sola lapicera: rayo, ondas de aire, regla de kilómetros y una división. No depende de colores.",
+ "titulo": "Por qué el trueno llega después del rayo (y cómo calcular, más o menos, a qué distancia cayó)",
+ "narracion": "Contá los segundos entre el rayo y el trueno: te dicen, más o menos, a cuántos kilómetros cayó. El rayo calienta el aire de golpe: hasta casi veintiocho mil grados, unas cinco veces más que la superficie del Sol. El aire se expande y se vuelve a contraer. Ese golpe es el trueno. La luz llega casi al instante. El sonido es mucho más lento: tarda unos tres segundos por kilómetro. Así que dividí los segundos por tres. Nueve segundos, unos tres kilómetros. Es una aproximación. Y si escuchás el trueno, estás al alcance de la tormenta: buscá refugio. ¿Cuántos segundos contaste la última vez?",
+ "beats": [
+  {
+   "id": "b1",
+   "parte": "gancho",
+   "texto": "Contá los segundos entre el rayo y el trueno: te dicen, más o menos, a cuántos kilómetros cayó.",
+   "idea_visual": "Título a mano arriba. La lapicera dibuja una nube con un rayo en zigzag (rojo o trazo grueso) y, abajo, un stickman bajo el alero de una casa contando con los dedos: '1, 2, 3…'."
+  },
+  {
+   "id": "b2",
+   "parte": "desarrollo",
+   "texto": "El rayo calienta el aire de golpe: hasta casi veintiocho mil grados, unas cinco veces más que la superficie del Sol.",
+   "idea_visual": "Zoom al rayo: se dibuja un termómetro que sube hasta el tope con '≈ 28.000 °'. Al lado, un Sol simple con un termómetro más bajo y el rótulo 'x5'."
+  },
+  {
+   "id": "b3",
+   "parte": "desarrollo",
+   "texto": "El aire se expande y se vuelve a contraer.",
+   "idea_visual": "Alrededor del rayo, círculos de aire (gris) que se agrandan con flechas hacia afuera y después flechas hacia adentro."
+  },
+  {
+   "id": "b4",
+   "parte": "desarrollo",
+   "texto": "Ese golpe es el trueno.",
+   "idea_visual": "Desde el rayo salen ondas de sonido en arcos (gris) y la palabra 'BUM' escrita a mano."
+  },
+  {
+   "id": "b5",
+   "parte": "desarrollo",
+   "texto": "La luz llega casi al instante.",
+   "idea_visual": "Línea recta del rayo al ojo del stickman, con rótulo 'luz: casi al instante'."
+  },
+  {
+   "id": "b6",
+   "parte": "desarrollo",
+   "texto": "El sonido es mucho más lento: tarda unos tres segundos por kilómetro.",
+   "idea_visual": "Debajo, una regla con marcas '1 km', '2 km', '3 km'; una onda avanza despacio marcando '≈ 3 s' en cada kilómetro, mientras la línea de luz ya llegó."
+  },
+  {
+   "id": "b7",
+   "parte": "desarrollo",
+   "texto": "Así que dividí los segundos por tres.",
+   "idea_visual": "Se escribe en grande: 'segundos ÷ 3 ≈ km'."
+  },
+  {
+   "id": "b8",
+   "parte": "desarrollo",
+   "texto": "Nueve segundos, unos tres kilómetros.",
+   "idea_visual": "Ejemplo: '9 s ÷ 3 ≈ 3 km', con la regla marcada en el 3."
+  },
+  {
+   "id": "b9",
+   "parte": "desarrollo",
+   "texto": "Es una aproximación.",
+   "idea_visual": "Se agrega un '≈' grande encerrado en un círculo y un rótulo chico 'aprox.'."
+  },
+  {
+   "id": "b10",
+   "parte": "cierre",
+   "texto": "Y si escuchás el trueno, estás al alcance de la tormenta: buscá refugio.",
+   "idea_visual": "Un círculo grande alrededor de la nube que incluye al stickman; flecha que lo lleva adentro de la casa y cierra la puerta. Rótulo 'refugio'."
+  },
+  {
+   "id": "b11",
+   "parte": "cierre",
+   "texto": "¿Cuántos segundos contaste la última vez?",
+   "idea_visual": "Vuelve la escena del gancho, ahora vista por la ventana desde adentro; signo de pregunta grande y marcas de conteo."
+  }
+ ],
+ "palabras": 105,
+ "duracion_estimada_s": 52,
+ "fuentes": [
+  "https://www.weather.gov/safety/lightning-science-thunder",
+  "https://repositorio.aemet.es/bitstream/20.500.11765/56/1/Tormentas.pdf"
+ ],
+ "caption": "Contá los segundos entre el rayo y el trueno y dividilos por tres: es una aproximación de los kilómetros. ¿Cuántos contaste vos?",
+ "hashtags": [
+  "#tormenta",
+  "#ciencia",
+  "#sabiasque",
+  "#verano",
+  "#porquepasa"
+ ],
+ "creditos": [],
+ "verificacion": "Fuentes abiertas hoy (2026-12-27).\n- El rayo calienta el aire muy rápido, el aire se expande y luego se enfría y se contrae; eso produce la onda de sonido del trueno: weather.gov (NWS), 'The lightning discharge heats the air rapidly and causes it to expand'. AEMET (cuadernillo Tormentas, p. de actividades): 'El rayo calienta el aire... este aire se expande y produce un sonido que llamamos trueno'. 'Golpe' es paráfrasis.\n- Temperatura: NWS, 'may reach as high as 50,000 degrees Fahrenheit' = unos 27.760 °C; se dice 'hasta casi veintiocho mil grados' (es un máximo, no un valor típico).\n- 'Unas cinco veces más que la superficie del Sol': NWS, '5 times hotter than the surface of the sun'. No se dice 'más caliente que el Sol' a secas.\n- Rayo y trueno se producen al mismo tiempo; la luz llega en el instante y el trueno tarda más porque el sonido es mucho más lento: AEMET. Luz a 300 000 km/s y sonido a 'unos 340 m/s' en el aire: AEMET (se narra solo 'mucho más lento'; las cifras no se dicen).\n- 'Unos tres segundos por kilómetro' / 'dividí los segundos por tres' / 'nueve segundos, unos tres kilómetros': AEMET ('Cada tres segundos que pasen será un kilómetro'; ejemplo de 9 s = unos 3 km; 'distancia aproximada (en línea recta)'). Cuenta: 1000 m / 340 m/s ≈ 2,9 s. NWS da la misma regla en millas (5 s = 1 milla). Se dice 'más o menos', 'unos' y 'Es una aproximación' (la velocidad del sonido varía con la temperatura).\n- Seguridad: NWS, 'if you can hear thunder, chances are that you're within striking distance of the storm' y 'need to get to a safe place immediately'; AEMET, 'hay que buscar refugio'. Se dice 'estás al alcance de la tormenta: buscá refugio'. Los visuales muestran al stickman bajo techo y entrando a la casa, nunca a la intemperie mirando la tormenta.\n- Título, gancho y cierre no afirman nada más allá de esto: el título y el gancho dicen 'más o menos'; no se afirma precisión ni se recomienda contar a la intemperie.\n- Sin música ni marcas. Duración estimada con ~2 palabras/s (ritmo medido en el B9 de 2026-12-25 con Puck: 122 palabras ≈ 56–61 s)."
+}

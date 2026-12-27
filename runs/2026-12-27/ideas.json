@@ -1,0 +1,105 @@
+{
+  "fecha": "2026-12-27",
+  "fuentes_consultadas": [
+    {"url": "https://ads.tiktok.com/business/creativecenter/inspiration/popular/hashtag/pc/es?countryCode=AR&period=7", "consultado": "2026-12-27", "hallazgo": "Igual que los días anteriores: sin login solo muestra el menú. No hay hashtags ni métricas. Tendencia: sin dato."},
+    {"url": "https://www.weather.gov/safety/lightning-science-thunder", "consultado": "2026-12-27", "hallazgo": "Verificado: el rayo calienta el aire de su canal tan rápido que el aire se expande de golpe y después se contrae; eso produce las ondas de sonido del trueno. El aire puede llegar a unos 50.000 °F (unos 27.000 °C), 'unas cinco veces más caliente que la superficie del Sol'. La regla está en millas (5 segundos = 1 milla). Si se oye el trueno, la tormenta está lo bastante cerca para que caiga un rayo."},
+    {"url": "https://repositorio.aemet.es/bitstream/20.500.11765/56/1/Tormentas.pdf", "consultado": "2026-12-27", "hallazgo": "Verificado (cuadernillo de la agencia de meteorología de España): la luz llega antes porque el sonido viaja mucho más lento; 'cada tres segundos que pasen será un kilómetro' (ejemplo: 9 segundos = 3 km)."},
+    {"url": "https://www.usgs.gov/media/images/heat-capacity-water-and-how-it-affects-you-beach", "consultado": "2026-12-27", "hallazgo": "Verificado: en la playa la arena se siente más caliente que el agua porque el agua tiene una capacidad calorífica específica altísima (de las más altas que existen): con el mismo calor, la arena sube mucho más de temperatura."},
+    {"url": "https://13newsnow.com/article/weather/why-does-sand-get-so-hot-at-the-beach/291-0d399c7b-6794-43f0-b723-592179b49eaf", "consultado": "2026-12-27", "hallazgo": "Solo en el resultado de búsqueda (no se abrió): da calor específico de arena ~0,84 J/g°C y agua ~4,18 J/g°C (unas 5 veces). Su explicación química sobre los enlaces es dudosa: no usarla."},
+    {"url": "https://scied.ucar.edu/activity/what-do-soda-and-oceans-have-common", "consultado": "2026-12-27", "hallazgo": "Verificado: cuanto más caliente el líquido, menos CO2 puede tener disuelto ('as temperature increases, solubility decreases'); al abrir la botella baja la presión y el gas escapa (ley de Henry). Agrega que el agua fría del mar también absorbe más CO2."},
+    {"url": "https://www.americastestkitchen.com/how-tos/6433-fizzier-pop", "consultado": "2026-12-27", "hallazgo": "Solo en el resultado de búsqueda (no se abrió): dice que el agua a 32 °F (0 °C) puede tener cinco veces más CO2 disuelto que a 140 °F (60 °C). Es una marca/medio comercial: usar solo como apoyo, no nombrarla."},
+    {"url": "https://mn.gov/commerce-stat/pdfs/fans-the-first-line-of-cooling.pdf", "consultado": "2026-12-27", "hallazgo": "Verificado (Departamento de Comercio de Minnesota): 'Fans cool people. Fans don't significantly cool rooms'; el aire en movimiento saca calor de la piel y eso aumenta con la evaporación del sudor; no tiene sentido dejar ventiladores prendidos en cuartos vacíos."},
+    {"url": "https://www.energy.gov/energysaver/fans-cooling", "consultado": "2026-12-27", "hallazgo": "No abrió (404). Según el resultado de búsqueda: los ventiladores crean un efecto de 'sensación térmica' que enfría a las personas, no a los cuartos. Usar solo como apoyo."},
+    {"url": "https://webarchive.library.unt.edu/web/20130216102408/http:/ga.water.usgs.gov/edu/density.html", "consultado": "2026-12-27", "hallazgo": "Solo en el resultado de búsqueda (copia archivada de 2013 del USGS, no se abrió): al congelarse, la densidad del agua baja cerca de un 9 %, porque las moléculas quedan más separadas en la red del hielo; por eso flota."}
+  ],
+  "señales_del_usuario": "No hay comentarios en el contexto. Según los estados: se descartó el B9 de 'la nieve de la tele vieja' (pero el B7 del mismo tema se subió), y se subieron los B9 de explicación simple ('por qué los pájaros no se electrocutan', 'por qué se apagaba todo el arbolito'). Esta noche el v2 es B9 (pizarra y lapicera, negro/rojo/gris): las ideas son explicaciones de ciencia cotidiana del verano argentino, que se dibujan con flechas, moléculas y diagramas en rojo y gris. Se evitan los temas recientes: copos, fuegos artificiales y sus colores, luciérnaga, perihelio, calendario, luces del arbolito, pájaros en los cables, la estática de la tele y la bola de Año Nuevo (es el v1 de hoy).",
+  "ideas": [
+    {
+      "id": "idea-1",
+      "titulo": "Por qué el trueno llega después del rayo (y cómo saber a cuántos km está la tormenta)",
+      "tipo": "explicacion",
+      "gancho": "Contá los segundos entre el rayo y el trueno, dividilos por tres… y ya sabés a cuántos kilómetros cayó.",
+      "resumen": "El rayo calienta el aire en un instante a miles de grados, varias veces más que la superficie del Sol; el aire se infla de golpe, se vuelve a encoger y ese 'portazo' es el trueno. La luz llega casi al instante, pero el sonido viaja a unos 340 metros por segundo: tarda unos tres segundos por kilómetro. Por eso 9 segundos de espera son unos 3 km, y si se oye el trueno, la tormenta ya está cerca.",
+      "por_que_ahora": "Diciembre y enero son meses de tormentas de verano en Argentina. Es un 'cómo funciona' con una regla que el público puede probar esa misma noche, como el B9 de los pájaros en los cables, que se subió. Tendencia en TikTok: sin dato.",
+      "fuentes_del_dato": ["https://www.weather.gov/safety/lightning-science-thunder", "https://repositorio.aemet.es/bitstream/20.500.11765/56/1/Tormentas.pdf"],
+      "hashtags_sugeridos": ["#tormenta", "#ciencia", "#sabiasque", "#verano", "#porquepasa"],
+      "estilos_que_le_quedan": [
+        {"estilo": "B9", "motivo": "Es ideal para la pizarra: el rayo en rojo, ondas de aire en gris que se expanden, una regla con '3 s = 1 km' y un stickman que cuenta con los dedos. Todo se entiende sin colores."},
+        {"estilo": "B3", "motivo": "Podría ser un 'informe del tiempo' retro, pero la cuenta de segundos se luce más con diagrama."}
+      ],
+      "riesgos": "La regla es una estimación (la velocidad del sonido cambia con la temperatura): decir 'unos'. La temperatura del rayo: decir 'hasta unos 27.000 grados' o 'unas cinco veces más que la superficie del Sol', como dice la fuente, no 'más caliente que el Sol' a secas. Si se agrega lo de la seguridad, solo decir lo de la fuente ('si escuchás el trueno, estás al alcance de la tormenta'), sin dar más consejos. No mostrar víctimas ni accidentes.",
+      "puntaje": {"gancho": 9, "tendencia": 8, "afinidad_usuario": 8, "facilidad_visual": 9, "total": 8.5}
+    },
+    {
+      "id": "idea-2",
+      "titulo": "Por qué la arena te quema los pies y el mar sigue frío",
+      "tipo": "explicacion",
+      "gancho": "Al mediodía la arena quema y el mar está helado… y los dos recibieron el mismo sol.",
+      "resumen": "El agua es de las sustancias que más energía necesitan para subir un grado: unas cinco veces más que la arena. Con el mismo sol, la arena se calienta rápido y el mar casi no cambia. Además, el calor de la arena se queda en la superficie, mientras que el agua lo reparte hacia abajo. Por eso de noche pasa al revés: la arena se enfría rápido y el agua sigue tibia.",
+      "por_que_ahora": "Empieza la temporada de playa en Argentina (fin de diciembre y enero). Es una experiencia que todos tuvieron y que el video explica. Tendencia en TikTok: sin dato.",
+      "fuentes_del_dato": ["https://www.usgs.gov/media/images/heat-capacity-water-and-how-it-affects-you-beach", "https://13newsnow.com/article/weather/why-does-sand-get-so-hot-at-the-beach/291-0d399c7b-6794-43f0-b723-592179b49eaf"],
+      "hashtags_sugeridos": ["#playa", "#verano", "#ciencia", "#sabiasque", "#porquepasa"],
+      "estilos_que_le_quedan": [
+        {"estilo": "B9", "motivo": "Dos termómetros dibujados (arena y mar) que suben a distinto ritmo, flechas rojas del sol, y un stickman que salta en la arena. El contraste se arma con rojo (caliente) y gris (frío)."},
+        {"estilo": "B3", "motivo": "Un 'documental' de verano retro en paneles, aunque pierde la parte del diagrama."}
+      ],
+      "riesgos": "El 'cinco veces' viene de una fuente de noticias que no se abrió (los valores son los estándar: 0,84 y 4,18 J/g°C); se puede decir 'varias veces más'. No usar la explicación de los enlaces químicos de esa nota. Lo de la noche es física general, no está en la fuente del USGS: se puede omitir o decir 'por la misma razón'. No hacer consejos de salud sobre quemaduras.",
+      "puntaje": {"gancho": 8, "tendencia": 8, "afinidad_usuario": 8, "facilidad_visual": 8, "total": 8.0}
+    },
+    {
+      "id": "idea-3",
+      "titulo": "Por qué la gaseosa caliente te explota al abrirla",
+      "tipo": "explicacion",
+      "gancho": "Abrís una gaseosa fría y hace 'pss'. Abrís una caliente y te baña. Es la misma gaseosa.",
+      "resumen": "Las burbujas son dióxido de carbono que se metió en el líquido a presión. Al abrir la botella, baja la presión y el gas empieza a escapar. Pero cuanto más caliente está el líquido, menos gas puede retener: en una gaseosa tibia el gas sale todo junto y arrastra el líquido. Por eso se brinda con la botella bien fría.",
+      "por_que_ahora": "En Año Nuevo, con calor, todas las mesas tienen botellas que alguien abre y moja a todos. Es ciencia de la mesa de fin de año, sin repetir los fuegos artificiales ni las uvas. Tendencia en TikTok: sin dato.",
+      "fuentes_del_dato": ["https://scied.ucar.edu/activity/what-do-soda-and-oceans-have-common", "https://www.americastestkitchen.com/how-tos/6433-fizzier-pop"],
+      "hashtags_sugeridos": ["#AñoNuevo", "#verano", "#ciencia", "#sabiasque", "#porquepasa"],
+      "estilos_que_le_quedan": [
+        {"estilo": "B9", "motivo": "Botella dibujada en corte, con bolitas de gas en gris; con un termómetro rojo que sube, las bolitas se escapan. Un stickman mojado de remate."},
+        {"estilo": "B3", "motivo": "Un 'experimento de la tele' retro con dos botellas, aunque el diagrama del gas se ve mejor en pizarra."}
+      ],
+      "riesgos": "Decir 'gaseosa' o 'botella' en general: no mostrar marcas ni etiquetas. No hablar de alcohol (nada de champán ni sidra como protagonista). El dato de 'cinco veces más gas a 0 °C que a 60 °C' viene de un sitio comercial que no se abrió: no usarlo o decir 'mucho más'. No decir que el azúcar es la causa.",
+      "puntaje": {"gancho": 8, "tendencia": 8, "afinidad_usuario": 7, "facilidad_visual": 8, "total": 7.75}
+    },
+    {
+      "id": "idea-4",
+      "titulo": "El ventilador no enfría el aire: te enfría a vos",
+      "tipo": "explicacion",
+      "gancho": "Si dejás el ventilador prendido en un cuarto vacío, cuando vuelvas el cuarto va a estar igual de caliente.",
+      "resumen": "El ventilador no baja la temperatura del aire: solo lo mueve. Lo que hace es sacar el aire tibio que se queda pegado a la piel y ayudar a que el sudor se evapore, y evaporar el sudor se lleva calor del cuerpo. Por eso se siente fresco solo si estás delante, y en un cuarto vacío no sirve para nada.",
+      "por_que_ahora": "Es pleno verano y cada casa tiene un ventilador prendido. El gancho rompe una idea muy común. Tendencia en TikTok: sin dato.",
+      "fuentes_del_dato": ["https://mn.gov/commerce-stat/pdfs/fans-the-first-line-of-cooling.pdf", "https://www.energy.gov/energysaver/fans-cooling"],
+      "hashtags_sugeridos": ["#verano", "#calor", "#ciencia", "#sabiasque", "#porquepasa"],
+      "estilos_que_le_quedan": [
+        {"estilo": "B9", "motivo": "Un ventilador dibujado que empuja flechas grises, un stickman con gotitas de sudor que se van en rojo (calor que sale), y el cuarto vacío con el termómetro que no baja."},
+        {"estilo": "B3", "motivo": "Un aviso retro de 'el invento del verano' con un giro, pero el mecanismo se explica mejor en pizarra."}
+      ],
+      "riesgos": "Roza la salud (calor y sudor): explicar la física, sin consejos sobre golpes de calor ni recomendaciones. No decir que el ventilador 'calienta' el cuarto (el motor da un poco de calor, pero las fuentes no lo dicen). La página de energy.gov no abrió: la fuente principal es la del gobierno de Minnesota. No mostrar marcas de ventiladores.",
+      "puntaje": {"gancho": 8, "tendencia": 7, "afinidad_usuario": 7, "facilidad_visual": 8, "total": 7.5}
+    },
+    {
+      "id": "idea-5",
+      "titulo": "Por qué el hielo flota (y casi ninguna otra cosa lo hace)",
+      "tipo": "explicacion",
+      "gancho": "Casi todo se hunde en su propio líquido cuando se congela. El hielo hace todo lo contrario.",
+      "resumen": "Al congelarse, las moléculas de agua se acomodan en una red con huecos y quedan más separadas que en el agua líquida. El hielo termina siendo cerca de un 9 % menos denso, y por eso flota en el vaso. Gracias a eso los lagos se congelan de arriba para abajo y el agua de abajo no se congela.",
+      "por_que_ahora": "Verano: el hielo en el vaso está en todas las mesas de las fiestas. Tendencia en TikTok: sin dato.",
+      "fuentes_del_dato": ["https://webarchive.library.unt.edu/web/20130216102408/http:/ga.water.usgs.gov/edu/density.html", "https://chem.libretexts.org/Bookshelves/Introductory_Chemistry/Introductory_Chemistry_(CK-12)/15:_Water/15.02:_Structure_of_Ice"],
+      "hashtags_sugeridos": ["#ciencia", "#sabiasque", "#verano", "#porquepasa"],
+      "estilos_que_le_quedan": [
+        {"estilo": "B9", "motivo": "Moléculas dibujadas como bolitas (oxígeno rojo, hidrógeno gris) que se separan al congelarse, y un vaso en corte con el cubito arriba."},
+        {"estilo": "B3", "motivo": "Poca historia para la TV retro."}
+      ],
+      "riesgos": "Es la de reserva. Se parece al video de los copos de 6 puntas (20/12): los dos hablan de la red del hielo; el foco tiene que ser la densidad, no la forma hexagonal. Las dos fuentes no se abrieron hoy (solo resultados de búsqueda). 'Casi ninguna otra cosa': no dar una lista de excepciones que no está en las fuentes.",
+      "puntaje": {"gancho": 7, "tendencia": 6, "afinidad_usuario": 7, "facilidad_visual": 8, "total": 7.0}
+    }
+  ],
+  "descartadas": [
+    {"tema": "Por qué el cielo es azul o por qué el atardecer es naranja", "motivo": "Depende de colores: no funciona con la paleta negro/rojo/gris del B9."},
+    {"tema": "Por qué te quemás con el sol aunque esté nublado", "motivo": "Es un tema de salud (prohibido por la línea editorial)."},
+    {"tema": "Química de la pirotecnia o del brindis con alcohol", "motivo": "Los fuegos artificiales se hicieron el 24/12, y el alcohol no conviene como protagonista."},
+    {"tema": "Solsticio / por qué en Navidad hace calor en Argentina", "motivo": "Es muy parecido al video del perihelio (13/12)."},
+    {"tema": "Las chicharras", "motivo": "Sobró del 26/12, pero es otro insecto después de la luciérnaga (25/12) y tiene una sola fuente. Hay un máximo de 5 ideas."}
+  ]
+}
