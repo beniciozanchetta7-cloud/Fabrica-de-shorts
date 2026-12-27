@@ -1,0 +1,85 @@
+[
+ {
+  "ok": true,
+  "idx": [
+   0,
+   5,
+   9
+  ],
+  "planos": [
+   "shot-0",
+   "shot-1",
+   "shot-2"
+  ],
+  "segundos": 1022,
+  "nota": "versión final de esas tomas"
+ },
+ {
+  "ok": true,
+  "idx": [
+   1,
+   2
+  ],
+  "planos": [
+   "shot-0",
+   "shot-1"
+  ],
+  "segundos": 976,
+  "nota": "versión final"
+ },
+ {
+  "ok": true,
+  "idx": [
+   6
+  ],
+  "planos": [
+   "shot-0"
+  ],
+  "segundos": 424,
+  "nota": "tras corregir el pivote del reloj (falla previa: s7-c-face sin tinta al aparecer)"
+ },
+ {
+  "ok": true,
+  "idx": [
+   7
+  ],
+  "planos": [
+   "shot-0"
+  ],
+  "segundos": 243,
+  "nota": "tras corregir el pivote del reloj (falla previa: s8-bw-face sin tinta al aparecer)"
+ },
+ {
+  "ok": true,
+  "idx": [
+   4
+  ],
+  "planos": [
+   "shot-0"
+  ],
+  "segundos": 123,
+  "nota": "versión final"
+ },
+ {
+  "ok": true,
+  "idx": [
+   8
+  ],
+  "planos": [
+   "shot-0"
+  ],
+  "segundos": 384,
+  "nota": "versión final"
+ },
+ {
+  "ok": true,
+  "idx": [
+   3
+  ],
+  "planos": [
+   "shot-0"
+  ],
+  "segundos": 1378,
+  "nota": "tras oscurecer las lamparitas apagadas (falla previa: s4-b-l0 tapada en toda la toma)"
+ }
+]
