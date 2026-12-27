@@ -1,0 +1,34 @@
+{
+  "veredicto": "NO",
+  "bloqueantes": [
+    "Rótulo de año equivocado en la pantalla dividida (45,5–49,4 s, toma 9): a la derecha, la torre del puerto lleva el rótulo «1818» y su bola BAJA por el mástil a la par de la bola de 1907. Es el mismo error que se corrigió en la voz anoche: en 1818 solo se ideó la señal (Smithsonian: Wauchope «developed a visible signal»); la primera bola que la fuente muestra cayendo es la de Greenwich en 1833 (y la primera prueba documentada fue Portsmouth en 1829). La voz ahora dice bien «en 1818 se inventó la señal, y en 1833 Greenwich ya dejaba caer una bola», pero el dibujo del cierre vuelve a mostrar una bola cayendo en 1818, así que pantalla y voz se contradicen en el año. Arreglo: cambiar ese rótulo a «1833» (o «GREENWICH 1833» / «PUERTO»), sin tocar la voz."
+  ],
+  "menores": [
+    "En la misma pantalla dividida aparece un «=» grande entre las dos bolas, que lo da como seguro, mientras la voz dice «tendría su origen». No contradice, pero un «≈» o «?» acompañaría mejor la duda.",
+    "Toma 3 (15–21 s): el calendario pasa de 31 DIC 1907 a 1 ENE 1908 y recién después el herrero arma la bola, como si la hubieran hecho el 1 de enero. La voz («para recibir 1908, probó…») no lo dice así; se entiende, pero el orden visual queda al revés (armar la bola con 31 DIC 1907 y pasar a 1 ENE 1908 al final o en la toma de la medianoche).",
+    "guion.json → «verificacion» todavía describe el texto viejo («Desde mil ochocientos dieciocho, se dejaba caer una bola…», «se inspiró»); el texto real ya está corregido y lo explica «correccion_ronda_1». Es solo documentación desactualizada.",
+    "Como ya notó la ronda anterior, varias frases de subtítulo duran menos de 0,7 s («LA BOLA», «UNA BOLA», «EN MIL», «O SEA QUE»). Se leen, pero rápido.",
+    "Entre 49,9 y 50,5 s la pantalla queda casi negra (blackdetect 0,58 s): es el efecto buscado de «TV que se apaga hasta un punto», con el subtítulo «¿LO SABÍAS?» visible; no es un cuadro vacío por error.",
+    "Subtítulos a ~y 1520 px de 1920: dentro de la zona segura de la skill (y 182–1680) y a la misma altura que la referencia aprobada B3, pero cerca de donde TikTok pone la descripción; conviene mirarlo en el teléfono."
+  ],
+  "no_verificado": [
+    "No puedo ver el video a 1x ni escuchar: revisé con hojas de cuadros (2 por segundo, todo el video), cuadros sueltos a tamaño completo y mediciones de audio. La fluidez del movimiento, la pronunciación y el timing de los efectos de sonido los tiene que confirmar el usuario en el portal.",
+    "La transcripción de la voz la hice con whisper (modelo base): coincide con narracion.txt palabra por palabra (solo cambió «¿Lo sabías?» → «Los sabías», que es error típico de whisper, no de la voz). No escuché la voz yo mismo.",
+    "No probé en un teléfono real con la interfaz de TikTok/Shorts encima.",
+    "No hice la revisión evento por evento de b3_semantics con los clips continuos de preview-reference."
+  ],
+  "chequeos_hechos": [
+    "Leí agentes/revisor.md y el informe NO de la ronda anterior (runs/2026-12-26/v1-B3/qa/revisor.json).",
+    "Bloqueante 1 de anoche (1818): RESUELTO en la voz y en los subtítulos («EN MIL OCHOCIENTOS DIECIOCHO SE INVENTÓ LA SEÑAL, Y EN MIL OCHOCIENTOS TREINTA Y TRES, GREENWICH YA DEJABA CAER UNA BOLA…») y en la toma 7 (1818 = plano «IDEA», 1833 = torre GREENWICH con bola que cae). NO resuelto en la toma 9: el rótulo «1818» sobre la bola que baja (ver bloqueante).",
+    "Bloqueante 2 de anoche (inspiración como hecho): RESUELTO. Voz, subtítulos, título y caption dicen «se habría inspirado», «habría venido», «tendría su origen», acorde al «may have found inspiration» de la fuente.",
+    "Datos contra fuentes (Smithsonian releída hoy + búsqueda web sobre time balls): fuegos desde 1904→1905 y «only lasted two more years» → «solo duraron unos años» y rótulo 1905→1907: OK. Bola de hierro y madera, 700 lb (318 kg → «más de 300 kg»), 5 pies (1,52 m → «1,5 m»), 100 lamparitas: OK. Bajó a la medianoche del 31/12/1907 para recibir 1908: OK. 1818 Wauchope ideó la señal (fuentes lo dan como fecha de la idea; primera prueba Portsmouth 1829): OK como «se inventó la señal». Greenwich 1833, bola diaria para que los barcos pusieran la hora: OK.",
+    "Formato (ffprobe): 1080x1920, 24 fps, h264 + AAC estéreo 48 kHz, 51,687 s (< 60 s). Decodificación completa sin errores. sha256 coincide con render.json.",
+    "Audio: ebur128 integrado −14,0 LUFS, true peak −1,3 dBTP, LRA 1,9 LU; astats flat factor 0 (sin recorte). silencedetect (−40 dB, 0,6 s): solo el silencio final previsto de 1,0 s (50,67–51,69 s); pausas entre frases ≤ 0,81 s. Sin pista de música en project.json.",
+    "Voz vs texto: transcripción whisper del final.mp4 (qa/transcripcion-whisper.txt) = narracion.txt; los 46 subtítulos de preview.srt = narracion.txt, con tildes correctas; los cuadros muestran los mismos subtítulos en una línea.",
+    "Rótulos vs voz: AÑO NUEVO, NUEVA YORK, 1905→1907, 31 DIC 1907→1 ENE 1908, HIERRO, MADERA, 1,5 M, +300 KG, 100, PUERTO, 1818→1833, GREENWICH, EN HORA, ¿SABÍAS? coinciden; la excepción es «1818» en la pantalla dividida.",
+    "Cuadros: hojas qa/hoja-1..5.jpg (2 cuadros/s de todo el video), qa/cuadros/ (37 cuadros sueltos en cada cambio de plano y momentos dudosos), qa/full-3.png, full-38.png, full-46.5.png a tamaño completo, qa/split-1907-1818.jpg. Nada cortado por los bordes, textos legibles, muñecos simples y coherentes (galera, diario en la mano, martillo tocando el aro, marinero con reloj), sin superposiciones raras.",
+    "blackdetect: único tramo oscuro 49,92–50,50 s = efecto de TV que se apaga (intencional).",
+    "Comparé con vendor/skill/assets/b3/portrait-approved-2026-11-13.mp4 (qa/referencia-b3.jpg): misma paleta oscura, figuras blancas/grises, subtítulos en mayúsculas a la misma altura."
+  ],
+  "resumen_para_el_usuario": "Los dos problemas de anoche quedaron bien corregidos en la voz y en los subtítulos, y el resto de los datos (1907/1908, 1,5 m, más de 300 kg, 100 lamparitas, Greenwich 1833) coincide con las fuentes. El audio está bien: −14 LUFS, sin música, sin cortes. Pero queda un error en pantalla: en la pantalla dividida del final, la torre del puerto dice «1818» mientras su bola baja, que es justo lo que se corrigió en la voz (en 1818 solo se inventó la idea). Cambiando ese rótulo a «1833» el video quedaría listo."
+}

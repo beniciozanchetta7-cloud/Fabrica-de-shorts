@@ -11824,14 +11824,14 @@
       },
       {
        "type": "group",
-       "id": "s9-l1818",
+       "id": "s9-l1833",
        "x": 860,
        "y": 330,
        "children": [
         {
          "type": "text",
-         "id": "s9-l1818-t",
-         "text": "1818",
+         "id": "s9-l1833-t",
+         "text": "1833",
          "x": -132,
          "y": -60,
          "size": 100,
@@ -11841,7 +11841,7 @@
         },
         {
          "type": "rect",
-         "id": "s9-l1818-u",
+         "id": "s9-l1833-u",
          "x": -132.0,
          "y": 62.0,
          "w": 264.0,
@@ -12816,7 +12816,7 @@
     }
    ],
    "portrait": {
-    "intent": "Pantalla dividida: a la izquierda la bola de Nueva York de 1907, a la derecha la bola del puerto de 1818; cuenta 3, 2, 1, bajan juntas y aparece un signo igual.",
+    "intent": "Pantalla dividida: a la izquierda la bola de Nueva York de 1907, a la derecha la bola del puerto de 1833; cuenta 3, 2, 1, bajan juntas y aparece un signo igual.",
     "background_ids": [],
     "regions": [
      {

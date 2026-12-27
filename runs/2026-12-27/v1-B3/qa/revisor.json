@@ -1,0 +1,30 @@
+{
+  "veredicto": "SI",
+  "bloqueantes": [],
+  "menores": [
+    "En la pantalla dividida (45,5–49,4 s) aparece un «=» grande entre las dos bolas, que lo da como seguro, mientras la voz dice «tendría su origen». No contradice, pero un «≈» o «?» acompañaría mejor la duda.",
+    "Toma 3 (15–21 s): el calendario pasa de 31 DIC 1907 a 1 ENE 1908 y recién después el herrero arma la bola, como si la hubieran hecho el 1 de enero. Se entiende, pero el orden visual queda al revés.",
+    "Documentación desactualizada: guion.json → «verificacion» todavía describe el texto viejo («Desde mil ochocientos dieciocho…», «se inspiró»), y director/director.json todavía dice «Pantalla dividida 1907 / 1818». El video y project.json ya están bien (rótulo «1833»).",
+    "Varias frases de subtítulo duran menos de 0,7 s («LA BOLA», «UNA BOLA», «EN MIL», «O SEA QUE»). Se leen, pero pasan rápido.",
+    "Entre 49,9 y 50,5 s la pantalla queda casi negra (blackdetect 0,58 s): es el efecto buscado de la TV que se apaga hasta un punto, con «¿LO SABÍAS?» visible.",
+    "Los subtítulos están a ~1520 px de 1920: dentro de la zona segura de la skill (y 182–1680) y a la misma altura que la referencia B3 aprobada, pero cerca de donde TikTok pone la descripción. Conviene mirarlo en el teléfono."
+  ],
+  "no_verificado": [
+    "No puedo ver el video a 1x ni escucharlo: revisé con hojas de cuadros, cuadros sueltos y mediciones de audio. La fluidez del movimiento, la pronunciación y el momento de los efectos de sonido los tiene que confirmar el usuario en el portal.",
+    "La voz la transcribí con whisper en la ronda anterior (ronda0/qa/transcripcion-whisper.txt) y coincidía con narracion.txt. El audio de esta ronda es idéntico bit a bit (mismo MD5 del audio decodificado), así que esa transcripción sigue valiendo. No escuché la voz yo mismo.",
+    "No lo probé en un teléfono real con la interfaz de TikTok o Shorts encima.",
+    "No hice la revisión evento por evento de b3_semantics con los clips continuos de preview-reference."
+  ],
+  "chequeos_hechos": [
+    "Bloqueante de la ronda anterior (rótulo «1818» sobre la bola del puerto que baja en la pantalla dividida): RESUELTO. En los cuadros de 45,3–49,6 s, a 4 por segundo (qa/split-1907-1833.jpg), y en el cuadro completo de 47,5 s (qa/full-47.5.png), el rótulo dice «1833» todo el tiempo, del mismo tamaño y en el mismo lugar que «1907». La cuenta 3-2-1, la bajada de las dos bolas y el «=» siguen igual. No hay textos cortados ni superpuestos, y los subtítulos se leen.",
+    "Ahora pantalla y voz coinciden en todos los años: 1905→1907, 31 DIC 1907→1 ENE 1908, 1818 = plano «IDEA» (solo la invención), 1833 = Greenwich con la bola que cae, y 1907 / 1833 en la pantalla dividida.",
+    "El resto sigue igual que en la ronda anterior: comparé cuadro a cuadro el final.mp4 nuevo con ronda0/final.mp4 (PSNR). De los 1240 cuadros solo cambian 92, todos entre 45,58 y 49,38 s (toma 9). Fuera de esa toma, el video es igual.",
+    "El audio es idéntico bit a bit al de la ronda anterior (mismo MD5 del PCM decodificado y diferencia 0): misma voz Eric, sin música.",
+    "Sonoridad: ebur128 integrado −14,0 LUFS, true peak −1,3 dBTP, LRA 1,9 LU. silencedetect (−40 dB, 0,6 s): solo el silencio final previsto de 1,0 s (50,67–51,69 s).",
+    "Formato: 1080x1920, 24 fps, h264 + AAC 48 kHz estéreo, 51,687 s (menos de 60 s). Decodificación completa sin errores. El sha256 coincide con render.json (e5c5b80e…). project.json tiene «1833» en s9.",
+    "blackdetect: único tramo oscuro 49,92–50,50 s, que es el efecto de la TV que se apaga (intencional, igual que antes).",
+    "Datos (ya verificados en la ronda anterior contra Smithsonian y la búsqueda web; el texto no cambió): fuegos 1904→1905 que siguieron dos años; bola de hierro y madera de 5 pies (1,5 m), 700 lb (318 kg, o sea «más de 300 kg») y 100 lamparitas; bajada a la medianoche del 31/12/1907; 1818 = idea de Wauchope; Greenwich 1833; «se habría inspirado» = «may have found inspiration».",
+    "Revisión completa de la ronda anterior archivada en ronda0/qa/ (hojas de cuadros de todo el video, cuadros por plano y referencia B3)."
+  ],
+  "resumen_para_el_usuario": "El único error que quedaba está corregido: en la pantalla dividida del final la torre del puerto ahora dice «1833», que coincide con lo que dice la voz. Comparé el video nuevo con el anterior y solo cambió esa toma; la voz, el sonido (−14 LUFS, sin música) y la duración (51,7 s) siguen igual. Los datos coinciden con las fuentes, así que el video está listo. Falta que lo mires y lo escuches a velocidad normal en el portal."
+}

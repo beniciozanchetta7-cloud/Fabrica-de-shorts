@@ -1,0 +1,31 @@
+{
+ "fecha": "2026-12-27",
+ "estilos": [
+  "B9",
+  "B3"
+ ],
+ "videos": [
+  {
+   "id": "2026-12-27-B9",
+   "titulo": "Por qué el trueno llega después del rayo (y cómo calcular, más o menos, a qué distancia cayó)",
+   "estado": "pendiente",
+   "voz": "Puck (Gemini)",
+   "duracion_s": 42.79,
+   "revisor": "SI a la primera (menores: '1,2,3' medio segundo antes del rayo, rótulo 'aprox.' chico, termómetro 1/5 poco claro)"
+  },
+  {
+   "id": "2026-12-27-B3",
+   "titulo": "La bola de Año Nuevo se habría inspirado en un truco para barcos",
+   "estado": "pendiente",
+   "voz": "Eric (ElevenLabs)",
+   "duracion_s": 51.69,
+   "revisor": "NO en la 1.ª vuelta: el rótulo de la pantalla dividida decía '1818' en vez de '1833'. El director lo corrigió, se rearmó solo esa toma y en la 2.ª vuelta dijo SI. Los dos errores de anoche quedaron resueltos."
+  }
+ ],
+ "errores": [],
+ "notas": [
+  "El B3 reutilizó el proyecto corregido del 26/12 (no hubo voz nueva).",
+  "La ronda rechazada del B3 quedó en runs/2026-12-27/v1-B3/ronda0/.",
+  "Quedan desactualizados guion.json 'verificacion' y director/director.json del B3 (el video está bien)."
+ ]
+}

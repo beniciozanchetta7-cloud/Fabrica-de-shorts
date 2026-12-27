@@ -1,0 +1,59 @@
+{
+  "video": "v1-B3",
+  "estilo": "B3",
+  "titulo": "La bola de Año Nuevo se habría inspirado en un truco para barcos",
+  "estado": "ok",
+  "motivo": "prechequeo de pintura, validate y preview oficiales pasaron; final.mp4 convertido a entrega (24 fps, -14 LUFS, pico <= -1 dBTP)",
+  "final_mp4": "runs/2026-12-27/v1-B3/output/final.mp4",
+  "duracion_s": 51.687,
+  "duracion_proyecto_s": 51.654,
+  "tamano_bytes": 2551021,
+  "sha256": "7b98b0a44505d3b9247fb51d94517ee0723905eb2ec48689df84c73af00d2a3c",
+  "formato": {
+    "ancho": 1080,
+    "alto": 1920,
+    "fps": 24,
+    "frames": 1240,
+    "video": "h264 (High, yuv420p)",
+    "audio": "aac 48 kHz estéreo 192k",
+    "musica": false
+  },
+  "sonoridad": {
+    "integrada_lufs": -14.0,
+    "pico_true_dbtp": -1.3,
+    "lra_lu": 1.9
+  },
+  "fingerprint_proyecto": "2ae8cad2c6dd57f8a35637ef97e5f7a27f24f6b10cf6a0854cca952a11adf3a4",
+  "chequeos": [
+    {
+      "chequeo": "prechequeo de pintura (checkBStylePortraitPaint de la skill, por índice de toma)",
+      "resultado": "pass",
+      "detalle": "tomas 2 (1905→1907, 697 s), 7 (1818→1833 Greenwich, 732 s), 10 (cierre ¿Lo sabías?, 167 s) y además 1 (498 s) y 6 (407 s); todas ok, sin correcciones a project.json",
+      "log": "output/prechequeo/"
+    },
+    {
+      "chequeo": "autopilot validate project.json (06:26–~07:45 UTC)",
+      "resultado": "pass",
+      "detalle": "valid:true, portrait bounded_diagnostic_pass, checked_seconds 51.655, 10 tomas; status technical_only (visual no revisado)",
+      "log": "output/validate.log"
+    },
+    {
+      "chequeo": "autopilot preview --seconds 51.654 (06:26–~07:55 UTC, en paralelo con validate)",
+      "resultado": "pass",
+      "detalle": "portrait bounded_diagnostic_pass; 1550 frames a 30 fps, full_decode pass, 46 subtítulos, 65 sfx + 1 ambiente, sin música",
+      "log": "output/preview.log",
+      "reporte": "output/preview-report.json"
+    },
+    {
+      "chequeo": "conversión a entrega (ffmpeg)",
+      "resultado": "pass",
+      "detalle": "fps 30->24, audio mono 44.1 kHz -> estéreo 48 kHz, +5.9 dB con limitador (oversampling 192 kHz) -> -14.0 LUFS, pico -1.3 dBTP; 2 pistas, sin metadatos/capítulos ni pista de datos (bitexact); decodificación completa sin errores"
+    }
+  ],
+  "notas": [
+    "tools/prechequeo-pintura.mjs solo filtra 'desde segundo X' (revisaría todas las tomas siguientes); se usó un envoltorio equivalente en el scratchpad que elige tomas por índice, con las mismas funciones de la skill (sin modificarla).",
+    "Se usó la ruta ../../../vendor/skill/scripts/autopilot.mjs (render.md dice ../../vendor/skill, que no existe desde runs/<fecha>/<video>/).",
+    "La skill borró su render.lock sola al terminar; no quedaron locks.",
+    "La revisión visual independiente (accept-visual / approve) no se hizo: queda para el revisor."
+  ]
+}

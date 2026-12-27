@@ -1,0 +1,2936 @@
+{
+  "schema": 1,
+  "status": "pending_independent_review",
+  "style": "B3",
+  "output": "/home/user/Fabrica-de-shorts/runs/2026-12-27/v1-B3/output/preview.mp4",
+  "output_sha256": "9eb28ac98b159c046b8f0644faef3f9f5a803d98c44c7e60d936c4fc1c55639a",
+  "project_fingerprint": "3ed12ff06bb3b094d64d4e1299e9a2e2c72515be0ece4135a5ac488f549de171",
+  "project_inputs": {
+    "file": "/home/user/Fabrica-de-shorts/runs/2026-12-27/v1-B3/project.json",
+    "inputs": [
+      {
+        "path": "/home/user/Fabrica-de-shorts/runs/2026-12-27/v1-B3/audio/narration.wav",
+        "sha256": "a47edf197966f3284a0bb9ca96bb4077ef605f7ce2dc5ec10ab5759b3b8b87cc"
+      },
+      {
+        "path": "/home/user/Fabrica-de-shorts/runs/2026-12-27/v1-B3/sfx/biblioteca/audio/artisticdude-swishes/swish-1.wav",
+        "sha256": "9a15c881345c1ce1c39cc31f52f081c8c4dc81fa41111e0079400f39d3ba0e45"
+      },
+      {
+        "path": "/home/user/Fabrica-de-shorts/runs/2026-12-27/v1-B3/sfx/biblioteca/audio/kenney-impact/impactBell_heavy_001.ogg",
+        "sha256": "9df61e3ae9a83dc65e5a1fd3ed19d480876f3b22b963a1b9ef6fa293592dcec4"
+      },
+      {
+        "path": "/home/user/Fabrica-de-shorts/runs/2026-12-27/v1-B3/sfx/biblioteca/audio/kenney-interface/click_002.ogg",
+        "sha256": "adcd1f4adc35f1b41bc1b5bbefeff7aa44f2f3f0d96d3199b544140c7c1e761c"
+      },
+      {
+        "path": "/home/user/Fabrica-de-shorts/runs/2026-12-27/v1-B3/sfx/biblioteca/audio/kenney-interface/drop_002.ogg",
+        "sha256": "4ac4d1cef7e936965cbf795852ca2020300b9e2ba7daa59f2bf4f1f7bf416218"
+      },
+      {
+        "path": "/home/user/Fabrica-de-shorts/runs/2026-12-27/v1-B3/sfx/biblioteca/audio/kenney-interface/error_004.ogg",
+        "sha256": "0b574cea597d96507e782ae9764f88482ce49f46e931e57054bf7150047f2d69"
+      },
+      {
+        "path": "/home/user/Fabrica-de-shorts/runs/2026-12-27/v1-B3/sfx/biblioteca/audio/kenney-interface/glass_002.ogg",
+        "sha256": "08e972c73e53c91d6d310e107e80db60edce78ae47225889a028e628a6f3da49"
+      },
+      {
+        "path": "/home/user/Fabrica-de-shorts/runs/2026-12-27/v1-B3/sfx/biblioteca/audio/kenney-interface/tick_002.ogg",
+        "sha256": "869442f54214be902ec7437f79e400dc91c1bfd90d18a6dd2d5b7e41ffbf457b"
+      },
+      {
+        "path": "/home/user/Fabrica-de-shorts/runs/2026-12-27/v1-B3/sfx/biblioteca/audio/kenney-interface/tick_004.ogg",
+        "sha256": "0253d5f7d8d2afbbc370eac2a4539bb844239f0c98343e516d376b137c06d27c"
+      },
+      {
+        "path": "/home/user/Fabrica-de-shorts/runs/2026-12-27/v1-B3/sfx/biblioteca/audio/kenney-rpg/bookFlip1.ogg",
+        "sha256": "fa81ac2fedc8c641661b87e349630a36c9800e795e0c800e029214efdbe26a7d"
+      },
+      {
+        "path": "/home/user/Fabrica-de-shorts/runs/2026-12-27/v1-B3/sfx/tono-ambiente-sintetizado.wav",
+        "sha256": "b7751a008cbefe41f171960cc2aa6ded500f272d03531f6ac08cb1a75d94a956"
+      },
+      {
+        "path": "/home/user/Fabrica-de-shorts/vendor/skill/assets/b3/accepted-chair-motion.mp4",
+        "sha256": "5db2b68e1d0797131211ebdd46a907cc362bd65bb2011f7e9056bcf6b3ebbdb4"
+      },
+      {
+        "path": "/home/user/Fabrica-de-shorts/vendor/skill/assets/b3/accepted-chair.png",
+        "sha256": "d100839c20d61e85716fc0f4e749a157850763ea354114e02dd310af1d0e59ae"
+      },
+      {
+        "path": "/home/user/Fabrica-de-shorts/vendor/skill/assets/b3/accepted-dog-motion.mp4",
+        "sha256": "d1896ec3b8d13fcce3174b01fbce6446c69c8c978d636506d96278055f2addba"
+      },
+      {
+        "path": "/home/user/Fabrica-de-shorts/vendor/skill/assets/b3/accepted-dog.png",
+        "sha256": "1129f82587e0b65ed510ac62b471bdb71ce9074fcc056f8fcbda6684d2c78072"
+      },
+      {
+        "path": "/home/user/Fabrica-de-shorts/vendor/skill/assets/b3/accepted-implementation-board.jpg",
+        "sha256": "59cd4b8d268bed8b38d50180680bb40396c717f6432175006954e3e9fff490ff"
+      },
+      {
+        "path": "/home/user/Fabrica-de-shorts/vendor/skill/assets/b3/portrait-approved-2026-11-13.jpg",
+        "sha256": "91f1c4b4d0ce2976c69093c615aa1c88ed781034dc69ee3bc75ca426d39e0998"
+      },
+      {
+        "path": "/home/user/Fabrica-de-shorts/vendor/skill/assets/b3/portrait-approved-2026-11-13.json",
+        "sha256": "7497540839149321bdbb9cee7f62d579f4a37298a757e26e9ed1480872ce8e74"
+      },
+      {
+        "path": "/home/user/Fabrica-de-shorts/vendor/skill/assets/b3/portrait-approved-2026-11-13.mp4",
+        "sha256": "b0f54650e2c05137269d5e177447e1e0394c81945b5643da5c8c3ffcb2ec10ea"
+      },
+      {
+        "path": "/home/user/Fabrica-de-shorts/vendor/skill/assets/b3/public-showcase.json",
+        "sha256": "1a0b7d071d0bbf3523e0a4c1e21f6986fc0b06794260559feb19cdfdc8add261"
+      },
+      {
+        "path": "/home/user/Fabrica-de-shorts/vendor/skill/assets/b3/public-showcases/b3-tv-dog.mp4",
+        "sha256": "66c1c49ded3fc6e37d05e9d6e4d4c3aad3a77e117e36f23ee24bc3da14f7d1be"
+      },
+      {
+        "path": "/home/user/Fabrica-de-shorts/vendor/skill/assets/b3/public-showcases/b3-tv-night-signal.mp4",
+        "sha256": "d9718e1c3d9c2322639cb4e4804abad0a8dac8ab73d30d4e2177e3cf7e34c178"
+      },
+      {
+        "path": "/home/user/Fabrica-de-shorts/vendor/skill/assets/b3/reference-manifest.json",
+        "sha256": "a5150d31d42ab5769b8b8dabe323a41a5db83fe64f1ab016af7d46d1b5cd9fe0"
+      },
+      {
+        "path": "/home/user/Fabrica-de-shorts/vendor/skill/assets/fonts/Caveat.ttf",
+        "sha256": "0bdb6b660482d31531b3945849fba5916b3ef8695da7024a9e6b9ee3c4157988"
+      },
+      {
+        "path": "/home/user/Fabrica-de-shorts/vendor/skill/assets/fonts/NotoSans.ttf",
+        "sha256": "bfb7bb691513f12e734dc346c03a03f784912432d7e3fa8e56efcf906fe86b3d"
+      }
+    ]
+  },
+  "plan_sha256": "192d604ec83f884e39b36818c8240da52dece24c4e4d7488f4e424ad1ad44800",
+  "scope": {
+    "start": 0,
+    "end": 51.654
+  },
+  "metadata": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "average_fps": 30,
+    "duration": 51.666667,
+    "frames": 1550,
+    "frame_timing_sha256": "59faeb0e1a41b6830eeecf4d28c55843882afe1293c0a3ee9f33a5ee030c4f6f",
+    "max_step_error": 6.666666701946045e-7,
+    "video_codec": "h264",
+    "audio": [
+      {
+        "codec": "aac",
+        "sample_rate": 44100,
+        "channels": 1
+      }
+    ]
+  },
+  "plan": {
+    "schema": 1,
+    "style": "B3",
+    "author_id": "fabrica-director-claude",
+    "capability": {
+      "environment": "Contenedor Linux en la nube: Node 22, FFmpeg 6.1, @napi-rs/canvas, runtime B1-B4 de la skill, voz Eric (elevenlabs, eleven_multilingual_v2), alineación: elevenlabs with-timestamps (alineación por caracteres)",
+      "limitations": [],
+      "mode": "sample_target"
+    },
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "scope_start": 0,
+    "scope_end": 51.654,
+    "frame_count": 1550,
+    "shots": [
+      {
+        "id": "shot-0",
+        "index": 0,
+        "source_id": null,
+        "start": 0,
+        "end": 5.346,
+        "start_frame": 0,
+        "end_frame": 161,
+        "phases": {
+          "start": 0,
+          "mid": 80,
+          "end": 160
+        },
+        "shot_sha256": "3bedaf27a52a93091dc2c984fc08b92fe88d206b51afc6a4bc36641212504549"
+      },
+      {
+        "id": "shot-1",
+        "index": 1,
+        "source_id": null,
+        "start": 5.346,
+        "end": 14.948,
+        "start_frame": 161,
+        "end_frame": 449,
+        "phases": {
+          "start": 161,
+          "mid": 304,
+          "end": 448
+        },
+        "shot_sha256": "6de8f13959cb9e8f8736e31337d7d27bd91e023767f35301f2760cbb327dad77"
+      },
+      {
+        "id": "shot-2",
+        "index": 2,
+        "source_id": null,
+        "start": 14.948,
+        "end": 21.484,
+        "start_frame": 449,
+        "end_frame": 645,
+        "phases": {
+          "start": 449,
+          "mid": 546,
+          "end": 644
+        },
+        "shot_sha256": "0a933f54bf245730602b4f14ef5fa2075850b80effca82cd327cc0abb3a493ed"
+      },
+      {
+        "id": "shot-3",
+        "index": 3,
+        "source_id": null,
+        "start": 21.484,
+        "end": 27.614,
+        "start_frame": 645,
+        "end_frame": 829,
+        "phases": {
+          "start": 645,
+          "mid": 736,
+          "end": 828
+        },
+        "shot_sha256": "6cd56e0e7065c154c2cdcfe4ef979b332bdbce4ad57858897dd542c731a22150"
+      },
+      {
+        "id": "shot-4",
+        "index": 4,
+        "source_id": null,
+        "start": 27.614,
+        "end": 29.855,
+        "start_frame": 829,
+        "end_frame": 896,
+        "phases": {
+          "start": 829,
+          "mid": 862,
+          "end": 895
+        },
+        "shot_sha256": "f58320c71f2cc950dc16992447c641c4e0f0815c6c401524fd0707e8a8810f2d"
+      },
+      {
+        "id": "shot-5",
+        "index": 5,
+        "source_id": null,
+        "start": 29.855,
+        "end": 32.944,
+        "start_frame": 896,
+        "end_frame": 989,
+        "phases": {
+          "start": 896,
+          "mid": 942,
+          "end": 988
+        },
+        "shot_sha256": "66315b3873f74a944ff68c6d39eadcc5f8e98502f616f5130f23962b878d8a16"
+      },
+      {
+        "id": "shot-6",
+        "index": 6,
+        "source_id": null,
+        "start": 32.944,
+        "end": 42.406,
+        "start_frame": 989,
+        "end_frame": 1273,
+        "phases": {
+          "start": 989,
+          "mid": 1130,
+          "end": 1272
+        },
+        "shot_sha256": "b09cddff3d78c42ccd25da528ea6dbf85ae51519d024ce7cd4221b32fdc9b453"
+      },
+      {
+        "id": "shot-7",
+        "index": 7,
+        "source_id": null,
+        "start": 42.406,
+        "end": 45.505,
+        "start_frame": 1273,
+        "end_frame": 1366,
+        "phases": {
+          "start": 1273,
+          "mid": 1319,
+          "end": 1365
+        },
+        "shot_sha256": "34bb68835da3daa547a859a8b6445ffb9577a45104f909bc53dd104bcd34e979"
+      },
+      {
+        "id": "shot-8",
+        "index": 8,
+        "source_id": null,
+        "start": 45.505,
+        "end": 49.36,
+        "start_frame": 1366,
+        "end_frame": 1481,
+        "phases": {
+          "start": 1366,
+          "mid": 1423,
+          "end": 1480
+        },
+        "shot_sha256": "02b2c18b6fb38e9bf3b3e8e804a26233279dbc4ae622be638cd7eabc6b4c701c"
+      },
+      {
+        "id": "shot-9",
+        "index": 9,
+        "source_id": null,
+        "start": 49.36,
+        "end": 51.654,
+        "start_frame": 1481,
+        "end_frame": 1550,
+        "phases": {
+          "start": 1481,
+          "mid": 1515,
+          "end": 1549
+        },
+        "shot_sha256": "60cdf38894c1a32a44b9754bb624a23a3e1a1fdf113355ac4133e12bfd0cb43c"
+      }
+    ],
+    "caption_sha256": "356d585be906e31526f132504d894ef44fe0d8730aba33d704da2b9e1ab627c4",
+    "reference_ids": [
+      "b3-accepted-dog",
+      "b3-accepted-dog-motion",
+      "b3-accepted-chair",
+      "b3-accepted-chair-motion",
+      "b3-implementation-board-0",
+      "b3-tv-night-signal",
+      "b3-tv-dog",
+      "b3-native-portrait-2026-11-13",
+      "b3-native-portrait-2026-11-13-poster"
+    ],
+    "checks": [
+      "silhouette_design",
+      "semantic_action",
+      "graphic_inventory",
+      "contact_occlusion",
+      "composition_editing",
+      "television_finish",
+      "typography_captions",
+      "timing_pacing",
+      "sound"
+    ],
+    "portrait": {
+      "preset": "b123-native-portrait-v1",
+      "design_width": 1280,
+      "design_height": 2275.5555555555557,
+      "safe_area": {
+        "x": 76.8,
+        "y": 182.04444444444445,
+        "w": 1049.6,
+        "h": 1683.9111111111113
+      },
+      "caption": {
+        "font_size": 64,
+        "x": 601.5999999999999,
+        "y": 1801.9555555555557,
+        "max_width": 1033.6,
+        "band_top": 1703.9555555555557,
+        "padding_x": 8,
+        "box_height": 100
+      },
+      "shots": [
+        {
+          "id": "shot-0",
+          "intent": "Desde el primer cuadro: edificio con mástil y la bola iluminada arriba; la bola baja, arriba AÑO NUEVO y NUEVA YORK, y a la derecha un recuadro con un barco.",
+          "background_ids": [
+            "s1-stars"
+          ],
+          "regions": [
+            {
+              "id": "s1-r",
+              "role": "prop",
+              "layer_ids": [
+                "s1-scene"
+              ],
+              "region": {
+                "x": 90,
+                "y": 190,
+                "w": 1030,
+                "h": 1480
+              },
+              "intent": "Edificio entero con el mástil, la bola, rótulos y el recuadro del barco."
+            }
+          ]
+        },
+        {
+          "id": "shot-1",
+          "intent": "A la izquierda el dueño con galera y su diario señala su edificio nuevo; sobre la azotea estallan tres fuegos que después se apagan y él se rasca la cabeza.",
+          "background_ids": [
+            "s2-stars"
+          ],
+          "regions": [
+            {
+              "id": "s2-r",
+              "role": "actor",
+              "layer_ids": [
+                "s2-scene"
+              ],
+              "region": {
+                "x": 90,
+                "y": 190,
+                "w": 1030,
+                "h": 1480
+              },
+              "intent": "Persona de cuerpo entero, edificio entero, los fuegos y el rótulo 1905."
+            }
+          ]
+        },
+        {
+          "id": "shot-2",
+          "intent": "Taller: arriba el calendario del 31 de diciembre de 1907 que pasa a 1908; abajo el herrero con su martillo arma, golpe a golpe, el armazón de la bola.",
+          "background_ids": [],
+          "regions": [
+            {
+              "id": "s3-r",
+              "role": "contact",
+              "layer_ids": [
+                "s3-scene"
+              ],
+              "region": {
+                "x": 90,
+                "y": 190,
+                "w": 1030,
+                "h": 1480
+              },
+              "intent": "Calendario, herrero de cuerpo entero, martillo tocando el aro y la bola entera con sus rótulos."
+            }
+          ]
+        },
+        {
+          "id": "shot-3",
+          "intent": "Diagrama: la bola sobre una balanza junto a una persona para la escala; la regla marca 1,5 M, la aguja sube a +300 KG y las lamparitas se encienden hasta 100.",
+          "background_ids": [],
+          "regions": [
+            {
+              "id": "s4-r",
+              "role": "information",
+              "layer_ids": [
+                "s4-scene"
+              ],
+              "region": {
+                "x": 90,
+                "y": 190,
+                "w": 1030,
+                "h": 1480
+              },
+              "intent": "Bola, balanza con su aguja, persona de cuerpo entero, regla y los tres rótulos."
+            }
+          ]
+        },
+        {
+          "id": "shot-4",
+          "intent": "De noche, el edificio con su mástil largo; el reloj de la izquierda llega a las doce y la bola iluminada baja hasta la azotea.",
+          "background_ids": [
+            "s5-stars"
+          ],
+          "regions": [
+            {
+              "id": "s5-r",
+              "role": "prop",
+              "layer_ids": [
+                "s5-scene"
+              ],
+              "region": {
+                "x": 90,
+                "y": 190,
+                "w": 1030,
+                "h": 1480
+              },
+              "intent": "Reloj entero, mástil completo con la bola y el edificio."
+            }
+          ]
+        },
+        {
+          "id": "shot-5",
+          "intent": "Arriba la bola de Año Nuevo y un gran signo de pregunta; abajo el agua de un puerto con su muelle, entra un barco de vela y aparece PUERTO.",
+          "background_ids": [],
+          "regions": [
+            {
+              "id": "s6-r",
+              "role": "actor",
+              "layer_ids": [
+                "s6-scene"
+              ],
+              "region": {
+                "x": 90,
+                "y": 190,
+                "w": 1030,
+                "h": 1480
+              },
+              "intent": "Bola y pregunta arriba; muelle, agua y el barco entero abajo."
+            }
+          ]
+        },
+        {
+          "id": "shot-6",
+          "intent": "Arriba se escribe 1818 y aparece el plano de la IDEA de la señal; el año pasa a 1833, la torre de Greenwich reemplaza al plano y su bola sube y cae dos veces; aparece un reloj en punto.",
+          "background_ids": [],
+          "regions": [
+            {
+              "id": "s7-r",
+              "role": "prop",
+              "layer_ids": [
+                "s7-scene"
+              ],
+              "region": {
+                "x": 90,
+                "y": 190,
+                "w": 1030,
+                "h": 1480
+              },
+              "intent": "Año, plano o torre entera con el poste y la bola, rótulo GREENWICH, reloj y barco."
+            }
+          ]
+        },
+        {
+          "id": "shot-7",
+          "intent": "En la cubierta, el marinero mira la torre de la izquierda, donde ya cayó la bola, levanta su reloj de bolsillo y en el primer plano la aguja queda en hora.",
+          "background_ids": [],
+          "regions": [
+            {
+              "id": "s8-r",
+              "role": "actor",
+              "layer_ids": [
+                "s8-scene"
+              ],
+              "region": {
+                "x": 90,
+                "y": 190,
+                "w": 1030,
+                "h": 1480
+              },
+              "intent": "Torre con la bola abajo, marinero de cuerpo entero en la cubierta, reloj grande y rótulo."
+            }
+          ]
+        },
+        {
+          "id": "shot-8",
+          "intent": "Pantalla dividida: a la izquierda la bola de Nueva York de 1907, a la derecha la bola del puerto de 1818; cuenta 3, 2, 1, bajan juntas y aparece un signo igual.",
+          "background_ids": [],
+          "regions": [
+            {
+              "id": "s9-r",
+              "role": "information",
+              "layer_ids": [
+                "s9-scene"
+              ],
+              "region": {
+                "x": 90,
+                "y": 190,
+                "w": 1030,
+                "h": 1480
+              },
+              "intent": "Las dos mitades enteras con sus mástiles, bolas, años y la cuenta."
+            }
+          ]
+        },
+        {
+          "id": "shot-9",
+          "intent": "Arriba ¿SABÍAS?; una pantallita con la bola y el barco se apaga como una TV vieja hasta un punto, y en su lugar parpadea un gran signo de pregunta.",
+          "background_ids": [],
+          "regions": [
+            {
+              "id": "s10-r",
+              "role": "information",
+              "layer_ids": [
+                "s10-scene"
+              ],
+              "region": {
+                "x": 90,
+                "y": 190,
+                "w": 1030,
+                "h": 1480
+              },
+              "intent": "Rótulo, pantalla entera con la bola y el barco, y el signo de pregunta."
+            }
+          ]
+        }
+      ]
+    },
+    "b3_semantics": {
+      "schema": 1,
+      "status": "planned_not_reviewed",
+      "scope_end": 51.654,
+      "shots": [
+        {
+          "id": "shot-0",
+          "index": 0,
+          "events": [
+            {
+              "after": "Bola más abajo en el mástil",
+              "before": "Bola arriba del mástil",
+              "cue_index": 1,
+              "end": 1.958,
+              "id": "s1-drop",
+              "kind": "action",
+              "layer_ids": [
+                "s1-ball"
+              ],
+              "purpose": "Mostrar la bola que baja cada Año Nuevo",
+              "start": 0.857,
+              "reviewed_end": 1.958,
+              "complete": true
+            },
+            {
+              "after": "AÑO NUEVO",
+              "before": "Sin rótulo",
+              "cue_index": 2,
+              "end": 1.653,
+              "id": "s1-title-ev",
+              "kind": "state_change",
+              "layer_ids": [
+                "s1-title"
+              ],
+              "purpose": "Nombrar la fiesta",
+              "start": 1.403,
+              "reviewed_end": 1.653,
+              "complete": true
+            },
+            {
+              "after": "NUEVA YORK",
+              "before": "Sin lugar",
+              "cue_index": 3,
+              "end": 2.245,
+              "id": "s1-ny-ev",
+              "kind": "state_change",
+              "layer_ids": [
+                "s1-ny"
+              ],
+              "purpose": "Ubicar la bola",
+              "start": 1.995,
+              "reviewed_end": 2.245,
+              "complete": true
+            },
+            {
+              "after": "Recuadro con un barco que se mece",
+              "before": "Sin barco",
+              "cue_index": 5,
+              "end": 5.296,
+              "id": "s1-inset-ev",
+              "kind": "state_change",
+              "layer_ids": [
+                "s1-inset"
+              ],
+              "purpose": "Anunciar el truco para barcos",
+              "start": 3.725,
+              "reviewed_end": 5.296,
+              "complete": true
+            }
+          ],
+          "graphics": [],
+          "animated_layer_ids": [
+            "s1-ball",
+            "s1-title",
+            "s1-ny",
+            "s1-inset",
+            "s1-in-ship"
+          ],
+          "eligible_motion_ids": [
+            "s1-ball",
+            "s1-title",
+            "s1-ny",
+            "s1-inset",
+            "s1-in-ship"
+          ],
+          "eligible_motion_windows": [
+            {
+              "id": "s1-ball",
+              "start": 0.857,
+              "end": 1.958,
+              "event_id": "s1-drop"
+            },
+            {
+              "id": "s1-title",
+              "start": 1.405,
+              "end": 1.653,
+              "event_id": "s1-title-ev"
+            },
+            {
+              "id": "s1-ny",
+              "start": 1.997,
+              "end": 2.245,
+              "event_id": "s1-ny-ev"
+            },
+            {
+              "id": "s1-inset",
+              "start": 3.727,
+              "end": 4.025,
+              "event_id": "s1-inset-ev"
+            },
+            {
+              "id": "s1-in-ship",
+              "start": 4.075,
+              "end": 4.295,
+              "event_id": "s1-inset-ev"
+            },
+            {
+              "id": "s1-in-ship",
+              "start": 4.295,
+              "end": 4.515,
+              "event_id": "s1-inset-ev"
+            },
+            {
+              "id": "s1-in-ship",
+              "start": 4.515,
+              "end": 4.735,
+              "event_id": "s1-inset-ev"
+            },
+            {
+              "id": "s1-in-ship",
+              "start": 4.735,
+              "end": 4.955,
+              "event_id": "s1-inset-ev"
+            },
+            {
+              "id": "s1-in-ship",
+              "start": 4.955,
+              "end": 5.175,
+              "event_id": "s1-inset-ev"
+            },
+            {
+              "id": "s1-in-ship",
+              "start": 5.175,
+              "end": 5.296,
+              "event_id": "s1-inset-ev"
+            }
+          ]
+        },
+        {
+          "id": "shot-1",
+          "index": 1,
+          "events": [
+            {
+              "after": "Año 1905",
+              "before": "Sin fecha",
+              "cue_index": 6,
+              "end": 5.716,
+              "id": "s2-year-ev",
+              "kind": "state_change",
+              "layer_ids": [
+                "s2-year"
+              ],
+              "purpose": "Fechar el festejo",
+              "start": 5.466,
+              "reviewed_end": 5.716,
+              "complete": true
+            },
+            {
+              "after": "Señala su edificio nuevo",
+              "before": "Brazo abajo",
+              "cue_index": 7,
+              "end": 6.664,
+              "id": "s2-point",
+              "kind": "action",
+              "layer_ids": [
+                "s2-p-arm"
+              ],
+              "purpose": "Su edificio nuevo",
+              "start": 6.314,
+              "reviewed_end": 6.664,
+              "complete": true
+            },
+            {
+              "after": "Diario en la mano",
+              "before": "Mano vacía",
+              "cue_index": 8,
+              "end": 8.665,
+              "id": "s2-paper-ev",
+              "kind": "state_change",
+              "layer_ids": [
+                "s2-paper"
+              ],
+              "purpose": "Es el dueño de un diario",
+              "start": 8.415,
+              "reviewed_end": 8.665,
+              "complete": true
+            },
+            {
+              "after": "Tres fuegos sobre la azotea",
+              "before": "Cielo oscuro",
+              "cue_index": 9,
+              "end": 10.782,
+              "id": "s2-fire",
+              "kind": "state_change",
+              "layer_ids": [
+                "s2-f0",
+                "s2-f1",
+                "s2-f2"
+              ],
+              "purpose": "Lanzó fuegos artificiales desde ahí",
+              "start": 9.193,
+              "reviewed_end": 10.782,
+              "complete": true
+            },
+            {
+              "after": "Cielo oscuro otra vez y 1907",
+              "before": "Tres fuegos encendidos y 1905",
+              "cue_index": 13,
+              "end": 14.208,
+              "id": "s2-out",
+              "kind": "state_change",
+              "layer_ids": [
+                "s2-f0",
+                "s2-f1",
+                "s2-f2",
+                "s2-year",
+                "s2-year7"
+              ],
+              "purpose": "Los fuegos solo duraron unos años",
+              "start": 12.781,
+              "reviewed_end": 14.208,
+              "complete": true
+            },
+            {
+              "after": "Se rasca la cabeza con un signo de duda",
+              "before": "Señalando el edificio",
+              "cue_index": 13,
+              "end": 14.898,
+              "id": "s2-scratch",
+              "kind": "action",
+              "layer_ids": [
+                "s2-p-arm",
+                "s2-q"
+              ],
+              "purpose": "Se quedó sin festejo",
+              "start": 13.988,
+              "reviewed_end": 14.898,
+              "complete": true
+            }
+          ],
+          "graphics": [],
+          "animated_layer_ids": [
+            "s2-f0",
+            "s2-f1",
+            "s2-f2",
+            "s2-year",
+            "s2-year7",
+            "s2-p-arm",
+            "s2-paper",
+            "s2-q"
+          ],
+          "eligible_motion_ids": [
+            "s2-year",
+            "s2-p-arm",
+            "s2-paper",
+            "s2-f0",
+            "s2-f1",
+            "s2-f2",
+            "s2-year7",
+            "s2-q"
+          ],
+          "eligible_motion_windows": [
+            {
+              "id": "s2-year",
+              "start": 5.468,
+              "end": 5.716,
+              "event_id": "s2-year-ev"
+            },
+            {
+              "id": "s2-p-arm",
+              "start": 6.314,
+              "end": 6.664,
+              "event_id": "s2-point"
+            },
+            {
+              "id": "s2-paper",
+              "start": 8.417,
+              "end": 8.665,
+              "event_id": "s2-paper-ev"
+            },
+            {
+              "id": "s2-f0",
+              "start": 9.195,
+              "end": 9.493,
+              "event_id": "s2-fire"
+            },
+            {
+              "id": "s2-f1",
+              "start": 9.702,
+              "end": 10,
+              "event_id": "s2-fire"
+            },
+            {
+              "id": "s2-f2",
+              "start": 10.484,
+              "end": 10.782,
+              "event_id": "s2-fire"
+            },
+            {
+              "id": "s2-f0",
+              "start": 12.781,
+              "end": 13.001000000000001,
+              "event_id": "s2-out"
+            },
+            {
+              "id": "s2-f1",
+              "start": 13.164,
+              "end": 13.384,
+              "event_id": "s2-out"
+            },
+            {
+              "id": "s2-f2",
+              "start": 13.988,
+              "end": 14.208,
+              "event_id": "s2-out"
+            },
+            {
+              "id": "s2-year7",
+              "start": 13.677,
+              "end": 13.925,
+              "event_id": "s2-out"
+            },
+            {
+              "id": "s2-p-arm",
+              "start": 13.988,
+              "end": 14.288,
+              "event_id": "s2-scratch"
+            },
+            {
+              "id": "s2-p-arm",
+              "start": 14.288,
+              "end": 14.438,
+              "event_id": "s2-scratch"
+            },
+            {
+              "id": "s2-p-arm",
+              "start": 14.438,
+              "end": 14.588000000000001,
+              "event_id": "s2-scratch"
+            },
+            {
+              "id": "s2-p-arm",
+              "start": 14.588000000000001,
+              "end": 14.738,
+              "event_id": "s2-scratch"
+            },
+            {
+              "id": "s2-p-arm",
+              "start": 14.738,
+              "end": 14.888,
+              "event_id": "s2-scratch"
+            },
+            {
+              "id": "s2-q",
+              "start": 14.34,
+              "end": 14.588000000000001,
+              "event_id": "s2-scratch"
+            }
+          ]
+        },
+        {
+          "id": "shot-2",
+          "index": 2,
+          "events": [
+            {
+              "after": "Hoja 1 ENE 1908",
+              "before": "Hoja 31 DIC 1907",
+              "cue_index": 15,
+              "end": 17.207,
+              "id": "s3-cal-ev",
+              "kind": "state_change",
+              "layer_ids": [
+                "s3-cal-old",
+                "s3-cal-new"
+              ],
+              "purpose": "Para recibir mil novecientos ocho",
+              "start": 16.275,
+              "reviewed_end": 17.207,
+              "complete": true
+            },
+            {
+              "after": "Cinco martillazos sobre el armazón",
+              "before": "Martillo apoyado",
+              "cue_index": 16,
+              "end": 20.258,
+              "id": "s3-hit",
+              "kind": "action",
+              "layer_ids": [
+                "s3-p-arm"
+              ],
+              "purpose": "Probó algo raro: construir una bola",
+              "start": 17.18,
+              "reviewed_end": 20.258,
+              "complete": true
+            },
+            {
+              "after": "Bola de varillas de hierro y tablas de madera",
+              "before": "Base vacía",
+              "cue_index": 17,
+              "end": 20.408,
+              "id": "s3-build",
+              "kind": "state_change",
+              "layer_ids": [
+                "s3-ring",
+                "s3-mer",
+                "s3-lat",
+                "s3-wood"
+              ],
+              "purpose": "Una bola de hierro y madera",
+              "start": 17.68,
+              "reviewed_end": 20.408,
+              "complete": true
+            },
+            {
+              "after": "HIERRO",
+              "before": "Sin rótulo",
+              "cue_index": 18,
+              "end": 20.113,
+              "id": "s3-iron-ev",
+              "kind": "state_change",
+              "layer_ids": [
+                "s3-iron"
+              ],
+              "purpose": "Material de hierro",
+              "start": 19.863,
+              "reviewed_end": 20.113,
+              "complete": true
+            },
+            {
+              "after": "MADERA",
+              "before": "Sin rótulo",
+              "cue_index": 18,
+              "end": 20.508,
+              "id": "s3-wood-ev",
+              "kind": "state_change",
+              "layer_ids": [
+                "s3-woodl"
+              ],
+              "purpose": "Y madera",
+              "start": 20.258,
+              "reviewed_end": 20.508,
+              "complete": true
+            }
+          ],
+          "graphics": [],
+          "animated_layer_ids": [
+            "s3-cal-old",
+            "s3-wood",
+            "s3-ring",
+            "s3-mer",
+            "s3-lat",
+            "s3-p-arm",
+            "s3-iron",
+            "s3-woodl"
+          ],
+          "eligible_motion_ids": [
+            "s3-cal-old",
+            "s3-p-arm",
+            "s3-wood",
+            "s3-ring",
+            "s3-mer",
+            "s3-lat",
+            "s3-iron",
+            "s3-woodl"
+          ],
+          "eligible_motion_windows": [
+            {
+              "id": "s3-cal-old",
+              "start": 16.275,
+              "end": 17.007,
+              "event_id": "s3-cal-ev"
+            },
+            {
+              "id": "s3-p-arm",
+              "start": 17.18,
+              "end": 17.560000000000002,
+              "event_id": "s3-hit"
+            },
+            {
+              "id": "s3-p-arm",
+              "start": 17.560000000000002,
+              "end": 17.68,
+              "event_id": "s3-hit"
+            },
+            {
+              "id": "s3-p-arm",
+              "start": 18.19,
+              "end": 18.35,
+              "event_id": "s3-hit"
+            },
+            {
+              "id": "s3-p-arm",
+              "start": 18.35,
+              "end": 18.47,
+              "event_id": "s3-hit"
+            },
+            {
+              "id": "s3-p-arm",
+              "start": 19.211,
+              "end": 19.371000000000002,
+              "event_id": "s3-hit"
+            },
+            {
+              "id": "s3-p-arm",
+              "start": 19.371000000000002,
+              "end": 19.491,
+              "event_id": "s3-hit"
+            },
+            {
+              "id": "s3-p-arm",
+              "start": 19.583,
+              "end": 19.743000000000002,
+              "event_id": "s3-hit"
+            },
+            {
+              "id": "s3-p-arm",
+              "start": 19.743000000000002,
+              "end": 19.863,
+              "event_id": "s3-hit"
+            },
+            {
+              "id": "s3-p-arm",
+              "start": 19.978,
+              "end": 20.138,
+              "event_id": "s3-hit"
+            },
+            {
+              "id": "s3-p-arm",
+              "start": 20.138,
+              "end": 20.258,
+              "event_id": "s3-hit"
+            },
+            {
+              "id": "s3-wood",
+              "start": 20.26,
+              "end": 20.408,
+              "event_id": "s3-build"
+            },
+            {
+              "id": "s3-ring",
+              "start": 17.682000000000002,
+              "end": 17.830000000000002,
+              "event_id": "s3-build"
+            },
+            {
+              "id": "s3-mer",
+              "start": 18.472,
+              "end": 18.62,
+              "event_id": "s3-build"
+            },
+            {
+              "id": "s3-lat",
+              "start": 19.493000000000002,
+              "end": 19.641,
+              "event_id": "s3-build"
+            },
+            {
+              "id": "s3-iron",
+              "start": 19.865000000000002,
+              "end": 20.113,
+              "event_id": "s3-iron-ev"
+            },
+            {
+              "id": "s3-woodl",
+              "start": 20.26,
+              "end": 20.508,
+              "event_id": "s3-wood-ev"
+            }
+          ]
+        },
+        {
+          "id": "shot-3",
+          "index": 3,
+          "events": [
+            {
+              "after": "Señala la bola",
+              "before": "Brazo abajo",
+              "cue_index": 19,
+              "end": 21.954,
+              "id": "s4-point-ev",
+              "kind": "action",
+              "layer_ids": [
+                "s4-p-arm"
+              ],
+              "purpose": "Presentar la bola junto a una persona",
+              "start": 21.604,
+              "reviewed_end": 21.954,
+              "complete": true
+            },
+            {
+              "after": "Regla y rótulo 1,5 M",
+              "before": "Sin medida",
+              "cue_index": 19,
+              "end": 22.238,
+              "id": "s4-size",
+              "kind": "state_change",
+              "layer_ids": [
+                "s4-brk",
+                "s4-m"
+              ],
+              "purpose": "Medía un metro y medio",
+              "start": 21.895,
+              "reviewed_end": 22.238,
+              "complete": true
+            },
+            {
+              "after": "Aguja al tope y +300 KG",
+              "before": "Aguja en cero",
+              "cue_index": 21,
+              "end": 24.885,
+              "id": "s4-weigh",
+              "kind": "action",
+              "layer_ids": [
+                "s4-needle",
+                "s4-kg"
+              ],
+              "purpose": "Pesaba más de trescientos kilos",
+              "start": 22.905,
+              "reviewed_end": 24.885,
+              "complete": true
+            },
+            {
+              "after": "Lamparitas encendidas y el número 100",
+              "before": "Lamparitas apagadas",
+              "cue_index": 22,
+              "end": 26.536,
+              "id": "s4-lamps",
+              "kind": "state_change",
+              "layer_ids": [
+                "s4-lit",
+                "s4-100"
+              ],
+              "purpose": "Tenía cien lamparitas",
+              "start": 25.25,
+              "reviewed_end": 26.536,
+              "complete": true
+            }
+          ],
+          "graphics": [],
+          "animated_layer_ids": [
+            "s4-needle",
+            "s4-bl-lg0",
+            "s4-bl-lg1",
+            "s4-bl-lg2",
+            "s4-bl-lg3",
+            "s4-bl-lg4",
+            "s4-bl-lg5",
+            "s4-bl-lg6",
+            "s4-bl-lg7",
+            "s4-bl-lg8",
+            "s4-bl-lg9",
+            "s4-bl-lg10",
+            "s4-bl-lg11",
+            "s4-bl-lg12",
+            "s4-bl-lg13",
+            "s4-p-arm",
+            "s4-brk",
+            "s4-m",
+            "s4-kg",
+            "s4-100"
+          ],
+          "eligible_motion_ids": [
+            "s4-p-arm",
+            "s4-brk",
+            "s4-m",
+            "s4-needle",
+            "s4-kg",
+            "s4-bl-lg0",
+            "s4-bl-lg1",
+            "s4-bl-lg2",
+            "s4-bl-lg3",
+            "s4-bl-lg4",
+            "s4-bl-lg5",
+            "s4-bl-lg6",
+            "s4-bl-lg7",
+            "s4-bl-lg8",
+            "s4-bl-lg9",
+            "s4-bl-lg10",
+            "s4-bl-lg11",
+            "s4-bl-lg12",
+            "s4-bl-lg13",
+            "s4-100"
+          ],
+          "eligible_motion_windows": [
+            {
+              "id": "s4-p-arm",
+              "start": 21.604000000000003,
+              "end": 21.954,
+              "event_id": "s4-point-ev"
+            },
+            {
+              "id": "s4-brk",
+              "start": 21.897000000000002,
+              "end": 22.238,
+              "event_id": "s4-size"
+            },
+            {
+              "id": "s4-m",
+              "start": 21.990000000000002,
+              "end": 22.238,
+              "event_id": "s4-size"
+            },
+            {
+              "id": "s4-needle",
+              "start": 22.905,
+              "end": 24.203000000000003,
+              "event_id": "s4-weigh"
+            },
+            {
+              "id": "s4-kg",
+              "start": 24.637,
+              "end": 24.885,
+              "event_id": "s4-weigh"
+            },
+            {
+              "id": "s4-bl-lg0",
+              "start": 25.252000000000002,
+              "end": 25.35,
+              "event_id": "s4-lamps"
+            },
+            {
+              "id": "s4-bl-lg1",
+              "start": 25.343000000000004,
+              "end": 25.441000000000003,
+              "event_id": "s4-lamps"
+            },
+            {
+              "id": "s4-bl-lg2",
+              "start": 25.434,
+              "end": 25.532000000000004,
+              "event_id": "s4-lamps"
+            },
+            {
+              "id": "s4-bl-lg3",
+              "start": 25.526000000000003,
+              "end": 25.624000000000002,
+              "event_id": "s4-lamps"
+            },
+            {
+              "id": "s4-bl-lg4",
+              "start": 25.617,
+              "end": 25.715000000000003,
+              "event_id": "s4-lamps"
+            },
+            {
+              "id": "s4-bl-lg5",
+              "start": 25.708000000000002,
+              "end": 25.806,
+              "event_id": "s4-lamps"
+            },
+            {
+              "id": "s4-bl-lg6",
+              "start": 25.799000000000003,
+              "end": 25.897000000000002,
+              "event_id": "s4-lamps"
+            },
+            {
+              "id": "s4-bl-lg7",
+              "start": 25.891000000000002,
+              "end": 25.989,
+              "event_id": "s4-lamps"
+            },
+            {
+              "id": "s4-bl-lg8",
+              "start": 25.982000000000003,
+              "end": 26.080000000000002,
+              "event_id": "s4-lamps"
+            },
+            {
+              "id": "s4-bl-lg9",
+              "start": 26.073,
+              "end": 26.171000000000003,
+              "event_id": "s4-lamps"
+            },
+            {
+              "id": "s4-bl-lg10",
+              "start": 26.164,
+              "end": 26.262,
+              "event_id": "s4-lamps"
+            },
+            {
+              "id": "s4-bl-lg11",
+              "start": 26.256,
+              "end": 26.354000000000003,
+              "event_id": "s4-lamps"
+            },
+            {
+              "id": "s4-bl-lg12",
+              "start": 26.347,
+              "end": 26.445,
+              "event_id": "s4-lamps"
+            },
+            {
+              "id": "s4-bl-lg13",
+              "start": 26.438000000000002,
+              "end": 26.536,
+              "event_id": "s4-lamps"
+            },
+            {
+              "id": "s4-100",
+              "start": 25.705000000000002,
+              "end": 25.953000000000003,
+              "event_id": "s4-lamps"
+            }
+          ]
+        },
+        {
+          "id": "shot-4",
+          "index": 4,
+          "events": [
+            {
+              "after": "Aguja en las doce",
+              "before": "Aguja antes de las doce",
+              "cue_index": 23,
+              "end": 28.255,
+              "id": "s5-midnight",
+              "kind": "action",
+              "layer_ids": [
+                "s5-c-min"
+              ],
+              "purpose": "A la medianoche",
+              "start": 27.734,
+              "reviewed_end": 28.255,
+              "complete": true
+            },
+            {
+              "after": "Bola abajo, sobre la azotea",
+              "before": "Bola arriba del mástil",
+              "cue_index": 24,
+              "end": 29.725,
+              "id": "s5-drop",
+              "kind": "action",
+              "layer_ids": [
+                "s5-ball"
+              ],
+              "purpose": "Bajó por un mástil",
+              "start": 28.71,
+              "reviewed_end": 29.725,
+              "complete": true
+            }
+          ],
+          "graphics": [],
+          "animated_layer_ids": [
+            "s5-ball",
+            "s5-c-min"
+          ],
+          "eligible_motion_ids": [
+            "s5-c-min",
+            "s5-ball"
+          ],
+          "eligible_motion_windows": [
+            {
+              "id": "s5-c-min",
+              "start": 27.734,
+              "end": 28.255,
+              "event_id": "s5-midnight"
+            },
+            {
+              "id": "s5-ball",
+              "start": 28.71,
+              "end": 29.725,
+              "event_id": "s5-drop"
+            }
+          ]
+        },
+        {
+          "id": "shot-5",
+          "index": 5,
+          "events": [
+            {
+              "after": "Signo de pregunta al lado",
+              "before": "Bola sola",
+              "cue_index": 25,
+              "end": 30.225,
+              "id": "s6-q-ev",
+              "kind": "state_change",
+              "layer_ids": [
+                "s6-q"
+              ],
+              "purpose": "¿Y la idea?",
+              "start": 29.975,
+              "reviewed_end": 30.225,
+              "complete": true
+            },
+            {
+              "after": "El barco llegó al puerto",
+              "before": "Puerto vacío",
+              "cue_index": 27,
+              "end": 32.662,
+              "id": "s6-ship-ev",
+              "kind": "action",
+              "layer_ids": [
+                "s6-ship",
+                "s6-rock"
+              ],
+              "purpose": "Venía de los puertos",
+              "start": 31.299,
+              "reviewed_end": 32.662,
+              "complete": true
+            },
+            {
+              "after": "PUERTO",
+              "before": "Sin rótulo",
+              "cue_index": 27,
+              "end": 32.512,
+              "id": "s6-port-ev",
+              "kind": "state_change",
+              "layer_ids": [
+                "s6-port"
+              ],
+              "purpose": "Nombrar el lugar",
+              "start": 32.262,
+              "reviewed_end": 32.512,
+              "complete": true
+            }
+          ],
+          "graphics": [],
+          "animated_layer_ids": [
+            "s6-q",
+            "s6-ship",
+            "s6-rock",
+            "s6-port"
+          ],
+          "eligible_motion_ids": [
+            "s6-q",
+            "s6-ship",
+            "s6-rock",
+            "s6-port"
+          ],
+          "eligible_motion_windows": [
+            {
+              "id": "s6-q",
+              "start": 29.977,
+              "end": 30.225,
+              "event_id": "s6-q-ev"
+            },
+            {
+              "id": "s6-ship",
+              "start": 31.301000000000002,
+              "end": 32.662,
+              "event_id": "s6-ship-ev"
+            },
+            {
+              "id": "s6-rock",
+              "start": 31.299,
+              "end": 31.549,
+              "event_id": "s6-ship-ev"
+            },
+            {
+              "id": "s6-rock",
+              "start": 31.549,
+              "end": 31.799,
+              "event_id": "s6-ship-ev"
+            },
+            {
+              "id": "s6-rock",
+              "start": 31.799,
+              "end": 32.049,
+              "event_id": "s6-ship-ev"
+            },
+            {
+              "id": "s6-rock",
+              "start": 32.049,
+              "end": 32.299,
+              "event_id": "s6-ship-ev"
+            },
+            {
+              "id": "s6-rock",
+              "start": 32.299,
+              "end": 32.549,
+              "event_id": "s6-ship-ev"
+            },
+            {
+              "id": "s6-rock",
+              "start": 32.549,
+              "end": 32.662,
+              "event_id": "s6-ship-ev"
+            },
+            {
+              "id": "s6-port",
+              "start": 32.264,
+              "end": 32.512,
+              "event_id": "s6-port-ev"
+            }
+          ]
+        },
+        {
+          "id": "shot-6",
+          "index": 6,
+          "events": [
+            {
+              "after": "Año 1818",
+              "before": "Sin fecha",
+              "cue_index": 29,
+              "end": 34.308,
+              "id": "s7-year",
+              "kind": "state_change",
+              "layer_ids": [
+                "s7-d0",
+                "s7-d1",
+                "s7-d2",
+                "s7-d3"
+              ],
+              "purpose": "En mil ochocientos dieciocho",
+              "start": 33.261,
+              "reviewed_end": 34.308,
+              "complete": true
+            },
+            {
+              "after": "Plano con la idea de la bola que cae",
+              "before": "Sin nada",
+              "cue_index": 30,
+              "end": 35.519,
+              "id": "s7-idea",
+              "kind": "state_change",
+              "layer_ids": [
+                "s7-bp",
+                "s7-bp-sk"
+              ],
+              "purpose": "Se inventó la señal",
+              "start": 34.782,
+              "reviewed_end": 35.519,
+              "complete": true
+            },
+            {
+              "after": "Torre real y año 1833",
+              "before": "Plano y año 1818",
+              "cue_index": 32,
+              "end": 37.617,
+              "id": "s7-1833",
+              "kind": "state_change",
+              "layer_ids": [
+                "s7-d2",
+                "s7-d3",
+                "s7-n0",
+                "s7-n1",
+                "s7-tower",
+                "s7-bp"
+              ],
+              "purpose": "En mil ochocientos treinta y tres",
+              "start": 37.023,
+              "reviewed_end": 37.617,
+              "complete": true
+            },
+            {
+              "after": "GREENWICH",
+              "before": "Sin lugar",
+              "cue_index": 33,
+              "end": 38.399,
+              "id": "s7-gw-ev",
+              "kind": "state_change",
+              "layer_ids": [
+                "s7-gw"
+              ],
+              "purpose": "Greenwich",
+              "start": 38.149,
+              "reviewed_end": 38.399,
+              "complete": true
+            },
+            {
+              "after": "La bola subió y cayó al pie del poste",
+              "before": "Bola abajo",
+              "cue_index": 34,
+              "end": 39.792,
+              "id": "s7-fall",
+              "kind": "action",
+              "layer_ids": [
+                "s7-ball"
+              ],
+              "purpose": "Ya dejaba caer una bola",
+              "start": 38.868,
+              "reviewed_end": 39.792,
+              "complete": true
+            },
+            {
+              "after": "La bola volvió a subir y a caer",
+              "before": "Bola abajo",
+              "cue_index": 35,
+              "end": 41.115,
+              "id": "s7-daily",
+              "kind": "action",
+              "layer_ids": [
+                "s7-ball"
+              ],
+              "purpose": "Todos los días",
+              "start": 40.355,
+              "reviewed_end": 41.115,
+              "complete": true
+            },
+            {
+              "after": "Reloj en punto",
+              "before": "Sin reloj",
+              "cue_index": 36,
+              "end": 42.059,
+              "id": "s7-hour",
+              "kind": "action",
+              "layer_ids": [
+                "s7-clock",
+                "s7-c-min"
+              ],
+              "purpose": "Para marcar la hora",
+              "start": 41.098,
+              "reviewed_end": 42.059,
+              "complete": true
+            }
+          ],
+          "graphics": [],
+          "animated_layer_ids": [
+            "s7-bp",
+            "s7-bp-sk",
+            "s7-tower",
+            "s7-ball",
+            "s7-d0",
+            "s7-d1",
+            "s7-d2",
+            "s7-d3",
+            "s7-n0",
+            "s7-n1",
+            "s7-gw",
+            "s7-clock",
+            "s7-c-min"
+          ],
+          "eligible_motion_ids": [
+            "s7-d0",
+            "s7-d1",
+            "s7-d2",
+            "s7-d3",
+            "s7-bp",
+            "s7-bp-sk",
+            "s7-tower",
+            "s7-n0",
+            "s7-n1",
+            "s7-gw",
+            "s7-ball",
+            "s7-clock",
+            "s7-c-min"
+          ],
+          "eligible_motion_windows": [
+            {
+              "id": "s7-d0",
+              "start": 33.263000000000005,
+              "end": 33.461000000000006,
+              "event_id": "s7-year"
+            },
+            {
+              "id": "s7-d1",
+              "start": 33.46,
+              "end": 33.658,
+              "event_id": "s7-year"
+            },
+            {
+              "id": "s7-d2",
+              "start": 33.81,
+              "end": 34.008,
+              "event_id": "s7-year"
+            },
+            {
+              "id": "s7-d3",
+              "start": 34.11,
+              "end": 34.308,
+              "event_id": "s7-year"
+            },
+            {
+              "id": "s7-bp",
+              "start": 34.784000000000006,
+              "end": 35.032000000000004,
+              "event_id": "s7-idea"
+            },
+            {
+              "id": "s7-bp-sk",
+              "start": 35.271,
+              "end": 35.519,
+              "event_id": "s7-idea"
+            },
+            {
+              "id": "s7-tower",
+              "start": 37.025000000000006,
+              "end": 37.323,
+              "event_id": "s7-1833"
+            },
+            {
+              "id": "s7-n0",
+              "start": 37.025000000000006,
+              "end": 37.223,
+              "event_id": "s7-1833"
+            },
+            {
+              "id": "s7-n1",
+              "start": 37.419000000000004,
+              "end": 37.617,
+              "event_id": "s7-1833"
+            },
+            {
+              "id": "s7-gw",
+              "start": 38.151,
+              "end": 38.399,
+              "event_id": "s7-gw-ev"
+            },
+            {
+              "id": "s7-ball",
+              "start": 38.868,
+              "end": 39.324000000000005,
+              "event_id": "s7-fall"
+            },
+            {
+              "id": "s7-ball",
+              "start": 39.542,
+              "end": 39.792,
+              "event_id": "s7-fall"
+            },
+            {
+              "id": "s7-ball",
+              "start": 40.355000000000004,
+              "end": 40.655,
+              "event_id": "s7-daily"
+            },
+            {
+              "id": "s7-ball",
+              "start": 40.865,
+              "end": 41.115,
+              "event_id": "s7-daily"
+            },
+            {
+              "id": "s7-clock",
+              "start": 41.1,
+              "end": 41.348,
+              "event_id": "s7-hour"
+            },
+            {
+              "id": "s7-c-min",
+              "start": 41.283,
+              "end": 42.059,
+              "event_id": "s7-hour"
+            }
+          ]
+        },
+        {
+          "id": "shot-7",
+          "index": 7,
+          "events": [
+            {
+              "after": "Reloj en alto, frente a él",
+              "before": "Reloj colgando",
+              "cue_index": 37,
+              "end": 43.386,
+              "id": "s8-raise",
+              "kind": "action",
+              "layer_ids": [
+                "s8-p-arm"
+              ],
+              "purpose": "Los marineros",
+              "start": 43.036,
+              "reviewed_end": 43.386,
+              "complete": true
+            },
+            {
+              "after": "Reloj de bolsillo en grande",
+              "before": "Sin primer plano",
+              "cue_index": 38,
+              "end": 43.786,
+              "id": "s8-zoom",
+              "kind": "state_change",
+              "layer_ids": [
+                "s8-big"
+              ],
+              "purpose": "Mirar sus relojes",
+              "start": 43.536,
+              "reviewed_end": 43.786,
+              "complete": true
+            },
+            {
+              "after": "Aguja en la hora de la señal",
+              "before": "Aguja atrasada",
+              "cue_index": 38,
+              "end": 45.039,
+              "id": "s8-set",
+              "kind": "action",
+              "layer_ids": [
+                "s8-bw-min"
+              ],
+              "purpose": "Ponían sus relojes en hora",
+              "start": 44.093,
+              "reviewed_end": 45.039,
+              "complete": true
+            },
+            {
+              "after": "EN HORA",
+              "before": "Sin rótulo",
+              "cue_index": 39,
+              "end": 44.889,
+              "id": "s8-lbl-ev",
+              "kind": "state_change",
+              "layer_ids": [
+                "s8-lbl"
+              ],
+              "purpose": "Quedaron en hora",
+              "start": 44.639,
+              "reviewed_end": 44.889,
+              "complete": true
+            }
+          ],
+          "graphics": [],
+          "animated_layer_ids": [
+            "s8-p-arm",
+            "s8-big",
+            "s8-bw-min",
+            "s8-lbl"
+          ],
+          "eligible_motion_ids": [
+            "s8-p-arm",
+            "s8-big",
+            "s8-bw-min",
+            "s8-lbl"
+          ],
+          "eligible_motion_windows": [
+            {
+              "id": "s8-p-arm",
+              "start": 43.036,
+              "end": 43.385999999999996,
+              "event_id": "s8-raise"
+            },
+            {
+              "id": "s8-big",
+              "start": 43.538,
+              "end": 43.786,
+              "event_id": "s8-zoom"
+            },
+            {
+              "id": "s8-bw-min",
+              "start": 44.093,
+              "end": 45.039,
+              "event_id": "s8-set"
+            },
+            {
+              "id": "s8-lbl",
+              "start": 44.641,
+              "end": 44.888999999999996,
+              "event_id": "s8-lbl-ev"
+            }
+          ]
+        },
+        {
+          "id": "shot-8",
+          "index": 8,
+          "events": [
+            {
+              "after": "Cuenta 3, 2, 1",
+              "before": "Sin cuenta",
+              "cue_index": 41,
+              "end": 47.192,
+              "id": "s9-count",
+              "kind": "state_change",
+              "layer_ids": [
+                "s9-n0",
+                "s9-n1",
+                "s9-n2"
+              ],
+              "purpose": "Cuenta regresiva de Año Nuevo",
+              "start": 45.625,
+              "reviewed_end": 47.192,
+              "complete": true
+            },
+            {
+              "after": "Las dos bolas abajo, a la par",
+              "before": "Las dos bolas arriba",
+              "cue_index": 43,
+              "end": 48.631,
+              "id": "s9-drop",
+              "kind": "action",
+              "layer_ids": [
+                "s9-ballny",
+                "s9-ballport"
+              ],
+              "purpose": "El Año Nuevo se festeja con una señal",
+              "start": 47.142,
+              "reviewed_end": 48.631,
+              "complete": true
+            },
+            {
+              "after": "Signo igual entre las dos",
+              "before": "Sin signo",
+              "cue_index": 43,
+              "end": 48.531,
+              "id": "s9-eq-ev",
+              "kind": "state_change",
+              "layer_ids": [
+                "s9-eq"
+              ],
+              "purpose": "Es una señal para barcos",
+              "start": 48.331,
+              "reviewed_end": 48.531,
+              "complete": true
+            }
+          ],
+          "graphics": [],
+          "animated_layer_ids": [
+            "s9-ballny",
+            "s9-ballport",
+            "s9-eq"
+          ],
+          "eligible_motion_ids": [
+            "s9-ballny",
+            "s9-ballport",
+            "s9-eq"
+          ],
+          "eligible_motion_windows": [
+            {
+              "id": "s9-ballny",
+              "start": 47.142,
+              "end": 48.631,
+              "event_id": "s9-drop"
+            },
+            {
+              "id": "s9-ballport",
+              "start": 47.142,
+              "end": 48.631,
+              "event_id": "s9-drop"
+            },
+            {
+              "id": "s9-eq",
+              "start": 48.333000000000006,
+              "end": 48.531,
+              "event_id": "s9-eq-ev"
+            }
+          ]
+        },
+        {
+          "id": "shot-9",
+          "index": 9,
+          "events": [
+            {
+              "after": "¿SABÍAS?",
+              "before": "Sin pregunta",
+              "cue_index": 45,
+              "end": 49.73,
+              "id": "s10-ask-ev",
+              "kind": "state_change",
+              "layer_ids": [
+                "s10-ask"
+              ],
+              "purpose": "Preguntarle al espectador",
+              "start": 49.48,
+              "reviewed_end": 49.73,
+              "complete": true
+            },
+            {
+              "after": "Un punto de luz",
+              "before": "Pantalla con la bola y el barco",
+              "cue_index": 45,
+              "end": 50.161,
+              "id": "s10-off",
+              "kind": "state_change",
+              "layer_ids": [
+                "s10-screen",
+                "s10-dot"
+              ],
+              "purpose": "Apagar la tele: fin de la historia",
+              "start": 49.701,
+              "reviewed_end": 50.161,
+              "complete": true
+            },
+            {
+              "after": "Signo de pregunta que parpadea",
+              "before": "Punto de luz",
+              "cue_index": 45,
+              "end": 51.604,
+              "id": "s10-q-ev",
+              "kind": "state_change",
+              "layer_ids": [
+                "s10-q"
+              ],
+              "purpose": "¿Lo sabías?",
+              "start": 50.271,
+              "reviewed_end": 51.604,
+              "complete": true
+            }
+          ],
+          "graphics": [],
+          "animated_layer_ids": [
+            "s10-ask",
+            "s10-screen",
+            "s10-dot",
+            "s10-q"
+          ],
+          "eligible_motion_ids": [
+            "s10-ask",
+            "s10-screen",
+            "s10-q"
+          ],
+          "eligible_motion_windows": [
+            {
+              "id": "s10-ask",
+              "start": 49.482,
+              "end": 49.73,
+              "event_id": "s10-ask-ev"
+            },
+            {
+              "id": "s10-screen",
+              "start": 49.900999999999996,
+              "end": 50.150999999999996,
+              "event_id": "s10-off"
+            },
+            {
+              "id": "s10-screen",
+              "start": 49.701,
+              "end": 49.900999999999996,
+              "event_id": "s10-off"
+            },
+            {
+              "id": "s10-q",
+              "start": 50.281,
+              "end": 50.571,
+              "event_id": "s10-q-ev"
+            }
+          ]
+        }
+      ],
+      "missing_shots": [],
+      "limits": [
+        "Production declarations and finite geometric/keyframe checks are not semantic or actual-MP4 acceptance.",
+        "A connector anchor inside an authored artwork box does not establish the correct real-world object, visible raster ink, alpha visibility after compositing, occlusion, or a truthful relationship.",
+        "Every encoded frame plus authored key/visibility boundaries is checked; source/target alignment uses a fixed 16-design-unit tolerance. Bounds for paths/groups are conservative, and images used as connector objects require explicit width and height.",
+        "Decoration, emphasis, captions, camera movement and television finish cannot supply principal-picture animation. Signal motion is eligible only within a declared signal_state event with changed information.",
+        "Actual before/intermediate/after/result, useful motion, correct targets, causal meaning, readability and final visibility still require independent continuous MP4 review."
+      ]
+    },
+    "limits": [
+      "Hashes, decoded artifacts and complete coverage establish current-media provenance, not aesthetic equivalence.",
+      "Reviewer identity, independence, actual viewing/listening and capability limitations are declarations, not authenticated facts.",
+      "Independent agent review does not imply human approval or user acceptance.",
+      "Sample-target review compares the available approved examples, not identical plots, voices, pixels or unavailable originals.",
+      "B3 endpoint geometry and authored intentions are diagnostics. Each graphic and motion event still needs actual-MP4 independent review; wrong relationships and meaningless motion cannot receive a limited-capability waiver.",
+      "The primary private study video is not bundled; public implementations do not establish exact original-source replication."
+    ]
+  },
+  "references": [
+    {
+      "id": "b3-accepted-dog",
+      "path": "/home/user/Fabrica-de-shorts/vendor/skill/assets/b3/accepted-dog.png",
+      "sha256": "1129f82587e0b65ed510ac62b471bdb71ce9074fcc056f8fcbda6684d2c78072",
+      "kind": "image",
+      "role": "accepted_implementation",
+      "duration": null,
+      "has_audio": false,
+      "required_comparison": false,
+      "limitations": [
+        "Secondary implementation example; not a frame from the private original study video."
+      ]
+    },
+    {
+      "id": "b3-accepted-dog-motion",
+      "path": "/home/user/Fabrica-de-shorts/vendor/skill/assets/b3/accepted-dog-motion.mp4",
+      "sha256": "d1896ec3b8d13fcce3174b01fbce6446c69c8c978d636506d96278055f2addba",
+      "kind": "video",
+      "role": "accepted_implementation",
+      "duration": 3.6,
+      "has_audio": false,
+      "required_comparison": false,
+      "limitations": [
+        "Silent implementation excerpt; cannot establish sound or exact original-source fidelity."
+      ]
+    },
+    {
+      "id": "b3-accepted-chair",
+      "path": "/home/user/Fabrica-de-shorts/vendor/skill/assets/b3/accepted-chair.png",
+      "sha256": "d100839c20d61e85716fc0f4e749a157850763ea354114e02dd310af1d0e59ae",
+      "kind": "image",
+      "role": "accepted_implementation",
+      "duration": null,
+      "has_audio": false,
+      "required_comparison": false,
+      "limitations": [
+        "Secondary implementation example; not a frame from the private original study video."
+      ]
+    },
+    {
+      "id": "b3-accepted-chair-motion",
+      "path": "/home/user/Fabrica-de-shorts/vendor/skill/assets/b3/accepted-chair-motion.mp4",
+      "sha256": "5db2b68e1d0797131211ebdd46a907cc362bd65bb2011f7e9056bcf6b3ebbdb4",
+      "kind": "video",
+      "role": "accepted_implementation",
+      "duration": 3.2,
+      "has_audio": false,
+      "required_comparison": false,
+      "limitations": [
+        "Silent implementation excerpt; cannot establish sound or exact original-source fidelity."
+      ]
+    },
+    {
+      "id": "b3-implementation-board-0",
+      "path": "/home/user/Fabrica-de-shorts/vendor/skill/assets/b3/accepted-implementation-board.jpg",
+      "sha256": "59cd4b8d268bed8b38d50180680bb40396c717f6432175006954e3e9fff490ff",
+      "kind": "image",
+      "role": "browsing_board",
+      "duration": null,
+      "has_audio": false,
+      "required_comparison": false,
+      "limitations": [
+        "Labeled static browsing board, not a clean artwork or movement reference."
+      ]
+    },
+    {
+      "id": "b3-tv-night-signal",
+      "path": "/home/user/Fabrica-de-shorts/vendor/skill/assets/b3/public-showcases/b3-tv-night-signal.mp4",
+      "sha256": "d9718e1c3d9c2322639cb4e4804abad0a8dac8ab73d30d4e2177e3cf7e34c178",
+      "kind": "video",
+      "role": "public_showcase",
+      "duration": 22.3,
+      "has_audio": true,
+      "required_comparison": true,
+      "limitations": [
+        "The private original television reference remains unbundled; source-exact replication cannot be certified from these accepted implementations.",
+        "Public sample availability does permit direct review of their actual picture, timing, captions and sound. Missing private-original access does not waive that comparison.",
+        "Packaging an existing public sample does not grant a new license to redistribute third-party source footage or reuse its narration, story, music or scene sequence in a new production.",
+        "Fingerprints and media metadata establish identity and portability, not the aesthetic quality of a new film or proof that a reviewer played/listened to it.",
+        "A complete accepted public implementation is an effect target, not the private original channel reference or an executable production project.",
+        "This full sample has a different fingerprint from B3-After-Dark-Preview-v1.mp4 in reference-manifest.json; do not claim the legacy chair excerpt was decoded from this file."
+      ]
+    },
+    {
+      "id": "b3-tv-dog",
+      "path": "/home/user/Fabrica-de-shorts/vendor/skill/assets/b3/public-showcases/b3-tv-dog.mp4",
+      "sha256": "66c1c49ded3fc6e37d05e9d6e4d4c3aad3a77e117e36f23ee24bc3da14f7d1be",
+      "kind": "video",
+      "role": "public_showcase",
+      "duration": 27.833333,
+      "has_audio": true,
+      "required_comparison": true,
+      "limitations": [
+        "The private original television reference remains unbundled; source-exact replication cannot be certified from these accepted implementations.",
+        "Public sample availability does permit direct review of their actual picture, timing, captions and sound. Missing private-original access does not waive that comparison.",
+        "Packaging an existing public sample does not grant a new license to redistribute third-party source footage or reuse its narration, story, music or scene sequence in a new production.",
+        "Fingerprints and media metadata establish identity and portability, not the aesthetic quality of a new film or proof that a reviewer played/listened to it.",
+        "A complete accepted public implementation is an effect target, not the private original channel reference or an executable production project.",
+        "Its fingerprint matches B3-Dog-Motion-Polish-v6.mp4 recorded in reference-manifest.json; the legacy dog excerpt is a silent detail extracted from that accepted implementation."
+      ]
+    },
+    {
+      "id": "b3-native-portrait-2026-11-13",
+      "path": "/home/user/Fabrica-de-shorts/vendor/skill/assets/b3/portrait-approved-2026-11-13.mp4",
+      "sha256": "b0f54650e2c05137269d5e177447e1e0394c81945b5643da5c8c3ffcb2ec10ea",
+      "kind": "video",
+      "role": "approved_native_portrait_effect",
+      "duration": 10,
+      "has_audio": true,
+      "required_comparison": true,
+      "limitations": [
+        "User approval covers this exact ten-second effect sample, not unseen full films or future outputs.",
+        "Approval is limited to this exact10-second effect sample.",
+        "A static poster does not establish motion quality.",
+        "User approval is recorded separately from independent full-playback, listening and real-device review; no missing review is inferred.",
+        "Future productions must independently satisfy the complete production and portrait acceptance gates; sample approval does not waive them.",
+        "No font files or source renderer are added by this encoded-reference manifest."
+      ]
+    },
+    {
+      "id": "b3-native-portrait-2026-11-13-poster",
+      "path": "/home/user/Fabrica-de-shorts/vendor/skill/assets/b3/portrait-approved-2026-11-13.jpg",
+      "sha256": "91f1c4b4d0ce2976c69093c615aa1c88ed781034dc69ee3bc75ca426d39e0998",
+      "kind": "image",
+      "role": "approved_native_portrait_poster",
+      "duration": null,
+      "has_audio": false,
+      "required_comparison": false,
+      "limitations": [
+        "Static poster supports appearance only; it cannot replace continuous portrait playback.",
+        "User approval covers this exact ten-second effect sample, not unseen full films or future outputs.",
+        "Approval is limited to this exact10-second effect sample.",
+        "A static poster does not establish motion quality.",
+        "User approval is recorded separately from independent full-playback, listening and real-device review; no missing review is inferred.",
+        "Future productions must independently satisfy the complete production and portrait acceptance gates; sample approval does not waive them.",
+        "No font files or source renderer are added by this encoded-reference manifest."
+      ]
+    }
+  ],
+  "reference_manifests": [
+    {
+      "path": "/home/user/Fabrica-de-shorts/vendor/skill/assets/b3/reference-manifest.json",
+      "sha256": "a5150d31d42ab5769b8b8dabe323a41a5db83fe64f1ab016af7d46d1b5cd9fe0"
+    },
+    {
+      "path": "/home/user/Fabrica-de-shorts/vendor/skill/assets/b3/public-showcase.json",
+      "sha256": "1a0b7d071d0bbf3523e0a4c1e21f6986fc0b06794260559feb19cdfdc8add261"
+    },
+    {
+      "path": "/home/user/Fabrica-de-shorts/vendor/skill/assets/b3/portrait-approved-2026-11-13.json",
+      "sha256": "7497540839149321bdbb9cee7f62d579f4a37298a757e26e9ed1480872ce8e74"
+    }
+  ],
+  "artifacts": [
+    {
+      "id": "shot-0-start",
+      "shot": "shot-0",
+      "type": "png",
+      "phase": "start",
+      "frame_index": 0,
+      "source_time": 0,
+      "crop": [
+        0,
+        0,
+        1080,
+        1920
+      ],
+      "file": "shot-0-start.png",
+      "sha256": "abf4e706a3535c79f236eb5f7e36919041346b00204e0fed18deb4179e7f9bdd"
+    },
+    {
+      "id": "shot-0-mid",
+      "shot": "shot-0",
+      "type": "png",
+      "phase": "mid",
+      "frame_index": 80,
+      "source_time": 2.666667,
+      "crop": [
+        0,
+        0,
+        1080,
+        1920
+      ],
+      "file": "shot-0-mid.png",
+      "sha256": "86d68f753abef1447b0cd8db90f662bd3b8f0c172382100428dd945ba42871b8"
+    },
+    {
+      "id": "shot-0-end",
+      "shot": "shot-0",
+      "type": "png",
+      "phase": "end",
+      "frame_index": 160,
+      "source_time": 5.333333,
+      "crop": [
+        0,
+        0,
+        1080,
+        1920
+      ],
+      "file": "shot-0-end.png",
+      "sha256": "ed1c594ffc96580bc7f7324295224c7394f8fbcb539d0c9a1c0cc9000f96a689"
+    },
+    {
+      "id": "shot-0-continuous",
+      "shot": "shot-0",
+      "type": "clip",
+      "start_frame": 0,
+      "end_frame": 161,
+      "source_start": 0,
+      "source_end": 5.366667,
+      "crop": [
+        0,
+        0,
+        1080,
+        1920
+      ],
+      "audio": "source",
+      "file": "shot-0-continuous.mp4",
+      "sha256": "6766e36933ac9f342ca9152c3258fb422def1487e46d30b7068fa6339f9dbabe"
+    },
+    {
+      "id": "shot-1-start",
+      "shot": "shot-1",
+      "type": "png",
+      "phase": "start",
+      "frame_index": 161,
+      "source_time": 5.366667,
+      "crop": [
+        0,
+        0,
+        1080,
+        1920
+      ],
+      "file": "shot-1-start.png",
+      "sha256": "a072d016a5d6b7bc0280d4f1101052027b59cdcd19226333301b9bb367cc122c"
+    },
+    {
+      "id": "shot-1-mid",
+      "shot": "shot-1",
+      "type": "png",
+      "phase": "mid",
+      "frame_index": 304,
+      "source_time": 10.133333,
+      "crop": [
+        0,
+        0,
+        1080,
+        1920
+      ],
+      "file": "shot-1-mid.png",
+      "sha256": "60b8252d366b3217f903da73298fcc41b0dbbc52295037ec5d6257b27fef19ae"
+    },
+    {
+      "id": "shot-1-end",
+      "shot": "shot-1",
+      "type": "png",
+      "phase": "end",
+      "frame_index": 448,
+      "source_time": 14.933333,
+      "crop": [
+        0,
+        0,
+        1080,
+        1920
+      ],
+      "file": "shot-1-end.png",
+      "sha256": "b66162932df8e6aa8f6c14ebcce56a4145d9a4fff701311fb6f147b96d673b63"
+    },
+    {
+      "id": "shot-1-continuous",
+      "shot": "shot-1",
+      "type": "clip",
+      "start_frame": 161,
+      "end_frame": 449,
+      "source_start": 5.366667,
+      "source_end": 14.966667,
+      "crop": [
+        0,
+        0,
+        1080,
+        1920
+      ],
+      "audio": "source",
+      "file": "shot-1-continuous.mp4",
+      "sha256": "3bb5e589eaf319bc8798257aa2a2956b42b45f10b8326d75bebab87973f8a935"
+    },
+    {
+      "id": "shot-2-start",
+      "shot": "shot-2",
+      "type": "png",
+      "phase": "start",
+      "frame_index": 449,
+      "source_time": 14.966667,
+      "crop": [
+        0,
+        0,
+        1080,
+        1920
+      ],
+      "file": "shot-2-start.png",
+      "sha256": "6424a59a318e63004eee01b0ed1ba1d3b2aa2900fd84f6628344353a48662c88"
+    },
+    {
+      "id": "shot-2-mid",
+      "shot": "shot-2",
+      "type": "png",
+      "phase": "mid",
+      "frame_index": 546,
+      "source_time": 18.2,
+      "crop": [
+        0,
+        0,
+        1080,
+        1920
+      ],
+      "file": "shot-2-mid.png",
+      "sha256": "eb4c9545954152739e7d7c18bab9e2169d84d21e1dff9fa5f5951b95b555a390"
+    },
+    {
+      "id": "shot-2-end",
+      "shot": "shot-2",
+      "type": "png",
+      "phase": "end",
+      "frame_index": 644,
+      "source_time": 21.466667,
+      "crop": [
+        0,
+        0,
+        1080,
+        1920
+      ],
+      "file": "shot-2-end.png",
+      "sha256": "c803be6c2a5125ce4ceced84bc6082e51ede6a1d8d47d10e8bbd700ee1d93292"
+    },
+    {
+      "id": "shot-2-continuous",
+      "shot": "shot-2",
+      "type": "clip",
+      "start_frame": 449,
+      "end_frame": 645,
+      "source_start": 14.966667,
+      "source_end": 21.5,
+      "crop": [
+        0,
+        0,
+        1080,
+        1920
+      ],
+      "audio": "source",
+      "file": "shot-2-continuous.mp4",
+      "sha256": "4ed57d2b8af325aa10702d6f5502d648dc747ca2ed6d6c419cbb1c15ee12b70a"
+    },
+    {
+      "id": "shot-3-start",
+      "shot": "shot-3",
+      "type": "png",
+      "phase": "start",
+      "frame_index": 645,
+      "source_time": 21.5,
+      "crop": [
+        0,
+        0,
+        1080,
+        1920
+      ],
+      "file": "shot-3-start.png",
+      "sha256": "d4ea7dcbe3759d7983ba9eaaacbf0b46ae4364f1be15079e5ed21165de7b003b"
+    },
+    {
+      "id": "shot-3-mid",
+      "shot": "shot-3",
+      "type": "png",
+      "phase": "mid",
+      "frame_index": 736,
+      "source_time": 24.533333,
+      "crop": [
+        0,
+        0,
+        1080,
+        1920
+      ],
+      "file": "shot-3-mid.png",
+      "sha256": "ca27ddb1520b8f913fcb3464d666cbe1bd6756f185671756506794d756525657"
+    },
+    {
+      "id": "shot-3-end",
+      "shot": "shot-3",
+      "type": "png",
+      "phase": "end",
+      "frame_index": 828,
+      "source_time": 27.6,
+      "crop": [
+        0,
+        0,
+        1080,
+        1920
+      ],
+      "file": "shot-3-end.png",
+      "sha256": "ee793df3e3eda17491b692145a89ad3c60a3081d3977b06e6a2dc3385c9341f2"
+    },
+    {
+      "id": "shot-3-continuous",
+      "shot": "shot-3",
+      "type": "clip",
+      "start_frame": 645,
+      "end_frame": 829,
+      "source_start": 21.5,
+      "source_end": 27.633333,
+      "crop": [
+        0,
+        0,
+        1080,
+        1920
+      ],
+      "audio": "source",
+      "file": "shot-3-continuous.mp4",
+      "sha256": "0d4aa9d2fb615edaa6218d1a219c56d6efd97b0b06fea7f1894917a7ffaf9c9b"
+    },
+    {
+      "id": "shot-4-start",
+      "shot": "shot-4",
+      "type": "png",
+      "phase": "start",
+      "frame_index": 829,
+      "source_time": 27.633333,
+      "crop": [
+        0,
+        0,
+        1080,
+        1920
+      ],
+      "file": "shot-4-start.png",
+      "sha256": "bd6706e8069d221a022a2bee5118033dc2d1794363f3cbc0803a8270da2c074b"
+    },
+    {
+      "id": "shot-4-mid",
+      "shot": "shot-4",
+      "type": "png",
+      "phase": "mid",
+      "frame_index": 862,
+      "source_time": 28.733333,
+      "crop": [
+        0,
+        0,
+        1080,
+        1920
+      ],
+      "file": "shot-4-mid.png",
+      "sha256": "9a219609f31253c265f22a1b45c07ff9344bf5173d79244546eb6599225e93a5"
+    },
+    {
+      "id": "shot-4-end",
+      "shot": "shot-4",
+      "type": "png",
+      "phase": "end",
+      "frame_index": 895,
+      "source_time": 29.833333,
+      "crop": [
+        0,
+        0,
+        1080,
+        1920
+      ],
+      "file": "shot-4-end.png",
+      "sha256": "18aa2766eb202501889c081ff91677f737d4a0a55baf0dbc519bb2174cfd38cb"
+    },
+    {
+      "id": "shot-4-continuous",
+      "shot": "shot-4",
+      "type": "clip",
+      "start_frame": 829,
+      "end_frame": 896,
+      "source_start": 27.633333,
+      "source_end": 29.866667,
+      "crop": [
+        0,
+        0,
+        1080,
+        1920
+      ],
+      "audio": "source",
+      "file": "shot-4-continuous.mp4",
+      "sha256": "734b777df3fd2c791f134a417e78d5d59632ac8846e2792320ca629b97a3990c"
+    },
+    {
+      "id": "shot-5-start",
+      "shot": "shot-5",
+      "type": "png",
+      "phase": "start",
+      "frame_index": 896,
+      "source_time": 29.866667,
+      "crop": [
+        0,
+        0,
+        1080,
+        1920
+      ],
+      "file": "shot-5-start.png",
+      "sha256": "4c6ba1a49f768add13f05866ccd4735f0791ef56704709845401b582913a55de"
+    },
+    {
+      "id": "shot-5-mid",
+      "shot": "shot-5",
+      "type": "png",
+      "phase": "mid",
+      "frame_index": 942,
+      "source_time": 31.4,
+      "crop": [
+        0,
+        0,
+        1080,
+        1920
+      ],
+      "file": "shot-5-mid.png",
+      "sha256": "c81b83a275c4e91c6ca6dcb97b1733eaf7aa62384dafe4afaa9b431b04c85b8c"
+    },
+    {
+      "id": "shot-5-end",
+      "shot": "shot-5",
+      "type": "png",
+      "phase": "end",
+      "frame_index": 988,
+      "source_time": 32.933333,
+      "crop": [
+        0,
+        0,
+        1080,
+        1920
+      ],
+      "file": "shot-5-end.png",
+      "sha256": "013383f9f17015f71f25de9bde45cdf0f71455e0e5f89e07c2f189213468d37f"
+    },
+    {
+      "id": "shot-5-continuous",
+      "shot": "shot-5",
+      "type": "clip",
+      "start_frame": 896,
+      "end_frame": 989,
+      "source_start": 29.866667,
+      "source_end": 32.966667,
+      "crop": [
+        0,
+        0,
+        1080,
+        1920
+      ],
+      "audio": "source",
+      "file": "shot-5-continuous.mp4",
+      "sha256": "f0203cf0fab0b2f03987189f2cb069c2000e41e34da71bd7e095045fe250a906"
+    },
+    {
+      "id": "shot-6-start",
+      "shot": "shot-6",
+      "type": "png",
+      "phase": "start",
+      "frame_index": 989,
+      "source_time": 32.966667,
+      "crop": [
+        0,
+        0,
+        1080,
+        1920
+      ],
+      "file": "shot-6-start.png",
+      "sha256": "38198ee8bdcbd63efc502dff1c90a0ad6865c62edb46262f4f43ed01d3c8ba36"
+    },
+    {
+      "id": "shot-6-mid",
+      "shot": "shot-6",
+      "type": "png",
+      "phase": "mid",
+      "frame_index": 1130,
+      "source_time": 37.666667,
+      "crop": [
+        0,
+        0,
+        1080,
+        1920
+      ],
+      "file": "shot-6-mid.png",
+      "sha256": "9f8ea61b8bf4b764235f8fea1e341ccaef2ee61b197fdf821714858f5d07ced7"
+    },
+    {
+      "id": "shot-6-end",
+      "shot": "shot-6",
+      "type": "png",
+      "phase": "end",
+      "frame_index": 1272,
+      "source_time": 42.4,
+      "crop": [
+        0,
+        0,
+        1080,
+        1920
+      ],
+      "file": "shot-6-end.png",
+      "sha256": "e1abe573a84f7b2b3945a0602be3ea7a63c6af4ea8afa18ad84d9b06c68022ec"
+    },
+    {
+      "id": "shot-6-continuous",
+      "shot": "shot-6",
+      "type": "clip",
+      "start_frame": 989,
+      "end_frame": 1273,
+      "source_start": 32.966667,
+      "source_end": 42.433333,
+      "crop": [
+        0,
+        0,
+        1080,
+        1920
+      ],
+      "audio": "source",
+      "file": "shot-6-continuous.mp4",
+      "sha256": "c4c68c2c5b1ab9f07f168d713358a27aaaaba482e11497e87ce1ee61e8a6b546"
+    },
+    {
+      "id": "shot-7-start",
+      "shot": "shot-7",
+      "type": "png",
+      "phase": "start",
+      "frame_index": 1273,
+      "source_time": 42.433333,
+      "crop": [
+        0,
+        0,
+        1080,
+        1920
+      ],
+      "file": "shot-7-start.png",
+      "sha256": "c6fc9cdb6020dcea8fe5c5c4eed6572acc033f21c6d7f9b21914b8d627c0f9f5"
+    },
+    {
+      "id": "shot-7-mid",
+      "shot": "shot-7",
+      "type": "png",
+      "phase": "mid",
+      "frame_index": 1319,
+      "source_time": 43.966667,
+      "crop": [
+        0,
+        0,
+        1080,
+        1920
+      ],
+      "file": "shot-7-mid.png",
+      "sha256": "6d8a5eff53dc2fa46fbafbaf17bfb4735c30719625d680daeaa56096468732bb"
+    },
+    {
+      "id": "shot-7-end",
+      "shot": "shot-7",
+      "type": "png",
+      "phase": "end",
+      "frame_index": 1365,
+      "source_time": 45.5,
+      "crop": [
+        0,
+        0,
+        1080,
+        1920
+      ],
+      "file": "shot-7-end.png",
+      "sha256": "85236e99c2955e2aee993741065f155dc976c0f11223e1b83658b82d6105ab1a"
+    },
+    {
+      "id": "shot-7-continuous",
+      "shot": "shot-7",
+      "type": "clip",
+      "start_frame": 1273,
+      "end_frame": 1366,
+      "source_start": 42.433333,
+      "source_end": 45.533333,
+      "crop": [
+        0,
+        0,
+        1080,
+        1920
+      ],
+      "audio": "source",
+      "file": "shot-7-continuous.mp4",
+      "sha256": "61f5ff97ee27e1e7afcb9739a76123df1e95d1ec5c0017cddb6533a63227dbe3"
+    },
+    {
+      "id": "shot-8-start",
+      "shot": "shot-8",
+      "type": "png",
+      "phase": "start",
+      "frame_index": 1366,
+      "source_time": 45.533333,
+      "crop": [
+        0,
+        0,
+        1080,
+        1920
+      ],
+      "file": "shot-8-start.png",
+      "sha256": "6df5e793be8230f72a7527aacca429ee9ec0e8fc5d1338bc90afaa942c96d74a"
+    },
+    {
+      "id": "shot-8-mid",
+      "shot": "shot-8",
+      "type": "png",
+      "phase": "mid",
+      "frame_index": 1423,
+      "source_time": 47.433333,
+      "crop": [
+        0,
+        0,
+        1080,
+        1920
+      ],
+      "file": "shot-8-mid.png",
+      "sha256": "2c09c040b821c67d4ea9058b7fcc8e36938ccb889ff7676f79f641706138aadd"
+    },
+    {
+      "id": "shot-8-end",
+      "shot": "shot-8",
+      "type": "png",
+      "phase": "end",
+      "frame_index": 1480,
+      "source_time": 49.333333,
+      "crop": [
+        0,
+        0,
+        1080,
+        1920
+      ],
+      "file": "shot-8-end.png",
+      "sha256": "f599e614468a95fa4f7eb93ef58665d9cec8d96323595ecdf6148d727cd61992"
+    },
+    {
+      "id": "shot-8-continuous",
+      "shot": "shot-8",
+      "type": "clip",
+      "start_frame": 1366,
+      "end_frame": 1481,
+      "source_start": 45.533333,
+      "source_end": 49.366667,
+      "crop": [
+        0,
+        0,
+        1080,
+        1920
+      ],
+      "audio": "source",
+      "file": "shot-8-continuous.mp4",
+      "sha256": "ff1e8bff3a75c76f127aef233fb33fc8bb886094492d1b3e7c73b060a8a824a6"
+    },
+    {
+      "id": "shot-9-start",
+      "shot": "shot-9",
+      "type": "png",
+      "phase": "start",
+      "frame_index": 1481,
+      "source_time": 49.366667,
+      "crop": [
+        0,
+        0,
+        1080,
+        1920
+      ],
+      "file": "shot-9-start.png",
+      "sha256": "0dab3e5db3ec0813a78c8df9dfd9ff2265180d86635ca9ee82ac27a354ce6586"
+    },
+    {
+      "id": "shot-9-mid",
+      "shot": "shot-9",
+      "type": "png",
+      "phase": "mid",
+      "frame_index": 1515,
+      "source_time": 50.5,
+      "crop": [
+        0,
+        0,
+        1080,
+        1920
+      ],
+      "file": "shot-9-mid.png",
+      "sha256": "cd71469e041340977347efce339f466d1720eec82b8041724ef2cc4bf9436e46"
+    },
+    {
+      "id": "shot-9-end",
+      "shot": "shot-9",
+      "type": "png",
+      "phase": "end",
+      "frame_index": 1549,
+      "source_time": 51.633333,
+      "crop": [
+        0,
+        0,
+        1080,
+        1920
+      ],
+      "file": "shot-9-end.png",
+      "sha256": "d95309c98c1abf8446cb930b51e126bf964d8778534f170d249654188d087bc6"
+    },
+    {
+      "id": "shot-9-continuous",
+      "shot": "shot-9",
+      "type": "clip",
+      "start_frame": 1481,
+      "end_frame": 1550,
+      "source_start": 49.366667,
+      "source_end": 51.666667,
+      "crop": [
+        0,
+        0,
+        1080,
+        1920
+      ],
+      "audio": "source",
+      "file": "shot-9-continuous.mp4",
+      "sha256": "5625ebde2c8a7375d7e5fd4131529a17591d33f7b5a6805e083f73a6229aee00"
+    }
+  ],
+  "evidence_dir": "/home/user/Fabrica-de-shorts/runs/2026-12-27/v1-B3/output/preview-reference",
+  "ledger_file": "/home/user/Fabrica-de-shorts/runs/2026-12-27/v1-B3/output/preview-reference/evidence.json",
+  "template_file": "/home/user/Fabrica-de-shorts/runs/2026-12-27/v1-B3/output/preview-reference/review-template.json",
+  "limits": [
+    "Hashes, decoded artifacts and complete coverage establish current-media provenance, not aesthetic equivalence.",
+    "Reviewer identity, independence, actual viewing/listening and capability limitations are declarations, not authenticated facts.",
+    "Independent agent review does not imply human approval or user acceptance.",
+    "Sample-target review compares the available approved examples, not identical plots, voices, pixels or unavailable originals.",
+    "B3 endpoint geometry and authored intentions are diagnostics. Each graphic and motion event still needs actual-MP4 independent review; wrong relationships and meaningless motion cannot receive a limited-capability waiver.",
+    "The primary private study video is not bundled; public implementations do not establish exact original-source replication."
+  ]
+}
