@@ -1,0 +1,2316 @@
+{
+ "strokes": [
+  {
+   "scene": "tormenta",
+   "id": "tormenta-000",
+   "gid": "suelo",
+   "start": -0.06,
+   "end": 0.0698
+  },
+  {
+   "scene": "tormenta",
+   "id": "tormenta-001",
+   "gid": "casa",
+   "start": 0.1298,
+   "end": 0.2007
+  },
+  {
+   "scene": "tormenta",
+   "id": "tormenta-002",
+   "gid": "casa",
+   "start": 0.2607,
+   "end": 0.3781
+  },
+  {
+   "scene": "tormenta",
+   "id": "tormenta-003",
+   "gid": "persona",
+   "start": 0.4381,
+   "end": 0.4731
+  },
+  {
+   "scene": "tormenta",
+   "id": "tormenta-004",
+   "gid": "persona",
+   "start": 0.4981,
+   "end": 0.5331
+  },
+  {
+   "scene": "tormenta",
+   "id": "tormenta-005",
+   "gid": "persona",
+   "start": 0.5581,
+   "end": 0.5931
+  },
+  {
+   "scene": "tormenta",
+   "id": "tormenta-006",
+   "gid": "persona",
+   "start": 0.6531,
+   "end": 0.6881
+  },
+  {
+   "scene": "tormenta",
+   "id": "tormenta-007",
+   "gid": "persona",
+   "start": 0.7481,
+   "end": 0.7831
+  },
+  {
+   "scene": "tormenta",
+   "id": "tormenta-008",
+   "gid": "persona",
+   "start": 0.8431,
+   "end": 0.8781
+  },
+  {
+   "scene": "tormenta",
+   "id": "tormenta-009",
+   "gid": "persona",
+   "start": 0.9381,
+   "end": 0.9731
+  },
+  {
+   "scene": "tormenta",
+   "id": "tormenta-010",
+   "gid": "persona",
+   "start": 1.0331,
+   "end": 1.0681
+  },
+  {
+   "scene": "tormenta",
+   "id": "tormenta-011",
+   "gid": "persona",
+   "start": 1.1281,
+   "end": 1.1631
+  },
+  {
+   "scene": "tormenta",
+   "id": "tormenta-012",
+   "gid": "dedos",
+   "start": 1.1881,
+   "end": 1.2231
+  },
+  {
+   "scene": "tormenta",
+   "id": "tormenta-013",
+   "gid": "dedos",
+   "start": 1.2481,
+   "end": 1.2831
+  },
+  {
+   "scene": "tormenta",
+   "id": "tormenta-014",
+   "gid": "dedos",
+   "start": 1.3081,
+   "end": 1.3431
+  },
+  {
+   "scene": "tormenta",
+   "id": "tormenta-015",
+   "gid": "lbl-cuenta",
+   "start": 1.3681,
+   "end": 1.4031
+  },
+  {
+   "scene": "tormenta",
+   "id": "tormenta-016",
+   "gid": "lbl-cuenta",
+   "start": 1.4281,
+   "end": 1.4631
+  },
+  {
+   "scene": "tormenta",
+   "id": "tormenta-017",
+   "gid": "lbl-cuenta",
+   "start": 1.4881,
+   "end": 1.5231
+  },
+  {
+   "scene": "tormenta",
+   "id": "tormenta-018",
+   "gid": "lbl-cuenta",
+   "start": 1.5481,
+   "end": 1.5831
+  },
+  {
+   "scene": "tormenta",
+   "id": "tormenta-019",
+   "gid": "lbl-cuenta",
+   "start": 1.6081,
+   "end": 1.6431
+  },
+  {
+   "scene": "tormenta",
+   "id": "tormenta-020",
+   "gid": "lbl-cuenta",
+   "start": 1.6681,
+   "end": 1.7031
+  },
+  {
+   "scene": "tormenta",
+   "id": "tormenta-021",
+   "gid": "lbl-cuenta",
+   "start": 1.7281,
+   "end": 1.7631
+  },
+  {
+   "scene": "tormenta",
+   "id": "tormenta-022",
+   "gid": "lbl-cuenta",
+   "start": 1.7881,
+   "end": 1.8231
+  },
+  {
+   "scene": "tormenta",
+   "id": "tormenta-023",
+   "gid": "nube",
+   "start": 1.8831,
+   "end": 1.9777
+  },
+  {
+   "scene": "tormenta",
+   "id": "tormenta-024",
+   "gid": "nube",
+   "start": 2.0377,
+   "end": 2.0965
+  },
+  {
+   "scene": "tormenta",
+   "id": "tormenta-025",
+   "gid": "rayo",
+   "start": 2.1565,
+   "end": 2.3291
+  },
+  {
+   "scene": "tormenta",
+   "id": "tormenta-026",
+   "gid": "ondas",
+   "start": 2.3891,
+   "end": 2.4241
+  },
+  {
+   "scene": "tormenta",
+   "id": "tormenta-027",
+   "gid": "ondas",
+   "start": 2.4841,
+   "end": 2.5316
+  },
+  {
+   "scene": "tormenta",
+   "id": "tormenta-028",
+   "gid": "ondas",
+   "start": 2.5916,
+   "end": 2.6537
+  },
+  {
+   "scene": "tormenta",
+   "id": "tormenta-029",
+   "gid": "distancia",
+   "start": 4.76,
+   "end": 4.916
+  },
+  {
+   "scene": "tormenta",
+   "id": "tormenta-030",
+   "gid": "distancia",
+   "start": 4.976,
+   "end": 5.011
+  },
+  {
+   "scene": "tormenta",
+   "id": "tormenta-031",
+   "gid": "distancia",
+   "start": 5.071,
+   "end": 5.106
+  },
+  {
+   "scene": "tormenta",
+   "id": "tormenta-032",
+   "gid": "lbl-km",
+   "start": 5.3,
+   "end": 5.335
+  },
+  {
+   "scene": "tormenta",
+   "id": "tormenta-033",
+   "gid": "lbl-km",
+   "start": 5.36,
+   "end": 5.395
+  },
+  {
+   "scene": "tormenta",
+   "id": "tormenta-034",
+   "gid": "lbl-km",
+   "start": 5.42,
+   "end": 5.455
+  },
+  {
+   "scene": "tormenta",
+   "id": "tormenta-035",
+   "gid": "lbl-km",
+   "start": 5.48,
+   "end": 5.515
+  },
+  {
+   "scene": "tormenta",
+   "id": "tormenta-036",
+   "gid": "lbl-km",
+   "start": 5.54,
+   "end": 5.575
+  },
+  {
+   "scene": "tormenta",
+   "id": "tormenta-037",
+   "gid": "lbl-km",
+   "start": 5.6,
+   "end": 5.635
+  },
+  {
+   "scene": "tormenta",
+   "id": "tormenta-038",
+   "gid": "lbl-km",
+   "start": 5.66,
+   "end": 5.695
+  },
+  {
+   "scene": "tormenta",
+   "id": "tormenta-039",
+   "gid": "lbl-km",
+   "start": 5.72,
+   "end": 5.755
+  },
+  {
+   "scene": "tormenta",
+   "id": "tormenta-040",
+   "gid": "lbl-km",
+   "start": 5.78,
+   "end": 5.815
+  },
+  {
+   "scene": "tormenta",
+   "id": "tormenta-041",
+   "gid": "lbl-km",
+   "start": 5.84,
+   "end": 5.875
+  },
+  {
+   "scene": "calor",
+   "id": "calor-000",
+   "gid": "b-rayo",
+   "start": 6.53,
+   "end": 6.6998
+  },
+  {
+   "scene": "calor",
+   "id": "calor-001",
+   "gid": "b-lbl-rayo",
+   "start": 6.89,
+   "end": 6.925
+  },
+  {
+   "scene": "calor",
+   "id": "calor-002",
+   "gid": "b-lbl-rayo",
+   "start": 6.9485,
+   "end": 6.9835
+  },
+  {
+   "scene": "calor",
+   "id": "calor-003",
+   "gid": "b-lbl-rayo",
+   "start": 7.007,
+   "end": 7.042
+  },
+  {
+   "scene": "calor",
+   "id": "calor-004",
+   "gid": "b-lbl-rayo",
+   "start": 7.0655,
+   "end": 7.1005
+  },
+  {
+   "scene": "calor",
+   "id": "calor-005",
+   "gid": "b-lbl-rayo",
+   "start": 7.124,
+   "end": 7.159
+  },
+  {
+   "scene": "calor",
+   "id": "calor-006",
+   "gid": "b-lbl-rayo",
+   "start": 7.1825,
+   "end": 7.2175
+  },
+  {
+   "scene": "calor",
+   "id": "calor-007",
+   "gid": "b-lbl-rayo",
+   "start": 7.241,
+   "end": 7.276
+  },
+  {
+   "scene": "calor",
+   "id": "calor-008",
+   "gid": "b-termo",
+   "start": 7.38,
+   "end": 7.6584
+  },
+  {
+   "scene": "calor",
+   "id": "calor-009",
+   "gid": "b-termo",
+   "start": 7.7148,
+   "end": 7.7533
+  },
+  {
+   "scene": "calor",
+   "id": "calor-010",
+   "gid": "b-termo",
+   "start": 7.7768,
+   "end": 7.8118
+  },
+  {
+   "scene": "calor",
+   "id": "calor-011",
+   "gid": "b-termo",
+   "start": 7.8353,
+   "end": 7.8703
+  },
+  {
+   "scene": "calor",
+   "id": "calor-012",
+   "gid": "b-termo",
+   "start": 7.8938,
+   "end": 7.9288
+  },
+  {
+   "scene": "calor",
+   "id": "calor-013",
+   "gid": "b-termo",
+   "start": 7.9523,
+   "end": 7.9873
+  },
+  {
+   "scene": "calor",
+   "id": "calor-014",
+   "gid": "b-fill",
+   "start": 8.3,
+   "end": 8.901
+  },
+  {
+   "scene": "calor",
+   "id": "calor-015",
+   "gid": "b-lbl-grados",
+   "start": 9.72,
+   "end": 9.755
+  },
+  {
+   "scene": "calor",
+   "id": "calor-016",
+   "gid": "b-lbl-grados",
+   "start": 9.7785,
+   "end": 9.8135
+  },
+  {
+   "scene": "calor",
+   "id": "calor-017",
+   "gid": "b-lbl-grados",
+   "start": 9.837,
+   "end": 9.8845
+  },
+  {
+   "scene": "calor",
+   "id": "calor-018",
+   "gid": "b-lbl-grados",
+   "start": 9.908,
+   "end": 9.9757
+  },
+  {
+   "scene": "calor",
+   "id": "calor-019",
+   "gid": "b-lbl-grados",
+   "start": 9.9992,
+   "end": 10.0342
+  },
+  {
+   "scene": "calor",
+   "id": "calor-020",
+   "gid": "b-lbl-grados",
+   "start": 10.0577,
+   "end": 10.1093
+  },
+  {
+   "scene": "calor",
+   "id": "calor-021",
+   "gid": "b-lbl-grados",
+   "start": 10.1328,
+   "end": 10.1844
+  },
+  {
+   "scene": "calor",
+   "id": "calor-022",
+   "gid": "b-lbl-grados",
+   "start": 10.2079,
+   "end": 10.2592
+  },
+  {
+   "scene": "calor",
+   "id": "calor-023",
+   "gid": "b-lbl-grados",
+   "start": 10.2827,
+   "end": 10.3177
+  },
+  {
+   "scene": "calor",
+   "id": "calor-024",
+   "gid": "b-lbl-grados",
+   "start": 10.3412,
+   "end": 10.3846
+  },
+  {
+   "scene": "calor",
+   "id": "calor-025",
+   "gid": "b-sol",
+   "start": 11.48,
+   "end": 11.5496
+  },
+  {
+   "scene": "calor",
+   "id": "calor-026",
+   "gid": "b-sol",
+   "start": 11.5731,
+   "end": 11.6081
+  },
+  {
+   "scene": "calor",
+   "id": "calor-027",
+   "gid": "b-sol",
+   "start": 11.6316,
+   "end": 11.6666
+  },
+  {
+   "scene": "calor",
+   "id": "calor-028",
+   "gid": "b-sol",
+   "start": 11.6901,
+   "end": 11.7251
+  },
+  {
+   "scene": "calor",
+   "id": "calor-029",
+   "gid": "b-sol",
+   "start": 11.7815,
+   "end": 11.8165
+  },
+  {
+   "scene": "calor",
+   "id": "calor-030",
+   "gid": "b-sol",
+   "start": 11.84,
+   "end": 11.875
+  },
+  {
+   "scene": "calor",
+   "id": "calor-031",
+   "gid": "b-sol",
+   "start": 11.9314,
+   "end": 11.9664
+  },
+  {
+   "scene": "calor",
+   "id": "calor-032",
+   "gid": "b-termo-sol",
+   "start": 12.0228,
+   "end": 12.1361
+  },
+  {
+   "scene": "calor",
+   "id": "calor-033",
+   "gid": "b-termo-sol",
+   "start": 12.1925,
+   "end": 12.2311
+  },
+  {
+   "scene": "calor",
+   "id": "calor-034",
+   "gid": "b-termo-sol",
+   "start": 12.2546,
+   "end": 12.2896
+  },
+  {
+   "scene": "calor",
+   "id": "calor-035",
+   "gid": "b-termo-sol",
+   "start": 12.3131,
+   "end": 12.3481
+  },
+  {
+   "scene": "calor",
+   "id": "calor-036",
+   "gid": "b-fill-sol",
+   "start": 12.4045,
+   "end": 12.5524
+  },
+  {
+   "scene": "calor",
+   "id": "calor-037",
+   "gid": "b-x5",
+   "start": 12.5759,
+   "end": 12.6109
+  },
+  {
+   "scene": "calor",
+   "id": "calor-038",
+   "gid": "b-x5",
+   "start": 12.6344,
+   "end": 12.6694
+  },
+  {
+   "scene": "calor",
+   "id": "calor-039",
+   "gid": "b-x5",
+   "start": 12.6929,
+   "end": 12.7873
+  },
+  {
+   "scene": "calor",
+   "id": "calor-040",
+   "gid": "b-lbl-sol",
+   "start": 12.8108,
+   "end": 12.8458
+  },
+  {
+   "scene": "calor",
+   "id": "calor-041",
+   "gid": "b-lbl-sol",
+   "start": 12.8693,
+   "end": 12.9043
+  },
+  {
+   "scene": "calor",
+   "id": "calor-042",
+   "gid": "b-lbl-sol",
+   "start": 12.9278,
+   "end": 12.9628
+  },
+  {
+   "scene": "calor",
+   "id": "calor-043",
+   "gid": "b-lbl-sol",
+   "start": 12.9863,
+   "end": 13.0213
+  },
+  {
+   "scene": "calor",
+   "id": "calor-044",
+   "gid": "b-lbl-sol",
+   "start": 13.0448,
+   "end": 13.0798
+  },
+  {
+   "scene": "calor",
+   "id": "calor-045",
+   "gid": "b-lbl-sol",
+   "start": 13.1033,
+   "end": 13.1383
+  },
+  {
+   "scene": "calor",
+   "id": "calor-046",
+   "gid": "b-lbl-sol",
+   "start": 13.1618,
+   "end": 13.1968
+  },
+  {
+   "scene": "calor",
+   "id": "calor-047",
+   "gid": "b-lbl-sol",
+   "start": 13.2203,
+   "end": 13.2553
+  },
+  {
+   "scene": "calor",
+   "id": "calor-048",
+   "gid": "b-lbl-sol",
+   "start": 13.2788,
+   "end": 13.3138
+  },
+  {
+   "scene": "calor",
+   "id": "calor-049",
+   "gid": "b-lbl-sol",
+   "start": 13.3373,
+   "end": 13.3723
+  },
+  {
+   "scene": "calor",
+   "id": "calor-050",
+   "gid": "b-lbl-sol",
+   "start": 13.3958,
+   "end": 13.4308
+  },
+  {
+   "scene": "calor",
+   "id": "calor-051",
+   "gid": "b-lbl-sol",
+   "start": 13.4543,
+   "end": 13.4893
+  },
+  {
+   "scene": "calor",
+   "id": "calor-052",
+   "gid": "b-lbl-sol",
+   "start": 13.5128,
+   "end": 13.5478
+  },
+  {
+   "scene": "calor",
+   "id": "calor-053",
+   "gid": "b-lbl-sol",
+   "start": 13.5713,
+   "end": 13.6063
+  },
+  {
+   "scene": "calor",
+   "id": "calor-054",
+   "gid": "b-lbl-sol",
+   "start": 13.6298,
+   "end": 13.6648
+  },
+  {
+   "scene": "calor",
+   "id": "calor-055",
+   "gid": "b-lbl-sol",
+   "start": 13.6883,
+   "end": 13.7233
+  },
+  {
+   "scene": "calor",
+   "id": "calor-056",
+   "gid": "b-lbl-sol",
+   "start": 13.7468,
+   "end": 13.7818
+  },
+  {
+   "scene": "calor",
+   "id": "calor-057",
+   "gid": "b-lbl-sol",
+   "start": 13.8053,
+   "end": 13.8403
+  },
+  {
+   "scene": "calor",
+   "id": "calor-058",
+   "gid": "b-lbl-sol",
+   "start": 13.8638,
+   "end": 13.8988
+  },
+  {
+   "scene": "calor",
+   "id": "calor-059",
+   "gid": "b-lbl-sol",
+   "start": 13.9223,
+   "end": 13.9573
+  },
+  {
+   "scene": "calor",
+   "id": "calor-060",
+   "gid": "b-lbl-sol",
+   "start": 13.9808,
+   "end": 14.0158
+  },
+  {
+   "scene": "calor",
+   "id": "calor-061",
+   "gid": "b-lbl-sol",
+   "start": 14.0393,
+   "end": 14.0743
+  },
+  {
+   "scene": "calor",
+   "id": "calor-062",
+   "gid": "b-lbl-sol",
+   "start": 14.0978,
+   "end": 14.1328
+  },
+  {
+   "scene": "trueno",
+   "id": "trueno-000",
+   "gid": "c-rayo",
+   "start": 14.29,
+   "end": 14.4433
+  },
+  {
+   "scene": "trueno",
+   "id": "trueno-001",
+   "gid": "c-aire",
+   "start": 14.68,
+   "end": 14.9923
+  },
+  {
+   "scene": "trueno",
+   "id": "trueno-002",
+   "gid": "c-fuera",
+   "start": 15.2,
+   "end": 15.235
+  },
+  {
+   "scene": "trueno",
+   "id": "trueno-003",
+   "gid": "c-fuera",
+   "start": 15.2932,
+   "end": 15.3282
+  },
+  {
+   "scene": "trueno",
+   "id": "trueno-004",
+   "gid": "c-fuera",
+   "start": 15.3864,
+   "end": 15.4214
+  },
+  {
+   "scene": "trueno",
+   "id": "trueno-005",
+   "gid": "c-fuera",
+   "start": 15.4796,
+   "end": 15.5146
+  },
+  {
+   "scene": "trueno",
+   "id": "trueno-006",
+   "gid": "c-fuera",
+   "start": 15.5728,
+   "end": 15.6078
+  },
+  {
+   "scene": "trueno",
+   "id": "trueno-007",
+   "gid": "c-fuera",
+   "start": 15.666,
+   "end": 15.701
+  },
+  {
+   "scene": "trueno",
+   "id": "trueno-008",
+   "gid": "c-fuera",
+   "start": 15.7592,
+   "end": 15.7942
+  },
+  {
+   "scene": "trueno",
+   "id": "trueno-009",
+   "gid": "c-fuera",
+   "start": 15.8524,
+   "end": 15.8874
+  },
+  {
+   "scene": "trueno",
+   "id": "trueno-010",
+   "gid": "c-aire2",
+   "start": 15.9456,
+   "end": 16.4084
+  },
+  {
+   "scene": "trueno",
+   "id": "trueno-011",
+   "gid": "c-dentro",
+   "start": 16.7,
+   "end": 16.735
+  },
+  {
+   "scene": "trueno",
+   "id": "trueno-012",
+   "gid": "c-dentro",
+   "start": 16.7932,
+   "end": 16.8282
+  },
+  {
+   "scene": "trueno",
+   "id": "trueno-013",
+   "gid": "c-dentro",
+   "start": 16.8864,
+   "end": 16.9214
+  },
+  {
+   "scene": "trueno",
+   "id": "trueno-014",
+   "gid": "c-dentro",
+   "start": 16.9796,
+   "end": 17.0146
+  },
+  {
+   "scene": "trueno",
+   "id": "trueno-015",
+   "gid": "c-dentro",
+   "start": 17.0728,
+   "end": 17.1078
+  },
+  {
+   "scene": "trueno",
+   "id": "trueno-016",
+   "gid": "c-dentro",
+   "start": 17.166,
+   "end": 17.201
+  },
+  {
+   "scene": "trueno",
+   "id": "trueno-017",
+   "gid": "c-dentro",
+   "start": 17.2592,
+   "end": 17.2942
+  },
+  {
+   "scene": "trueno",
+   "id": "trueno-018",
+   "gid": "c-dentro",
+   "start": 17.3524,
+   "end": 17.3874
+  },
+  {
+   "scene": "trueno",
+   "id": "trueno-019",
+   "gid": "c-ondas",
+   "start": 18.06,
+   "end": 18.1729
+  },
+  {
+   "scene": "trueno",
+   "id": "trueno-020",
+   "gid": "c-ondas",
+   "start": 18.2311,
+   "end": 18.3515
+  },
+  {
+   "scene": "trueno",
+   "id": "trueno-021",
+   "gid": "c-ondas",
+   "start": 18.4097,
+   "end": 18.5225
+  },
+  {
+   "scene": "trueno",
+   "id": "trueno-022",
+   "gid": "c-ondas",
+   "start": 18.5807,
+   "end": 18.701
+  },
+  {
+   "scene": "trueno",
+   "id": "trueno-023",
+   "gid": "c-bum",
+   "start": 18.93,
+   "end": 18.965
+  },
+  {
+   "scene": "trueno",
+   "id": "trueno-024",
+   "gid": "c-bum",
+   "start": 18.9892,
+   "end": 19.0245
+  },
+  {
+   "scene": "trueno",
+   "id": "trueno-025",
+   "gid": "c-bum",
+   "start": 19.0487,
+   "end": 19.0981
+  },
+  {
+   "scene": "trueno",
+   "id": "trueno-026",
+   "gid": "c-bum",
+   "start": 19.1223,
+   "end": 19.1941
+  },
+  {
+   "scene": "trueno",
+   "id": "trueno-027",
+   "gid": "c-bum",
+   "start": 19.2184,
+   "end": 19.2534
+  },
+  {
+   "scene": "trueno",
+   "id": "trueno-028",
+   "gid": "c-bum",
+   "start": 19.2776,
+   "end": 19.3126
+  },
+  {
+   "scene": "trueno",
+   "id": "trueno-029",
+   "gid": "c-bum",
+   "start": 19.3369,
+   "end": 19.3719
+  },
+  {
+   "scene": "trueno",
+   "id": "trueno-030",
+   "gid": "c-bum",
+   "start": 19.3961,
+   "end": 19.4311
+  },
+  {
+   "scene": "carrera",
+   "id": "carrera-000",
+   "gid": "d-nube",
+   "start": 19.68,
+   "end": 19.7309
+  },
+  {
+   "scene": "carrera",
+   "id": "carrera-001",
+   "gid": "d-nube",
+   "start": 19.7909,
+   "end": 19.8259
+  },
+  {
+   "scene": "carrera",
+   "id": "carrera-002",
+   "gid": "d-rayo",
+   "start": 19.8859,
+   "end": 19.9808
+  },
+  {
+   "scene": "carrera",
+   "id": "carrera-003",
+   "gid": "d-suelo",
+   "start": 20.0408,
+   "end": 20.1446
+  },
+  {
+   "scene": "carrera",
+   "id": "carrera-004",
+   "gid": "d-casa",
+   "start": 20.2046,
+   "end": 20.2441
+  },
+  {
+   "scene": "carrera",
+   "id": "carrera-005",
+   "gid": "d-casa",
+   "start": 20.3041,
+   "end": 20.3636
+  },
+  {
+   "scene": "carrera",
+   "id": "carrera-006",
+   "gid": "d-persona",
+   "start": 20.4236,
+   "end": 20.4586
+  },
+  {
+   "scene": "carrera",
+   "id": "carrera-007",
+   "gid": "d-persona",
+   "start": 20.4836,
+   "end": 20.5186
+  },
+  {
+   "scene": "carrera",
+   "id": "carrera-008",
+   "gid": "d-persona",
+   "start": 20.5436,
+   "end": 20.5786
+  },
+  {
+   "scene": "carrera",
+   "id": "carrera-009",
+   "gid": "d-persona",
+   "start": 20.6036,
+   "end": 20.6386
+  },
+  {
+   "scene": "carrera",
+   "id": "carrera-010",
+   "gid": "d-persona",
+   "start": 20.6986,
+   "end": 20.7336
+  },
+  {
+   "scene": "carrera",
+   "id": "carrera-011",
+   "gid": "d-persona",
+   "start": 20.7936,
+   "end": 20.8286
+  },
+  {
+   "scene": "carrera",
+   "id": "carrera-012",
+   "gid": "d-persona",
+   "start": 20.8886,
+   "end": 20.9236
+  },
+  {
+   "scene": "carrera",
+   "id": "carrera-013",
+   "gid": "d-luz",
+   "start": 20.9836,
+   "end": 21.123
+  },
+  {
+   "scene": "carrera",
+   "id": "carrera-014",
+   "gid": "d-piernas",
+   "start": 21.183,
+   "end": 21.218
+  },
+  {
+   "scene": "carrera",
+   "id": "carrera-015",
+   "gid": "d-piernas",
+   "start": 21.278,
+   "end": 21.313
+  },
+  {
+   "scene": "carrera",
+   "id": "carrera-016",
+   "gid": "d-lbl-luz",
+   "start": 21.338,
+   "end": 21.373
+  },
+  {
+   "scene": "carrera",
+   "id": "carrera-017",
+   "gid": "d-lbl-luz",
+   "start": 21.398,
+   "end": 21.433
+  },
+  {
+   "scene": "carrera",
+   "id": "carrera-018",
+   "gid": "d-lbl-luz",
+   "start": 21.458,
+   "end": 21.493
+  },
+  {
+   "scene": "carrera",
+   "id": "carrera-019",
+   "gid": "d-lbl-luz",
+   "start": 21.518,
+   "end": 21.553
+  },
+  {
+   "scene": "carrera",
+   "id": "carrera-020",
+   "gid": "d-lbl-luz",
+   "start": 21.578,
+   "end": 21.613
+  },
+  {
+   "scene": "carrera",
+   "id": "carrera-021",
+   "gid": "d-lbl-luz",
+   "start": 21.638,
+   "end": 21.673
+  },
+  {
+   "scene": "carrera",
+   "id": "carrera-022",
+   "gid": "d-lbl-luz",
+   "start": 21.698,
+   "end": 21.733
+  },
+  {
+   "scene": "carrera",
+   "id": "carrera-023",
+   "gid": "d-lbl-luz",
+   "start": 21.758,
+   "end": 21.793
+  },
+  {
+   "scene": "carrera",
+   "id": "carrera-024",
+   "gid": "d-lbl-luz",
+   "start": 21.818,
+   "end": 21.853
+  },
+  {
+   "scene": "carrera",
+   "id": "carrera-025",
+   "gid": "d-lbl-luz",
+   "start": 21.878,
+   "end": 21.913
+  },
+  {
+   "scene": "carrera",
+   "id": "carrera-026",
+   "gid": "d-lbl-luz",
+   "start": 21.938,
+   "end": 21.973
+  },
+  {
+   "scene": "carrera",
+   "id": "carrera-027",
+   "gid": "d-lbl-luz",
+   "start": 21.998,
+   "end": 22.033
+  },
+  {
+   "scene": "carrera",
+   "id": "carrera-028",
+   "gid": "d-lbl-luz",
+   "start": 22.058,
+   "end": 22.093
+  },
+  {
+   "scene": "carrera",
+   "id": "carrera-029",
+   "gid": "d-lbl-luz",
+   "start": 22.118,
+   "end": 22.153
+  },
+  {
+   "scene": "carrera",
+   "id": "carrera-030",
+   "gid": "d-lbl-luz",
+   "start": 22.178,
+   "end": 22.213
+  },
+  {
+   "scene": "carrera",
+   "id": "carrera-031",
+   "gid": "d-lbl-luz",
+   "start": 22.238,
+   "end": 22.273
+  },
+  {
+   "scene": "carrera",
+   "id": "carrera-032",
+   "gid": "d-lbl-luz",
+   "start": 22.298,
+   "end": 22.333
+  },
+  {
+   "scene": "carrera",
+   "id": "carrera-033",
+   "gid": "d-regla",
+   "start": 22.393,
+   "end": 22.5359
+  },
+  {
+   "scene": "carrera",
+   "id": "carrera-034",
+   "gid": "d-regla",
+   "start": 22.5959,
+   "end": 22.6309
+  },
+  {
+   "scene": "carrera",
+   "id": "carrera-035",
+   "gid": "d-regla",
+   "start": 22.6909,
+   "end": 22.7259
+  },
+  {
+   "scene": "carrera",
+   "id": "carrera-036",
+   "gid": "d-regla",
+   "start": 22.7859,
+   "end": 22.8209
+  },
+  {
+   "scene": "carrera",
+   "id": "carrera-037",
+   "gid": "d-regla",
+   "start": 22.8809,
+   "end": 22.9159
+  },
+  {
+   "scene": "carrera",
+   "id": "carrera-038",
+   "gid": "onda",
+   "start": 22.9759,
+   "end": 23.0109
+  },
+  {
+   "scene": "carrera",
+   "id": "carrera-039",
+   "gid": "onda",
+   "start": 23.0709,
+   "end": 23.107
+  },
+  {
+   "scene": "carrera",
+   "id": "carrera-040",
+   "gid": "d-3s",
+   "start": 24.95,
+   "end": 24.985
+  },
+  {
+   "scene": "carrera",
+   "id": "carrera-041",
+   "gid": "d-3s",
+   "start": 25.01,
+   "end": 25.045
+  },
+  {
+   "scene": "carrera",
+   "id": "carrera-042",
+   "gid": "d-3s",
+   "start": 25.07,
+   "end": 25.105
+  },
+  {
+   "scene": "carrera",
+   "id": "carrera-043",
+   "gid": "d-3s",
+   "start": 25.13,
+   "end": 25.165
+  },
+  {
+   "scene": "carrera",
+   "id": "carrera-044",
+   "gid": "d-km1",
+   "start": 25.76,
+   "end": 25.795
+  },
+  {
+   "scene": "carrera",
+   "id": "carrera-045",
+   "gid": "d-km1",
+   "start": 25.82,
+   "end": 25.855
+  },
+  {
+   "scene": "carrera",
+   "id": "carrera-046",
+   "gid": "d-km1",
+   "start": 25.88,
+   "end": 25.915
+  },
+  {
+   "scene": "carrera",
+   "id": "carrera-047",
+   "gid": "d-km1",
+   "start": 25.94,
+   "end": 25.975
+  },
+  {
+   "scene": "carrera",
+   "id": "carrera-048",
+   "gid": "d-km1",
+   "start": 26.0,
+   "end": 26.035
+  },
+  {
+   "scene": "carrera",
+   "id": "carrera-049",
+   "gid": "d-km1",
+   "start": 26.06,
+   "end": 26.095
+  },
+  {
+   "scene": "carrera",
+   "id": "carrera-050",
+   "gid": "d-km1",
+   "start": 26.12,
+   "end": 26.155
+  },
+  {
+   "scene": "carrera",
+   "id": "carrera-051",
+   "gid": "d-km2",
+   "start": 26.18,
+   "end": 26.215
+  },
+  {
+   "scene": "carrera",
+   "id": "carrera-052",
+   "gid": "d-km2",
+   "start": 26.24,
+   "end": 26.275
+  },
+  {
+   "scene": "carrera",
+   "id": "carrera-053",
+   "gid": "d-km2",
+   "start": 26.3,
+   "end": 26.335
+  },
+  {
+   "scene": "carrera",
+   "id": "carrera-054",
+   "gid": "d-km2",
+   "start": 26.36,
+   "end": 26.395
+  },
+  {
+   "scene": "carrera",
+   "id": "carrera-055",
+   "gid": "d-km2",
+   "start": 26.42,
+   "end": 26.455
+  },
+  {
+   "scene": "carrera",
+   "id": "carrera-056",
+   "gid": "d-km2",
+   "start": 26.48,
+   "end": 26.515
+  },
+  {
+   "scene": "carrera",
+   "id": "carrera-057",
+   "gid": "d-km2",
+   "start": 26.54,
+   "end": 26.575
+  },
+  {
+   "scene": "carrera",
+   "id": "carrera-058",
+   "gid": "d-km3",
+   "start": 26.6,
+   "end": 26.635
+  },
+  {
+   "scene": "carrera",
+   "id": "carrera-059",
+   "gid": "d-km3",
+   "start": 26.66,
+   "end": 26.695
+  },
+  {
+   "scene": "carrera",
+   "id": "carrera-060",
+   "gid": "d-km3",
+   "start": 26.72,
+   "end": 26.755
+  },
+  {
+   "scene": "carrera",
+   "id": "carrera-061",
+   "gid": "d-km3",
+   "start": 26.78,
+   "end": 26.815
+  },
+  {
+   "scene": "carrera",
+   "id": "carrera-062",
+   "gid": "d-km3",
+   "start": 26.84,
+   "end": 26.875
+  },
+  {
+   "scene": "carrera",
+   "id": "carrera-063",
+   "gid": "d-km3",
+   "start": 26.9,
+   "end": 26.935
+  },
+  {
+   "scene": "carrera",
+   "id": "carrera-064",
+   "gid": "d-km3",
+   "start": 26.96,
+   "end": 26.995
+  },
+  {
+   "scene": "carrera",
+   "id": "carrera-065",
+   "gid": "d-formula",
+   "start": 27.46,
+   "end": 27.495
+  },
+  {
+   "scene": "carrera",
+   "id": "carrera-066",
+   "gid": "d-formula",
+   "start": 27.52,
+   "end": 27.5562
+  },
+  {
+   "scene": "carrera",
+   "id": "carrera-067",
+   "gid": "d-formula",
+   "start": 27.5812,
+   "end": 27.6162
+  },
+  {
+   "scene": "carrera",
+   "id": "carrera-068",
+   "gid": "d-formula",
+   "start": 27.6412,
+   "end": 27.6762
+  },
+  {
+   "scene": "carrera",
+   "id": "carrera-069",
+   "gid": "d-formula",
+   "start": 27.7012,
+   "end": 27.7362
+  },
+  {
+   "scene": "carrera",
+   "id": "carrera-070",
+   "gid": "d-formula",
+   "start": 27.7612,
+   "end": 27.7962
+  },
+  {
+   "scene": "carrera",
+   "id": "carrera-071",
+   "gid": "d-formula",
+   "start": 27.8212,
+   "end": 27.8562
+  },
+  {
+   "scene": "carrera",
+   "id": "carrera-072",
+   "gid": "d-formula",
+   "start": 27.8812,
+   "end": 27.9162
+  },
+  {
+   "scene": "carrera",
+   "id": "carrera-073",
+   "gid": "d-formula",
+   "start": 27.9412,
+   "end": 27.9762
+  },
+  {
+   "scene": "carrera",
+   "id": "carrera-074",
+   "gid": "d-formula",
+   "start": 28.0012,
+   "end": 28.0362
+  },
+  {
+   "scene": "carrera",
+   "id": "carrera-075",
+   "gid": "d-formula",
+   "start": 28.0612,
+   "end": 28.0962
+  },
+  {
+   "scene": "carrera",
+   "id": "carrera-076",
+   "gid": "d-formula",
+   "start": 28.1212,
+   "end": 28.1562
+  },
+  {
+   "scene": "carrera",
+   "id": "carrera-077",
+   "gid": "d-formula",
+   "start": 28.1812,
+   "end": 28.2162
+  },
+  {
+   "scene": "carrera",
+   "id": "carrera-078",
+   "gid": "d-formula",
+   "start": 28.2412,
+   "end": 28.2762
+  },
+  {
+   "scene": "carrera",
+   "id": "carrera-079",
+   "gid": "d-formula",
+   "start": 28.3012,
+   "end": 28.3362
+  },
+  {
+   "scene": "carrera",
+   "id": "carrera-080",
+   "gid": "d-formula",
+   "start": 28.3612,
+   "end": 28.3991
+  },
+  {
+   "scene": "carrera",
+   "id": "carrera-081",
+   "gid": "d-formula",
+   "start": 28.4241,
+   "end": 28.4591
+  },
+  {
+   "scene": "carrera",
+   "id": "carrera-082",
+   "gid": "d-formula",
+   "start": 28.4841,
+   "end": 28.5191
+  },
+  {
+   "scene": "carrera",
+   "id": "carrera-083",
+   "gid": "d-formula",
+   "start": 28.5441,
+   "end": 28.5791
+  },
+  {
+   "scene": "carrera",
+   "id": "carrera-084",
+   "gid": "d-formula",
+   "start": 28.6041,
+   "end": 28.6391
+  },
+  {
+   "scene": "carrera",
+   "id": "carrera-085",
+   "gid": "d-formula",
+   "start": 28.6641,
+   "end": 28.6991
+  },
+  {
+   "scene": "carrera",
+   "id": "carrera-086",
+   "gid": "d-formula",
+   "start": 28.7241,
+   "end": 28.7591
+  },
+  {
+   "scene": "carrera",
+   "id": "carrera-087",
+   "gid": "d-formula",
+   "start": 28.7841,
+   "end": 28.8191
+  },
+  {
+   "scene": "carrera",
+   "id": "carrera-088",
+   "gid": "d-formula",
+   "start": 28.8441,
+   "end": 28.8791
+  },
+  {
+   "scene": "carrera",
+   "id": "carrera-089",
+   "gid": "d-ejemplo-a",
+   "start": 29.6,
+   "end": 29.6557
+  },
+  {
+   "scene": "carrera",
+   "id": "carrera-090",
+   "gid": "d-ejemplo-a",
+   "start": 29.6807,
+   "end": 29.7173
+  },
+  {
+   "scene": "carrera",
+   "id": "carrera-091",
+   "gid": "d-ejemplo-a",
+   "start": 29.7423,
+   "end": 29.7773
+  },
+  {
+   "scene": "carrera",
+   "id": "carrera-092",
+   "gid": "d-ejemplo-a",
+   "start": 29.8023,
+   "end": 29.8373
+  },
+  {
+   "scene": "carrera",
+   "id": "carrera-093",
+   "gid": "d-ejemplo-a",
+   "start": 29.8623,
+   "end": 29.8973
+  },
+  {
+   "scene": "carrera",
+   "id": "carrera-094",
+   "gid": "d-ejemplo-a",
+   "start": 29.9223,
+   "end": 29.9671
+  },
+  {
+   "scene": "carrera",
+   "id": "carrera-095",
+   "gid": "d-ejemplo-b",
+   "start": 30.75,
+   "end": 30.785
+  },
+  {
+   "scene": "carrera",
+   "id": "carrera-096",
+   "gid": "d-ejemplo-b",
+   "start": 30.81,
+   "end": 30.845
+  },
+  {
+   "scene": "carrera",
+   "id": "carrera-097",
+   "gid": "d-ejemplo-b",
+   "start": 30.87,
+   "end": 30.9079
+  },
+  {
+   "scene": "carrera",
+   "id": "carrera-098",
+   "gid": "d-ejemplo-b",
+   "start": 30.9329,
+   "end": 30.9679
+  },
+  {
+   "scene": "carrera",
+   "id": "carrera-099",
+   "gid": "d-ejemplo-b",
+   "start": 30.9929,
+   "end": 31.0279
+  },
+  {
+   "scene": "carrera",
+   "id": "carrera-100",
+   "gid": "d-ejemplo-b",
+   "start": 31.0529,
+   "end": 31.0879
+  },
+  {
+   "scene": "carrera",
+   "id": "carrera-101",
+   "gid": "d-ejemplo-b",
+   "start": 31.1129,
+   "end": 31.1479
+  },
+  {
+   "scene": "carrera",
+   "id": "carrera-102",
+   "gid": "d-ejemplo-b",
+   "start": 31.1729,
+   "end": 31.2079
+  },
+  {
+   "scene": "carrera",
+   "id": "carrera-103",
+   "gid": "d-ejemplo-b",
+   "start": 31.2329,
+   "end": 31.2679
+  },
+  {
+   "scene": "carrera",
+   "id": "carrera-104",
+   "gid": "d-marca-3",
+   "start": 32.76,
+   "end": 32.8629
+  },
+  {
+   "scene": "carrera",
+   "id": "carrera-105",
+   "gid": "d-circulo-aprox",
+   "start": 32.9229,
+   "end": 33.0256
+  },
+  {
+   "scene": "carrera",
+   "id": "carrera-106",
+   "gid": "d-lbl-aprox",
+   "start": 33.0506,
+   "end": 33.0856
+  },
+  {
+   "scene": "carrera",
+   "id": "carrera-107",
+   "gid": "d-lbl-aprox",
+   "start": 33.1106,
+   "end": 33.1456
+  },
+  {
+   "scene": "carrera",
+   "id": "carrera-108",
+   "gid": "d-lbl-aprox",
+   "start": 33.1706,
+   "end": 33.2056
+  },
+  {
+   "scene": "carrera",
+   "id": "carrera-109",
+   "gid": "d-lbl-aprox",
+   "start": 33.2306,
+   "end": 33.2656
+  },
+  {
+   "scene": "carrera",
+   "id": "carrera-110",
+   "gid": "d-lbl-aprox",
+   "start": 33.2906,
+   "end": 33.3256
+  },
+  {
+   "scene": "carrera",
+   "id": "carrera-111",
+   "gid": "d-lbl-aprox",
+   "start": 33.3506,
+   "end": 33.3856
+  },
+  {
+   "scene": "carrera",
+   "id": "carrera-112",
+   "gid": "d-lbl-aprox",
+   "start": 33.4106,
+   "end": 33.4456
+  },
+  {
+   "scene": "carrera",
+   "id": "carrera-113",
+   "gid": "d-lbl-aprox",
+   "start": 33.4706,
+   "end": 33.5056
+  },
+  {
+   "scene": "carrera",
+   "id": "carrera-114",
+   "gid": "d-lbl-aprox",
+   "start": 33.5306,
+   "end": 33.5656
+  },
+  {
+   "scene": "carrera",
+   "id": "carrera-115",
+   "gid": "d-lbl-aprox",
+   "start": 33.5906,
+   "end": 33.6256
+  },
+  {
+   "scene": "refugio",
+   "id": "refugio-000",
+   "gid": "e-nube",
+   "start": 33.97,
+   "end": 34.0356
+  },
+  {
+   "scene": "refugio",
+   "id": "refugio-001",
+   "gid": "e-nube",
+   "start": 34.0956,
+   "end": 34.1365
+  },
+  {
+   "scene": "refugio",
+   "id": "refugio-002",
+   "gid": "e-rayo",
+   "start": 34.1965,
+   "end": 34.3111
+  },
+  {
+   "scene": "refugio",
+   "id": "refugio-003",
+   "gid": "e-suelo",
+   "start": 34.3711,
+   "end": 34.4754
+  },
+  {
+   "scene": "refugio",
+   "id": "refugio-004",
+   "gid": "e-casa",
+   "start": 34.5354,
+   "end": 34.5892
+  },
+  {
+   "scene": "refugio",
+   "id": "refugio-005",
+   "gid": "e-casa",
+   "start": 34.6492,
+   "end": 34.7398
+  },
+  {
+   "scene": "refugio",
+   "id": "refugio-006",
+   "gid": "e-persona",
+   "start": 34.7998,
+   "end": 34.8348
+  },
+  {
+   "scene": "refugio",
+   "id": "refugio-007",
+   "gid": "e-persona",
+   "start": 34.8598,
+   "end": 34.8948
+  },
+  {
+   "scene": "refugio",
+   "id": "refugio-008",
+   "gid": "e-persona",
+   "start": 34.9198,
+   "end": 34.9548
+  },
+  {
+   "scene": "refugio",
+   "id": "refugio-009",
+   "gid": "e-persona",
+   "start": 35.0148,
+   "end": 35.0498
+  },
+  {
+   "scene": "refugio",
+   "id": "refugio-010",
+   "gid": "e-persona",
+   "start": 35.1098,
+   "end": 35.1448
+  },
+  {
+   "scene": "refugio",
+   "id": "refugio-011",
+   "gid": "e-persona",
+   "start": 35.2048,
+   "end": 35.2398
+  },
+  {
+   "scene": "refugio",
+   "id": "refugio-012",
+   "gid": "e-persona",
+   "start": 35.2998,
+   "end": 35.3348
+  },
+  {
+   "scene": "refugio",
+   "id": "refugio-013",
+   "gid": "e-persona",
+   "start": 35.3948,
+   "end": 35.4298
+  },
+  {
+   "scene": "refugio",
+   "id": "refugio-014",
+   "gid": "e-persona",
+   "start": 35.4898,
+   "end": 35.5248
+  },
+  {
+   "scene": "refugio",
+   "id": "refugio-015",
+   "gid": "e-ondas",
+   "start": 35.5848,
+   "end": 35.6198
+  },
+  {
+   "scene": "refugio",
+   "id": "refugio-016",
+   "gid": "e-ondas",
+   "start": 35.6798,
+   "end": 35.7255
+  },
+  {
+   "scene": "refugio",
+   "id": "refugio-017",
+   "gid": "e-ondas",
+   "start": 35.7855,
+   "end": 35.8447
+  },
+  {
+   "scene": "refugio",
+   "id": "refugio-018",
+   "gid": "e-alcance",
+   "start": 36.48,
+   "end": 37.2026
+  },
+  {
+   "scene": "refugio",
+   "id": "refugio-019",
+   "gid": "e-lbl-alcance",
+   "start": 37.2276,
+   "end": 37.2626
+  },
+  {
+   "scene": "refugio",
+   "id": "refugio-020",
+   "gid": "e-lbl-alcance",
+   "start": 37.2876,
+   "end": 37.3226
+  },
+  {
+   "scene": "refugio",
+   "id": "refugio-021",
+   "gid": "e-lbl-alcance",
+   "start": 37.3476,
+   "end": 37.3826
+  },
+  {
+   "scene": "refugio",
+   "id": "refugio-022",
+   "gid": "e-lbl-alcance",
+   "start": 37.4076,
+   "end": 37.4426
+  },
+  {
+   "scene": "refugio",
+   "id": "refugio-023",
+   "gid": "e-lbl-alcance",
+   "start": 37.4676,
+   "end": 37.5026
+  },
+  {
+   "scene": "refugio",
+   "id": "refugio-024",
+   "gid": "e-lbl-alcance",
+   "start": 37.5276,
+   "end": 37.5626
+  },
+  {
+   "scene": "refugio",
+   "id": "refugio-025",
+   "gid": "e-lbl-alcance",
+   "start": 37.5876,
+   "end": 37.6226
+  },
+  {
+   "scene": "refugio",
+   "id": "refugio-026",
+   "gid": "e-lbl-alcance",
+   "start": 37.6476,
+   "end": 37.6826
+  },
+  {
+   "scene": "refugio",
+   "id": "refugio-027",
+   "gid": "e-lbl-alcance",
+   "start": 37.7076,
+   "end": 37.7426
+  },
+  {
+   "scene": "refugio",
+   "id": "refugio-028",
+   "gid": "e-lbl-alcance",
+   "start": 37.7676,
+   "end": 37.8026
+  },
+  {
+   "scene": "refugio",
+   "id": "refugio-029",
+   "gid": "e-lbl-alcance",
+   "start": 37.8276,
+   "end": 37.8626
+  },
+  {
+   "scene": "refugio",
+   "id": "refugio-030",
+   "gid": "e-lbl-alcance",
+   "start": 37.8876,
+   "end": 37.9226
+  },
+  {
+   "scene": "refugio",
+   "id": "refugio-031",
+   "gid": "e-lbl-alcance",
+   "start": 37.9476,
+   "end": 37.983
+  },
+  {
+   "scene": "refugio",
+   "id": "refugio-032",
+   "gid": "e-puerta",
+   "start": 38.18,
+   "end": 38.2648
+  },
+  {
+   "scene": "refugio",
+   "id": "refugio-033",
+   "gid": "e-puerta",
+   "start": 38.3248,
+   "end": 38.3598
+  },
+  {
+   "scene": "refugio",
+   "id": "refugio-034",
+   "gid": "e-lbl-refugio",
+   "start": 38.48,
+   "end": 38.515
+  },
+  {
+   "scene": "refugio",
+   "id": "refugio-035",
+   "gid": "e-lbl-refugio",
+   "start": 38.54,
+   "end": 38.575
+  },
+  {
+   "scene": "refugio",
+   "id": "refugio-036",
+   "gid": "e-lbl-refugio",
+   "start": 38.6,
+   "end": 38.6353
+  },
+  {
+   "scene": "refugio",
+   "id": "refugio-037",
+   "gid": "e-lbl-refugio",
+   "start": 38.6603,
+   "end": 38.6953
+  },
+  {
+   "scene": "refugio",
+   "id": "refugio-038",
+   "gid": "e-lbl-refugio",
+   "start": 38.7203,
+   "end": 38.7553
+  },
+  {
+   "scene": "refugio",
+   "id": "refugio-039",
+   "gid": "e-lbl-refugio",
+   "start": 38.7803,
+   "end": 38.8153
+  },
+  {
+   "scene": "refugio",
+   "id": "refugio-040",
+   "gid": "e-lbl-refugio",
+   "start": 38.8403,
+   "end": 38.8753
+  },
+  {
+   "scene": "refugio",
+   "id": "refugio-041",
+   "gid": "e-lbl-refugio",
+   "start": 38.9003,
+   "end": 38.9353
+  },
+  {
+   "scene": "refugio",
+   "id": "refugio-042",
+   "gid": "e-lbl-refugio",
+   "start": 38.9603,
+   "end": 38.9953
+  },
+  {
+   "scene": "refugio",
+   "id": "refugio-043",
+   "gid": "e-lbl-refugio",
+   "start": 39.0203,
+   "end": 39.0553
+  },
+  {
+   "scene": "refugio",
+   "id": "refugio-044",
+   "gid": "e-lbl-refugio",
+   "start": 39.0803,
+   "end": 39.1153
+  },
+  {
+   "scene": "refugio",
+   "id": "refugio-045",
+   "gid": "e-lbl-refugio",
+   "start": 39.1403,
+   "end": 39.1753
+  },
+  {
+   "scene": "refugio",
+   "id": "refugio-046",
+   "gid": "e-dedos",
+   "start": 39.71,
+   "end": 39.745
+  },
+  {
+   "scene": "refugio",
+   "id": "refugio-047",
+   "gid": "e-dedos",
+   "start": 39.77,
+   "end": 39.805
+  },
+  {
+   "scene": "refugio",
+   "id": "refugio-048",
+   "gid": "e-dedos",
+   "start": 39.83,
+   "end": 39.865
+  },
+  {
+   "scene": "refugio",
+   "id": "refugio-049",
+   "gid": "e-pregunta",
+   "start": 39.89,
+   "end": 39.9589
+  },
+  {
+   "scene": "refugio",
+   "id": "refugio-050",
+   "gid": "e-pregunta",
+   "start": 39.9839,
+   "end": 40.0189
+  },
+  {
+   "scene": "refugio",
+   "id": "refugio-051",
+   "gid": "e-cuenta",
+   "start": 40.42,
+   "end": 40.4564
+  },
+  {
+   "scene": "refugio",
+   "id": "refugio-052",
+   "gid": "e-cuenta",
+   "start": 40.5164,
+   "end": 40.5529
+  },
+  {
+   "scene": "refugio",
+   "id": "refugio-053",
+   "gid": "e-cuenta",
+   "start": 40.6129,
+   "end": 40.65
+  },
+  {
+   "scene": "refugio",
+   "id": "refugio-054",
+   "gid": "e-cuenta",
+   "start": 40.71,
+   "end": 40.7471
+  },
+  {
+   "scene": "refugio",
+   "id": "refugio-055",
+   "gid": "e-cuenta",
+   "start": 40.8071,
+   "end": 40.8718
+  }
+ ],
+ "drags": [
+  {
+   "scene": "carrera",
+   "gid": "onda",
+   "t0": 23.5,
+   "t1": 24.6,
+   "dx": 76,
+   "dy": 0,
+   "also": []
+  },
+  {
+   "scene": "carrera",
+   "gid": "onda",
+   "t0": 31.61,
+   "t1": 32.41,
+   "dx": 152,
+   "dy": 0,
+   "also": []
+  }
+ ],
+ "rotulos": [
+  {
+   "scene": "tormenta",
+   "gid": "lbl-cuenta",
+   "palabra": 0.84,
+   "empieza": 1.368,
+   "atraso": 0.528
+  },
+  {
+   "scene": "tormenta",
+   "gid": "lbl-km",
+   "palabra": 5.3,
+   "empieza": 5.3,
+   "atraso": 0.0
+  },
+  {
+   "scene": "calor",
+   "gid": "b-lbl-rayo",
+   "palabra": 6.89,
+   "empieza": 6.89,
+   "atraso": 0.0
+  },
+  {
+   "scene": "calor",
+   "gid": "b-lbl-grados",
+   "palabra": 9.72,
+   "empieza": 9.72,
+   "atraso": 0.0
+  },
+  {
+   "scene": "calor",
+   "gid": "b-x5",
+   "palabra": 12.36,
+   "empieza": 12.576,
+   "atraso": 0.216
+  },
+  {
+   "scene": "calor",
+   "gid": "b-lbl-sol",
+   "palabra": 12.75,
+   "empieza": 12.811,
+   "atraso": 0.061
+  },
+  {
+   "scene": "trueno",
+   "gid": "c-bum",
+   "palabra": 18.93,
+   "empieza": 18.93,
+   "atraso": 0.0
+  },
+  {
+   "scene": "carrera",
+   "gid": "d-lbl-luz",
+   "palabra": 20.98,
+   "empieza": 21.338,
+   "atraso": 0.358
+  },
+  {
+   "scene": "carrera",
+   "gid": "d-3s",
+   "palabra": 24.62,
+   "empieza": 24.95,
+   "atraso": 0.33
+  },
+  {
+   "scene": "carrera",
+   "gid": "d-km1",
+   "palabra": 25.76,
+   "empieza": 25.76,
+   "atraso": 0.0
+  },
+  {
+   "scene": "carrera",
+   "gid": "d-km2",
+   "palabra": 25.76,
+   "empieza": 26.18,
+   "atraso": 0.42
+  },
+  {
+   "scene": "carrera",
+   "gid": "d-km3",
+   "palabra": 25.76,
+   "empieza": 26.6,
+   "atraso": 0.84
+  },
+  {
+   "scene": "carrera",
+   "gid": "d-formula",
+   "palabra": 27.46,
+   "empieza": 27.46,
+   "atraso": 0.0
+  },
+  {
+   "scene": "carrera",
+   "gid": "d-ejemplo-a",
+   "palabra": 29.6,
+   "empieza": 29.6,
+   "atraso": 0.0
+  },
+  {
+   "scene": "carrera",
+   "gid": "d-ejemplo-b",
+   "palabra": 30.75,
+   "empieza": 30.75,
+   "atraso": 0.0
+  },
+  {
+   "scene": "carrera",
+   "gid": "d-lbl-aprox",
+   "palabra": 33.0,
+   "empieza": 33.051,
+   "atraso": 0.051
+  },
+  {
+   "scene": "refugio",
+   "gid": "e-lbl-alcance",
+   "palabra": 37.12,
+   "empieza": 37.228,
+   "atraso": 0.108
+  },
+  {
+   "scene": "refugio",
+   "gid": "e-lbl-refugio",
+   "palabra": 38.48,
+   "empieza": 38.48,
+   "atraso": 0.0
+  },
+  {
+   "scene": "refugio",
+   "gid": "e-pregunta",
+   "palabra": 39.76,
+   "empieza": 39.89,
+   "atraso": 0.13
+  }
+ ],
+ "borrados": []
+}

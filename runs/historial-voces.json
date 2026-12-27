@@ -75,5 +75,9 @@
     "voz": "Eric",
     "salida": "runs/2026-12-26/v1-B3/audio",
     "nota": "ronda 1: regrabada tras el NO del revisor"
+  },
+  {
+    "voz": "Puck",
+    "salida": "runs/2026-12-27/v2-B9/audio"
   }
 ]

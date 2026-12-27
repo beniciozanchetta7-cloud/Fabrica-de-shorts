@@ -1,0 +1,276 @@
+{
+ "video": "v2",
+ "fecha": "2026-12-27",
+ "estilo": "B9",
+ "estado": "listo_para_render",
+ "titulo": "Por qué el trueno llega después del rayo (y cómo calcular, más o menos, a qué distancia cayó)",
+ "por_que_estilo": "Asignado por el orquestador (v2 → B9, voz Puck). Encaja: es un 'cómo funciona' que se explica dibujando con una sola lapicera: rayo y casa, termómetros, aire que se expande y se contrae, una regla de kilómetros donde se arrastra la onda del sonido y la cuenta ÷ 3. No depende de colores (paleta fija negro/rojo/gris).",
+ "formato": {
+  "ratio": "9:16",
+  "lienzo_logico": [
+   360,
+   640
+  ],
+  "escala": 3,
+  "salida": [
+   1080,
+   1920
+  ],
+  "fps": 24,
+  "duracion_s": 42.8,
+  "cuadros": 1027,
+  "fin_voz_s": 41.52,
+  "gramatica_visual": "Motor de la plantilla B9 aprobada (copiado de runs/2026-12-25/v2-B9/director, lib sin cambios): una lapicera global por lienzo, Hershey futural, subtítulo gris y=478 cap 13, UI de arrastre de la plantilla, cortes limpios, final en lienzo blanco completo sin fundido."
+ },
+ "escenas": [
+  {
+   "id": "tormenta",
+   "inicio": 0.0,
+   "fin": 6.59,
+   "lapicera": [
+    -0.06,
+    5.88
+   ],
+   "voz": "Contá los segundos entre el rayo y el trueno: te dicen, más o menos, a cuántos kilómetros cayó.",
+   "accion": "Suelo, casa en corte y la persona ADENTRO (bajo techo) con la mano levantada contando con los dedos + '1, 2, 3...'; nube y rayo rojo en 'rayo'; ondas de sonido grises en 'trueno'; cota entre el rayo y la casa con '¿km?' en 'kilómetros'."
+  },
+  {
+   "id": "calor",
+   "inicio": 6.59,
+   "fin": 14.35,
+   "lapicera": [
+    6.53,
+    14.13
+   ],
+   "voz": "El rayo calienta el aire de golpe: hasta casi veintiocho mil grados, unas cinco veces más que la superficie del Sol.",
+   "accion": "Rayo rojo grande + 'rayo'; termómetro que se llena en rojo hasta arriba en 'golpe'; '≈ 28.000 °C' en 'veintiocho'; Sol con termómetro lleno a 1/5 (gris); 'x5' en 'más'; 'superficie del Sol'."
+  },
+  {
+   "id": "trueno",
+   "inicio": 14.35,
+   "fin": 19.74,
+   "lapicera": [
+    14.29,
+    19.43
+   ],
+   "voz": "El aire se expande y se vuelve a contraer. Ese golpe es el trueno.",
+   "accion": "Rayo al centro; círculo de aire gris en 'aire'; 4 flechas hacia afuera y círculo más grande en 'expande'; 4 flechas rojas hacia adentro en 'contraer' (sin cruzar el rayo); arcos de sonido a los dos lados en 'golpe'; 'BUM' rojo en 'trueno'."
+  },
+  {
+   "id": "carrera",
+   "inicio": 19.74,
+   "fin": 34.03,
+   "lapicera": [
+    19.68,
+    33.63
+   ],
+   "voz": "La luz llega casi al instante. El sonido es mucho más lento: tarda unos tres segundos por kilómetro. Así que dividí los segundos por tres. Nueve segundos, unos tres kilómetros. Es una aproximación.",
+   "accion": "Nube, rayo, suelo y casa con la persona adentro; línea roja recta del rayo al ojo en 'luz' + 'al instante'. Regla 0–3 km debajo y onda de sonido (gris) en 'sonido'. ARRASTRE 1 ('más lento: tarda'): la onda se selecciona y avanza despacio de 0 a 1 km; '≈ 3 s' en 'tres segundos'; rótulos '1 km', '2 km', '3 km' en 'por kilómetro'. 'segundos ÷ 3 ≈ km' en 'dividí'. '9 s ÷ 3' en 'Nueve' y '≈ 3 km' en 'unos tres'; ARRASTRE 2 ('kilómetros'): la onda sigue de 1 a 3 km y llega a la casa; óvalo rojo en '3 km'; círculo rojo al '≈' + 'aprox.' en 'aproximación'."
+  },
+  {
+   "id": "refugio",
+   "inicio": 34.03,
+   "fin": 42.8,
+   "lapicera": [
+    33.97,
+    40.87
+   ],
+   "voz": "Y si escuchás el trueno, estás al alcance de la tormenta: buscá refugio. ¿Cuántos segundos contaste la última vez?",
+   "accion": "Nube, rayo, suelo, casa y persona adentro; ondas de sonido en 'trueno'; gran círculo rojo que encierra tormenta y casa en 'alcance' + 'al alcance'; puerta cerrada en 'buscá' + 'refugio' sobre la casa; la persona vuelve a contar con los dedos y '?' rojo en '¿Cuántos'; marcas de conteo en 'contaste'. Final: dibujo completo en blanco ~1.9 s, sin fundido."
+  }
+ ],
+ "arrastres_editor": "2 arrastres reales con significado sobre la MISMA onda de sonido: 0→1 km (23.50–24.60 s, 76 px lógicos = 228 px de salida) mientras la voz dice 'mucho más lento', y 1→3 km (31.61–32.41 s, 152 px lógicos) en 'unos tres kilómetros' (llega a la casa). Selección, cursor, movimiento continuo y soltar visibles (revisado en cuadros de la prueba: qa/cuadros-arrastre.png); la lapicera se detiene durante cada operación.",
+ "rotulos": {
+  "regla": "cada rótulo empieza con su palabra; render_b9.py avisa si el atraso pasa 0.35 s (queda en qa/strokes.json → 'rotulos').",
+  "mayores_a_0_35": [
+   {
+    "gid": "lbl-cuenta",
+    "atraso": 0.53,
+    "nota": "'1, 2, 3...' llega mientras termina 'segundos'"
+   },
+   {
+    "gid": "d-lbl-luz",
+    "atraso": 0.36
+   },
+   {
+    "gid": "d-km2",
+    "atraso": 0.42
+   },
+   {
+    "gid": "d-km3",
+    "atraso": 0.84,
+    "nota": "los km se rotulan en 'por kilómetro'; terminan antes de 'Así'"
+   }
+  ],
+  "tildes": "Tildes propias centradas sobre la vocal (arreglo del menor del 25/12: la de la 'í' quedaba corrida y con el punto); signos ≈, ÷ y ° agregados como trazos propios (futural no los trae)."
+ },
+ "cambios_respecto_del_guion": [
+  "b1: sin título a mano arriba (no entraba sin atrasar el gancho); la persona está ADENTRO de la casa en corte, no bajo el alero (lección: a resguardo con tormenta).",
+  "b2: rótulo '≈ 28.000 °C' con °C; el Sol con su termómetro a 1/5 de altura y 'x5'.",
+  "b5: rótulo 'al instante' (en vez de 'luz: casi al instante'): la línea roja ya es la luz y la voz dice 'casi'.",
+  "b6/b8: la onda avanza por la regla con arrastres reales del editor; en b8 la regla no se 'marca en el 3' con un rótulo nuevo sino con un óvalo rojo sobre '3 km'.",
+  "b10: no hay flecha que lo lleva adentro: la persona ya está a resguardo desde el inicio; 'buscá refugio' = puerta que se cierra + rótulo 'refugio'.",
+  "b11: no se vuelve a la vista desde la ventana; se cierra en el mismo lienzo con la persona contando, '?' y marcas de conteo (dibujo completo al final)."
+ ],
+ "subtitulos": {
+  "cantidad": 25,
+  "una_linea": true,
+  "ancho_max_logico": 275.9,
+  "limite": 320,
+  "alineados_a": "audio/words.json (build_caps verifica igualdad palabra por palabra)",
+  "fin_ultimo_s": 41.97
+ },
+ "voz": {
+  "nombre": "Puck",
+  "proveedor": "gemini",
+  "modelo": "gemini-3.1-flash-tts-preview",
+  "duracion_s": 41.92,
+  "archivo": "audio/narration.wav",
+  "alineacion": "whisper small (local) alineado al texto exacto; 105/105 palabras",
+  "eleccion": "Pedida por el coordinador (Puck). Una sola llamada a tools/voz.py --voz Puck, sin fallos. 41.92 s: no hizo falta recortar texto (video 42.8 s < 58 s). En runs/historial-voces.json la entrada quedó con salida relativa 'audio' y se corrigió a 'runs/2026-12-27/v2-B9/audio' (bajo flock).",
+  "credito": "Voz: Puck (Gemini TTS)."
+ },
+ "musica": {
+  "estado": "user_waived",
+  "evidencia": "docs/evidencia/usuario-sin-musica.md",
+  "sha256_evidencia": "6d89135333294aa97e21c9dfb1ba2c2e541a5c072036ac53d276c6eeb9bea3a6",
+  "nota": "mix_b9.py no acepta pista de música"
+ },
+ "efectos": {
+  "origen": "Biblioteca de la skill: sfx/biblioteca/ (Kenney Interface, copiada del 25/12) y sfx/extra/ exportada hoy con vendor/skill/scripts/audio-library.mjs export (trueno rubberduck CC0, puerta Kenney RPG CC0), con CREDITS.md, audio-selection.json, evidencia y licencias.",
+  "licencia": "CC0-1.0 todo (atribución no requerida)",
+  "ediciones": "trueno: se usa el tramo 0.75–2.55 s del archivo, con entrada de 30 ms y fundido de salida de 0.7 s, a -24/-17 dB bajo la voz",
+  "eventos": [
+   [
+    "ondas (gancho)",
+    2.39,
+    "thunder_01 recortado",
+    -24
+   ],
+   [
+    "lbl-km",
+    5.3,
+    "pluck_001",
+    -18
+   ],
+   [
+    "b-fill",
+    8.3,
+    "click_002",
+    -18
+   ],
+   [
+    "b-x5",
+    12.58,
+    "pluck_001",
+    -17
+   ],
+   [
+    "c-fuera",
+    15.2,
+    "click_002",
+    -19
+   ],
+   [
+    "c-dentro",
+    16.7,
+    "click_002",
+    -19
+   ],
+   [
+    "c-bum",
+    18.93,
+    "thunder_01 recortado",
+    -17
+   ],
+   [
+    "d-luz",
+    20.98,
+    "glass_002",
+    -18
+   ],
+   [
+    "grab/drop onda",
+    23.5,
+    "click_002/drop_002",
+    -14
+   ],
+   [
+    "d-ejemplo-b",
+    30.75,
+    "pluck_001",
+    -18
+   ],
+   [
+    "grab/drop onda",
+    31.61,
+    "click_002/drop_002",
+    -14
+   ],
+   [
+    "d-marca-3",
+    32.76,
+    "confirmation_001",
+    -19
+   ],
+   [
+    "d-circulo-aprox",
+    32.92,
+    "pluck_001",
+    -18
+   ],
+   [
+    "e-ondas",
+    35.58,
+    "thunder_01 recortado",
+    -24
+   ],
+   [
+    "e-alcance",
+    36.48,
+    "pluck_001",
+    -18
+   ],
+   [
+    "e-puerta",
+    38.18,
+    "doorClose_1",
+    -15
+   ],
+   [
+    "e-pregunta",
+    39.89,
+    "confirmation_001",
+    -19
+   ]
+  ]
+ },
+ "creditos_texto": "Voz: Puck (Gemini TTS). Efectos: Kenney (kenney.nl) y rubberduck (opengameart.org), CC0.",
+ "imagenes_generadas": "ninguna",
+ "fuentes_guion": [
+  "https://www.weather.gov/safety/lightning-science-thunder",
+  "https://repositorio.aemet.es/bitstream/20.500.11765/56/1/Tormentas.pdf"
+ ],
+ "codigo": {
+  "carpeta": "director/",
+  "copiado_de": "runs/2026-12-25/v2-B9/director (motor = plantilla B9; lib sin cambios)",
+  "cambios": [
+   "render_b9.py: DUR 42.8, 5 escenas nuevas y 25 subtítulos; helpers cloud(), bolt(), house(), door(), counting_figure(), sound_arcs(), sun(), radial_arrows(), tally() con las mismas primitivas",
+   "render_b9.py: glifos propios ≈ ÷ ° en el espacio de futural; tilde centrada; la 'í' sin punto",
+   "mix_b9.py: eventos nuevos; load() acepta recorte/fundido para el trueno; archivos de sfx/extra"
+  ]
+ },
+ "para_render": [
+  "cd /home/user/Fabrica-de-shorts/runs/2026-12-27/v2-B9 && mkdir -p output",
+  "nice -n 10 python3 director/render_b9.py sheet qa/sheet-render.png",
+  "python3 director/render_b9.py strokes qa/strokes.json && python3 ../../../vendor/skill/scripts/b9_check_stroke_schedule.py $PWD/qa/strokes.json --report $PWD/qa/stroke-schedule-review.json",
+  "nice -n 10 python3 director/render_b9.py video output/v2-B9.picture.mp4",
+  "nice -n 10 python3 director/mix_b9.py output/v2-B9.picture.mp4 output/final.mp4   # sin música; deja audio/mezcla.wav"
+ ],
+ "qa_director": "b9_check_stroke_schedule.py: pass (308 trazos, 5 escenas, pico 1, 0 solapamientos). Hojas de prueba qa/sheet.png y qa/sheet-claves.png revisadas: todo dentro del lienzo, persona siempre adentro de la casa, dibujos a tiempo con su frase, final completo en blanco. Prueba qa/preview.mp4 (NO es el final): 1080x1920, 24 fps, 42.79 s, -14.2 LUFS, pico -1.3 dB; cuadros de los dos arrastres revisados (qa/cuadros-arrastre.png). Sin escucha a 1x.",
+ "pendiente": [
+  "Render final y mezcla (agente de render) con para_render; qa/preview.* es solo prueba del director",
+  "Escucha a 1x (nivel del trueno bajo la voz) y revisión B9 de 6 compuertas + b-delivery-completeness con música user_waived",
+  "Menores: la onda, al llegar a 3 km, queda pegada al rótulo '3 km' (encerrado en el óvalo rojo); el círculo 'al alcance' roza la nube; '1, 2, 3...' llega 0.5 s después de 'segundos'"
+ ]
+}

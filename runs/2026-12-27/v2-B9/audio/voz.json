@@ -1,0 +1,10 @@
+{
+  "voz": "Puck",
+  "proveedor": "gemini",
+  "modelo": "gemini-3.1-flash-tts-preview",
+  "id": "Puck",
+  "caracteres": 592,
+  "duracion_s": 41.92,
+  "alineacion": "whisper small (local) alineado al texto exacto",
+  "intentos_fallidos": []
+}
