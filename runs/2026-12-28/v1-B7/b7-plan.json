@@ -1,0 +1,2457 @@
+{
+ "schema": 1,
+ "style": "B7",
+ "author_id": "fabrica-director-claude",
+ "duration": 50.67,
+ "require_user_acceptance": false,
+ "narration": "En mil novecientos cincuenta y siete, la tele mostró espaguetis creciendo en los árboles. Lo pasó un noticiero británico serio, un primero de abril. Una familia en Suiza sacaba fideos de las ramas. Un locutor respetado contaba que, tras un invierno suave, casi había desaparecido el gorgojo del espagueti. Se calcula que lo vieron unos ocho millones de personas. Y allá la pasta no era comida de todos los días. Así que cientos llamaron para preguntar cómo tener su propia planta. La respuesta: pongan un espagueti en una lata de salsa de tomate y esperen lo mejor. Era su broma del Día de los Inocentes, y se cree que fue la primera en la historia de la tele. ¿Vos te la habrías creído?",
+ "beats": [
+  {
+   "id": "hook",
+   "start": 0.0,
+   "end": 5.88,
+   "intent": "1957: Arthur aprieta el botón de la tele de consola; aparece un árbol con espaguetis colgando, baja el cartel 1957, se acerca asombrado y se toca la gorra; la cámara entra a la pantalla",
+   "actor_object": "Arthur (gorra plana, chaleco tejido), botón de la tele, pantalla, cartel 1957",
+   "before": "Tele apagada",
+   "after": "Pantalla con el árbol de espaguetis en primer plano",
+   "cue": {
+    "text": "En mil novecientos cincuenta y siete, la tele mostró espaguetis creciendo en los árboles.",
+    "start": 0.0,
+    "end": 5.88
+   },
+   "anticipation": [
+    0.12,
+    0.43
+   ],
+   "trigger": 0.45,
+   "response": [
+    0.45,
+    4.82
+   ],
+   "settle": 5.6,
+   "principal_action": [
+    [
+     0.12,
+     1.0
+    ],
+    [
+     1.05,
+     1.65
+    ],
+    [
+     3.17,
+     3.62
+    ],
+    [
+     3.92,
+     4.82
+    ],
+    [
+     5.08,
+     5.6
+    ]
+   ],
+   "sfx": [
+    {
+     "id": "sfx-tv-press",
+     "event_id": "hook",
+     "resource_id": "foley-switch-001",
+     "offset": 0.0,
+     "time": 0.45,
+     "purpose": "Sonido causal del evento tv-press"
+    },
+    {
+     "id": "sfx-sign-1957",
+     "event_id": "hook",
+     "resource_id": "foley-impactsoft-medium-000",
+     "offset": 0.95,
+     "time": 1.4,
+     "purpose": "Sonido causal del evento sign-1957"
+    },
+    {
+     "id": "sfx-lean-in",
+     "event_id": "hook",
+     "resource_id": "foley-cloth2",
+     "offset": 2.82,
+     "time": 3.27,
+     "purpose": "Sonido causal del evento lean-in"
+    },
+    {
+     "id": "sfx-cap-touch",
+     "event_id": "hook",
+     "resource_id": "foley-cloth3",
+     "offset": 3.72,
+     "time": 4.17,
+     "purpose": "Sonido causal del evento cap-touch"
+    }
+   ]
+  },
+  {
+   "id": "news",
+   "start": 5.88,
+   "end": 10.12,
+   "intent": "Noticiero británico serio: en la tele un locutor de corbata con la bandera; Arthur va al almanaque y arranca dos hojas hasta ABR 1, que queda marcado en rojo",
+   "actor_object": "Locutor en la pantalla, Arthur, almanaque de pared",
+   "before": "Almanaque en MAR 30",
+   "after": "Almanaque en ABR 1 con círculo rojo; Arthur mira la tele",
+   "cue": {
+    "text": "en los árboles. Lo pasó un noticiero británico serio, un primero de abril.",
+    "start": 5.88,
+    "end": 10.12
+   },
+   "anticipation": [
+    6.66,
+    7.89
+   ],
+   "trigger": 7.91,
+   "response": [
+    7.91,
+    9.77
+   ],
+   "settle": 9.95,
+   "principal_action": [
+    [
+     6.18,
+     6.73
+    ],
+    [
+     6.66,
+     7.51
+    ],
+    [
+     7.61,
+     8.26
+    ],
+    [
+     8.28,
+     9.28
+    ],
+    [
+     9.37,
+     9.87
+    ]
+   ],
+   "sfx": [
+    {
+     "id": "sfx-turn-cal",
+     "event_id": "news",
+     "resource_id": "foley-cloth2",
+     "offset": -1.25,
+     "time": 6.66,
+     "purpose": "Sonido causal del evento turn-cal"
+    },
+    {
+     "id": "sfx-news-step-1",
+     "event_id": "news",
+     "resource_id": "foley-footstep-carpet-000",
+     "offset": -0.4,
+     "time": 7.51,
+     "purpose": "Sonido causal del evento news-step-1"
+    },
+    {
+     "id": "sfx-flip-1",
+     "event_id": "news",
+     "resource_id": "foley-bookflip3",
+     "offset": 0.0,
+     "time": 7.91,
+     "purpose": "Sonido causal del evento flip-1"
+    },
+    {
+     "id": "sfx-flip-2",
+     "event_id": "news",
+     "resource_id": "foley-bookflip2",
+     "offset": 0.72,
+     "time": 8.63,
+     "purpose": "Sonido causal del evento flip-2"
+    }
+   ]
+  },
+  {
+   "id": "harvest",
+   "start": 10.12,
+   "end": 13.78,
+   "intent": "En la tele (blanco y negro): una familia en Suiza cosecha fideos del árbol; él tira de un fideo, se suelta de la rama y lo pone en la canasta que sostiene ella, dos veces",
+   "actor_object": "Cosechador (sombrero de paja, delantal), cosechadora (pañuelo rojo) con canasta, árbol de espaguetis, Alpes",
+   "before": "Canasta casi vacía",
+   "after": "Dos fideos más en la canasta; los dos contentos",
+   "cue": {
+    "text": "un primero de abril. Una familia en Suiza sacaba fideos de las ramas.",
+    "start": 10.12,
+    "end": 13.78
+   },
+   "anticipation": [
+    11.13,
+    11.51
+   ],
+   "trigger": 11.53,
+   "response": [
+    11.53,
+    13.73
+   ],
+   "settle": 13.75,
+   "principal_action": [
+    [
+     11.13,
+     12.69
+    ],
+    [
+     12.43,
+     13.73
+    ]
+   ],
+   "sfx": [
+    {
+     "id": "sfx-birds-bed",
+     "event_id": "harvest",
+     "resource_id": "foley-birds-isaiah658-0",
+     "offset": -1.41,
+     "time": 10.12,
+     "purpose": "Sonido causal del evento birds-bed"
+    },
+    {
+     "id": "sfx-pull-1",
+     "event_id": "harvest",
+     "resource_id": "foley-pluck-001",
+     "offset": 0.0,
+     "time": 11.53,
+     "purpose": "Sonido causal del evento pull-1"
+    },
+    {
+     "id": "sfx-drop-1",
+     "event_id": "harvest",
+     "resource_id": "foley-impactsoft-medium-001",
+     "offset": 0.86,
+     "time": 12.39,
+     "purpose": "Sonido causal del evento drop-1"
+    },
+    {
+     "id": "sfx-pull-2",
+     "event_id": "harvest",
+     "resource_id": "foley-pluck-002",
+     "offset": 1.3,
+     "time": 12.83,
+     "purpose": "Sonido causal del evento pull-2"
+    },
+    {
+     "id": "sfx-drop-2",
+     "event_id": "harvest",
+     "resource_id": "foley-impactsoft-medium-001",
+     "offset": 1.9,
+     "time": 13.43,
+     "purpose": "Sonido causal del evento drop-2"
+    }
+   ]
+  },
+  {
+   "id": "announcer",
+   "start": 13.78,
+   "end": 21.06,
+   "intent": "Un locutor respetado se acomoda la corbata, habla al micrófono, camina al pizarrón y con el puntero dibuja: sol tibio, la nieve se derrite, el gorgojo se va y desaparece, cruz roja y GORGOJO; el arbolito se llena de fideos",
+   "actor_object": "Locutor (saco y corbata roja), micrófono de pie, pizarrón, puntero, dibujos de tiza",
+   "before": "Pizarrón con nieve y un árbol pelado",
+   "after": "Nieve derretida, gorgojo tachado, árbol lleno de fideos; locutor contento",
+   "cue": {
+    "text": "de las ramas. Un locutor respetado contaba que, tras un invierno suave, casi había desaparecido el gorgojo del espagueti.",
+    "start": 13.78,
+    "end": 21.06
+   },
+   "anticipation": [
+    16.07,
+    16.45
+   ],
+   "trigger": 16.47,
+   "response": [
+    16.47,
+    20.78
+   ],
+   "settle": 21.0,
+   "principal_action": [
+    [
+     13.83,
+     14.68
+    ],
+    [
+     14.39,
+     14.69
+    ],
+    [
+     14.91,
+     16.31
+    ],
+    [
+     16.07,
+     17.71
+    ],
+    [
+     17.29,
+     19.21
+    ],
+    [
+     18.98,
+     19.83
+    ],
+    [
+     19.98,
+     20.78
+    ]
+   ],
+   "sfx": [
+    {
+     "id": "sfx-tie",
+     "event_id": "announcer",
+     "resource_id": "foley-cloth1",
+     "offset": -2.39,
+     "time": 14.08,
+     "purpose": "Sonido causal del evento tie"
+    },
+    {
+     "id": "sfx-ann-step-1",
+     "event_id": "announcer",
+     "resource_id": "foley-footstep-carpet-000",
+     "offset": -1.227,
+     "time": 15.243,
+     "purpose": "Sonido causal del evento ann-step-1"
+    },
+    {
+     "id": "sfx-ann-step-2",
+     "event_id": "announcer",
+     "resource_id": "foley-footstep-carpet-001",
+     "offset": -0.893,
+     "time": 15.577,
+     "purpose": "Sonido causal del evento ann-step-2"
+    },
+    {
+     "id": "sfx-ann-step-3",
+     "event_id": "announcer",
+     "resource_id": "foley-footstep-carpet-000",
+     "offset": -0.56,
+     "time": 15.91,
+     "purpose": "Sonido causal del evento ann-step-3"
+    },
+    {
+     "id": "sfx-pointer-pick",
+     "event_id": "announcer",
+     "resource_id": "foley-impactwood-light-001",
+     "offset": -0.46,
+     "time": 16.01,
+     "purpose": "Sonido causal del evento pointer-pick"
+    },
+    {
+     "id": "sfx-tap-1",
+     "event_id": "announcer",
+     "resource_id": "foley-impactwood-light-002",
+     "offset": 0.0,
+     "time": 16.47,
+     "purpose": "Sonido causal del evento tap-1"
+    },
+    {
+     "id": "sfx-melt-drip-1",
+     "event_id": "announcer",
+     "resource_id": "foley-bubble-02",
+     "offset": 0.54,
+     "time": 17.01,
+     "purpose": "Sonido causal del evento melt-drip-1"
+    },
+    {
+     "id": "sfx-melt-drip-2",
+     "event_id": "announcer",
+     "resource_id": "foley-bubble-02",
+     "offset": 0.89,
+     "time": 17.36,
+     "purpose": "Sonido causal del evento melt-drip-2"
+    },
+    {
+     "id": "sfx-tap-2",
+     "event_id": "announcer",
+     "resource_id": "foley-impactwood-light-003",
+     "offset": 1.22,
+     "time": 17.69,
+     "purpose": "Sonido causal del evento tap-2"
+    },
+    {
+     "id": "sfx-bug-poof",
+     "event_id": "announcer",
+     "resource_id": "foley-minimize-001",
+     "offset": 2.44,
+     "time": 18.91,
+     "purpose": "Sonido causal del evento bug-poof"
+    },
+    {
+     "id": "sfx-tap-3",
+     "event_id": "announcer",
+     "resource_id": "foley-impactwood-light-002",
+     "offset": 2.91,
+     "time": 19.38,
+     "purpose": "Sonido causal del evento tap-3"
+    }
+   ]
+  },
+  {
+   "id": "viewers",
+   "start": 21.06,
+   "end": 24.69,
+   "intent": "Ocho millones lo vieron: la cámara sale de una ventana y se encienden con brillo de tele las ventanas de toda la calle; baja el cartel 8.000.000",
+   "actor_object": "Ventanas de las casas, cartel 8.000.000",
+   "before": "Una ventana encendida",
+   "after": "Todas las ventanas con tele encendida; cartel arriba",
+   "cue": {
+    "text": "del espagueti. Se calcula que lo vieron unos ocho millones de personas.",
+    "start": 21.06,
+    "end": 24.69
+   },
+   "anticipation": [
+    21.06,
+    21.2
+   ],
+   "trigger": 21.21,
+   "response": [
+    21.21,
+    24.333
+   ],
+   "settle": 24.5,
+   "principal_action": [
+    [
+     21.21,
+     24.26
+    ],
+    [
+     22.67,
+     23.27
+    ]
+   ],
+   "sfx": [
+    {
+     "id": "sfx-street-bed",
+     "event_id": "viewers",
+     "resource_id": "foley-amb-outdoor1-loop",
+     "offset": -0.15,
+     "time": 21.06,
+     "purpose": "Sonido causal del evento street-bed"
+    },
+    {
+     "id": "sfx-window-1",
+     "event_id": "viewers",
+     "resource_id": "foley-switch-003",
+     "offset": 0.0,
+     "time": 21.21,
+     "purpose": "Sonido causal del evento window-1"
+    },
+    {
+     "id": "sfx-window-2",
+     "event_id": "viewers",
+     "resource_id": "foley-switch-003",
+     "offset": 0.231,
+     "time": 21.441,
+     "purpose": "Sonido causal del evento window-2"
+    },
+    {
+     "id": "sfx-window-3",
+     "event_id": "viewers",
+     "resource_id": "foley-switch-003",
+     "offset": 0.538,
+     "time": 21.748,
+     "purpose": "Sonido causal del evento window-3"
+    },
+    {
+     "id": "sfx-window-4",
+     "event_id": "viewers",
+     "resource_id": "foley-switch-003",
+     "offset": 0.923,
+     "time": 22.133,
+     "purpose": "Sonido causal del evento window-4"
+    },
+    {
+     "id": "sfx-sign-8m",
+     "event_id": "viewers",
+     "resource_id": "foley-impactsoft-medium-000",
+     "offset": 1.81,
+     "time": 23.02,
+     "purpose": "Sonido causal del evento sign-8m"
+    }
+   ]
+  },
+  {
+   "id": "pasta",
+   "start": 24.69,
+   "end": 27.7,
+   "intent": "Té británico y la pasta como algo raro: Arthur sirve té de la tetera a la taza, levanta una lata de espaguetis, la mira de costado (aparece ?) y la deja",
+   "actor_object": "Arthur, tetera, taza, lata de espaguetis",
+   "before": "Taza vacía, lata en la mesa",
+   "after": "Taza servida; lata otra vez en la mesa",
+   "cue": {
+    "text": "de personas. Y allá la pasta no era comida de todos los días.",
+    "start": 24.69,
+    "end": 27.7
+   },
+   "anticipation": [
+    24.71,
+    25.19
+   ],
+   "trigger": 25.21,
+   "response": [
+    25.21,
+    27.51
+   ],
+   "settle": 27.6,
+   "principal_action": [
+    [
+     24.71,
+     26.26
+    ],
+    [
+     25.48,
+     27.51
+    ]
+   ],
+   "sfx": [
+    {
+     "id": "sfx-teapot-lift",
+     "event_id": "pasta",
+     "resource_id": "foley-impactglass-light-000",
+     "offset": -0.2,
+     "time": 25.01,
+     "purpose": "Sonido causal del evento teapot-lift"
+    },
+    {
+     "id": "sfx-tea-pour",
+     "event_id": "pasta",
+     "resource_id": "foley-loop-water-01",
+     "offset": 0.0,
+     "time": 25.21,
+     "purpose": "Sonido causal del evento tea-pour"
+    },
+    {
+     "id": "sfx-teapot-down",
+     "event_id": "pasta",
+     "resource_id": "foley-impactglass-light-000",
+     "offset": 0.75,
+     "time": 25.96,
+     "purpose": "Sonido causal del evento teapot-down"
+    },
+    {
+     "id": "sfx-tin-up",
+     "event_id": "pasta",
+     "resource_id": "foley-impacttin-medium-000",
+     "offset": 0.57,
+     "time": 25.78,
+     "purpose": "Sonido causal del evento tin-up"
+    },
+    {
+     "id": "sfx-qmark-1",
+     "event_id": "pasta",
+     "resource_id": "foley-question-001",
+     "offset": 1.02,
+     "time": 26.23,
+     "purpose": "Sonido causal del evento qmark-1"
+    },
+    {
+     "id": "sfx-tin-down",
+     "event_id": "pasta",
+     "resource_id": "foley-impacttin-medium-001",
+     "offset": 2.0,
+     "time": 27.21,
+     "purpose": "Sonido causal del evento tin-down"
+    }
+   ]
+  },
+  {
+   "id": "dial",
+   "start": 27.7,
+   "end": 29.92,
+   "intent": "Llaman: Arthur levanta el tubo del teléfono de disco, se lo lleva a la oreja y marca: el disco gira con el dedo y vuelve haciendo tic",
+   "actor_object": "Arthur, teléfono de disco, tubo con cable rulo",
+   "before": "Tubo colgado",
+   "after": "Tubo en la oreja, número marcado, Arthur sonríe",
+   "cue": {
+    "text": "de todos los días. Así que cientos llamaron para preguntar cómo tener",
+    "start": 27.7,
+    "end": 29.92
+   },
+   "anticipation": [
+    27.72,
+    28.0
+   ],
+   "trigger": 28.02,
+   "response": [
+    28.02,
+    29.49
+   ],
+   "settle": 29.8,
+   "principal_action": [
+    [
+     27.72,
+     28.42
+    ],
+    [
+     28.24,
+     29.49
+    ],
+    [
+     29.54,
+     29.84
+    ]
+   ],
+   "sfx": [
+    {
+     "id": "sfx-handset-up",
+     "event_id": "dial",
+     "resource_id": "foley-phone1",
+     "offset": 0.0,
+     "time": 28.02,
+     "purpose": "Sonido causal del evento handset-up"
+    },
+    {
+     "id": "sfx-dial-tick-1",
+     "event_id": "dial",
+     "resource_id": "foley-click-003",
+     "offset": 1.07,
+     "time": 29.09,
+     "purpose": "Sonido causal del evento dial-tick-1"
+    },
+    {
+     "id": "sfx-dial-tick-2",
+     "event_id": "dial",
+     "resource_id": "foley-click-003",
+     "offset": 1.14,
+     "time": 29.16,
+     "purpose": "Sonido causal del evento dial-tick-2"
+    },
+    {
+     "id": "sfx-dial-tick-3",
+     "event_id": "dial",
+     "resource_id": "foley-click-003",
+     "offset": 1.21,
+     "time": 29.23,
+     "purpose": "Sonido causal del evento dial-tick-3"
+    },
+    {
+     "id": "sfx-dial-tick-4",
+     "event_id": "dial",
+     "resource_id": "foley-click-003",
+     "offset": 1.28,
+     "time": 29.3,
+     "purpose": "Sonido causal del evento dial-tick-4"
+    },
+    {
+     "id": "sfx-dial-tick-5",
+     "event_id": "dial",
+     "resource_id": "foley-click-003",
+     "offset": 1.35,
+     "time": 29.37,
+     "purpose": "Sonido causal del evento dial-tick-5"
+    }
+   ]
+  },
+  {
+   "id": "switchboard",
+   "start": 29.92,
+   "end": 32.1,
+   "intent": "Cientos de llamadas: en la central se prenden las lamparitas y suenan los timbres; la telefonista enchufa dos clavijas; el globo pasa de ? a una maceta con un arbolito de espaguetis",
+   "actor_object": "Telefonista (auriculares y rodete), tablero con lamparitas y clavijas, campanitas, globo",
+   "before": "Tablero apagado",
+   "after": "Tablero lleno de llamadas, dos líneas conectadas, globo con la plantita",
+   "cue": {
+    "text": "preguntar cómo tener su propia planta.",
+    "start": 29.92,
+    "end": 32.1
+   },
+   "anticipation": [
+    29.97,
+    30.4
+   ],
+   "trigger": 30.42,
+   "response": [
+    30.42,
+    31.49
+   ],
+   "settle": 32.0,
+   "principal_action": [
+    [
+     29.92,
+     30.72
+    ],
+    [
+     30.67,
+     31.42
+    ],
+    [
+     31.14,
+     31.49
+    ],
+    [
+     31.49,
+     32.05
+    ]
+   ],
+   "sfx": [
+    {
+     "id": "sfx-ring-1",
+     "event_id": "switchboard",
+     "resource_id": "foley-phone2",
+     "offset": -0.45,
+     "time": 29.97,
+     "purpose": "Sonido causal del evento ring-1"
+    },
+    {
+     "id": "sfx-ring-2",
+     "event_id": "switchboard",
+     "resource_id": "foley-phone2",
+     "offset": -0.33,
+     "time": 30.09,
+     "purpose": "Sonido causal del evento ring-2"
+    },
+    {
+     "id": "sfx-ring-3",
+     "event_id": "switchboard",
+     "resource_id": "foley-phone2",
+     "offset": -0.03,
+     "time": 30.39,
+     "purpose": "Sonido causal del evento ring-3"
+    },
+    {
+     "id": "sfx-ring-4",
+     "event_id": "switchboard",
+     "resource_id": "foley-phone2",
+     "offset": 0.09,
+     "time": 30.51,
+     "purpose": "Sonido causal del evento ring-4"
+    },
+    {
+     "id": "sfx-ring-5",
+     "event_id": "switchboard",
+     "resource_id": "foley-phone2",
+     "offset": 0.39,
+     "time": 30.81,
+     "purpose": "Sonido causal del evento ring-5"
+    },
+    {
+     "id": "sfx-ring-6",
+     "event_id": "switchboard",
+     "resource_id": "foley-phone2",
+     "offset": 0.51,
+     "time": 30.93,
+     "purpose": "Sonido causal del evento ring-6"
+    },
+    {
+     "id": "sfx-ring-7",
+     "event_id": "switchboard",
+     "resource_id": "foley-phone2",
+     "offset": 0.81,
+     "time": 31.23,
+     "purpose": "Sonido causal del evento ring-7"
+    },
+    {
+     "id": "sfx-ring-8",
+     "event_id": "switchboard",
+     "resource_id": "foley-phone2",
+     "offset": 0.93,
+     "time": 31.35,
+     "purpose": "Sonido causal del evento ring-8"
+    },
+    {
+     "id": "sfx-ring-9",
+     "event_id": "switchboard",
+     "resource_id": "foley-phone2",
+     "offset": 1.23,
+     "time": 31.65,
+     "purpose": "Sonido causal del evento ring-9"
+    },
+    {
+     "id": "sfx-ring-10",
+     "event_id": "switchboard",
+     "resource_id": "foley-phone2",
+     "offset": 1.35,
+     "time": 31.77,
+     "purpose": "Sonido causal del evento ring-10"
+    },
+    {
+     "id": "sfx-plug-1",
+     "event_id": "switchboard",
+     "resource_id": "foley-metalclick",
+     "offset": 0.0,
+     "time": 30.42,
+     "purpose": "Sonido causal del evento plug-1"
+    },
+    {
+     "id": "sfx-plug-2",
+     "event_id": "switchboard",
+     "resource_id": "foley-metalclick",
+     "offset": 0.7,
+     "time": 31.12,
+     "purpose": "Sonido causal del evento plug-2"
+    },
+    {
+     "id": "sfx-bubble-plant",
+     "event_id": "switchboard",
+     "resource_id": "foley-question-002",
+     "offset": 0.77,
+     "time": 31.19,
+     "purpose": "Sonido causal del evento bubble-plant"
+    }
+   ]
+  },
+  {
+   "id": "answer",
+   "start": 32.1,
+   "end": 37.9,
+   "intent": "La respuesta: Arthur cuelga, saca un fideo del paquete y lo planta en la lata de salsa de tomate, lo riega con la regadera, la deja y se cruza de brazos a esperar",
+   "actor_object": "Arthur, teléfono, paquete de espaguetis, lata de salsa abierta, regadera",
+   "before": "Fideo en el paquete, tubo en la oreja",
+   "after": "Fideo plantado y regado en la lata; Arthur de brazos cruzados",
+   "cue": {
+    "text": "su propia planta. La respuesta: pongan un espagueti en una lata de salsa de tomate y esperen lo mejor.",
+    "start": 32.1,
+    "end": 37.9
+   },
+   "anticipation": [
+    32.51,
+    32.84
+   ],
+   "trigger": 32.86,
+   "response": [
+    32.86,
+    37.11
+   ],
+   "settle": 37.4,
+   "principal_action": [
+    [
+     32.2,
+     32.4
+    ],
+    [
+     32.26,
+     33.16
+    ],
+    [
+     33.29,
+     34.97
+    ],
+    [
+     34.82,
+     37.0
+    ],
+    [
+     36.81,
+     37.16
+    ],
+    [
+     37.4,
+     37.85
+    ]
+   ],
+   "sfx": [
+    {
+     "id": "sfx-hang-up",
+     "event_id": "answer",
+     "resource_id": "foley-impactgeneric-light-000",
+     "offset": 0.0,
+     "time": 32.86,
+     "purpose": "Sonido causal del evento hang-up"
+    },
+    {
+     "id": "sfx-grab-strand",
+     "event_id": "answer",
+     "resource_id": "foley-pluck-002",
+     "offset": 0.88,
+     "time": 33.74,
+     "purpose": "Sonido causal del evento grab-strand"
+    },
+    {
+     "id": "sfx-plant-plop",
+     "event_id": "answer",
+     "resource_id": "foley-slime-12",
+     "offset": 1.71,
+     "time": 34.57,
+     "purpose": "Sonido causal del evento plant-plop"
+    },
+    {
+     "id": "sfx-can-lift",
+     "event_id": "answer",
+     "resource_id": "foley-impacttin-medium-002",
+     "offset": 2.36,
+     "time": 35.22,
+     "purpose": "Sonido causal del evento can-lift"
+    },
+    {
+     "id": "sfx-watering",
+     "event_id": "answer",
+     "resource_id": "foley-loop-water-01",
+     "offset": 3.03,
+     "time": 35.89,
+     "purpose": "Sonido causal del evento watering"
+    },
+    {
+     "id": "sfx-can-down",
+     "event_id": "answer",
+     "resource_id": "foley-impacttin-medium-001",
+     "offset": 3.84,
+     "time": 36.7,
+     "purpose": "Sonido causal del evento can-down"
+    },
+    {
+     "id": "sfx-arms-cross",
+     "event_id": "answer",
+     "resource_id": "foley-cloth1",
+     "offset": 4.25,
+     "time": 37.11,
+     "purpose": "Sonido causal del evento arms-cross"
+    }
+   ]
+  },
+  {
+   "id": "droop",
+   "start": 37.9,
+   "end": 39.28,
+   "intent": "No crece nada: el fideo plantado se dobla y se cae; Arthur se sorprende, se pone triste y se rasca la gorra",
+   "actor_object": "Fideo plantado, Arthur",
+   "before": "Fideo parado en la lata",
+   "after": "Fideo doblado; Arthur rascándose la gorra",
+   "cue": {
+    "text": "y esperen lo mejor. Era su broma del Día de",
+    "start": 37.9,
+    "end": 39.28
+   },
+   "anticipation": [
+    37.9,
+    38.46
+   ],
+   "trigger": 38.48,
+   "response": [
+    38.48,
+    39.23
+   ],
+   "settle": 39.25,
+   "principal_action": [
+    [
+     37.9,
+     38.2
+    ],
+    [
+     38.48,
+     39.03
+    ],
+    [
+     38.73,
+     39.25
+    ]
+   ],
+   "sfx": [
+    {
+     "id": "sfx-droop",
+     "event_id": "droop",
+     "resource_id": "foley-79671--joedeshon--slide-whistle-down-01",
+     "offset": 0.0,
+     "time": 38.48,
+     "purpose": "Sonido causal del evento droop"
+    },
+    {
+     "id": "sfx-scratch",
+     "event_id": "droop",
+     "resource_id": "foley-cloth3",
+     "offset": 0.45,
+     "time": 38.93,
+     "purpose": "Sonido causal del evento scratch"
+    }
+   ]
+  },
+  {
+   "id": "wink",
+   "start": 39.28,
+   "end": 43.5,
+   "intent": "Era una broma: en la tele el locutor guiña un ojo; la cámara se aleja, Arthur se ríe, señala la tele y la tele se apaga en un punto blanco",
+   "actor_object": "Locutor en la pantalla, Arthur, tele",
+   "before": "Locutor serio en la pantalla",
+   "after": "Tele apagada con punto blanco; Arthur sonriente",
+   "cue": {
+    "text": "del Día de los Inocentes, y se cree que fue la primera en la historia de la tele.",
+    "start": 39.28,
+    "end": 43.5
+   },
+   "anticipation": [
+    39.28,
+    39.71
+   ],
+   "trigger": 39.73,
+   "response": [
+    39.73,
+    43.41
+   ],
+   "settle": 43.45,
+   "principal_action": [
+    [
+     39.73,
+     40.33
+    ],
+    [
+     40.56,
+     41.48
+    ],
+    [
+     41.18,
+     41.78
+    ],
+    [
+     42.71,
+     43.41
+    ]
+   ],
+   "sfx": [
+    {
+     "id": "sfx-wink",
+     "event_id": "wink",
+     "resource_id": "foley-glass-002",
+     "offset": 0.0,
+     "time": 39.73,
+     "purpose": "Sonido causal del evento wink"
+    },
+    {
+     "id": "sfx-tv-off",
+     "event_id": "wink",
+     "resource_id": "foley-minimize-006",
+     "offset": 3.18,
+     "time": 42.91,
+     "purpose": "Sonido causal del evento tv-off"
+    }
+   ]
+  },
+  {
+   "id": "question",
+   "start": 43.5,
+   "end": 45.27,
+   "intent": "¿Vos te la habrías creído?: sube un ? dorado sobre la tele apagada y Arthur se da vuelta y ofrece la palma",
+   "actor_object": "Signo ?, Arthur",
+   "before": "Tele apagada",
+   "after": "? arriba de la tele; Arthur mirando al espectador con la palma abierta",
+   "cue": {
+    "text": "de la tele. ¿Vos te la habrías creído?",
+    "start": 43.5,
+    "end": 45.27
+   },
+   "anticipation": [
+    43.5,
+    43.89
+   ],
+   "trigger": 43.91,
+   "response": [
+    43.91,
+    44.81
+   ],
+   "settle": 45.1,
+   "principal_action": [
+    [
+     43.91,
+     44.26
+    ],
+    [
+     44.11,
+     44.81
+    ]
+   ],
+   "sfx": [
+    {
+     "id": "sfx-qbig",
+     "event_id": "question",
+     "resource_id": "foley-question-002",
+     "offset": 0.0,
+     "time": 43.91,
+     "purpose": "Sonido causal del evento qbig"
+    }
+   ]
+  },
+  {
+   "id": "ending",
+   "start": 45.27,
+   "end": 50.67,
+   "intent": "Reflexión final tipeada después de la última frase",
+   "actor_object": "Texto pixel arriba, Arthur junto a la tele apagada",
+   "before": "Pregunta hecha",
+   "after": "Reflexión completa pulsando; Arthur se saca la gorra un instante y la vuelve a poner",
+   "cue": {
+    "text": "(sin voz: reflexión final tipeada)",
+    "start": 45.27,
+    "end": 50.67
+   },
+   "anticipation": [
+    45.27,
+    45.32
+   ],
+   "trigger": 45.32,
+   "response": [
+    45.32,
+    47.437
+   ],
+   "settle": 47.637,
+   "principal_action": [
+    [
+     45.32,
+     47.437
+    ],
+    [
+     45.57,
+     45.97
+    ],
+    [
+     47.27,
+     48.37
+    ]
+   ],
+   "sfx": [
+    {
+     "id": "sfx-cap-tip",
+     "event_id": "ending",
+     "resource_id": "foley-cloth2",
+     "offset": 2.25,
+     "time": 47.57,
+     "purpose": "Sonido causal del evento cap-tip"
+    }
+   ]
+  }
+ ],
+ "captions": [
+  {
+   "id": "c01",
+   "start": 0.0,
+   "end": 1.34,
+   "text": "En mil novecientos",
+   "line_count": 1,
+   "drawn_width": 600,
+   "safe_width": 696,
+   "bounds": {
+    "left": 240,
+    "top": 1356,
+    "right": 840,
+    "bottom": 1416
+   },
+   "left_margin": 240,
+   "right_margin": 240
+  },
+  {
+   "id": "c02",
+   "start": 1.34,
+   "end": 2.32,
+   "text": "cincuenta y siete,",
+   "line_count": 1,
+   "drawn_width": 582,
+   "safe_width": 696,
+   "bounds": {
+    "left": 246,
+    "top": 1356,
+    "right": 828,
+    "bottom": 1416
+   },
+   "left_margin": 246,
+   "right_margin": 252
+  },
+  {
+   "id": "c03",
+   "start": 2.32,
+   "end": 3.46,
+   "text": "la tele mostró",
+   "line_count": 1,
+   "drawn_width": 480,
+   "safe_width": 696,
+   "bounds": {
+    "left": 300,
+    "top": 1356,
+    "right": 780,
+    "bottom": 1416
+   },
+   "left_margin": 300,
+   "right_margin": 300
+  },
+  {
+   "id": "c04",
+   "start": 3.46,
+   "end": 4.88,
+   "text": "espaguetis creciendo",
+   "line_count": 1,
+   "drawn_width": 684,
+   "safe_width": 696,
+   "bounds": {
+    "left": 198,
+    "top": 1356,
+    "right": 882,
+    "bottom": 1416
+   },
+   "left_margin": 198,
+   "right_margin": 198
+  },
+  {
+   "id": "c05",
+   "start": 4.88,
+   "end": 5.96,
+   "text": "en los árboles.",
+   "line_count": 1,
+   "drawn_width": 492,
+   "safe_width": 696,
+   "bounds": {
+    "left": 294,
+    "top": 1356,
+    "right": 786,
+    "bottom": 1416
+   },
+   "left_margin": 294,
+   "right_margin": 294
+  },
+  {
+   "id": "c06",
+   "start": 5.96,
+   "end": 7.34,
+   "text": "Lo pasó un noticiero",
+   "line_count": 1,
+   "drawn_width": 660,
+   "safe_width": 696,
+   "bounds": {
+    "left": 210,
+    "top": 1356,
+    "right": 870,
+    "bottom": 1416
+   },
+   "left_margin": 210,
+   "right_margin": 210
+  },
+  {
+   "id": "c07",
+   "start": 7.34,
+   "end": 8.42,
+   "text": "británico serio,",
+   "line_count": 1,
+   "drawn_width": 510,
+   "safe_width": 696,
+   "bounds": {
+    "left": 282,
+    "top": 1356,
+    "right": 792,
+    "bottom": 1416
+   },
+   "left_margin": 282,
+   "right_margin": 288
+  },
+  {
+   "id": "c08",
+   "start": 8.42,
+   "end": 10.2,
+   "text": "un primero de abril.",
+   "line_count": 1,
+   "drawn_width": 636,
+   "safe_width": 696,
+   "bounds": {
+    "left": 222,
+    "top": 1356,
+    "right": 858,
+    "bottom": 1416
+   },
+   "left_margin": 222,
+   "right_margin": 222
+  },
+  {
+   "id": "c09",
+   "start": 10.2,
+   "end": 11.52,
+   "text": "Una familia en Suiza",
+   "line_count": 1,
+   "drawn_width": 648,
+   "safe_width": 696,
+   "bounds": {
+    "left": 216,
+    "top": 1356,
+    "right": 864,
+    "bottom": 1416
+   },
+   "left_margin": 216,
+   "right_margin": 216
+  },
+  {
+   "id": "c10",
+   "start": 11.52,
+   "end": 12.7,
+   "text": "sacaba fideos",
+   "line_count": 1,
+   "drawn_width": 444,
+   "safe_width": 696,
+   "bounds": {
+    "left": 318,
+    "top": 1356,
+    "right": 762,
+    "bottom": 1416
+   },
+   "left_margin": 318,
+   "right_margin": 318
+  },
+  {
+   "id": "c11",
+   "start": 12.7,
+   "end": 13.86,
+   "text": "de las ramas.",
+   "line_count": 1,
+   "drawn_width": 420,
+   "safe_width": 696,
+   "bounds": {
+    "left": 330,
+    "top": 1356,
+    "right": 750,
+    "bottom": 1416
+   },
+   "left_margin": 330,
+   "right_margin": 330
+  },
+  {
+   "id": "c12",
+   "start": 13.86,
+   "end": 15.2,
+   "text": "Un locutor respetado",
+   "line_count": 1,
+   "drawn_width": 696,
+   "safe_width": 696,
+   "bounds": {
+    "left": 192,
+    "top": 1356,
+    "right": 888,
+    "bottom": 1416
+   },
+   "left_margin": 192,
+   "right_margin": 192
+  },
+  {
+   "id": "c13",
+   "start": 15.2,
+   "end": 15.98,
+   "text": "contaba que,",
+   "line_count": 1,
+   "drawn_width": 402,
+   "safe_width": 696,
+   "bounds": {
+    "left": 336,
+    "top": 1356,
+    "right": 738,
+    "bottom": 1416
+   },
+   "left_margin": 336,
+   "right_margin": 342
+  },
+  {
+   "id": "c14",
+   "start": 15.98,
+   "end": 16.8,
+   "text": "tras un invierno",
+   "line_count": 1,
+   "drawn_width": 528,
+   "safe_width": 696,
+   "bounds": {
+    "left": 276,
+    "top": 1356,
+    "right": 804,
+    "bottom": 1416
+   },
+   "left_margin": 276,
+   "right_margin": 276
+  },
+  {
+   "id": "c15",
+   "start": 16.8,
+   "end": 17.52,
+   "text": "suave,",
+   "line_count": 1,
+   "drawn_width": 198,
+   "safe_width": 696,
+   "bounds": {
+    "left": 438,
+    "top": 1356,
+    "right": 636,
+    "bottom": 1416
+   },
+   "left_margin": 438,
+   "right_margin": 444
+  },
+  {
+   "id": "c16",
+   "start": 17.52,
+   "end": 18.26,
+   "text": "casi había",
+   "line_count": 1,
+   "drawn_width": 324,
+   "safe_width": 696,
+   "bounds": {
+    "left": 378,
+    "top": 1356,
+    "right": 702,
+    "bottom": 1416
+   },
+   "left_margin": 378,
+   "right_margin": 378
+  },
+  {
+   "id": "c17",
+   "start": 18.26,
+   "end": 19.0,
+   "text": "desaparecido",
+   "line_count": 1,
+   "drawn_width": 420,
+   "safe_width": 696,
+   "bounds": {
+    "left": 330,
+    "top": 1356,
+    "right": 750,
+    "bottom": 1416
+   },
+   "left_margin": 330,
+   "right_margin": 330
+  },
+  {
+   "id": "c18",
+   "start": 19.0,
+   "end": 19.92,
+   "text": "el gorgojo",
+   "line_count": 1,
+   "drawn_width": 348,
+   "safe_width": 696,
+   "bounds": {
+    "left": 366,
+    "top": 1356,
+    "right": 714,
+    "bottom": 1416
+   },
+   "left_margin": 366,
+   "right_margin": 366
+  },
+  {
+   "id": "c19",
+   "start": 19.92,
+   "end": 21.14,
+   "text": "del espagueti.",
+   "line_count": 1,
+   "drawn_width": 456,
+   "safe_width": 696,
+   "bounds": {
+    "left": 312,
+    "top": 1356,
+    "right": 768,
+    "bottom": 1416
+   },
+   "left_margin": 312,
+   "right_margin": 312
+  },
+  {
+   "id": "c20",
+   "start": 21.14,
+   "end": 22.14,
+   "text": "Se calcula que",
+   "line_count": 1,
+   "drawn_width": 480,
+   "safe_width": 696,
+   "bounds": {
+    "left": 300,
+    "top": 1356,
+    "right": 780,
+    "bottom": 1416
+   },
+   "left_margin": 300,
+   "right_margin": 300
+  },
+  {
+   "id": "c21",
+   "start": 22.14,
+   "end": 22.76,
+   "text": "lo vieron unos",
+   "line_count": 1,
+   "drawn_width": 468,
+   "safe_width": 696,
+   "bounds": {
+    "left": 306,
+    "top": 1356,
+    "right": 774,
+    "bottom": 1416
+   },
+   "left_margin": 306,
+   "right_margin": 306
+  },
+  {
+   "id": "c22",
+   "start": 22.76,
+   "end": 23.7,
+   "text": "ocho millones",
+   "line_count": 1,
+   "drawn_width": 444,
+   "safe_width": 696,
+   "bounds": {
+    "left": 318,
+    "top": 1356,
+    "right": 762,
+    "bottom": 1416
+   },
+   "left_margin": 318,
+   "right_margin": 318
+  },
+  {
+   "id": "c23",
+   "start": 23.7,
+   "end": 24.76,
+   "text": "de personas.",
+   "line_count": 1,
+   "drawn_width": 396,
+   "safe_width": 696,
+   "bounds": {
+    "left": 342,
+    "top": 1356,
+    "right": 738,
+    "bottom": 1416
+   },
+   "left_margin": 342,
+   "right_margin": 342
+  },
+  {
+   "id": "c24",
+   "start": 24.76,
+   "end": 25.9,
+   "text": "Y allá la pasta",
+   "line_count": 1,
+   "drawn_width": 504,
+   "safe_width": 696,
+   "bounds": {
+    "left": 288,
+    "top": 1356,
+    "right": 792,
+    "bottom": 1416
+   },
+   "left_margin": 288,
+   "right_margin": 288
+  },
+  {
+   "id": "c25",
+   "start": 25.9,
+   "end": 26.54,
+   "text": "no era comida",
+   "line_count": 1,
+   "drawn_width": 432,
+   "safe_width": 696,
+   "bounds": {
+    "left": 324,
+    "top": 1356,
+    "right": 756,
+    "bottom": 1416
+   },
+   "left_margin": 324,
+   "right_margin": 324
+  },
+  {
+   "id": "c26",
+   "start": 26.54,
+   "end": 27.76,
+   "text": "de todos los días.",
+   "line_count": 1,
+   "drawn_width": 576,
+   "safe_width": 696,
+   "bounds": {
+    "left": 252,
+    "top": 1356,
+    "right": 828,
+    "bottom": 1416
+   },
+   "left_margin": 252,
+   "right_margin": 252
+  },
+  {
+   "id": "c27",
+   "start": 27.76,
+   "end": 28.78,
+   "text": "Así que cientos",
+   "line_count": 1,
+   "drawn_width": 492,
+   "safe_width": 696,
+   "bounds": {
+    "left": 294,
+    "top": 1356,
+    "right": 786,
+    "bottom": 1416
+   },
+   "left_margin": 294,
+   "right_margin": 294
+  },
+  {
+   "id": "c28",
+   "start": 28.78,
+   "end": 29.46,
+   "text": "llamaron para",
+   "line_count": 1,
+   "drawn_width": 456,
+   "safe_width": 696,
+   "bounds": {
+    "left": 312,
+    "top": 1356,
+    "right": 768,
+    "bottom": 1416
+   },
+   "left_margin": 312,
+   "right_margin": 312
+  },
+  {
+   "id": "c29",
+   "start": 29.46,
+   "end": 30.86,
+   "text": "preguntar cómo tener",
+   "line_count": 1,
+   "drawn_width": 696,
+   "safe_width": 696,
+   "bounds": {
+    "left": 192,
+    "top": 1356,
+    "right": 888,
+    "bottom": 1416
+   },
+   "left_margin": 192,
+   "right_margin": 192
+  },
+  {
+   "id": "c30",
+   "start": 30.86,
+   "end": 32.18,
+   "text": "su propia planta.",
+   "line_count": 1,
+   "drawn_width": 552,
+   "safe_width": 696,
+   "bounds": {
+    "left": 264,
+    "top": 1356,
+    "right": 816,
+    "bottom": 1416
+   },
+   "left_margin": 264,
+   "right_margin": 264
+  },
+  {
+   "id": "c31",
+   "start": 32.18,
+   "end": 33.42,
+   "text": "La respuesta:",
+   "line_count": 1,
+   "drawn_width": 432,
+   "safe_width": 696,
+   "bounds": {
+    "left": 324,
+    "top": 1356,
+    "right": 756,
+    "bottom": 1416
+   },
+   "left_margin": 324,
+   "right_margin": 324
+  },
+  {
+   "id": "c32",
+   "start": 33.42,
+   "end": 34.64,
+   "text": "pongan un espagueti",
+   "line_count": 1,
+   "drawn_width": 648,
+   "safe_width": 696,
+   "bounds": {
+    "left": 216,
+    "top": 1356,
+    "right": 864,
+    "bottom": 1416
+   },
+   "left_margin": 216,
+   "right_margin": 216
+  },
+  {
+   "id": "c33",
+   "start": 34.64,
+   "end": 35.2,
+   "text": "en una lata",
+   "line_count": 1,
+   "drawn_width": 372,
+   "safe_width": 696,
+   "bounds": {
+    "left": 354,
+    "top": 1356,
+    "right": 726,
+    "bottom": 1416
+   },
+   "left_margin": 354,
+   "right_margin": 354
+  },
+  {
+   "id": "c34",
+   "start": 35.2,
+   "end": 36.18,
+   "text": "de salsa de tomate",
+   "line_count": 1,
+   "drawn_width": 612,
+   "safe_width": 696,
+   "bounds": {
+    "left": 234,
+    "top": 1356,
+    "right": 846,
+    "bottom": 1416
+   },
+   "left_margin": 234,
+   "right_margin": 234
+  },
+  {
+   "id": "c35",
+   "start": 36.18,
+   "end": 38.06,
+   "text": "y esperen lo mejor.",
+   "line_count": 1,
+   "drawn_width": 624,
+   "safe_width": 696,
+   "bounds": {
+    "left": 228,
+    "top": 1356,
+    "right": 852,
+    "bottom": 1416
+   },
+   "left_margin": 228,
+   "right_margin": 228
+  },
+  {
+   "id": "c36",
+   "start": 38.06,
+   "end": 38.9,
+   "text": "Era su broma",
+   "line_count": 1,
+   "drawn_width": 408,
+   "safe_width": 696,
+   "bounds": {
+    "left": 336,
+    "top": 1356,
+    "right": 744,
+    "bottom": 1416
+   },
+   "left_margin": 336,
+   "right_margin": 336
+  },
+  {
+   "id": "c37",
+   "start": 38.9,
+   "end": 39.5,
+   "text": "del Día de",
+   "line_count": 1,
+   "drawn_width": 324,
+   "safe_width": 696,
+   "bounds": {
+    "left": 378,
+    "top": 1356,
+    "right": 702,
+    "bottom": 1416
+   },
+   "left_margin": 378,
+   "right_margin": 378
+  },
+  {
+   "id": "c38",
+   "start": 39.5,
+   "end": 40.2,
+   "text": "los Inocentes,",
+   "line_count": 1,
+   "drawn_width": 462,
+   "safe_width": 696,
+   "bounds": {
+    "left": 306,
+    "top": 1356,
+    "right": 768,
+    "bottom": 1416
+   },
+   "left_margin": 306,
+   "right_margin": 312
+  },
+  {
+   "id": "c39",
+   "start": 40.2,
+   "end": 41.22,
+   "text": "y se cree que",
+   "line_count": 1,
+   "drawn_width": 432,
+   "safe_width": 696,
+   "bounds": {
+    "left": 324,
+    "top": 1356,
+    "right": 756,
+    "bottom": 1416
+   },
+   "left_margin": 324,
+   "right_margin": 324
+  },
+  {
+   "id": "c40",
+   "start": 41.22,
+   "end": 42.04,
+   "text": "fue la primera",
+   "line_count": 1,
+   "drawn_width": 468,
+   "safe_width": 696,
+   "bounds": {
+    "left": 306,
+    "top": 1356,
+    "right": 774,
+    "bottom": 1416
+   },
+   "left_margin": 306,
+   "right_margin": 306
+  },
+  {
+   "id": "c41",
+   "start": 42.04,
+   "end": 42.6,
+   "text": "en la historia",
+   "line_count": 1,
+   "drawn_width": 456,
+   "safe_width": 696,
+   "bounds": {
+    "left": 312,
+    "top": 1356,
+    "right": 768,
+    "bottom": 1416
+   },
+   "left_margin": 312,
+   "right_margin": 312
+  },
+  {
+   "id": "c42",
+   "start": 42.6,
+   "end": 43.56,
+   "text": "de la tele.",
+   "line_count": 1,
+   "drawn_width": 348,
+   "safe_width": 696,
+   "bounds": {
+    "left": 366,
+    "top": 1356,
+    "right": 714,
+    "bottom": 1416
+   },
+   "left_margin": 366,
+   "right_margin": 366
+  },
+  {
+   "id": "c43",
+   "start": 43.56,
+   "end": 44.28,
+   "text": "¿Vos te la",
+   "line_count": 1,
+   "drawn_width": 336,
+   "safe_width": 696,
+   "bounds": {
+    "left": 372,
+    "top": 1356,
+    "right": 708,
+    "bottom": 1416
+   },
+   "left_margin": 372,
+   "right_margin": 372
+  },
+  {
+   "id": "c44",
+   "start": 44.28,
+   "end": 45.27,
+   "text": "habrías creído?",
+   "line_count": 1,
+   "drawn_width": 504,
+   "safe_width": 696,
+   "bounds": {
+    "left": 288,
+    "top": 1356,
+    "right": 792,
+    "bottom": 1416
+   },
+   "left_margin": 288,
+   "right_margin": 288
+  }
+ ],
+ "assets": [
+  {
+   "id": "asset-render-b7-src",
+   "path": "director/render_b7.py",
+   "role": "renderer/source"
+  },
+  {
+   "id": "asset-mix-b7-src",
+   "path": "director/mix_b7.py",
+   "role": "renderer/source"
+  },
+  {
+   "id": "asset-plan-b7-src",
+   "path": "director/plan_b7.py",
+   "role": "renderer/source"
+  },
+  {
+   "id": "asset-b7-pixel-primitives-src",
+   "path": "director/lib/b7_pixel_primitives.py",
+   "role": "renderer/source"
+  },
+  {
+   "id": "asset-b7-pure-pixel-kit-src",
+   "path": "director/lib/b7_pure_pixel_kit.py",
+   "role": "renderer/source"
+  },
+  {
+   "id": "asset-b7-reflective-ending-src",
+   "path": "director/lib/b7_reflective_ending.py",
+   "role": "renderer/source"
+  },
+  {
+   "id": "asset-narration",
+   "path": "audio/narration.wav",
+   "role": "production input"
+  },
+  {
+   "id": "asset-words",
+   "path": "audio/words.json",
+   "role": "production input"
+  },
+  {
+   "id": "asset-caption-bounds-logical",
+   "path": "qa/caption-bounds-logical.json",
+   "role": "production input"
+  },
+  {
+   "id": "asset-birds-isaiah658-0",
+   "path": "sfx/biblioteca/audio/isaiah-birds/birds-isaiah658_0.ogg",
+   "role": "production input"
+  },
+  {
+   "id": "asset-79671--joedeshon--slide-whistle-down-01",
+   "path": "sfx/biblioteca/audio/joedeshon-slide-whistle/79671__joedeshon__slide-whistle-down-01.wav",
+   "role": "production input"
+  },
+  {
+   "id": "asset-footstep-carpet-000",
+   "path": "sfx/biblioteca/audio/kenney-impact/footstep_carpet_000.ogg",
+   "role": "production input"
+  },
+  {
+   "id": "asset-footstep-carpet-001",
+   "path": "sfx/biblioteca/audio/kenney-impact/footstep_carpet_001.ogg",
+   "role": "production input"
+  },
+  {
+   "id": "asset-impactgeneric-light-000",
+   "path": "sfx/biblioteca/audio/kenney-impact/impactGeneric_light_000.ogg",
+   "role": "production input"
+  },
+  {
+   "id": "asset-impactglass-light-000",
+   "path": "sfx/biblioteca/audio/kenney-impact/impactGlass_light_000.ogg",
+   "role": "production input"
+  },
+  {
+   "id": "asset-impactsoft-medium-000",
+   "path": "sfx/biblioteca/audio/kenney-impact/impactSoft_medium_000.ogg",
+   "role": "production input"
+  },
+  {
+   "id": "asset-impactsoft-medium-001",
+   "path": "sfx/biblioteca/audio/kenney-impact/impactSoft_medium_001.ogg",
+   "role": "production input"
+  },
+  {
+   "id": "asset-impacttin-medium-000",
+   "path": "sfx/biblioteca/audio/kenney-impact/impactTin_medium_000.ogg",
+   "role": "production input"
+  },
+  {
+   "id": "asset-impacttin-medium-001",
+   "path": "sfx/biblioteca/audio/kenney-impact/impactTin_medium_001.ogg",
+   "role": "production input"
+  },
+  {
+   "id": "asset-impacttin-medium-002",
+   "path": "sfx/biblioteca/audio/kenney-impact/impactTin_medium_002.ogg",
+   "role": "production input"
+  },
+  {
+   "id": "asset-impactwood-light-001",
+   "path": "sfx/biblioteca/audio/kenney-impact/impactWood_light_001.ogg",
+   "role": "production input"
+  },
+  {
+   "id": "asset-impactwood-light-002",
+   "path": "sfx/biblioteca/audio/kenney-impact/impactWood_light_002.ogg",
+   "role": "production input"
+  },
+  {
+   "id": "asset-impactwood-light-003",
+   "path": "sfx/biblioteca/audio/kenney-impact/impactWood_light_003.ogg",
+   "role": "production input"
+  },
+  {
+   "id": "asset-click-003",
+   "path": "sfx/biblioteca/audio/kenney-interface/click_003.ogg",
+   "role": "production input"
+  },
+  {
+   "id": "asset-glass-002",
+   "path": "sfx/biblioteca/audio/kenney-interface/glass_002.ogg",
+   "role": "production input"
+  },
+  {
+   "id": "asset-minimize-001",
+   "path": "sfx/biblioteca/audio/kenney-interface/minimize_001.ogg",
+   "role": "production input"
+  },
+  {
+   "id": "asset-minimize-006",
+   "path": "sfx/biblioteca/audio/kenney-interface/minimize_006.ogg",
+   "role": "production input"
+  },
+  {
+   "id": "asset-pluck-001",
+   "path": "sfx/biblioteca/audio/kenney-interface/pluck_001.ogg",
+   "role": "production input"
+  },
+  {
+   "id": "asset-pluck-002",
+   "path": "sfx/biblioteca/audio/kenney-interface/pluck_002.ogg",
+   "role": "production input"
+  },
+  {
+   "id": "asset-question-001",
+   "path": "sfx/biblioteca/audio/kenney-interface/question_001.ogg",
+   "role": "production input"
+  },
+  {
+   "id": "asset-question-002",
+   "path": "sfx/biblioteca/audio/kenney-interface/question_002.ogg",
+   "role": "production input"
+  },
+  {
+   "id": "asset-switch-001",
+   "path": "sfx/biblioteca/audio/kenney-interface/switch_001.ogg",
+   "role": "production input"
+  },
+  {
+   "id": "asset-switch-003",
+   "path": "sfx/biblioteca/audio/kenney-interface/switch_003.ogg",
+   "role": "production input"
+  },
+  {
+   "id": "asset-bookflip2",
+   "path": "sfx/biblioteca/audio/kenney-rpg/bookFlip2.ogg",
+   "role": "production input"
+  },
+  {
+   "id": "asset-bookflip3",
+   "path": "sfx/biblioteca/audio/kenney-rpg/bookFlip3.ogg",
+   "role": "production input"
+  },
+  {
+   "id": "asset-cloth1",
+   "path": "sfx/biblioteca/audio/kenney-rpg/cloth1.ogg",
+   "role": "production input"
+  },
+  {
+   "id": "asset-cloth2",
+   "path": "sfx/biblioteca/audio/kenney-rpg/cloth2.ogg",
+   "role": "production input"
+  },
+  {
+   "id": "asset-cloth3",
+   "path": "sfx/biblioteca/audio/kenney-rpg/cloth3.ogg",
+   "role": "production input"
+  },
+  {
+   "id": "asset-metalclick",
+   "path": "sfx/biblioteca/audio/kenney-rpg/metalClick.ogg",
+   "role": "production input"
+  },
+  {
+   "id": "asset-amb-outdoor1-loop",
+   "path": "sfx/biblioteca/audio/kresiek-amb-outside/amb_outdoor1_loop.ogg",
+   "role": "production input"
+  },
+  {
+   "id": "asset-phone1",
+   "path": "sfx/biblioteca/audio/owlish-home-202/Phone/Phone1.wav",
+   "role": "production input"
+  },
+  {
+   "id": "asset-phone2",
+   "path": "sfx/biblioteca/audio/owlish-home-202/Phone/Phone2.wav",
+   "role": "production input"
+  },
+  {
+   "id": "asset-bubble-02",
+   "path": "sfx/biblioteca/audio/rubberduck-water-40/bubble_02.ogg",
+   "role": "production input"
+  },
+  {
+   "id": "asset-loop-water-01",
+   "path": "sfx/biblioteca/audio/rubberduck-water-40/loop_water_01.ogg",
+   "role": "production input"
+  },
+  {
+   "id": "asset-slime-12",
+   "path": "sfx/biblioteca/audio/rubberduck-water-40/slime_12.ogg",
+   "role": "production input"
+  }
+ ],
+ "audio_resources": [
+  {
+   "id": "narrator",
+   "kind": "speech",
+   "provenance": "Gemini TTS (gemini-3.1-flash-tts-preview), voz aprobada Achird, generada con tools/voz.py para este video (tiempos: Whisper small local alineado al texto exacto, 123/123 palabras)",
+   "asset_id": "asset-narration"
+  },
+  {
+   "id": "ending-keys",
+   "kind": "sfx",
+   "provenance": "Tecleo determinístico de b7_reflective_ending.key_samples",
+   "asset_id": "asset-b7-reflective-ending-src"
+  },
+  {
+   "id": "foley-birds-isaiah658-0",
+   "kind": "sfx",
+   "provenance": "Biblioteca de la skill (CC0): isaiah-birds/birds-isaiah658_0.ogg",
+   "asset_id": "asset-birds-isaiah658-0"
+  },
+  {
+   "id": "foley-79671--joedeshon--slide-whistle-down-01",
+   "kind": "sfx",
+   "provenance": "Biblioteca de la skill (CC BY 3.0): joedeshon-slide-whistle/79671__joedeshon__slide-whistle-down-01.wav",
+   "asset_id": "asset-79671--joedeshon--slide-whistle-down-01"
+  },
+  {
+   "id": "foley-footstep-carpet-000",
+   "kind": "sfx",
+   "provenance": "Biblioteca de la skill (CC0): kenney-impact/footstep_carpet_000.ogg",
+   "asset_id": "asset-footstep-carpet-000"
+  },
+  {
+   "id": "foley-footstep-carpet-001",
+   "kind": "sfx",
+   "provenance": "Biblioteca de la skill (CC0): kenney-impact/footstep_carpet_001.ogg",
+   "asset_id": "asset-footstep-carpet-001"
+  },
+  {
+   "id": "foley-impactgeneric-light-000",
+   "kind": "sfx",
+   "provenance": "Biblioteca de la skill (CC0): kenney-impact/impactGeneric_light_000.ogg",
+   "asset_id": "asset-impactgeneric-light-000"
+  },
+  {
+   "id": "foley-impactglass-light-000",
+   "kind": "sfx",
+   "provenance": "Biblioteca de la skill (CC0): kenney-impact/impactGlass_light_000.ogg",
+   "asset_id": "asset-impactglass-light-000"
+  },
+  {
+   "id": "foley-impactsoft-medium-000",
+   "kind": "sfx",
+   "provenance": "Biblioteca de la skill (CC0): kenney-impact/impactSoft_medium_000.ogg",
+   "asset_id": "asset-impactsoft-medium-000"
+  },
+  {
+   "id": "foley-impactsoft-medium-001",
+   "kind": "sfx",
+   "provenance": "Biblioteca de la skill (CC0): kenney-impact/impactSoft_medium_001.ogg",
+   "asset_id": "asset-impactsoft-medium-001"
+  },
+  {
+   "id": "foley-impacttin-medium-000",
+   "kind": "sfx",
+   "provenance": "Biblioteca de la skill (CC0): kenney-impact/impactTin_medium_000.ogg",
+   "asset_id": "asset-impacttin-medium-000"
+  },
+  {
+   "id": "foley-impacttin-medium-001",
+   "kind": "sfx",
+   "provenance": "Biblioteca de la skill (CC0): kenney-impact/impactTin_medium_001.ogg",
+   "asset_id": "asset-impacttin-medium-001"
+  },
+  {
+   "id": "foley-impacttin-medium-002",
+   "kind": "sfx",
+   "provenance": "Biblioteca de la skill (CC0): kenney-impact/impactTin_medium_002.ogg",
+   "asset_id": "asset-impacttin-medium-002"
+  },
+  {
+   "id": "foley-impactwood-light-001",
+   "kind": "sfx",
+   "provenance": "Biblioteca de la skill (CC0): kenney-impact/impactWood_light_001.ogg",
+   "asset_id": "asset-impactwood-light-001"
+  },
+  {
+   "id": "foley-impactwood-light-002",
+   "kind": "sfx",
+   "provenance": "Biblioteca de la skill (CC0): kenney-impact/impactWood_light_002.ogg",
+   "asset_id": "asset-impactwood-light-002"
+  },
+  {
+   "id": "foley-impactwood-light-003",
+   "kind": "sfx",
+   "provenance": "Biblioteca de la skill (CC0): kenney-impact/impactWood_light_003.ogg",
+   "asset_id": "asset-impactwood-light-003"
+  },
+  {
+   "id": "foley-click-003",
+   "kind": "sfx",
+   "provenance": "Biblioteca de la skill (CC0): kenney-interface/click_003.ogg",
+   "asset_id": "asset-click-003"
+  },
+  {
+   "id": "foley-glass-002",
+   "kind": "sfx",
+   "provenance": "Biblioteca de la skill (CC0): kenney-interface/glass_002.ogg",
+   "asset_id": "asset-glass-002"
+  },
+  {
+   "id": "foley-minimize-001",
+   "kind": "sfx",
+   "provenance": "Biblioteca de la skill (CC0): kenney-interface/minimize_001.ogg",
+   "asset_id": "asset-minimize-001"
+  },
+  {
+   "id": "foley-minimize-006",
+   "kind": "sfx",
+   "provenance": "Biblioteca de la skill (CC0): kenney-interface/minimize_006.ogg",
+   "asset_id": "asset-minimize-006"
+  },
+  {
+   "id": "foley-pluck-001",
+   "kind": "sfx",
+   "provenance": "Biblioteca de la skill (CC0): kenney-interface/pluck_001.ogg",
+   "asset_id": "asset-pluck-001"
+  },
+  {
+   "id": "foley-pluck-002",
+   "kind": "sfx",
+   "provenance": "Biblioteca de la skill (CC0): kenney-interface/pluck_002.ogg",
+   "asset_id": "asset-pluck-002"
+  },
+  {
+   "id": "foley-question-001",
+   "kind": "sfx",
+   "provenance": "Biblioteca de la skill (CC0): kenney-interface/question_001.ogg",
+   "asset_id": "asset-question-001"
+  },
+  {
+   "id": "foley-question-002",
+   "kind": "sfx",
+   "provenance": "Biblioteca de la skill (CC0): kenney-interface/question_002.ogg",
+   "asset_id": "asset-question-002"
+  },
+  {
+   "id": "foley-switch-001",
+   "kind": "sfx",
+   "provenance": "Biblioteca de la skill (CC0): kenney-interface/switch_001.ogg",
+   "asset_id": "asset-switch-001"
+  },
+  {
+   "id": "foley-switch-003",
+   "kind": "sfx",
+   "provenance": "Biblioteca de la skill (CC0): kenney-interface/switch_003.ogg",
+   "asset_id": "asset-switch-003"
+  },
+  {
+   "id": "foley-bookflip2",
+   "kind": "sfx",
+   "provenance": "Biblioteca de la skill (CC0): kenney-rpg/bookFlip2.ogg",
+   "asset_id": "asset-bookflip2"
+  },
+  {
+   "id": "foley-bookflip3",
+   "kind": "sfx",
+   "provenance": "Biblioteca de la skill (CC0): kenney-rpg/bookFlip3.ogg",
+   "asset_id": "asset-bookflip3"
+  },
+  {
+   "id": "foley-cloth1",
+   "kind": "sfx",
+   "provenance": "Biblioteca de la skill (CC0): kenney-rpg/cloth1.ogg",
+   "asset_id": "asset-cloth1"
+  },
+  {
+   "id": "foley-cloth2",
+   "kind": "sfx",
+   "provenance": "Biblioteca de la skill (CC0): kenney-rpg/cloth2.ogg",
+   "asset_id": "asset-cloth2"
+  },
+  {
+   "id": "foley-cloth3",
+   "kind": "sfx",
+   "provenance": "Biblioteca de la skill (CC0): kenney-rpg/cloth3.ogg",
+   "asset_id": "asset-cloth3"
+  },
+  {
+   "id": "foley-metalclick",
+   "kind": "sfx",
+   "provenance": "Biblioteca de la skill (CC0): kenney-rpg/metalClick.ogg",
+   "asset_id": "asset-metalclick"
+  },
+  {
+   "id": "foley-amb-outdoor1-loop",
+   "kind": "sfx",
+   "provenance": "Biblioteca de la skill (CC0): kresiek-amb-outside/amb_outdoor1_loop.ogg",
+   "asset_id": "asset-amb-outdoor1-loop"
+  },
+  {
+   "id": "foley-phone1",
+   "kind": "sfx",
+   "provenance": "Biblioteca de la skill (CC0): owlish-home-202/Phone/Phone1.wav",
+   "asset_id": "asset-phone1"
+  },
+  {
+   "id": "foley-phone2",
+   "kind": "sfx",
+   "provenance": "Biblioteca de la skill (CC0): owlish-home-202/Phone/Phone2.wav",
+   "asset_id": "asset-phone2"
+  },
+  {
+   "id": "foley-bubble-02",
+   "kind": "sfx",
+   "provenance": "Biblioteca de la skill (CC0): rubberduck-water-40/bubble_02.ogg",
+   "asset_id": "asset-bubble-02"
+  },
+  {
+   "id": "foley-loop-water-01",
+   "kind": "sfx",
+   "provenance": "Biblioteca de la skill (CC0): rubberduck-water-40/loop_water_01.ogg",
+   "asset_id": "asset-loop-water-01"
+  },
+  {
+   "id": "foley-slime-12",
+   "kind": "sfx",
+   "provenance": "Biblioteca de la skill (CC0): rubberduck-water-40/slime_12.ogg",
+   "asset_id": "asset-slime-12"
+  }
+ ],
+ "portrait_layout": {
+  "native_recomposition": true,
+  "recomposition_evidence": "director/render_b7.py: escenas compuestas de forma nativa en 180x320 (living de 1957 con tele de consola abajo a la izquierda, ventana con cortinas arriba y almanaque a la derecha; escenas \"transmitidas\" dentro de un marco de tele vertical en blanco y negro: cosecha en los Alpes con árbol alto y canasta, estudio con micrófono de pie y pizarrón; calle de noche con tres hileras de casas apiladas; mesa del té y de la lata a media distancia; teléfono de disco en mesita; central telefónica con tablero alto y globo arriba); carteles y globos arriba de las cabezas; actores en capa 2x como la referencia vertical V3",
+  "logical_canvas": {
+   "width": 180,
+   "height": 320
+  },
+  "integer_scale": 6,
+  "resampling": "nearest-neighbor",
+  "caption_safe_area": {
+   "left": 192,
+   "top": 1320,
+   "right": 888,
+   "bottom": 1458
+  },
+  "caption_measurement": {
+   "font": "Alfabeto B7 aprobado (7 filas) a escala 1 + mapa explícito del proyecto con 2 filas de tildes (Á É Í Ó Ú Ñ Ü ¿ ¡)",
+   "method": "Límites reales devueltos por draw_caption de las primitivas (glifo + sombra), por cue, en el render",
+   "includes_shadow": true
+  },
+  "required_action_regions": [
+   {
+    "beat_id": "hook",
+    "bounds": {
+     "left": 84,
+     "top": 120,
+     "right": 846,
+     "bottom": 1278
+    }
+   },
+   {
+    "beat_id": "news",
+    "bounds": {
+     "left": 84,
+     "top": 480,
+     "right": 918,
+     "bottom": 1278
+    }
+   },
+   {
+    "beat_id": "harvest",
+    "bounds": {
+     "left": 48,
+     "top": 60,
+     "right": 1032,
+     "bottom": 1188
+    }
+   },
+   {
+    "beat_id": "announcer",
+    "bounds": {
+     "left": 48,
+     "top": 60,
+     "right": 1032,
+     "bottom": 1188
+    }
+   },
+   {
+    "beat_id": "viewers",
+    "bounds": {
+     "left": 0,
+     "top": 60,
+     "right": 1080,
+     "bottom": 1278
+    }
+   },
+   {
+    "beat_id": "pasta",
+    "bounds": {
+     "left": 0,
+     "top": 240,
+     "right": 1080,
+     "bottom": 1278
+    }
+   },
+   {
+    "beat_id": "dial",
+    "bounds": {
+     "left": 0,
+     "top": 360,
+     "right": 1080,
+     "bottom": 1278
+    }
+   },
+   {
+    "beat_id": "switchboard",
+    "bounds": {
+     "left": 48,
+     "top": 120,
+     "right": 1056,
+     "bottom": 1278
+    }
+   },
+   {
+    "beat_id": "answer",
+    "bounds": {
+     "left": 0,
+     "top": 240,
+     "right": 1080,
+     "bottom": 1278
+    }
+   },
+   {
+    "beat_id": "droop",
+    "bounds": {
+     "left": 0,
+     "top": 0,
+     "right": 1080,
+     "bottom": 1278
+    }
+   },
+   {
+    "beat_id": "wink",
+    "bounds": {
+     "left": 0,
+     "top": 240,
+     "right": 1080,
+     "bottom": 1278
+    }
+   },
+   {
+    "beat_id": "question",
+    "bounds": {
+     "left": 60,
+     "top": 360,
+     "right": 786,
+     "bottom": 1278
+    }
+   },
+   {
+    "beat_id": "ending",
+    "bounds": {
+     "left": 180,
+     "top": 150,
+     "right": 906,
+     "bottom": 1278
+    }
+   }
+  ]
+ }
+}

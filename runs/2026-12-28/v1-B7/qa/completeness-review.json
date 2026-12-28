@@ -1,0 +1,370 @@
+{
+  "schema_version": 1,
+  "style": "B7",
+  "ratio": "9:16",
+  "delivery_classification": "final_delivery",
+  "output": {
+    "file": "/home/user/Fabrica-de-shorts/runs/2026-12-28/v1-B7/output/final.mp4",
+    "sha256": "4a8bc5e2ab2bb74a193b3a4411d1236470e53de9c0105d6a2633b9b0da53bb54",
+    "duration": 50.666667,
+    "width": 1080,
+    "height": 1920
+  },
+  "reference": {
+    "file": "/home/user/Fabrica-de-shorts/vendor/skill/assets/b7/approved-portrait/fast-forward-portrait-v3-10s.mp4",
+    "sha256": "b0aa0e97c3b74dbccc79b8cde042efaf25e98e98273e78a55be7485524345a8b",
+    "study_observations": "Mirados cuadros a 1/s del V3 portrait aprobado: lienzo 180x320 x6 vecino más cercano, C blancos con contorno negro, banda de subtítulo oscura de una línea en mayúsculas pixeladas abajo del escenario, escena en el tercio superior-medio. final.mp4 respeta la misma grilla, fuente, banda y tipo de personaje."
+  },
+  "approved_script": {
+    "file": "/home/user/Fabrica-de-shorts/runs/2026-12-28/v1-B7/guion.json",
+    "sha256": "465bc786bd707b755d5eef18583fd0fb7c7e6d0afe97a7dd0e909af069661340"
+  },
+  "reviewer": {
+    "id": "revisor-independiente-fabrica (subagente Claude Opus 5.5)",
+    "inspected_at": "2026-12-28T06:45:00Z",
+    "actual_picture_playback": false,
+    "actual_encoded_audio_listening": false
+  },
+  "full_scope_review": {
+    "verdict": "not_checked",
+    "ranges": [],
+    "note": "Solo cuadros cada 0,5 s y whisper; falta reproducción 1x con sonido por un humano."
+  },
+  "components": {
+    "captions": {
+      "verdict": "pass",
+      "plan": {
+        "file": "/home/user/Fabrica-de-shorts/runs/2026-12-28/v1-B7/qa/completeness/captions-plan.json",
+        "sha256": "76863559a924f64f83744c7d578e2c72d3597352cde60cd8a427dd88de9700f2"
+      },
+      "items": [
+        {
+          "id": "c01",
+          "verdict": "pass",
+          "present_in_candidate": true,
+          "observation": "Quemado en final.mp4 visto en cuadros (qa/revisor-cuadros): «En mil novecientos», una línea, dentro de márgenes; coincide con whisper del audio final."
+        },
+        {
+          "id": "c02",
+          "verdict": "pass",
+          "present_in_candidate": true,
+          "observation": "Quemado en final.mp4 visto en cuadros (qa/revisor-cuadros): «cincuenta y siete,», una línea, dentro de márgenes; coincide con whisper del audio final."
+        },
+        {
+          "id": "c03",
+          "verdict": "pass",
+          "present_in_candidate": true,
+          "observation": "Quemado en final.mp4 visto en cuadros (qa/revisor-cuadros): «la tele mostró», una línea, dentro de márgenes; coincide con whisper del audio final."
+        },
+        {
+          "id": "c04",
+          "verdict": "pass",
+          "present_in_candidate": true,
+          "observation": "Quemado en final.mp4 visto en cuadros (qa/revisor-cuadros): «espaguetis creciendo», una línea, dentro de márgenes; coincide con whisper del audio final."
+        },
+        {
+          "id": "c05",
+          "verdict": "pass",
+          "present_in_candidate": true,
+          "observation": "Quemado en final.mp4 visto en cuadros (qa/revisor-cuadros): «en los árboles.», una línea, dentro de márgenes; coincide con whisper del audio final."
+        },
+        {
+          "id": "c06",
+          "verdict": "pass",
+          "present_in_candidate": true,
+          "observation": "Quemado en final.mp4 visto en cuadros (qa/revisor-cuadros): «Lo pasó un noticiero», una línea, dentro de márgenes; coincide con whisper del audio final."
+        },
+        {
+          "id": "c07",
+          "verdict": "pass",
+          "present_in_candidate": true,
+          "observation": "Quemado en final.mp4 visto en cuadros (qa/revisor-cuadros): «británico serio,», una línea, dentro de márgenes; coincide con whisper del audio final."
+        },
+        {
+          "id": "c08",
+          "verdict": "pass",
+          "present_in_candidate": true,
+          "observation": "Quemado en final.mp4 visto en cuadros (qa/revisor-cuadros): «un primero de abril.», una línea, dentro de márgenes; coincide con whisper del audio final."
+        },
+        {
+          "id": "c09",
+          "verdict": "pass",
+          "present_in_candidate": true,
+          "observation": "Quemado en final.mp4 visto en cuadros (qa/revisor-cuadros): «Una familia en Suiza», una línea, dentro de márgenes; coincide con whisper del audio final."
+        },
+        {
+          "id": "c10",
+          "verdict": "pass",
+          "present_in_candidate": true,
+          "observation": "Quemado en final.mp4 visto en cuadros (qa/revisor-cuadros): «sacaba fideos», una línea, dentro de márgenes; coincide con whisper del audio final."
+        },
+        {
+          "id": "c11",
+          "verdict": "pass",
+          "present_in_candidate": true,
+          "observation": "Quemado en final.mp4 visto en cuadros (qa/revisor-cuadros): «de las ramas.», una línea, dentro de márgenes; coincide con whisper del audio final."
+        },
+        {
+          "id": "c12",
+          "verdict": "pass",
+          "present_in_candidate": true,
+          "observation": "Quemado en final.mp4 visto en cuadros (qa/revisor-cuadros): «Un locutor respetado», una línea, dentro de márgenes; coincide con whisper del audio final."
+        },
+        {
+          "id": "c13",
+          "verdict": "pass",
+          "present_in_candidate": true,
+          "observation": "Quemado en final.mp4 visto en cuadros (qa/revisor-cuadros): «contaba que,», una línea, dentro de márgenes; coincide con whisper del audio final."
+        },
+        {
+          "id": "c14",
+          "verdict": "pass",
+          "present_in_candidate": true,
+          "observation": "Quemado en final.mp4 visto en cuadros (qa/revisor-cuadros): «tras un invierno», una línea, dentro de márgenes; coincide con whisper del audio final."
+        },
+        {
+          "id": "c15",
+          "verdict": "pass",
+          "present_in_candidate": true,
+          "observation": "Quemado en final.mp4 visto en cuadros (qa/revisor-cuadros): «suave,», una línea, dentro de márgenes; coincide con whisper del audio final."
+        },
+        {
+          "id": "c16",
+          "verdict": "pass",
+          "present_in_candidate": true,
+          "observation": "Quemado en final.mp4 visto en cuadros (qa/revisor-cuadros): «casi había», una línea, dentro de márgenes; coincide con whisper del audio final."
+        },
+        {
+          "id": "c17",
+          "verdict": "pass",
+          "present_in_candidate": true,
+          "observation": "Quemado en final.mp4 visto en cuadros (qa/revisor-cuadros): «desaparecido», una línea, dentro de márgenes; coincide con whisper del audio final."
+        },
+        {
+          "id": "c18",
+          "verdict": "pass",
+          "present_in_candidate": true,
+          "observation": "Quemado en final.mp4 visto en cuadros (qa/revisor-cuadros): «el gorgojo», una línea, dentro de márgenes; coincide con whisper del audio final."
+        },
+        {
+          "id": "c19",
+          "verdict": "pass",
+          "present_in_candidate": true,
+          "observation": "Quemado en final.mp4 visto en cuadros (qa/revisor-cuadros): «del espagueti.», una línea, dentro de márgenes; coincide con whisper del audio final."
+        },
+        {
+          "id": "c20",
+          "verdict": "pass",
+          "present_in_candidate": true,
+          "observation": "Quemado en final.mp4 visto en cuadros (qa/revisor-cuadros): «Se calcula que», una línea, dentro de márgenes; coincide con whisper del audio final."
+        },
+        {
+          "id": "c21",
+          "verdict": "pass",
+          "present_in_candidate": true,
+          "observation": "Quemado en final.mp4 visto en cuadros (qa/revisor-cuadros): «lo vieron unos», una línea, dentro de márgenes; coincide con whisper del audio final."
+        },
+        {
+          "id": "c22",
+          "verdict": "pass",
+          "present_in_candidate": true,
+          "observation": "Quemado en final.mp4 visto en cuadros (qa/revisor-cuadros): «ocho millones», una línea, dentro de márgenes; coincide con whisper del audio final."
+        },
+        {
+          "id": "c23",
+          "verdict": "pass",
+          "present_in_candidate": true,
+          "observation": "Quemado en final.mp4 visto en cuadros (qa/revisor-cuadros): «de personas.», una línea, dentro de márgenes; coincide con whisper del audio final."
+        },
+        {
+          "id": "c24",
+          "verdict": "pass",
+          "present_in_candidate": true,
+          "observation": "Quemado en final.mp4 visto en cuadros (qa/revisor-cuadros): «Y allá la pasta», una línea, dentro de márgenes; coincide con whisper del audio final."
+        },
+        {
+          "id": "c25",
+          "verdict": "pass",
+          "present_in_candidate": true,
+          "observation": "Quemado en final.mp4 visto en cuadros (qa/revisor-cuadros): «no era comida», una línea, dentro de márgenes; coincide con whisper del audio final."
+        },
+        {
+          "id": "c26",
+          "verdict": "pass",
+          "present_in_candidate": true,
+          "observation": "Quemado en final.mp4 visto en cuadros (qa/revisor-cuadros): «de todos los días.», una línea, dentro de márgenes; coincide con whisper del audio final."
+        },
+        {
+          "id": "c27",
+          "verdict": "pass",
+          "present_in_candidate": true,
+          "observation": "Quemado en final.mp4 visto en cuadros (qa/revisor-cuadros): «Así que cientos», una línea, dentro de márgenes; coincide con whisper del audio final."
+        },
+        {
+          "id": "c28",
+          "verdict": "pass",
+          "present_in_candidate": true,
+          "observation": "Quemado en final.mp4 visto en cuadros (qa/revisor-cuadros): «llamaron para», una línea, dentro de márgenes; coincide con whisper del audio final."
+        },
+        {
+          "id": "c29",
+          "verdict": "pass",
+          "present_in_candidate": true,
+          "observation": "Quemado en final.mp4 visto en cuadros (qa/revisor-cuadros): «preguntar cómo tener», una línea, dentro de márgenes; coincide con whisper del audio final."
+        },
+        {
+          "id": "c30",
+          "verdict": "pass",
+          "present_in_candidate": true,
+          "observation": "Quemado en final.mp4 visto en cuadros (qa/revisor-cuadros): «su propia planta.», una línea, dentro de márgenes; coincide con whisper del audio final."
+        },
+        {
+          "id": "c31",
+          "verdict": "pass",
+          "present_in_candidate": true,
+          "observation": "Quemado en final.mp4 visto en cuadros (qa/revisor-cuadros): «La respuesta:», una línea, dentro de márgenes; coincide con whisper del audio final."
+        },
+        {
+          "id": "c32",
+          "verdict": "pass",
+          "present_in_candidate": true,
+          "observation": "Quemado en final.mp4 visto en cuadros (qa/revisor-cuadros): «pongan un espagueti», una línea, dentro de márgenes; coincide con whisper del audio final."
+        },
+        {
+          "id": "c33",
+          "verdict": "pass",
+          "present_in_candidate": true,
+          "observation": "Quemado en final.mp4 visto en cuadros (qa/revisor-cuadros): «en una lata», una línea, dentro de márgenes; coincide con whisper del audio final."
+        },
+        {
+          "id": "c34",
+          "verdict": "pass",
+          "present_in_candidate": true,
+          "observation": "Quemado en final.mp4 visto en cuadros (qa/revisor-cuadros): «de salsa de tomate», una línea, dentro de márgenes; coincide con whisper del audio final."
+        },
+        {
+          "id": "c35",
+          "verdict": "pass",
+          "present_in_candidate": true,
+          "observation": "Quemado en final.mp4 visto en cuadros (qa/revisor-cuadros): «y esperen lo mejor.», una línea, dentro de márgenes; coincide con whisper del audio final."
+        },
+        {
+          "id": "c36",
+          "verdict": "pass",
+          "present_in_candidate": true,
+          "observation": "Quemado en final.mp4 visto en cuadros (qa/revisor-cuadros): «Era su broma», una línea, dentro de márgenes; coincide con whisper del audio final."
+        },
+        {
+          "id": "c37",
+          "verdict": "pass",
+          "present_in_candidate": true,
+          "observation": "Quemado en final.mp4 visto en cuadros (qa/revisor-cuadros): «del Día de», una línea, dentro de márgenes; coincide con whisper del audio final."
+        },
+        {
+          "id": "c38",
+          "verdict": "pass",
+          "present_in_candidate": true,
+          "observation": "Quemado en final.mp4 visto en cuadros (qa/revisor-cuadros): «los Inocentes,», una línea, dentro de márgenes; coincide con whisper del audio final."
+        },
+        {
+          "id": "c39",
+          "verdict": "pass",
+          "present_in_candidate": true,
+          "observation": "Quemado en final.mp4 visto en cuadros (qa/revisor-cuadros): «y se cree que», una línea, dentro de márgenes; coincide con whisper del audio final."
+        },
+        {
+          "id": "c40",
+          "verdict": "pass",
+          "present_in_candidate": true,
+          "observation": "Quemado en final.mp4 visto en cuadros (qa/revisor-cuadros): «fue la primera», una línea, dentro de márgenes; coincide con whisper del audio final."
+        },
+        {
+          "id": "c41",
+          "verdict": "pass",
+          "present_in_candidate": true,
+          "observation": "Quemado en final.mp4 visto en cuadros (qa/revisor-cuadros): «en la historia», una línea, dentro de márgenes; coincide con whisper del audio final."
+        },
+        {
+          "id": "c42",
+          "verdict": "pass",
+          "present_in_candidate": true,
+          "observation": "Quemado en final.mp4 visto en cuadros (qa/revisor-cuadros): «de la tele.», una línea, dentro de márgenes; coincide con whisper del audio final."
+        },
+        {
+          "id": "c43",
+          "verdict": "pass",
+          "present_in_candidate": true,
+          "observation": "Quemado en final.mp4 visto en cuadros (qa/revisor-cuadros): «¿Vos te la», una línea, dentro de márgenes; coincide con whisper del audio final."
+        },
+        {
+          "id": "c44",
+          "verdict": "pass",
+          "present_in_candidate": true,
+          "observation": "Quemado en final.mp4 visto en cuadros (qa/revisor-cuadros): «habrías creído?», una línea, dentro de márgenes; coincide con whisper del audio final."
+        }
+      ],
+      "all_planned_items_checked": true,
+      "rendered_in_candidate": true,
+      "encoded_review": {
+        "verdict": "pass",
+        "observation": "44/44 subtítulos quemados y legibles en cuadros del MP4 codificado; concatenados = narracion.txt = transcripción whisper small del audio final; una línea, ≤65% de ancho, centrados, sin tapar caras."
+      },
+      "user_override": null
+    },
+    "sfx": {
+      "verdict": "not_checked",
+      "plan": {
+        "file": "/home/user/Fabrica-de-shorts/runs/2026-12-28/v1-B7/qa/completeness/sfx-plan.json",
+        "sha256": "2033266e85a4e1ec8ba7bc19b71febce7081435942ee52a167ee8450cea5b32a"
+      },
+      "items": [],
+      "all_planned_items_checked": false,
+      "rendered_in_candidate": false,
+      "encoded_review": {
+        "verdict": "not_checked",
+        "observation": "68 efectos planificados con fuente y licencia ligadas; stem sfx.wav con energía (media −36,6 dB, pico −8 dB). No se escuchó el MP4: presencia/sincronía/causalidad de cada efecto sin verificar."
+      },
+      "user_override": null
+    },
+    "music": {
+      "verdict": "user_waived",
+      "plan": {
+        "file": "",
+        "sha256": ""
+      },
+      "items": [],
+      "all_planned_items_checked": false,
+      "rendered_in_candidate": false,
+      "encoded_review": {
+        "verdict": "not_checked",
+        "observation": "Stem musica.wav en −91 dB: no hay música, como pidió el usuario."
+      },
+      "user_override": {
+        "kind": "explicit_user_instruction",
+        "instruction": "no le agregues musica, despues la pongo yo por separado",
+        "evidence": {
+          "file": "/home/user/Fabrica-de-shorts/docs/evidencia/usuario-sin-musica.md",
+          "sha256": "6d89135333294aa97e21c9dfb1ba2c2e541a5c072036ac53d276c6eeb9bea3a6"
+        }
+      },
+      "intentional_silence": []
+    }
+  },
+  "style_specific_acceptance": {
+    "verdict": "not_checked",
+    "style": "B7",
+    "ratio": "9:16",
+    "output_sha256": "4a8bc5e2ab2bb74a193b3a4411d1236470e53de9c0105d6a2633b9b0da53bb54",
+    "evidence": {
+      "file": "",
+      "sha256": ""
+    }
+  },
+  "unresolved_issues": [
+    "Falta reproducción completa a 1x con imagen (humano).",
+    "Falta escucha completa del audio codificado: voz, efectos y final (humano).",
+    "SFX: presencia/sincronía de los efectos no verificada por escucha.",
+    "b7-review check sigue en exit 1 (full_playback/full_listening y 4 chequeos creativos pendientes)."
+  ],
+  "note": "All fields start unchecked. Populate only after actual playback/listening. This gate never substitutes for style-specific visual/motion/text/audio, rights or user-approval gates."
+}

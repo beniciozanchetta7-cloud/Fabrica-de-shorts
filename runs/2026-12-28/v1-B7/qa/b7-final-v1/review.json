@@ -1,0 +1,1077 @@
+{
+  "schema": 1,
+  "style": "B7",
+  "evidence_sha256": "c7a770fe3943236221d0b6226b7a62a000b74236a04f82f2a4d509cf682f306b",
+  "reviewer": {
+    "id": "revisor-independiente-fabrica (subagente Claude Opus 5.5, sesión distinta del director/render)",
+    "method": "Cuadros extraídos con ffmpeg del final.mp4 codificado cada 0,5 s (hojas en qa/revisor-cuadros/sheet_01..09.png) más cuadros sueltos a resolución completa en momentos dudosos (19.3–20.4 s, 38.3–40.4 s, cada cuadro 38.4–39.4 s); comparación con assets/b7/approved-portrait (fast-forward-portrait-v3-10s.mp4, 1 cuadro/s); transcripción whisper small del audio codificado (qa/revisor-cuadros/whisper-small-final.json) contra narracion.txt y el ledger de subtítulos; ebur128, silencedetect y volumedetect sobre el audio final y los stems; verificación de datos contra Wikipedia y hoaxes.org; revisión de licencias en sfx/biblioteca.",
+    "independent": true,
+    "limitations": "Este agente no puede reproducir el video a 1x ni escuchar el audio: ve cuadros fijos y lee mediciones/transcripción. Por eso full_playback, full_listening, principal_motion, geometry_contact, sound_mix_rights y ending quedan pending: falta que un humano mire y escuche la película completa a 1x (en el portal). Loudness y whisper no reemplazan la escucha."
+  },
+  "full_playback": {
+    "status": "pending",
+    "observations": [
+      {
+        "time": 0.0,
+        "detail": "NO realizado: el agente no puede reproducir a 1x. Solo cuadros cada 0,5 s de 0 a 50,67 s.",
+        "evidence_ids": [
+          "final-video"
+        ]
+      }
+    ],
+    "speed": 1,
+    "ranges": []
+  },
+  "full_listening": {
+    "status": "pending",
+    "observations": [
+      {
+        "time": 0.0,
+        "detail": "NO realizado: el agente no puede escuchar. Solo mediciones y whisper.",
+        "evidence_ids": [
+          "final-video"
+        ]
+      }
+    ],
+    "speed": 1,
+    "ranges": []
+  },
+  "checks": {
+    "reference_match": {
+      "status": "pass",
+      "observations": [
+        {
+          "time": 2.94,
+          "detail": "Living con tele de consola, ventana con cortinas rojas; Arthur (C blanco, gorra tweed, chaleco verde) con grilla nítida 6x igual al V3 aprobado; cartel 1957 baja colgado y la cámara entra a la pantalla (sheet_01). Evidencia: qa/revisor-cuadros/.",
+          "evidence_ids": [
+            "hook"
+          ]
+        },
+        {
+          "time": 8.0,
+          "detail": "Locutor con bandera británica en la tele, Arthur arranca hojas del almanaque MAR 30 → MAR 31 → ABR 1 (sheet_02); paleta y proporciones coherentes. Evidencia: qa/revisor-cuadros/.",
+          "evidence_ids": [
+            "news"
+          ]
+        },
+        {
+          "time": 11.95,
+          "detail": "Dentro del marco de TV en B/N: cosechador de sombrero de paja y cosechadora con canasta junto al árbol de fideos, montañas y casita (sheet_02/03). Evidencia: qa/revisor-cuadros/.",
+          "evidence_ids": [
+            "harvest"
+          ]
+        },
+        {
+          "time": 17.42,
+          "detail": "Locutor camina al pizarrón y dibuja con puntero sol, nieve, gorgojo tachado y GORGOJO; en el zoom 19.3–20.3 s el rótulo GORGOJO queda cortado por el borde inferior del marco (gorgojo.png), legible desde 20.4 s. Evidencia: qa/revisor-cuadros/.",
+          "evidence_ids": [
+            "announcer"
+          ]
+        },
+        {
+          "time": 22.88,
+          "detail": "Calle nocturna en píxeles, ventanas que se encienden, cartel 8.000.000 colgado (sheet_04). Evidencia: qa/revisor-cuadros/.",
+          "evidence_ids": [
+            "viewers"
+          ]
+        },
+        {
+          "time": 26.2,
+          "detail": "Plano más cerrado: Arthur sirve té, levanta la lata, aparece ? dorado (sheet_05). La banda de subtítulo tapa piernas (no la cara); los pies asoman debajo de la banda. Evidencia: qa/revisor-cuadros/.",
+          "evidence_ids": [
+            "pasta"
+          ]
+        },
+        {
+          "time": 28.81,
+          "detail": "Teléfono de disco sobre la mesa, Arthur con el tubo en la oreja (sheet_05). Evidencia: qa/revisor-cuadros/.",
+          "evidence_ids": [
+            "dial"
+          ]
+        },
+        {
+          "time": 31.01,
+          "detail": "Central con lamparitas, telefonista con vincha; globo ? → maceta con arbolito (sheet_06). Evidencia: qa/revisor-cuadros/.",
+          "evidence_ids": [
+            "switchboard"
+          ]
+        },
+        {
+          "time": 35.0,
+          "detail": "Arthur planta el fideo en la lata de tomate y lo riega con regadera (sheet_06/07). Evidencia: qa/revisor-cuadros/.",
+          "evidence_ids": [
+            "answer"
+          ]
+        },
+        {
+          "time": 38.59,
+          "detail": "El fideo se dobla; en 38.96–39.28 s el antebrazo que sube a rascar la gorra cruza la cara y la vuelve un patrón confuso de píxeles (~8 cuadros, face12.png/facetile.png). Evidencia: qa/revisor-cuadros/.",
+          "evidence_ids": [
+            "droop"
+          ]
+        },
+        {
+          "time": 41.39,
+          "detail": "Locutor en la tele (plano cerrado), luego plano general, la tele se apaga en punto blanco (sheet_07/08). Evidencia: qa/revisor-cuadros/.",
+          "evidence_ids": [
+            "wink"
+          ]
+        },
+        {
+          "time": 44.39,
+          "detail": "? dorado sobre la tele apagada; Arthur ofrece la palma (sheet_08). Evidencia: qa/revisor-cuadros/.",
+          "evidence_ids": [
+            "question"
+          ]
+        },
+        {
+          "time": 47.97,
+          "detail": "Recuadro tipeado HASTA LA TELE / PUEDE BROMEAR. arriba, con pulso de brillo, fundido a negro (sheet_08/09); mismo tratamiento tipeado del final aprobado. Evidencia: qa/revisor-cuadros/.",
+          "evidence_ids": [
+            "ending"
+          ]
+        }
+      ]
+    },
+    "principal_motion": {
+      "status": "pending",
+      "observations": [
+        {
+          "time": 2.94,
+          "detail": "Pendiente de mirar a 1x. En cuadros cada 0,5 s hay cambio de estado en este beat (Botón → pantalla se enciende con el árbol; 1957 coincide con la voz «En mil novecientos cincuenta y siete».) pero la calidad del movimiento no se puede juzgar sin reproducir.",
+          "evidence_ids": [
+            "hook"
+          ]
+        },
+        {
+          "time": 8.0,
+          "detail": "Pendiente de mirar a 1x. En cuadros cada 0,5 s hay cambio de estado en este beat («un primero de abril» coincide con el almanaque llegando a ABR 1 con círculo rojo.) pero la calidad del movimiento no se puede juzgar sin reproducir.",
+          "evidence_ids": [
+            "news"
+          ]
+        },
+        {
+          "time": 11.95,
+          "detail": "Pendiente de mirar a 1x. En cuadros cada 0,5 s hay cambio de estado en este beat («sacaba fideos de las ramas» coincide con el gesto de descolgar y poner en la canasta.) pero la calidad del movimiento no se puede juzgar sin reproducir.",
+          "evidence_ids": [
+            "harvest"
+          ]
+        },
+        {
+          "time": 17.42,
+          "detail": "Pendiente de mirar a 1x. En cuadros cada 0,5 s hay cambio de estado en este beat («tras un invierno suave… gorgojo… desaparecido» coincide con sol, nieve que se derrite y gorgojo tachado.) pero la calidad del movimiento no se puede juzgar sin reproducir.",
+          "evidence_ids": [
+            "announcer"
+          ]
+        },
+        {
+          "time": 22.88,
+          "detail": "Pendiente de mirar a 1x. En cuadros cada 0,5 s hay cambio de estado en este beat («ocho millones» coincide con el cartel 8.000.000 y las ventanas encendidas.) pero la calidad del movimiento no se puede juzgar sin reproducir.",
+          "evidence_ids": [
+            "viewers"
+          ]
+        },
+        {
+          "time": 26.2,
+          "detail": "Pendiente de mirar a 1x. En cuadros cada 0,5 s hay cambio de estado en este beat («la pasta no era comida de todos los días» → lata mirada con ? (rareza).) pero la calidad del movimiento no se puede juzgar sin reproducir.",
+          "evidence_ids": [
+            "pasta"
+          ]
+        },
+        {
+          "time": 28.81,
+          "detail": "Pendiente de mirar a 1x. En cuadros cada 0,5 s hay cambio de estado en este beat («cientos llamaron» → Arthur marca.) pero la calidad del movimiento no se puede juzgar sin reproducir.",
+          "evidence_ids": [
+            "dial"
+          ]
+        },
+        {
+          "time": 31.01,
+          "detail": "Pendiente de mirar a 1x. En cuadros cada 0,5 s hay cambio de estado en este beat (Central llena de luces; globo con la plantita = «su propia planta».) pero la calidad del movimiento no se puede juzgar sin reproducir.",
+          "evidence_ids": [
+            "switchboard"
+          ]
+        },
+        {
+          "time": 35.0,
+          "detail": "Pendiente de mirar a 1x. En cuadros cada 0,5 s hay cambio de estado en este beat («pongan un espagueti en una lata de salsa de tomate y esperen lo mejor» → plantar, regar, cruzarse de brazos.) pero la calidad del movimiento no se puede juzgar sin reproducir.",
+          "evidence_ids": [
+            "answer"
+          ]
+        },
+        {
+          "time": 38.59,
+          "detail": "Pendiente de mirar a 1x. En cuadros cada 0,5 s hay cambio de estado en este beat (El fideo no crece y se cae: remate visual de la broma.) pero la calidad del movimiento no se puede juzgar sin reproducir.",
+          "evidence_ids": [
+            "droop"
+          ]
+        },
+        {
+          "time": 41.39,
+          "detail": "Pendiente de mirar a 1x. En cuadros cada 0,5 s hay cambio de estado en este beat («broma… primera en la historia de la tele» → guiño y tele que se apaga.) pero la calidad del movimiento no se puede juzgar sin reproducir.",
+          "evidence_ids": [
+            "wink"
+          ]
+        },
+        {
+          "time": 44.39,
+          "detail": "Pendiente de mirar a 1x. En cuadros cada 0,5 s hay cambio de estado en este beat («¿Vos te la habrías creído?» → ? sobre la tele y palma al espectador.) pero la calidad del movimiento no se puede juzgar sin reproducir.",
+          "evidence_ids": [
+            "question"
+          ]
+        },
+        {
+          "time": 47.97,
+          "detail": "Pendiente de mirar a 1x. En cuadros cada 0,5 s hay cambio de estado en este beat (Reflexión después de la última frase, sin acción pendiente.) pero la calidad del movimiento no se puede juzgar sin reproducir.",
+          "evidence_ids": [
+            "ending"
+          ]
+        }
+      ]
+    },
+    "geometry_contact": {
+      "status": "pending",
+      "observations": [
+        {
+          "time": 2.94,
+          "detail": "Pendiente de mirar a 1x. Cuadros fijos: Living con tele de consola, ventana con cortinas rojas; Arthur (C blanco, gorra tweed, chaleco verde) con grilla nítida 6x igual al V3 aprobado; cartel 1957 baja colgado y la cámara entra a la pantalla (sheet_01).",
+          "evidence_ids": [
+            "hook"
+          ]
+        },
+        {
+          "time": 8.0,
+          "detail": "Pendiente de mirar a 1x. Cuadros fijos: Locutor con bandera británica en la tele, Arthur arranca hojas del almanaque MAR 30 → MAR 31 → ABR 1 (sheet_02); paleta y proporciones coherentes.",
+          "evidence_ids": [
+            "news"
+          ]
+        },
+        {
+          "time": 11.95,
+          "detail": "Pendiente de mirar a 1x. Cuadros fijos: Dentro del marco de TV en B/N: cosechador de sombrero de paja y cosechadora con canasta junto al árbol de fideos, montañas y casita (sheet_02/03).",
+          "evidence_ids": [
+            "harvest"
+          ]
+        },
+        {
+          "time": 17.42,
+          "detail": "Pendiente de mirar a 1x. Cuadros fijos: Locutor camina al pizarrón y dibuja con puntero sol, nieve, gorgojo tachado y GORGOJO; en el zoom 19.3–20.3 s el rótulo GORGOJO queda cortado por el borde inferior del marco (gorgojo.png), legible desde 20.4 s.",
+          "evidence_ids": [
+            "announcer"
+          ]
+        },
+        {
+          "time": 22.88,
+          "detail": "Pendiente de mirar a 1x. Cuadros fijos: Calle nocturna en píxeles, ventanas que se encienden, cartel 8.000.000 colgado (sheet_04).",
+          "evidence_ids": [
+            "viewers"
+          ]
+        },
+        {
+          "time": 26.2,
+          "detail": "Pendiente de mirar a 1x. Cuadros fijos: Plano más cerrado: Arthur sirve té, levanta la lata, aparece ? dorado (sheet_05). La banda de subtítulo tapa piernas (no la cara); los pies asoman debajo de la banda.",
+          "evidence_ids": [
+            "pasta"
+          ]
+        },
+        {
+          "time": 28.81,
+          "detail": "Pendiente de mirar a 1x. Cuadros fijos: Teléfono de disco sobre la mesa, Arthur con el tubo en la oreja (sheet_05).",
+          "evidence_ids": [
+            "dial"
+          ]
+        },
+        {
+          "time": 31.01,
+          "detail": "Pendiente de mirar a 1x. Cuadros fijos: Central con lamparitas, telefonista con vincha; globo ? → maceta con arbolito (sheet_06).",
+          "evidence_ids": [
+            "switchboard"
+          ]
+        },
+        {
+          "time": 35.0,
+          "detail": "Pendiente de mirar a 1x. Cuadros fijos: Arthur planta el fideo en la lata de tomate y lo riega con regadera (sheet_06/07).",
+          "evidence_ids": [
+            "answer"
+          ]
+        },
+        {
+          "time": 38.59,
+          "detail": "Pendiente de mirar a 1x. Cuadros fijos: El fideo se dobla; en 38.96–39.28 s el antebrazo que sube a rascar la gorra cruza la cara y la vuelve un patrón confuso de píxeles (~8 cuadros, face12.png/facetile.png).",
+          "evidence_ids": [
+            "droop"
+          ]
+        },
+        {
+          "time": 41.39,
+          "detail": "Pendiente de mirar a 1x. Cuadros fijos: Locutor en la tele (plano cerrado), luego plano general, la tele se apaga en punto blanco (sheet_07/08).",
+          "evidence_ids": [
+            "wink"
+          ]
+        },
+        {
+          "time": 44.39,
+          "detail": "Pendiente de mirar a 1x. Cuadros fijos: ? dorado sobre la tele apagada; Arthur ofrece la palma (sheet_08).",
+          "evidence_ids": [
+            "question"
+          ]
+        },
+        {
+          "time": 47.97,
+          "detail": "Pendiente de mirar a 1x. Cuadros fijos: Recuadro tipeado HASTA LA TELE / PUEDE BROMEAR. arriba, con pulso de brillo, fundido a negro (sheet_08/09); mismo tratamiento tipeado del final aprobado.",
+          "evidence_ids": [
+            "ending"
+          ]
+        }
+      ]
+    },
+    "continuity_story": {
+      "status": "pass",
+      "observations": [
+        {
+          "time": 2.94,
+          "detail": "Botón → pantalla se enciende con el árbol; 1957 coincide con la voz «En mil novecientos cincuenta y siete».",
+          "evidence_ids": [
+            "hook"
+          ]
+        },
+        {
+          "time": 8.0,
+          "detail": "«un primero de abril» coincide con el almanaque llegando a ABR 1 con círculo rojo.",
+          "evidence_ids": [
+            "news"
+          ]
+        },
+        {
+          "time": 11.95,
+          "detail": "«sacaba fideos de las ramas» coincide con el gesto de descolgar y poner en la canasta.",
+          "evidence_ids": [
+            "harvest"
+          ]
+        },
+        {
+          "time": 17.42,
+          "detail": "«tras un invierno suave… gorgojo… desaparecido» coincide con sol, nieve que se derrite y gorgojo tachado.",
+          "evidence_ids": [
+            "announcer"
+          ]
+        },
+        {
+          "time": 22.88,
+          "detail": "«ocho millones» coincide con el cartel 8.000.000 y las ventanas encendidas.",
+          "evidence_ids": [
+            "viewers"
+          ]
+        },
+        {
+          "time": 26.2,
+          "detail": "«la pasta no era comida de todos los días» → lata mirada con ? (rareza).",
+          "evidence_ids": [
+            "pasta"
+          ]
+        },
+        {
+          "time": 28.81,
+          "detail": "«cientos llamaron» → Arthur marca.",
+          "evidence_ids": [
+            "dial"
+          ]
+        },
+        {
+          "time": 31.01,
+          "detail": "Central llena de luces; globo con la plantita = «su propia planta».",
+          "evidence_ids": [
+            "switchboard"
+          ]
+        },
+        {
+          "time": 35.0,
+          "detail": "«pongan un espagueti en una lata de salsa de tomate y esperen lo mejor» → plantar, regar, cruzarse de brazos.",
+          "evidence_ids": [
+            "answer"
+          ]
+        },
+        {
+          "time": 38.59,
+          "detail": "El fideo no crece y se cae: remate visual de la broma.",
+          "evidence_ids": [
+            "droop"
+          ]
+        },
+        {
+          "time": 41.39,
+          "detail": "«broma… primera en la historia de la tele» → guiño y tele que se apaga.",
+          "evidence_ids": [
+            "wink"
+          ]
+        },
+        {
+          "time": 44.39,
+          "detail": "«¿Vos te la habrías creído?» → ? sobre la tele y palma al espectador.",
+          "evidence_ids": [
+            "question"
+          ]
+        },
+        {
+          "time": 47.97,
+          "detail": "Reflexión después de la última frase, sin acción pendiente.",
+          "evidence_ids": [
+            "ending"
+          ]
+        }
+      ]
+    },
+    "captions_semantics_sync": {
+      "status": "pass",
+      "observations": [
+        {
+          "time": 0.0,
+          "detail": "«En mil novecientos» 0.0–1.34 s: texto idéntico a la narración y a la transcripción whisper del audio final (alineación ≤0,35 s; 'Así que cientos' 0,18 s antes del inicio real tras la pausa 27,63–27,94 s, 'y se cree que' ~0,3 s antes); una línea, ancho 600 px ≤ 702 (65%), márgenes 240/240 px ≥ 189, banda y=1320–1458; legible en las hojas a 270 px de ancho; no tapa caras.",
+          "evidence_ids": [
+            "c01"
+          ]
+        },
+        {
+          "time": 1.34,
+          "detail": "«cincuenta y siete,» 1.34–2.32 s: texto idéntico a la narración y a la transcripción whisper del audio final (alineación ≤0,35 s; 'Así que cientos' 0,18 s antes del inicio real tras la pausa 27,63–27,94 s, 'y se cree que' ~0,3 s antes); una línea, ancho 582 px ≤ 702 (65%), márgenes 246/252 px ≥ 189, banda y=1320–1458; legible en las hojas a 270 px de ancho; no tapa caras.",
+          "evidence_ids": [
+            "c02"
+          ]
+        },
+        {
+          "time": 2.32,
+          "detail": "«la tele mostró» 2.32–3.46 s: texto idéntico a la narración y a la transcripción whisper del audio final (alineación ≤0,35 s; 'Así que cientos' 0,18 s antes del inicio real tras la pausa 27,63–27,94 s, 'y se cree que' ~0,3 s antes); una línea, ancho 480 px ≤ 702 (65%), márgenes 300/300 px ≥ 189, banda y=1320–1458; legible en las hojas a 270 px de ancho; no tapa caras.",
+          "evidence_ids": [
+            "c03"
+          ]
+        },
+        {
+          "time": 3.46,
+          "detail": "«espaguetis creciendo» 3.46–4.88 s: texto idéntico a la narración y a la transcripción whisper del audio final (alineación ≤0,35 s; 'Así que cientos' 0,18 s antes del inicio real tras la pausa 27,63–27,94 s, 'y se cree que' ~0,3 s antes); una línea, ancho 684 px ≤ 702 (65%), márgenes 198/198 px ≥ 189, banda y=1320–1458; legible en las hojas a 270 px de ancho; no tapa caras.",
+          "evidence_ids": [
+            "c04"
+          ]
+        },
+        {
+          "time": 4.88,
+          "detail": "«en los árboles.» 4.88–5.96 s: texto idéntico a la narración y a la transcripción whisper del audio final (alineación ≤0,35 s; 'Así que cientos' 0,18 s antes del inicio real tras la pausa 27,63–27,94 s, 'y se cree que' ~0,3 s antes); una línea, ancho 492 px ≤ 702 (65%), márgenes 294/294 px ≥ 189, banda y=1320–1458; legible en las hojas a 270 px de ancho; no tapa caras.",
+          "evidence_ids": [
+            "c05"
+          ]
+        },
+        {
+          "time": 5.96,
+          "detail": "«Lo pasó un noticiero» 5.96–7.34 s: texto idéntico a la narración y a la transcripción whisper del audio final (alineación ≤0,35 s; 'Así que cientos' 0,18 s antes del inicio real tras la pausa 27,63–27,94 s, 'y se cree que' ~0,3 s antes); una línea, ancho 660 px ≤ 702 (65%), márgenes 210/210 px ≥ 189, banda y=1320–1458; legible en las hojas a 270 px de ancho; no tapa caras.",
+          "evidence_ids": [
+            "c06"
+          ]
+        },
+        {
+          "time": 7.34,
+          "detail": "«británico serio,» 7.34–8.42 s: texto idéntico a la narración y a la transcripción whisper del audio final (alineación ≤0,35 s; 'Así que cientos' 0,18 s antes del inicio real tras la pausa 27,63–27,94 s, 'y se cree que' ~0,3 s antes); una línea, ancho 510 px ≤ 702 (65%), márgenes 282/288 px ≥ 189, banda y=1320–1458; legible en las hojas a 270 px de ancho; no tapa caras.",
+          "evidence_ids": [
+            "c07"
+          ]
+        },
+        {
+          "time": 8.42,
+          "detail": "«un primero de abril.» 8.42–10.2 s: texto idéntico a la narración y a la transcripción whisper del audio final (alineación ≤0,35 s; 'Así que cientos' 0,18 s antes del inicio real tras la pausa 27,63–27,94 s, 'y se cree que' ~0,3 s antes); una línea, ancho 636 px ≤ 702 (65%), márgenes 222/222 px ≥ 189, banda y=1320–1458; legible en las hojas a 270 px de ancho; no tapa caras.",
+          "evidence_ids": [
+            "c08"
+          ]
+        },
+        {
+          "time": 10.2,
+          "detail": "«Una familia en Suiza» 10.2–11.52 s: texto idéntico a la narración y a la transcripción whisper del audio final (alineación ≤0,35 s; 'Así que cientos' 0,18 s antes del inicio real tras la pausa 27,63–27,94 s, 'y se cree que' ~0,3 s antes); una línea, ancho 648 px ≤ 702 (65%), márgenes 216/216 px ≥ 189, banda y=1320–1458; legible en las hojas a 270 px de ancho; no tapa caras.",
+          "evidence_ids": [
+            "c09"
+          ]
+        },
+        {
+          "time": 11.52,
+          "detail": "«sacaba fideos» 11.52–12.7 s: texto idéntico a la narración y a la transcripción whisper del audio final (alineación ≤0,35 s; 'Así que cientos' 0,18 s antes del inicio real tras la pausa 27,63–27,94 s, 'y se cree que' ~0,3 s antes); una línea, ancho 444 px ≤ 702 (65%), márgenes 318/318 px ≥ 189, banda y=1320–1458; legible en las hojas a 270 px de ancho; no tapa caras.",
+          "evidence_ids": [
+            "c10"
+          ]
+        },
+        {
+          "time": 12.7,
+          "detail": "«de las ramas.» 12.7–13.86 s: texto idéntico a la narración y a la transcripción whisper del audio final (alineación ≤0,35 s; 'Así que cientos' 0,18 s antes del inicio real tras la pausa 27,63–27,94 s, 'y se cree que' ~0,3 s antes); una línea, ancho 420 px ≤ 702 (65%), márgenes 330/330 px ≥ 189, banda y=1320–1458; legible en las hojas a 270 px de ancho; no tapa caras.",
+          "evidence_ids": [
+            "c11"
+          ]
+        },
+        {
+          "time": 13.86,
+          "detail": "«Un locutor respetado» 13.86–15.2 s: texto idéntico a la narración y a la transcripción whisper del audio final (alineación ≤0,35 s; 'Así que cientos' 0,18 s antes del inicio real tras la pausa 27,63–27,94 s, 'y se cree que' ~0,3 s antes); una línea, ancho 696 px ≤ 702 (65%), márgenes 192/192 px ≥ 189, banda y=1320–1458; legible en las hojas a 270 px de ancho; no tapa caras.",
+          "evidence_ids": [
+            "c12"
+          ]
+        },
+        {
+          "time": 15.2,
+          "detail": "«contaba que,» 15.2–15.98 s: texto idéntico a la narración y a la transcripción whisper del audio final (alineación ≤0,35 s; 'Así que cientos' 0,18 s antes del inicio real tras la pausa 27,63–27,94 s, 'y se cree que' ~0,3 s antes); una línea, ancho 402 px ≤ 702 (65%), márgenes 336/342 px ≥ 189, banda y=1320–1458; legible en las hojas a 270 px de ancho; no tapa caras.",
+          "evidence_ids": [
+            "c13"
+          ]
+        },
+        {
+          "time": 15.98,
+          "detail": "«tras un invierno» 15.98–16.8 s: texto idéntico a la narración y a la transcripción whisper del audio final (alineación ≤0,35 s; 'Así que cientos' 0,18 s antes del inicio real tras la pausa 27,63–27,94 s, 'y se cree que' ~0,3 s antes); una línea, ancho 528 px ≤ 702 (65%), márgenes 276/276 px ≥ 189, banda y=1320–1458; legible en las hojas a 270 px de ancho; no tapa caras.",
+          "evidence_ids": [
+            "c14"
+          ]
+        },
+        {
+          "time": 16.8,
+          "detail": "«suave,» 16.8–17.52 s: texto idéntico a la narración y a la transcripción whisper del audio final (alineación ≤0,35 s; 'Así que cientos' 0,18 s antes del inicio real tras la pausa 27,63–27,94 s, 'y se cree que' ~0,3 s antes); una línea, ancho 198 px ≤ 702 (65%), márgenes 438/444 px ≥ 189, banda y=1320–1458; legible en las hojas a 270 px de ancho; no tapa caras.",
+          "evidence_ids": [
+            "c15"
+          ]
+        },
+        {
+          "time": 17.52,
+          "detail": "«casi había» 17.52–18.26 s: texto idéntico a la narración y a la transcripción whisper del audio final (alineación ≤0,35 s; 'Así que cientos' 0,18 s antes del inicio real tras la pausa 27,63–27,94 s, 'y se cree que' ~0,3 s antes); una línea, ancho 324 px ≤ 702 (65%), márgenes 378/378 px ≥ 189, banda y=1320–1458; legible en las hojas a 270 px de ancho; no tapa caras.",
+          "evidence_ids": [
+            "c16"
+          ]
+        },
+        {
+          "time": 18.26,
+          "detail": "«desaparecido» 18.26–19.0 s: texto idéntico a la narración y a la transcripción whisper del audio final (alineación ≤0,35 s; 'Así que cientos' 0,18 s antes del inicio real tras la pausa 27,63–27,94 s, 'y se cree que' ~0,3 s antes); una línea, ancho 420 px ≤ 702 (65%), márgenes 330/330 px ≥ 189, banda y=1320–1458; legible en las hojas a 270 px de ancho; no tapa caras.",
+          "evidence_ids": [
+            "c17"
+          ]
+        },
+        {
+          "time": 19.0,
+          "detail": "«el gorgojo» 19.0–19.92 s: texto idéntico a la narración y a la transcripción whisper del audio final (alineación ≤0,35 s; 'Así que cientos' 0,18 s antes del inicio real tras la pausa 27,63–27,94 s, 'y se cree que' ~0,3 s antes); una línea, ancho 348 px ≤ 702 (65%), márgenes 366/366 px ≥ 189, banda y=1320–1458; legible en las hojas a 270 px de ancho; no tapa caras.",
+          "evidence_ids": [
+            "c18"
+          ]
+        },
+        {
+          "time": 19.92,
+          "detail": "«del espagueti.» 19.92–21.14 s: texto idéntico a la narración y a la transcripción whisper del audio final (alineación ≤0,35 s; 'Así que cientos' 0,18 s antes del inicio real tras la pausa 27,63–27,94 s, 'y se cree que' ~0,3 s antes); una línea, ancho 456 px ≤ 702 (65%), márgenes 312/312 px ≥ 189, banda y=1320–1458; legible en las hojas a 270 px de ancho; no tapa caras.",
+          "evidence_ids": [
+            "c19"
+          ]
+        },
+        {
+          "time": 21.14,
+          "detail": "«Se calcula que» 21.14–22.14 s: texto idéntico a la narración y a la transcripción whisper del audio final (alineación ≤0,35 s; 'Así que cientos' 0,18 s antes del inicio real tras la pausa 27,63–27,94 s, 'y se cree que' ~0,3 s antes); una línea, ancho 480 px ≤ 702 (65%), márgenes 300/300 px ≥ 189, banda y=1320–1458; legible en las hojas a 270 px de ancho; no tapa caras.",
+          "evidence_ids": [
+            "c20"
+          ]
+        },
+        {
+          "time": 22.14,
+          "detail": "«lo vieron unos» 22.14–22.76 s: texto idéntico a la narración y a la transcripción whisper del audio final (alineación ≤0,35 s; 'Así que cientos' 0,18 s antes del inicio real tras la pausa 27,63–27,94 s, 'y se cree que' ~0,3 s antes); una línea, ancho 468 px ≤ 702 (65%), márgenes 306/306 px ≥ 189, banda y=1320–1458; legible en las hojas a 270 px de ancho; no tapa caras.",
+          "evidence_ids": [
+            "c21"
+          ]
+        },
+        {
+          "time": 22.76,
+          "detail": "«ocho millones» 22.76–23.7 s: texto idéntico a la narración y a la transcripción whisper del audio final (alineación ≤0,35 s; 'Así que cientos' 0,18 s antes del inicio real tras la pausa 27,63–27,94 s, 'y se cree que' ~0,3 s antes); una línea, ancho 444 px ≤ 702 (65%), márgenes 318/318 px ≥ 189, banda y=1320–1458; legible en las hojas a 270 px de ancho; no tapa caras.",
+          "evidence_ids": [
+            "c22"
+          ]
+        },
+        {
+          "time": 23.7,
+          "detail": "«de personas.» 23.7–24.76 s: texto idéntico a la narración y a la transcripción whisper del audio final (alineación ≤0,35 s; 'Así que cientos' 0,18 s antes del inicio real tras la pausa 27,63–27,94 s, 'y se cree que' ~0,3 s antes); una línea, ancho 396 px ≤ 702 (65%), márgenes 342/342 px ≥ 189, banda y=1320–1458; legible en las hojas a 270 px de ancho; no tapa caras.",
+          "evidence_ids": [
+            "c23"
+          ]
+        },
+        {
+          "time": 24.76,
+          "detail": "«Y allá la pasta» 24.76–25.9 s: texto idéntico a la narración y a la transcripción whisper del audio final (alineación ≤0,35 s; 'Así que cientos' 0,18 s antes del inicio real tras la pausa 27,63–27,94 s, 'y se cree que' ~0,3 s antes); una línea, ancho 504 px ≤ 702 (65%), márgenes 288/288 px ≥ 189, banda y=1320–1458; legible en las hojas a 270 px de ancho; no tapa caras.",
+          "evidence_ids": [
+            "c24"
+          ]
+        },
+        {
+          "time": 25.9,
+          "detail": "«no era comida» 25.9–26.54 s: texto idéntico a la narración y a la transcripción whisper del audio final (alineación ≤0,35 s; 'Así que cientos' 0,18 s antes del inicio real tras la pausa 27,63–27,94 s, 'y se cree que' ~0,3 s antes); una línea, ancho 432 px ≤ 702 (65%), márgenes 324/324 px ≥ 189, banda y=1320–1458; legible en las hojas a 270 px de ancho; no tapa caras.",
+          "evidence_ids": [
+            "c25"
+          ]
+        },
+        {
+          "time": 26.54,
+          "detail": "«de todos los días.» 26.54–27.76 s: texto idéntico a la narración y a la transcripción whisper del audio final (alineación ≤0,35 s; 'Así que cientos' 0,18 s antes del inicio real tras la pausa 27,63–27,94 s, 'y se cree que' ~0,3 s antes); una línea, ancho 576 px ≤ 702 (65%), márgenes 252/252 px ≥ 189, banda y=1320–1458; legible en las hojas a 270 px de ancho; no tapa caras.",
+          "evidence_ids": [
+            "c26"
+          ]
+        },
+        {
+          "time": 27.76,
+          "detail": "«Así que cientos» 27.76–28.78 s: texto idéntico a la narración y a la transcripción whisper del audio final (alineación ≤0,35 s; 'Así que cientos' 0,18 s antes del inicio real tras la pausa 27,63–27,94 s, 'y se cree que' ~0,3 s antes); una línea, ancho 492 px ≤ 702 (65%), márgenes 294/294 px ≥ 189, banda y=1320–1458; legible en las hojas a 270 px de ancho; no tapa caras.",
+          "evidence_ids": [
+            "c27"
+          ]
+        },
+        {
+          "time": 28.78,
+          "detail": "«llamaron para» 28.78–29.46 s: texto idéntico a la narración y a la transcripción whisper del audio final (alineación ≤0,35 s; 'Así que cientos' 0,18 s antes del inicio real tras la pausa 27,63–27,94 s, 'y se cree que' ~0,3 s antes); una línea, ancho 456 px ≤ 702 (65%), márgenes 312/312 px ≥ 189, banda y=1320–1458; legible en las hojas a 270 px de ancho; no tapa caras.",
+          "evidence_ids": [
+            "c28"
+          ]
+        },
+        {
+          "time": 29.46,
+          "detail": "«preguntar cómo tener» 29.46–30.86 s: texto idéntico a la narración y a la transcripción whisper del audio final (alineación ≤0,35 s; 'Así que cientos' 0,18 s antes del inicio real tras la pausa 27,63–27,94 s, 'y se cree que' ~0,3 s antes); una línea, ancho 696 px ≤ 702 (65%), márgenes 192/192 px ≥ 189, banda y=1320–1458; legible en las hojas a 270 px de ancho; no tapa caras.",
+          "evidence_ids": [
+            "c29"
+          ]
+        },
+        {
+          "time": 30.86,
+          "detail": "«su propia planta.» 30.86–32.18 s: texto idéntico a la narración y a la transcripción whisper del audio final (alineación ≤0,35 s; 'Así que cientos' 0,18 s antes del inicio real tras la pausa 27,63–27,94 s, 'y se cree que' ~0,3 s antes); una línea, ancho 552 px ≤ 702 (65%), márgenes 264/264 px ≥ 189, banda y=1320–1458; legible en las hojas a 270 px de ancho; no tapa caras.",
+          "evidence_ids": [
+            "c30"
+          ]
+        },
+        {
+          "time": 32.18,
+          "detail": "«La respuesta:» 32.18–33.42 s: texto idéntico a la narración y a la transcripción whisper del audio final (alineación ≤0,35 s; 'Así que cientos' 0,18 s antes del inicio real tras la pausa 27,63–27,94 s, 'y se cree que' ~0,3 s antes); una línea, ancho 432 px ≤ 702 (65%), márgenes 324/324 px ≥ 189, banda y=1320–1458; legible en las hojas a 270 px de ancho; no tapa caras.",
+          "evidence_ids": [
+            "c31"
+          ]
+        },
+        {
+          "time": 33.42,
+          "detail": "«pongan un espagueti» 33.42–34.64 s: texto idéntico a la narración y a la transcripción whisper del audio final (alineación ≤0,35 s; 'Así que cientos' 0,18 s antes del inicio real tras la pausa 27,63–27,94 s, 'y se cree que' ~0,3 s antes); una línea, ancho 648 px ≤ 702 (65%), márgenes 216/216 px ≥ 189, banda y=1320–1458; legible en las hojas a 270 px de ancho; no tapa caras.",
+          "evidence_ids": [
+            "c32"
+          ]
+        },
+        {
+          "time": 34.64,
+          "detail": "«en una lata» 34.64–35.2 s: texto idéntico a la narración y a la transcripción whisper del audio final (alineación ≤0,35 s; 'Así que cientos' 0,18 s antes del inicio real tras la pausa 27,63–27,94 s, 'y se cree que' ~0,3 s antes); una línea, ancho 372 px ≤ 702 (65%), márgenes 354/354 px ≥ 189, banda y=1320–1458; legible en las hojas a 270 px de ancho; no tapa caras.",
+          "evidence_ids": [
+            "c33"
+          ]
+        },
+        {
+          "time": 35.2,
+          "detail": "«de salsa de tomate» 35.2–36.18 s: texto idéntico a la narración y a la transcripción whisper del audio final (alineación ≤0,35 s; 'Así que cientos' 0,18 s antes del inicio real tras la pausa 27,63–27,94 s, 'y se cree que' ~0,3 s antes); una línea, ancho 612 px ≤ 702 (65%), márgenes 234/234 px ≥ 189, banda y=1320–1458; legible en las hojas a 270 px de ancho; no tapa caras.",
+          "evidence_ids": [
+            "c34"
+          ]
+        },
+        {
+          "time": 36.18,
+          "detail": "«y esperen lo mejor.» 36.18–38.06 s: texto idéntico a la narración y a la transcripción whisper del audio final (alineación ≤0,35 s; 'Así que cientos' 0,18 s antes del inicio real tras la pausa 27,63–27,94 s, 'y se cree que' ~0,3 s antes); una línea, ancho 624 px ≤ 702 (65%), márgenes 228/228 px ≥ 189, banda y=1320–1458; legible en las hojas a 270 px de ancho; no tapa caras.",
+          "evidence_ids": [
+            "c35"
+          ]
+        },
+        {
+          "time": 38.06,
+          "detail": "«Era su broma» 38.06–38.9 s: texto idéntico a la narración y a la transcripción whisper del audio final (alineación ≤0,35 s; 'Así que cientos' 0,18 s antes del inicio real tras la pausa 27,63–27,94 s, 'y se cree que' ~0,3 s antes); una línea, ancho 408 px ≤ 702 (65%), márgenes 336/336 px ≥ 189, banda y=1320–1458; legible en las hojas a 270 px de ancho; no tapa caras.",
+          "evidence_ids": [
+            "c36"
+          ]
+        },
+        {
+          "time": 38.9,
+          "detail": "«del Día de» 38.9–39.5 s: texto idéntico a la narración y a la transcripción whisper del audio final (alineación ≤0,35 s; 'Así que cientos' 0,18 s antes del inicio real tras la pausa 27,63–27,94 s, 'y se cree que' ~0,3 s antes); una línea, ancho 324 px ≤ 702 (65%), márgenes 378/378 px ≥ 189, banda y=1320–1458; legible en las hojas a 270 px de ancho; no tapa caras.",
+          "evidence_ids": [
+            "c37"
+          ]
+        },
+        {
+          "time": 39.5,
+          "detail": "«los Inocentes,» 39.5–40.2 s: texto idéntico a la narración y a la transcripción whisper del audio final (alineación ≤0,35 s; 'Así que cientos' 0,18 s antes del inicio real tras la pausa 27,63–27,94 s, 'y se cree que' ~0,3 s antes); una línea, ancho 462 px ≤ 702 (65%), márgenes 306/312 px ≥ 189, banda y=1320–1458; legible en las hojas a 270 px de ancho; no tapa caras.",
+          "evidence_ids": [
+            "c38"
+          ]
+        },
+        {
+          "time": 40.2,
+          "detail": "«y se cree que» 40.2–41.22 s: texto idéntico a la narración y a la transcripción whisper del audio final (alineación ≤0,35 s; 'Así que cientos' 0,18 s antes del inicio real tras la pausa 27,63–27,94 s, 'y se cree que' ~0,3 s antes); una línea, ancho 432 px ≤ 702 (65%), márgenes 324/324 px ≥ 189, banda y=1320–1458; legible en las hojas a 270 px de ancho; no tapa caras.",
+          "evidence_ids": [
+            "c39"
+          ]
+        },
+        {
+          "time": 41.22,
+          "detail": "«fue la primera» 41.22–42.04 s: texto idéntico a la narración y a la transcripción whisper del audio final (alineación ≤0,35 s; 'Así que cientos' 0,18 s antes del inicio real tras la pausa 27,63–27,94 s, 'y se cree que' ~0,3 s antes); una línea, ancho 468 px ≤ 702 (65%), márgenes 306/306 px ≥ 189, banda y=1320–1458; legible en las hojas a 270 px de ancho; no tapa caras.",
+          "evidence_ids": [
+            "c40"
+          ]
+        },
+        {
+          "time": 42.04,
+          "detail": "«en la historia» 42.04–42.6 s: texto idéntico a la narración y a la transcripción whisper del audio final (alineación ≤0,35 s; 'Así que cientos' 0,18 s antes del inicio real tras la pausa 27,63–27,94 s, 'y se cree que' ~0,3 s antes); una línea, ancho 456 px ≤ 702 (65%), márgenes 312/312 px ≥ 189, banda y=1320–1458; legible en las hojas a 270 px de ancho; no tapa caras.",
+          "evidence_ids": [
+            "c41"
+          ]
+        },
+        {
+          "time": 42.6,
+          "detail": "«de la tele.» 42.6–43.56 s: texto idéntico a la narración y a la transcripción whisper del audio final (alineación ≤0,35 s; 'Así que cientos' 0,18 s antes del inicio real tras la pausa 27,63–27,94 s, 'y se cree que' ~0,3 s antes); una línea, ancho 348 px ≤ 702 (65%), márgenes 366/366 px ≥ 189, banda y=1320–1458; legible en las hojas a 270 px de ancho; no tapa caras.",
+          "evidence_ids": [
+            "c42"
+          ]
+        },
+        {
+          "time": 43.56,
+          "detail": "«¿Vos te la» 43.56–44.28 s: texto idéntico a la narración y a la transcripción whisper del audio final (alineación ≤0,35 s; 'Así que cientos' 0,18 s antes del inicio real tras la pausa 27,63–27,94 s, 'y se cree que' ~0,3 s antes); una línea, ancho 336 px ≤ 702 (65%), márgenes 372/372 px ≥ 189, banda y=1320–1458; legible en las hojas a 270 px de ancho; no tapa caras.",
+          "evidence_ids": [
+            "c43"
+          ]
+        },
+        {
+          "time": 44.28,
+          "detail": "«habrías creído?» 44.28–45.27 s: texto idéntico a la narración y a la transcripción whisper del audio final (alineación ≤0,35 s; 'Así que cientos' 0,18 s antes del inicio real tras la pausa 27,63–27,94 s, 'y se cree que' ~0,3 s antes); una línea, ancho 504 px ≤ 702 (65%), márgenes 288/288 px ≥ 189, banda y=1320–1458; legible en las hojas a 270 px de ancho; no tapa caras.",
+          "evidence_ids": [
+            "c44"
+          ]
+        }
+      ]
+    },
+    "sound_mix_rights": {
+      "status": "pending",
+      "observations": [
+        {
+          "time": 25.0,
+          "detail": "Sin escucha real. Medido: −14,1 LUFS integrados, true peak −1,7 dBTP, LRA 3,2; stem de música en −91 dB (sin música, pedido del usuario); pausas de voz ≤0,63 s; único silencio largo 47,86–50,67 s en el fundido final; whisper transcribe la narración completa sin errores. Derechos: todos los recursos con licencia documentada (ver audio_rights).",
+          "evidence_ids": [
+            "final-video",
+            "narrator"
+          ]
+        }
+      ]
+    },
+    "ending": {
+      "status": "pending",
+      "observations": [
+        {
+          "time": 47.0,
+          "detail": "Visual: tipeo HASTA LA TELE / PUEDE BROMEAR. desde 45,27 s con pulso y fundido a negro a 50,67 s; Arthur se levanta la gorra. Sonido del tecleo y del fundido sin escuchar.",
+          "evidence_ids": [
+            "ending",
+            "ending-keys"
+          ]
+        }
+      ]
+    }
+  },
+  "audio_rights": [
+    {
+      "id": "narrator",
+      "status": "cleared",
+      "source": "Google Gemini TTS, modelo gemini-3.1-flash-tts-preview, voz Achird, generada para este video con tools/voz.py (audio/narration.wav, sha256 604b1451…)",
+      "license_or_permission": "Salida generada por la cuenta del usuario vía la API de Gemini; los términos de la API de Google asignan el uso de lo generado al usuario",
+      "attribution": "No requerida (crédito informativo: voz Achird de Google Gemini TTS)",
+      "reason": "Voz sintética generada por la fábrica para este video"
+    },
+    {
+      "id": "ending-keys",
+      "status": "cleared",
+      "source": "Tecleo sintetizado determinísticamente por b7_reflective_ending.key_samples (director/lib/b7_reflective_ending.py, helper de la skill)",
+      "license_or_permission": "Self-authored: PCM generado por código del proyecto/skill, sin grabación externa",
+      "attribution": "Not required: self-authored",
+      "reason": "Sonido generado por código"
+    },
+    {
+      "id": "foley-birds-isaiah658-0",
+      "status": "cleared",
+      "source": "birds isaiah658 0 — isaiah658 — https://opengameart.org/content/ambient-bird-sounds (archivo sfx/biblioteca/audio/isaiah-birds/birds-isaiah658_0.ogg, sha256 359e4e3f9da9…)",
+      "license_or_permission": "CC0-1.0 https://creativecommons.org/publicdomain/zero/1.0/; evidencia licenses/CC0-1.0-legalcode.html.txt, evidence/isaiah-birds/acquisition.json en sfx/biblioteca; uso comercial y en plataformas permitido por la licencia",
+      "attribution": "Not required: CC0-1.0 (crédito de cortesía en sfx/biblioteca/CREDITS.md)",
+      "reason": "Efecto de la biblioteca de la skill, exportado con hashes y evidencia de licencia; revisado por el revisor"
+    },
+    {
+      "id": "foley-79671--joedeshon--slide-whistle-down-01",
+      "status": "cleared",
+      "source": "79671 joedeshon slide whistle down 01 — Joe DeShon (joedeshon) — https://opengameart.org/content/slide-whistle-down (archivo sfx/biblioteca/audio/joedeshon-slide-whistle/79671__joedeshon__slide-whistle-down-01.wav, sha256 3e857b2bf164…)",
+      "license_or_permission": "CC-BY-3.0 https://creativecommons.org/licenses/by/3.0/; evidencia licenses/CC-BY-3.0-legalcode.html.txt, evidence/joedeshon-slide-whistle/acquisition.json en sfx/biblioteca; uso comercial y en plataformas permitido por la licencia",
+      "attribution": "Slide whistle down - Joe DeShon (joedeshon) (https://opengameart.org/content/slide-whistle-down), CC-BY-3.0 (https://creativecommons.org/licenses/by/3.0/). Original audio unchanged.",
+      "reason": "Efecto de la biblioteca de la skill, exportado con hashes y evidencia de licencia; revisado por el revisor"
+    },
+    {
+      "id": "foley-footstep-carpet-000",
+      "status": "cleared",
+      "source": "Footstep Carpet 000 — Kenney — https://kenney.nl/assets/impact-sounds (archivo sfx/biblioteca/audio/kenney-impact/footstep_carpet_000.ogg, sha256 b9524658b52a…)",
+      "license_or_permission": "CC0-1.0 https://creativecommons.org/publicdomain/zero/1.0/; evidencia licenses/CC0-1.0-legalcode.html.txt, evidence/kenney-impact/original-license-1.txt, evidence/kenney-impact/acquisition.json en sfx/biblioteca; uso comercial y en plataformas permitido por la licencia",
+      "attribution": "Not required: CC0-1.0 (crédito de cortesía en sfx/biblioteca/CREDITS.md)",
+      "reason": "Efecto de la biblioteca de la skill, exportado con hashes y evidencia de licencia; revisado por el revisor"
+    },
+    {
+      "id": "foley-footstep-carpet-001",
+      "status": "cleared",
+      "source": "Footstep Carpet 001 — Kenney — https://kenney.nl/assets/impact-sounds (archivo sfx/biblioteca/audio/kenney-impact/footstep_carpet_001.ogg, sha256 9af3c3f76705…)",
+      "license_or_permission": "CC0-1.0 https://creativecommons.org/publicdomain/zero/1.0/; evidencia licenses/CC0-1.0-legalcode.html.txt, evidence/kenney-impact/original-license-1.txt, evidence/kenney-impact/acquisition.json en sfx/biblioteca; uso comercial y en plataformas permitido por la licencia",
+      "attribution": "Not required: CC0-1.0 (crédito de cortesía en sfx/biblioteca/CREDITS.md)",
+      "reason": "Efecto de la biblioteca de la skill, exportado con hashes y evidencia de licencia; revisado por el revisor"
+    },
+    {
+      "id": "foley-impactgeneric-light-000",
+      "status": "cleared",
+      "source": "Impact Generic Light 000 — Kenney — https://kenney.nl/assets/impact-sounds (archivo sfx/biblioteca/audio/kenney-impact/impactGeneric_light_000.ogg, sha256 f0e982611e97…)",
+      "license_or_permission": "CC0-1.0 https://creativecommons.org/publicdomain/zero/1.0/; evidencia licenses/CC0-1.0-legalcode.html.txt, evidence/kenney-impact/original-license-1.txt, evidence/kenney-impact/acquisition.json en sfx/biblioteca; uso comercial y en plataformas permitido por la licencia",
+      "attribution": "Not required: CC0-1.0 (crédito de cortesía en sfx/biblioteca/CREDITS.md)",
+      "reason": "Efecto de la biblioteca de la skill, exportado con hashes y evidencia de licencia; revisado por el revisor"
+    },
+    {
+      "id": "foley-impactglass-light-000",
+      "status": "cleared",
+      "source": "Impact Glass Light 000 — Kenney — https://kenney.nl/assets/impact-sounds (archivo sfx/biblioteca/audio/kenney-impact/impactGlass_light_000.ogg, sha256 d750cf88097d…)",
+      "license_or_permission": "CC0-1.0 https://creativecommons.org/publicdomain/zero/1.0/; evidencia licenses/CC0-1.0-legalcode.html.txt, evidence/kenney-impact/original-license-1.txt, evidence/kenney-impact/acquisition.json en sfx/biblioteca; uso comercial y en plataformas permitido por la licencia",
+      "attribution": "Not required: CC0-1.0 (crédito de cortesía en sfx/biblioteca/CREDITS.md)",
+      "reason": "Efecto de la biblioteca de la skill, exportado con hashes y evidencia de licencia; revisado por el revisor"
+    },
+    {
+      "id": "foley-impactsoft-medium-000",
+      "status": "cleared",
+      "source": "Impact Soft Medium 000 — Kenney — https://kenney.nl/assets/impact-sounds (archivo sfx/biblioteca/audio/kenney-impact/impactSoft_medium_000.ogg, sha256 7d3ba0bb5e60…)",
+      "license_or_permission": "CC0-1.0 https://creativecommons.org/publicdomain/zero/1.0/; evidencia licenses/CC0-1.0-legalcode.html.txt, evidence/kenney-impact/original-license-1.txt, evidence/kenney-impact/acquisition.json en sfx/biblioteca; uso comercial y en plataformas permitido por la licencia",
+      "attribution": "Not required: CC0-1.0 (crédito de cortesía en sfx/biblioteca/CREDITS.md)",
+      "reason": "Efecto de la biblioteca de la skill, exportado con hashes y evidencia de licencia; revisado por el revisor"
+    },
+    {
+      "id": "foley-impactsoft-medium-001",
+      "status": "cleared",
+      "source": "Impact Soft Medium 001 — Kenney — https://kenney.nl/assets/impact-sounds (archivo sfx/biblioteca/audio/kenney-impact/impactSoft_medium_001.ogg, sha256 7642a4fd43e5…)",
+      "license_or_permission": "CC0-1.0 https://creativecommons.org/publicdomain/zero/1.0/; evidencia licenses/CC0-1.0-legalcode.html.txt, evidence/kenney-impact/original-license-1.txt, evidence/kenney-impact/acquisition.json en sfx/biblioteca; uso comercial y en plataformas permitido por la licencia",
+      "attribution": "Not required: CC0-1.0 (crédito de cortesía en sfx/biblioteca/CREDITS.md)",
+      "reason": "Efecto de la biblioteca de la skill, exportado con hashes y evidencia de licencia; revisado por el revisor"
+    },
+    {
+      "id": "foley-impacttin-medium-000",
+      "status": "cleared",
+      "source": "Impact Tin Medium 000 — Kenney — https://kenney.nl/assets/impact-sounds (archivo sfx/biblioteca/audio/kenney-impact/impactTin_medium_000.ogg, sha256 f4bbee66ca19…)",
+      "license_or_permission": "CC0-1.0 https://creativecommons.org/publicdomain/zero/1.0/; evidencia licenses/CC0-1.0-legalcode.html.txt, evidence/kenney-impact/original-license-1.txt, evidence/kenney-impact/acquisition.json en sfx/biblioteca; uso comercial y en plataformas permitido por la licencia",
+      "attribution": "Not required: CC0-1.0 (crédito de cortesía en sfx/biblioteca/CREDITS.md)",
+      "reason": "Efecto de la biblioteca de la skill, exportado con hashes y evidencia de licencia; revisado por el revisor"
+    },
+    {
+      "id": "foley-impacttin-medium-001",
+      "status": "cleared",
+      "source": "Impact Tin Medium 001 — Kenney — https://kenney.nl/assets/impact-sounds (archivo sfx/biblioteca/audio/kenney-impact/impactTin_medium_001.ogg, sha256 84253095543c…)",
+      "license_or_permission": "CC0-1.0 https://creativecommons.org/publicdomain/zero/1.0/; evidencia licenses/CC0-1.0-legalcode.html.txt, evidence/kenney-impact/original-license-1.txt, evidence/kenney-impact/acquisition.json en sfx/biblioteca; uso comercial y en plataformas permitido por la licencia",
+      "attribution": "Not required: CC0-1.0 (crédito de cortesía en sfx/biblioteca/CREDITS.md)",
+      "reason": "Efecto de la biblioteca de la skill, exportado con hashes y evidencia de licencia; revisado por el revisor"
+    },
+    {
+      "id": "foley-impacttin-medium-002",
+      "status": "cleared",
+      "source": "Impact Tin Medium 002 — Kenney — https://kenney.nl/assets/impact-sounds (archivo sfx/biblioteca/audio/kenney-impact/impactTin_medium_002.ogg, sha256 c1d2c4f9910d…)",
+      "license_or_permission": "CC0-1.0 https://creativecommons.org/publicdomain/zero/1.0/; evidencia licenses/CC0-1.0-legalcode.html.txt, evidence/kenney-impact/original-license-1.txt, evidence/kenney-impact/acquisition.json en sfx/biblioteca; uso comercial y en plataformas permitido por la licencia",
+      "attribution": "Not required: CC0-1.0 (crédito de cortesía en sfx/biblioteca/CREDITS.md)",
+      "reason": "Efecto de la biblioteca de la skill, exportado con hashes y evidencia de licencia; revisado por el revisor"
+    },
+    {
+      "id": "foley-impactwood-light-001",
+      "status": "cleared",
+      "source": "Impact Wood Light 001 — Kenney — https://kenney.nl/assets/impact-sounds (archivo sfx/biblioteca/audio/kenney-impact/impactWood_light_001.ogg, sha256 4b76bf3ccc8e…)",
+      "license_or_permission": "CC0-1.0 https://creativecommons.org/publicdomain/zero/1.0/; evidencia licenses/CC0-1.0-legalcode.html.txt, evidence/kenney-impact/original-license-1.txt, evidence/kenney-impact/acquisition.json en sfx/biblioteca; uso comercial y en plataformas permitido por la licencia",
+      "attribution": "Not required: CC0-1.0 (crédito de cortesía en sfx/biblioteca/CREDITS.md)",
+      "reason": "Efecto de la biblioteca de la skill, exportado con hashes y evidencia de licencia; revisado por el revisor"
+    },
+    {
+      "id": "foley-impactwood-light-002",
+      "status": "cleared",
+      "source": "Impact Wood Light 002 — Kenney — https://kenney.nl/assets/impact-sounds (archivo sfx/biblioteca/audio/kenney-impact/impactWood_light_002.ogg, sha256 b183cf7a5bd7…)",
+      "license_or_permission": "CC0-1.0 https://creativecommons.org/publicdomain/zero/1.0/; evidencia licenses/CC0-1.0-legalcode.html.txt, evidence/kenney-impact/original-license-1.txt, evidence/kenney-impact/acquisition.json en sfx/biblioteca; uso comercial y en plataformas permitido por la licencia",
+      "attribution": "Not required: CC0-1.0 (crédito de cortesía en sfx/biblioteca/CREDITS.md)",
+      "reason": "Efecto de la biblioteca de la skill, exportado con hashes y evidencia de licencia; revisado por el revisor"
+    },
+    {
+      "id": "foley-impactwood-light-003",
+      "status": "cleared",
+      "source": "Impact Wood Light 003 — Kenney — https://kenney.nl/assets/impact-sounds (archivo sfx/biblioteca/audio/kenney-impact/impactWood_light_003.ogg, sha256 cdfbe8af2fe7…)",
+      "license_or_permission": "CC0-1.0 https://creativecommons.org/publicdomain/zero/1.0/; evidencia licenses/CC0-1.0-legalcode.html.txt, evidence/kenney-impact/original-license-1.txt, evidence/kenney-impact/acquisition.json en sfx/biblioteca; uso comercial y en plataformas permitido por la licencia",
+      "attribution": "Not required: CC0-1.0 (crédito de cortesía en sfx/biblioteca/CREDITS.md)",
+      "reason": "Efecto de la biblioteca de la skill, exportado con hashes y evidencia de licencia; revisado por el revisor"
+    },
+    {
+      "id": "foley-click-003",
+      "status": "cleared",
+      "source": "Click 003 — Kenney — https://kenney.nl/assets/interface-sounds (archivo sfx/biblioteca/audio/kenney-interface/click_003.ogg, sha256 2fa929138bc3…)",
+      "license_or_permission": "CC0-1.0 https://creativecommons.org/publicdomain/zero/1.0/; evidencia licenses/CC0-1.0-legalcode.html.txt, evidence/kenney-interface/original-license-1.txt, evidence/kenney-interface/acquisition.json en sfx/biblioteca; uso comercial y en plataformas permitido por la licencia",
+      "attribution": "Not required: CC0-1.0 (crédito de cortesía en sfx/biblioteca/CREDITS.md)",
+      "reason": "Efecto de la biblioteca de la skill, exportado con hashes y evidencia de licencia; revisado por el revisor"
+    },
+    {
+      "id": "foley-glass-002",
+      "status": "cleared",
+      "source": "Glass 002 — Kenney — https://kenney.nl/assets/interface-sounds (archivo sfx/biblioteca/audio/kenney-interface/glass_002.ogg, sha256 08e972c73e53…)",
+      "license_or_permission": "CC0-1.0 https://creativecommons.org/publicdomain/zero/1.0/; evidencia licenses/CC0-1.0-legalcode.html.txt, evidence/kenney-interface/original-license-1.txt, evidence/kenney-interface/acquisition.json en sfx/biblioteca; uso comercial y en plataformas permitido por la licencia",
+      "attribution": "Not required: CC0-1.0 (crédito de cortesía en sfx/biblioteca/CREDITS.md)",
+      "reason": "Efecto de la biblioteca de la skill, exportado con hashes y evidencia de licencia; revisado por el revisor"
+    },
+    {
+      "id": "foley-minimize-001",
+      "status": "cleared",
+      "source": "Minimize 001 — Kenney — https://kenney.nl/assets/interface-sounds (archivo sfx/biblioteca/audio/kenney-interface/minimize_001.ogg, sha256 8481912bc7fa…)",
+      "license_or_permission": "CC0-1.0 https://creativecommons.org/publicdomain/zero/1.0/; evidencia licenses/CC0-1.0-legalcode.html.txt, evidence/kenney-interface/original-license-1.txt, evidence/kenney-interface/acquisition.json en sfx/biblioteca; uso comercial y en plataformas permitido por la licencia",
+      "attribution": "Not required: CC0-1.0 (crédito de cortesía en sfx/biblioteca/CREDITS.md)",
+      "reason": "Efecto de la biblioteca de la skill, exportado con hashes y evidencia de licencia; revisado por el revisor"
+    },
+    {
+      "id": "foley-minimize-006",
+      "status": "cleared",
+      "source": "Minimize 006 — Kenney — https://kenney.nl/assets/interface-sounds (archivo sfx/biblioteca/audio/kenney-interface/minimize_006.ogg, sha256 39d7c47855b9…)",
+      "license_or_permission": "CC0-1.0 https://creativecommons.org/publicdomain/zero/1.0/; evidencia licenses/CC0-1.0-legalcode.html.txt, evidence/kenney-interface/original-license-1.txt, evidence/kenney-interface/acquisition.json en sfx/biblioteca; uso comercial y en plataformas permitido por la licencia",
+      "attribution": "Not required: CC0-1.0 (crédito de cortesía en sfx/biblioteca/CREDITS.md)",
+      "reason": "Efecto de la biblioteca de la skill, exportado con hashes y evidencia de licencia; revisado por el revisor"
+    },
+    {
+      "id": "foley-pluck-001",
+      "status": "cleared",
+      "source": "Pluck 001 — Kenney — https://kenney.nl/assets/interface-sounds (archivo sfx/biblioteca/audio/kenney-interface/pluck_001.ogg, sha256 be97ec4893a0…)",
+      "license_or_permission": "CC0-1.0 https://creativecommons.org/publicdomain/zero/1.0/; evidencia licenses/CC0-1.0-legalcode.html.txt, evidence/kenney-interface/original-license-1.txt, evidence/kenney-interface/acquisition.json en sfx/biblioteca; uso comercial y en plataformas permitido por la licencia",
+      "attribution": "Not required: CC0-1.0 (crédito de cortesía en sfx/biblioteca/CREDITS.md)",
+      "reason": "Efecto de la biblioteca de la skill, exportado con hashes y evidencia de licencia; revisado por el revisor"
+    },
+    {
+      "id": "foley-pluck-002",
+      "status": "cleared",
+      "source": "Pluck 002 — Kenney — https://kenney.nl/assets/interface-sounds (archivo sfx/biblioteca/audio/kenney-interface/pluck_002.ogg, sha256 c977fe249ff4…)",
+      "license_or_permission": "CC0-1.0 https://creativecommons.org/publicdomain/zero/1.0/; evidencia licenses/CC0-1.0-legalcode.html.txt, evidence/kenney-interface/original-license-1.txt, evidence/kenney-interface/acquisition.json en sfx/biblioteca; uso comercial y en plataformas permitido por la licencia",
+      "attribution": "Not required: CC0-1.0 (crédito de cortesía en sfx/biblioteca/CREDITS.md)",
+      "reason": "Efecto de la biblioteca de la skill, exportado con hashes y evidencia de licencia; revisado por el revisor"
+    },
+    {
+      "id": "foley-question-001",
+      "status": "cleared",
+      "source": "Question 001 — Kenney — https://kenney.nl/assets/interface-sounds (archivo sfx/biblioteca/audio/kenney-interface/question_001.ogg, sha256 abb8f9e4eb20…)",
+      "license_or_permission": "CC0-1.0 https://creativecommons.org/publicdomain/zero/1.0/; evidencia licenses/CC0-1.0-legalcode.html.txt, evidence/kenney-interface/original-license-1.txt, evidence/kenney-interface/acquisition.json en sfx/biblioteca; uso comercial y en plataformas permitido por la licencia",
+      "attribution": "Not required: CC0-1.0 (crédito de cortesía en sfx/biblioteca/CREDITS.md)",
+      "reason": "Efecto de la biblioteca de la skill, exportado con hashes y evidencia de licencia; revisado por el revisor"
+    },
+    {
+      "id": "foley-question-002",
+      "status": "cleared",
+      "source": "Question 002 — Kenney — https://kenney.nl/assets/interface-sounds (archivo sfx/biblioteca/audio/kenney-interface/question_002.ogg, sha256 46056f10c70d…)",
+      "license_or_permission": "CC0-1.0 https://creativecommons.org/publicdomain/zero/1.0/; evidencia licenses/CC0-1.0-legalcode.html.txt, evidence/kenney-interface/original-license-1.txt, evidence/kenney-interface/acquisition.json en sfx/biblioteca; uso comercial y en plataformas permitido por la licencia",
+      "attribution": "Not required: CC0-1.0 (crédito de cortesía en sfx/biblioteca/CREDITS.md)",
+      "reason": "Efecto de la biblioteca de la skill, exportado con hashes y evidencia de licencia; revisado por el revisor"
+    },
+    {
+      "id": "foley-switch-001",
+      "status": "cleared",
+      "source": "Switch 001 — Kenney — https://kenney.nl/assets/interface-sounds (archivo sfx/biblioteca/audio/kenney-interface/switch_001.ogg, sha256 3b74efad87f1…)",
+      "license_or_permission": "CC0-1.0 https://creativecommons.org/publicdomain/zero/1.0/; evidencia licenses/CC0-1.0-legalcode.html.txt, evidence/kenney-interface/original-license-1.txt, evidence/kenney-interface/acquisition.json en sfx/biblioteca; uso comercial y en plataformas permitido por la licencia",
+      "attribution": "Not required: CC0-1.0 (crédito de cortesía en sfx/biblioteca/CREDITS.md)",
+      "reason": "Efecto de la biblioteca de la skill, exportado con hashes y evidencia de licencia; revisado por el revisor"
+    },
+    {
+      "id": "foley-switch-003",
+      "status": "cleared",
+      "source": "Switch 003 — Kenney — https://kenney.nl/assets/interface-sounds (archivo sfx/biblioteca/audio/kenney-interface/switch_003.ogg, sha256 ca12dd32103f…)",
+      "license_or_permission": "CC0-1.0 https://creativecommons.org/publicdomain/zero/1.0/; evidencia licenses/CC0-1.0-legalcode.html.txt, evidence/kenney-interface/original-license-1.txt, evidence/kenney-interface/acquisition.json en sfx/biblioteca; uso comercial y en plataformas permitido por la licencia",
+      "attribution": "Not required: CC0-1.0 (crédito de cortesía en sfx/biblioteca/CREDITS.md)",
+      "reason": "Efecto de la biblioteca de la skill, exportado con hashes y evidencia de licencia; revisado por el revisor"
+    },
+    {
+      "id": "foley-bookflip2",
+      "status": "cleared",
+      "source": "Book Flip2 — Kenney — https://kenney.nl/assets/rpg-audio (archivo sfx/biblioteca/audio/kenney-rpg/bookFlip2.ogg, sha256 3409042acbfa…)",
+      "license_or_permission": "CC0-1.0 https://creativecommons.org/publicdomain/zero/1.0/; evidencia licenses/CC0-1.0-legalcode.html.txt, evidence/kenney-rpg/original-license-1.txt, evidence/kenney-rpg/acquisition.json en sfx/biblioteca; uso comercial y en plataformas permitido por la licencia",
+      "attribution": "Not required: CC0-1.0 (crédito de cortesía en sfx/biblioteca/CREDITS.md)",
+      "reason": "Efecto de la biblioteca de la skill, exportado con hashes y evidencia de licencia; revisado por el revisor"
+    },
+    {
+      "id": "foley-bookflip3",
+      "status": "cleared",
+      "source": "Book Flip3 — Kenney — https://kenney.nl/assets/rpg-audio (archivo sfx/biblioteca/audio/kenney-rpg/bookFlip3.ogg, sha256 c85db5dceb3f…)",
+      "license_or_permission": "CC0-1.0 https://creativecommons.org/publicdomain/zero/1.0/; evidencia licenses/CC0-1.0-legalcode.html.txt, evidence/kenney-rpg/original-license-1.txt, evidence/kenney-rpg/acquisition.json en sfx/biblioteca; uso comercial y en plataformas permitido por la licencia",
+      "attribution": "Not required: CC0-1.0 (crédito de cortesía en sfx/biblioteca/CREDITS.md)",
+      "reason": "Efecto de la biblioteca de la skill, exportado con hashes y evidencia de licencia; revisado por el revisor"
+    },
+    {
+      "id": "foley-cloth1",
+      "status": "cleared",
+      "source": "Cloth1 — Kenney — https://kenney.nl/assets/rpg-audio (archivo sfx/biblioteca/audio/kenney-rpg/cloth1.ogg, sha256 ddb93a367123…)",
+      "license_or_permission": "CC0-1.0 https://creativecommons.org/publicdomain/zero/1.0/; evidencia licenses/CC0-1.0-legalcode.html.txt, evidence/kenney-rpg/original-license-1.txt, evidence/kenney-rpg/acquisition.json en sfx/biblioteca; uso comercial y en plataformas permitido por la licencia",
+      "attribution": "Not required: CC0-1.0 (crédito de cortesía en sfx/biblioteca/CREDITS.md)",
+      "reason": "Efecto de la biblioteca de la skill, exportado con hashes y evidencia de licencia; revisado por el revisor"
+    },
+    {
+      "id": "foley-cloth2",
+      "status": "cleared",
+      "source": "Cloth2 — Kenney — https://kenney.nl/assets/rpg-audio (archivo sfx/biblioteca/audio/kenney-rpg/cloth2.ogg, sha256 8a7451193c38…)",
+      "license_or_permission": "CC0-1.0 https://creativecommons.org/publicdomain/zero/1.0/; evidencia licenses/CC0-1.0-legalcode.html.txt, evidence/kenney-rpg/original-license-1.txt, evidence/kenney-rpg/acquisition.json en sfx/biblioteca; uso comercial y en plataformas permitido por la licencia",
+      "attribution": "Not required: CC0-1.0 (crédito de cortesía en sfx/biblioteca/CREDITS.md)",
+      "reason": "Efecto de la biblioteca de la skill, exportado con hashes y evidencia de licencia; revisado por el revisor"
+    },
+    {
+      "id": "foley-cloth3",
+      "status": "cleared",
+      "source": "Cloth3 — Kenney — https://kenney.nl/assets/rpg-audio (archivo sfx/biblioteca/audio/kenney-rpg/cloth3.ogg, sha256 a48632d17a4f…)",
+      "license_or_permission": "CC0-1.0 https://creativecommons.org/publicdomain/zero/1.0/; evidencia licenses/CC0-1.0-legalcode.html.txt, evidence/kenney-rpg/original-license-1.txt, evidence/kenney-rpg/acquisition.json en sfx/biblioteca; uso comercial y en plataformas permitido por la licencia",
+      "attribution": "Not required: CC0-1.0 (crédito de cortesía en sfx/biblioteca/CREDITS.md)",
+      "reason": "Efecto de la biblioteca de la skill, exportado con hashes y evidencia de licencia; revisado por el revisor"
+    },
+    {
+      "id": "foley-metalclick",
+      "status": "cleared",
+      "source": "Metal Click — Kenney — https://kenney.nl/assets/rpg-audio (archivo sfx/biblioteca/audio/kenney-rpg/metalClick.ogg, sha256 9851a69d0c61…)",
+      "license_or_permission": "CC0-1.0 https://creativecommons.org/publicdomain/zero/1.0/; evidencia licenses/CC0-1.0-legalcode.html.txt, evidence/kenney-rpg/original-license-1.txt, evidence/kenney-rpg/acquisition.json en sfx/biblioteca; uso comercial y en plataformas permitido por la licencia",
+      "attribution": "Not required: CC0-1.0 (crédito de cortesía en sfx/biblioteca/CREDITS.md)",
+      "reason": "Efecto de la biblioteca de la skill, exportado con hashes y evidencia de licencia; revisado por el revisor"
+    },
+    {
+      "id": "foley-amb-outdoor1-loop",
+      "status": "cleared",
+      "source": "Amb Outdoor1 Loop — Kresiek The Furry — https://opengameart.org/content/amb-outside-1 (archivo sfx/biblioteca/audio/kresiek-amb-outside/amb_outdoor1_loop.ogg, sha256 5af2486b9964…)",
+      "license_or_permission": "CC0-1.0 https://creativecommons.org/publicdomain/zero/1.0/; evidencia licenses/CC0-1.0-legalcode.html.txt, evidence/kresiek-amb-outside/acquisition.json en sfx/biblioteca; uso comercial y en plataformas permitido por la licencia",
+      "attribution": "Not required: CC0-1.0 (crédito de cortesía en sfx/biblioteca/CREDITS.md)",
+      "reason": "Efecto de la biblioteca de la skill, exportado con hashes y evidencia de licencia; revisado por el revisor"
+    },
+    {
+      "id": "foley-phone1",
+      "status": "cleared",
+      "source": "Phone1 — OwlishMedia — https://opengameart.org/content/202-more-sound-effects (archivo sfx/biblioteca/audio/owlish-home-202/Phone/Phone1.wav, sha256 5c562a456a5c…)",
+      "license_or_permission": "CC0-1.0 https://creativecommons.org/publicdomain/zero/1.0/; evidencia licenses/CC0-1.0-legalcode.html.txt, evidence/owlish-home-202/acquisition.json en sfx/biblioteca; uso comercial y en plataformas permitido por la licencia",
+      "attribution": "Not required: CC0-1.0 (crédito de cortesía en sfx/biblioteca/CREDITS.md)",
+      "reason": "Efecto de la biblioteca de la skill, exportado con hashes y evidencia de licencia; revisado por el revisor"
+    },
+    {
+      "id": "foley-phone2",
+      "status": "cleared",
+      "source": "Phone2 — OwlishMedia — https://opengameart.org/content/202-more-sound-effects (archivo sfx/biblioteca/audio/owlish-home-202/Phone/Phone2.wav, sha256 fdf9ac0d5d43…)",
+      "license_or_permission": "CC0-1.0 https://creativecommons.org/publicdomain/zero/1.0/; evidencia licenses/CC0-1.0-legalcode.html.txt, evidence/owlish-home-202/acquisition.json en sfx/biblioteca; uso comercial y en plataformas permitido por la licencia",
+      "attribution": "Not required: CC0-1.0 (crédito de cortesía en sfx/biblioteca/CREDITS.md)",
+      "reason": "Efecto de la biblioteca de la skill, exportado con hashes y evidencia de licencia; revisado por el revisor"
+    },
+    {
+      "id": "foley-bubble-02",
+      "status": "cleared",
+      "source": "bubble 02 — rubberduck — https://opengameart.org/content/40-cc0-water-splash-slime-sfx (archivo sfx/biblioteca/audio/rubberduck-water-40/bubble_02.ogg, sha256 7992a1a4637e…)",
+      "license_or_permission": "CC0-1.0 https://creativecommons.org/publicdomain/zero/1.0/; evidencia licenses/CC0-1.0-legalcode.html.txt, evidence/rubberduck-water-40/acquisition.json en sfx/biblioteca; uso comercial y en plataformas permitido por la licencia",
+      "attribution": "Not required: CC0-1.0 (crédito de cortesía en sfx/biblioteca/CREDITS.md)",
+      "reason": "Efecto de la biblioteca de la skill, exportado con hashes y evidencia de licencia; revisado por el revisor"
+    },
+    {
+      "id": "foley-loop-water-01",
+      "status": "cleared",
+      "source": "loop water 01 — rubberduck — https://opengameart.org/content/40-cc0-water-splash-slime-sfx (archivo sfx/biblioteca/audio/rubberduck-water-40/loop_water_01.ogg, sha256 11ebdc63e017…)",
+      "license_or_permission": "CC0-1.0 https://creativecommons.org/publicdomain/zero/1.0/; evidencia licenses/CC0-1.0-legalcode.html.txt, evidence/rubberduck-water-40/acquisition.json en sfx/biblioteca; uso comercial y en plataformas permitido por la licencia",
+      "attribution": "Not required: CC0-1.0 (crédito de cortesía en sfx/biblioteca/CREDITS.md)",
+      "reason": "Efecto de la biblioteca de la skill, exportado con hashes y evidencia de licencia; revisado por el revisor"
+    },
+    {
+      "id": "foley-slime-12",
+      "status": "cleared",
+      "source": "slime 12 — rubberduck — https://opengameart.org/content/40-cc0-water-splash-slime-sfx (archivo sfx/biblioteca/audio/rubberduck-water-40/slime_12.ogg, sha256 de5437b5ad2a…)",
+      "license_or_permission": "CC0-1.0 https://creativecommons.org/publicdomain/zero/1.0/; evidencia licenses/CC0-1.0-legalcode.html.txt, evidence/rubberduck-water-40/acquisition.json en sfx/biblioteca; uso comercial y en plataformas permitido por la licencia",
+      "attribution": "Not required: CC0-1.0 (crédito de cortesía en sfx/biblioteca/CREDITS.md)",
+      "reason": "Efecto de la biblioteca de la skill, exportado con hashes y evidencia de licencia; revisado por el revisor"
+    }
+  ],
+  "user_acceptance": {
+    "status": "not_requested",
+    "required": false,
+    "by": "",
+    "evidence": "",
+    "media_sha256": "4a8bc5e2ab2bb74a193b3a4411d1236470e53de9c0105d6a2633b9b0da53bb54"
+  }
+}

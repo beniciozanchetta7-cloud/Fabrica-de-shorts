@@ -1,0 +1,31 @@
+{
+ "fecha": "2026-12-28",
+ "estilos": [
+  "B7",
+  "B9"
+ ],
+ "videos": [
+  {
+   "id": "2026-12-28-B7",
+   "titulo": "La vez que la tele mostró espaguetis creciendo en los árboles",
+   "estado": "pendiente",
+   "voz": "Achird (Gemini)",
+   "duracion_s": 50.67,
+   "revisor": "SI a la primera (menores: GORGOJO cortado ~1 s, cara de Arthur confusa ~8 cuadros, subtítulo tapa piernas, cartel 8.000.000 sin 'unos')"
+  },
+  {
+   "id": "2026-12-28-B9",
+   "titulo": "El Año Nuevo que duró un segundo más",
+   "estado": "pendiente",
+   "voz": "Will (ElevenLabs)",
+   "duracion_s": 47.17,
+   "revisor": "SI a la primera (menores: 47 s en vez de ~45, 4 rótulos entran ~0,5 s tarde, el '+1 s' se suma a la barra del Sol en vez del reloj, elementos pegados al borde derecho)"
+  }
+ ],
+ "errores": [],
+ "notas": [
+  "Los checks b7-review y b-delivery-completeness de la skill quedan en exit 1 hasta que el usuario mire y escuche el B7 a 1x; render.json del B7 dice 'error' por eso, no por un fallo del video.",
+  "El B7 usa un efecto CC BY 3.0 (silbato de Joe DeShon): el crédito está en el portal.",
+  "Todo terminó antes de las 07:00 UTC."
+ ]
+}

@@ -1,0 +1,316 @@
+{
+ "component": "captions",
+ "style": "B7",
+ "ratio": "9:16",
+ "output_sha256": "4a8bc5e2ab2bb74a193b3a4411d1236470e53de9c0105d6a2633b9b0da53bb54",
+ "items": [
+  {
+   "id": "c01",
+   "start": 0.0,
+   "end": 1.34,
+   "purpose": "Subtítulo semántico corto alineado a la voz",
+   "text": "En mil novecientos"
+  },
+  {
+   "id": "c02",
+   "start": 1.34,
+   "end": 2.32,
+   "purpose": "Subtítulo semántico corto alineado a la voz",
+   "text": "cincuenta y siete,"
+  },
+  {
+   "id": "c03",
+   "start": 2.32,
+   "end": 3.46,
+   "purpose": "Subtítulo semántico corto alineado a la voz",
+   "text": "la tele mostró"
+  },
+  {
+   "id": "c04",
+   "start": 3.46,
+   "end": 4.88,
+   "purpose": "Subtítulo semántico corto alineado a la voz",
+   "text": "espaguetis creciendo"
+  },
+  {
+   "id": "c05",
+   "start": 4.88,
+   "end": 5.96,
+   "purpose": "Subtítulo semántico corto alineado a la voz",
+   "text": "en los árboles."
+  },
+  {
+   "id": "c06",
+   "start": 5.96,
+   "end": 7.34,
+   "purpose": "Subtítulo semántico corto alineado a la voz",
+   "text": "Lo pasó un noticiero"
+  },
+  {
+   "id": "c07",
+   "start": 7.34,
+   "end": 8.42,
+   "purpose": "Subtítulo semántico corto alineado a la voz",
+   "text": "británico serio,"
+  },
+  {
+   "id": "c08",
+   "start": 8.42,
+   "end": 10.2,
+   "purpose": "Subtítulo semántico corto alineado a la voz",
+   "text": "un primero de abril."
+  },
+  {
+   "id": "c09",
+   "start": 10.2,
+   "end": 11.52,
+   "purpose": "Subtítulo semántico corto alineado a la voz",
+   "text": "Una familia en Suiza"
+  },
+  {
+   "id": "c10",
+   "start": 11.52,
+   "end": 12.7,
+   "purpose": "Subtítulo semántico corto alineado a la voz",
+   "text": "sacaba fideos"
+  },
+  {
+   "id": "c11",
+   "start": 12.7,
+   "end": 13.86,
+   "purpose": "Subtítulo semántico corto alineado a la voz",
+   "text": "de las ramas."
+  },
+  {
+   "id": "c12",
+   "start": 13.86,
+   "end": 15.2,
+   "purpose": "Subtítulo semántico corto alineado a la voz",
+   "text": "Un locutor respetado"
+  },
+  {
+   "id": "c13",
+   "start": 15.2,
+   "end": 15.98,
+   "purpose": "Subtítulo semántico corto alineado a la voz",
+   "text": "contaba que,"
+  },
+  {
+   "id": "c14",
+   "start": 15.98,
+   "end": 16.8,
+   "purpose": "Subtítulo semántico corto alineado a la voz",
+   "text": "tras un invierno"
+  },
+  {
+   "id": "c15",
+   "start": 16.8,
+   "end": 17.52,
+   "purpose": "Subtítulo semántico corto alineado a la voz",
+   "text": "suave,"
+  },
+  {
+   "id": "c16",
+   "start": 17.52,
+   "end": 18.26,
+   "purpose": "Subtítulo semántico corto alineado a la voz",
+   "text": "casi había"
+  },
+  {
+   "id": "c17",
+   "start": 18.26,
+   "end": 19.0,
+   "purpose": "Subtítulo semántico corto alineado a la voz",
+   "text": "desaparecido"
+  },
+  {
+   "id": "c18",
+   "start": 19.0,
+   "end": 19.92,
+   "purpose": "Subtítulo semántico corto alineado a la voz",
+   "text": "el gorgojo"
+  },
+  {
+   "id": "c19",
+   "start": 19.92,
+   "end": 21.14,
+   "purpose": "Subtítulo semántico corto alineado a la voz",
+   "text": "del espagueti."
+  },
+  {
+   "id": "c20",
+   "start": 21.14,
+   "end": 22.14,
+   "purpose": "Subtítulo semántico corto alineado a la voz",
+   "text": "Se calcula que"
+  },
+  {
+   "id": "c21",
+   "start": 22.14,
+   "end": 22.76,
+   "purpose": "Subtítulo semántico corto alineado a la voz",
+   "text": "lo vieron unos"
+  },
+  {
+   "id": "c22",
+   "start": 22.76,
+   "end": 23.7,
+   "purpose": "Subtítulo semántico corto alineado a la voz",
+   "text": "ocho millones"
+  },
+  {
+   "id": "c23",
+   "start": 23.7,
+   "end": 24.76,
+   "purpose": "Subtítulo semántico corto alineado a la voz",
+   "text": "de personas."
+  },
+  {
+   "id": "c24",
+   "start": 24.76,
+   "end": 25.9,
+   "purpose": "Subtítulo semántico corto alineado a la voz",
+   "text": "Y allá la pasta"
+  },
+  {
+   "id": "c25",
+   "start": 25.9,
+   "end": 26.54,
+   "purpose": "Subtítulo semántico corto alineado a la voz",
+   "text": "no era comida"
+  },
+  {
+   "id": "c26",
+   "start": 26.54,
+   "end": 27.76,
+   "purpose": "Subtítulo semántico corto alineado a la voz",
+   "text": "de todos los días."
+  },
+  {
+   "id": "c27",
+   "start": 27.76,
+   "end": 28.78,
+   "purpose": "Subtítulo semántico corto alineado a la voz",
+   "text": "Así que cientos"
+  },
+  {
+   "id": "c28",
+   "start": 28.78,
+   "end": 29.46,
+   "purpose": "Subtítulo semántico corto alineado a la voz",
+   "text": "llamaron para"
+  },
+  {
+   "id": "c29",
+   "start": 29.46,
+   "end": 30.86,
+   "purpose": "Subtítulo semántico corto alineado a la voz",
+   "text": "preguntar cómo tener"
+  },
+  {
+   "id": "c30",
+   "start": 30.86,
+   "end": 32.18,
+   "purpose": "Subtítulo semántico corto alineado a la voz",
+   "text": "su propia planta."
+  },
+  {
+   "id": "c31",
+   "start": 32.18,
+   "end": 33.42,
+   "purpose": "Subtítulo semántico corto alineado a la voz",
+   "text": "La respuesta:"
+  },
+  {
+   "id": "c32",
+   "start": 33.42,
+   "end": 34.64,
+   "purpose": "Subtítulo semántico corto alineado a la voz",
+   "text": "pongan un espagueti"
+  },
+  {
+   "id": "c33",
+   "start": 34.64,
+   "end": 35.2,
+   "purpose": "Subtítulo semántico corto alineado a la voz",
+   "text": "en una lata"
+  },
+  {
+   "id": "c34",
+   "start": 35.2,
+   "end": 36.18,
+   "purpose": "Subtítulo semántico corto alineado a la voz",
+   "text": "de salsa de tomate"
+  },
+  {
+   "id": "c35",
+   "start": 36.18,
+   "end": 38.06,
+   "purpose": "Subtítulo semántico corto alineado a la voz",
+   "text": "y esperen lo mejor."
+  },
+  {
+   "id": "c36",
+   "start": 38.06,
+   "end": 38.9,
+   "purpose": "Subtítulo semántico corto alineado a la voz",
+   "text": "Era su broma"
+  },
+  {
+   "id": "c37",
+   "start": 38.9,
+   "end": 39.5,
+   "purpose": "Subtítulo semántico corto alineado a la voz",
+   "text": "del Día de"
+  },
+  {
+   "id": "c38",
+   "start": 39.5,
+   "end": 40.2,
+   "purpose": "Subtítulo semántico corto alineado a la voz",
+   "text": "los Inocentes,"
+  },
+  {
+   "id": "c39",
+   "start": 40.2,
+   "end": 41.22,
+   "purpose": "Subtítulo semántico corto alineado a la voz",
+   "text": "y se cree que"
+  },
+  {
+   "id": "c40",
+   "start": 41.22,
+   "end": 42.04,
+   "purpose": "Subtítulo semántico corto alineado a la voz",
+   "text": "fue la primera"
+  },
+  {
+   "id": "c41",
+   "start": 42.04,
+   "end": 42.6,
+   "purpose": "Subtítulo semántico corto alineado a la voz",
+   "text": "en la historia"
+  },
+  {
+   "id": "c42",
+   "start": 42.6,
+   "end": 43.56,
+   "purpose": "Subtítulo semántico corto alineado a la voz",
+   "text": "de la tele."
+  },
+  {
+   "id": "c43",
+   "start": 43.56,
+   "end": 44.28,
+   "purpose": "Subtítulo semántico corto alineado a la voz",
+   "text": "¿Vos te la"
+  },
+  {
+   "id": "c44",
+   "start": 44.28,
+   "end": 45.27,
+   "purpose": "Subtítulo semántico corto alineado a la voz",
+   "text": "habrías creído?"
+  }
+ ]
+}

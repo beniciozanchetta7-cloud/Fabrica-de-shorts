@@ -1,0 +1,66 @@
+{
+ "video": "v1",
+ "fecha": "2026-12-28",
+ "estilo": "B7",
+ "estado": "error",
+ "motivo": "Técnica completa y en especificación, pero la compuerta de la skill 'b7-review.mjs check' sale con código 1 (exit 1): 'reviewer identity/method/independence declaration is missing'. La revisión creativa de la película completa a 1× (full_playback/full_listening y los 7 checks) sigue pendiente, como manda la skill, porque este agente no puede ver ni escuchar de verdad. La compuerta común 'b-delivery-completeness check' también sale con exit 1 (falta declarar el alcance: plantilla sin revisar). No es un error de escena: no se corrigió nada (0 vueltas). Para desbloquear, un revisor real tiene que completar qa/b7-final-v1/review.json y qa/completeness-review.json y volver a correr los check.",
+ "archivo": "output/final.mp4",
+ "sha256": "4a8bc5e2ab2bb74a193b3a4411d1236470e53de9c0105d6a2633b9b0da53bb54",
+ "tamano_bytes": 2748599,
+ "duracion_s": 50.667,
+ "formato": {
+  "resolucion": [
+   1080,
+   1920
+  ],
+  "fps": 24,
+  "video": "H.264 High yuv420p",
+  "audio": "AAC LC 48 kHz estéreo 192k",
+  "musica": false,
+  "metadatos": "quitados (sin etiquetas globales, sin SEI de x264, sin cadena del encoder AAC; quedan solo los handler/brand estructurales de MP4)"
+ },
+ "sonoridad": {
+  "integrada_lufs": -14.1,
+  "true_peak_dbtp": -1.7,
+  "lra_lu": 3.2
+ },
+ "chequeos": [
+  {
+   "cmd": "python3 director/render_b7.py check",
+   "resultado": "pass",
+   "detalle": "1216 cuadros, 44 subtítulos medidos, caras despejadas"
+  },
+  {
+   "cmd": "python3 director/render_b7.py video output/final.mp4",
+   "resultado": "pass",
+   "detalle": "output/final.picture.mp4 + qa/caption-bounds-logical.json"
+  },
+  {
+   "cmd": "python3 director/mix_b7.py output/final.picture.mp4 output/final.mp4",
+   "resultado": "pass",
+   "detalle": "después se re-encodeó el audio desde audio/stems/mezcla.wav con la misma cadena (ganancia 9.0 dB + alimiter) en modo bitexact para quitar metadatos; se volvió a medir: -14.1 LUFS / -1.7 dBTP"
+  },
+  {
+   "cmd": "python3 director/plan_b7.py",
+   "resultado": "pass",
+   "detalle": "b7-plan.json; inactividad principal máx 2.3 s (tope 2.5)"
+  },
+  {
+   "cmd": "node vendor/skill/scripts/b7-review.mjs init",
+   "resultado": "pass",
+   "detalle": "technical_status pass, delivery_ready false; qa/b7-final-v1/"
+  },
+  {
+   "cmd": "node vendor/skill/scripts/b7-review.mjs check",
+   "resultado": "fail",
+   "detalle": "revisión creativa 1× pendiente (sin revisor)"
+  },
+  {
+   "cmd": "node vendor/skill/scripts/b-delivery-completeness.mjs init/check --style B7 --ratio 9:16",
+   "resultado": "fail",
+   "detalle": "plantilla en not_checked: 'Declare local_preview or final_delivery scope'"
+  }
+ ],
+ "vueltas_correccion": 0,
+ "nota": "agentes/render.md dice 'video output/picture.mp4', pero render_b7.py escribe <salida>.picture.mp4; se siguió director.json (video output/final.mp4 → output/final.picture.mp4)."
+}

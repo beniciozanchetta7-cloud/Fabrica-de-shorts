@@ -1,0 +1,1096 @@
+{
+ "component": "sfx",
+ "style": "B7",
+ "ratio": "9:16",
+ "output_sha256": "4a8bc5e2ab2bb74a193b3a4411d1236470e53de9c0105d6a2633b9b0da53bb54",
+ "items": [
+  {
+   "id": "sfx-tv-press",
+   "start": 0.45,
+   "end": 0.75,
+   "purpose": "Sonido causal del evento tv-press",
+   "source": {
+    "file": "/home/user/Fabrica-de-shorts/runs/2026-12-28/v1-B7/sfx/biblioteca/audio/kenney-interface/switch_001.ogg",
+    "sha256": "3b74efad87f1e69dbd1d05c5ad952ab90859b5a3d11da6ec5bd79b4f03b42afa"
+   },
+   "license_evidence": {
+    "file": "/home/user/Fabrica-de-shorts/runs/2026-12-28/v1-B7/sfx/biblioteca/evidence/kenney-interface/acquisition.json",
+    "sha256": "8d194a2b1223cd00c62b564861a31fb92594bd9437b7f070d16237ffdbb41499"
+   },
+   "rights_status": "cleared_for_declared_use",
+   "declared_use": "Efecto en short vertical publicado en TikTok/YouTube Shorts/Instagram"
+  },
+  {
+   "id": "sfx-sign-1957",
+   "start": 1.4,
+   "end": 1.7,
+   "purpose": "Sonido causal del evento sign-1957",
+   "source": {
+    "file": "/home/user/Fabrica-de-shorts/runs/2026-12-28/v1-B7/sfx/biblioteca/audio/kenney-impact/impactSoft_medium_000.ogg",
+    "sha256": "7d3ba0bb5e60a11b5d3e558c141303dcf494256675fbf753c0d252d2cf0481e3"
+   },
+   "license_evidence": {
+    "file": "/home/user/Fabrica-de-shorts/runs/2026-12-28/v1-B7/sfx/biblioteca/evidence/kenney-impact/acquisition.json",
+    "sha256": "6bf5346b2072407a7d73e67b345c0ce6cdb8ca50f04d5a9212b1def8a711bed3"
+   },
+   "rights_status": "cleared_for_declared_use",
+   "declared_use": "Efecto en short vertical publicado en TikTok/YouTube Shorts/Instagram"
+  },
+  {
+   "id": "sfx-lean-in",
+   "start": 3.27,
+   "end": 3.57,
+   "purpose": "Sonido causal del evento lean-in",
+   "source": {
+    "file": "/home/user/Fabrica-de-shorts/runs/2026-12-28/v1-B7/sfx/biblioteca/audio/kenney-rpg/cloth2.ogg",
+    "sha256": "8a7451193c38bc05483aec25dd193e163a15d44cf7fff04ac7912573231b0201"
+   },
+   "license_evidence": {
+    "file": "/home/user/Fabrica-de-shorts/runs/2026-12-28/v1-B7/sfx/biblioteca/evidence/kenney-rpg/acquisition.json",
+    "sha256": "df97ca5836684f7dd9fc1274aecfde86bb158f409969e21a9a0f644c29bef6f2"
+   },
+   "rights_status": "cleared_for_declared_use",
+   "declared_use": "Efecto en short vertical publicado en TikTok/YouTube Shorts/Instagram"
+  },
+  {
+   "id": "sfx-cap-touch",
+   "start": 4.17,
+   "end": 4.47,
+   "purpose": "Sonido causal del evento cap-touch",
+   "source": {
+    "file": "/home/user/Fabrica-de-shorts/runs/2026-12-28/v1-B7/sfx/biblioteca/audio/kenney-rpg/cloth3.ogg",
+    "sha256": "a48632d17a4f1416541d261a32a31612e01267144c407fa3ecab3ff410f0085b"
+   },
+   "license_evidence": {
+    "file": "/home/user/Fabrica-de-shorts/runs/2026-12-28/v1-B7/sfx/biblioteca/evidence/kenney-rpg/acquisition.json",
+    "sha256": "df97ca5836684f7dd9fc1274aecfde86bb158f409969e21a9a0f644c29bef6f2"
+   },
+   "rights_status": "cleared_for_declared_use",
+   "declared_use": "Efecto en short vertical publicado en TikTok/YouTube Shorts/Instagram"
+  },
+  {
+   "id": "sfx-turn-cal",
+   "start": 6.66,
+   "end": 6.96,
+   "purpose": "Sonido causal del evento turn-cal",
+   "source": {
+    "file": "/home/user/Fabrica-de-shorts/runs/2026-12-28/v1-B7/sfx/biblioteca/audio/kenney-rpg/cloth2.ogg",
+    "sha256": "8a7451193c38bc05483aec25dd193e163a15d44cf7fff04ac7912573231b0201"
+   },
+   "license_evidence": {
+    "file": "/home/user/Fabrica-de-shorts/runs/2026-12-28/v1-B7/sfx/biblioteca/evidence/kenney-rpg/acquisition.json",
+    "sha256": "df97ca5836684f7dd9fc1274aecfde86bb158f409969e21a9a0f644c29bef6f2"
+   },
+   "rights_status": "cleared_for_declared_use",
+   "declared_use": "Efecto en short vertical publicado en TikTok/YouTube Shorts/Instagram"
+  },
+  {
+   "id": "sfx-news-step-1",
+   "start": 7.51,
+   "end": 7.81,
+   "purpose": "Sonido causal del evento news-step-1",
+   "source": {
+    "file": "/home/user/Fabrica-de-shorts/runs/2026-12-28/v1-B7/sfx/biblioteca/audio/kenney-impact/footstep_carpet_000.ogg",
+    "sha256": "b9524658b52a99a20590f8feefc103088637fd13ea8ec35811aee785e1f2f330"
+   },
+   "license_evidence": {
+    "file": "/home/user/Fabrica-de-shorts/runs/2026-12-28/v1-B7/sfx/biblioteca/evidence/kenney-impact/acquisition.json",
+    "sha256": "6bf5346b2072407a7d73e67b345c0ce6cdb8ca50f04d5a9212b1def8a711bed3"
+   },
+   "rights_status": "cleared_for_declared_use",
+   "declared_use": "Efecto en short vertical publicado en TikTok/YouTube Shorts/Instagram"
+  },
+  {
+   "id": "sfx-flip-1",
+   "start": 7.91,
+   "end": 8.21,
+   "purpose": "Sonido causal del evento flip-1",
+   "source": {
+    "file": "/home/user/Fabrica-de-shorts/runs/2026-12-28/v1-B7/sfx/biblioteca/audio/kenney-rpg/bookFlip3.ogg",
+    "sha256": "c85db5dceb3f1df073e960630277eaa88a5afda0477c1ddd68dad707621767be"
+   },
+   "license_evidence": {
+    "file": "/home/user/Fabrica-de-shorts/runs/2026-12-28/v1-B7/sfx/biblioteca/evidence/kenney-rpg/acquisition.json",
+    "sha256": "df97ca5836684f7dd9fc1274aecfde86bb158f409969e21a9a0f644c29bef6f2"
+   },
+   "rights_status": "cleared_for_declared_use",
+   "declared_use": "Efecto en short vertical publicado en TikTok/YouTube Shorts/Instagram"
+  },
+  {
+   "id": "sfx-flip-2",
+   "start": 8.63,
+   "end": 8.930000000000001,
+   "purpose": "Sonido causal del evento flip-2",
+   "source": {
+    "file": "/home/user/Fabrica-de-shorts/runs/2026-12-28/v1-B7/sfx/biblioteca/audio/kenney-rpg/bookFlip2.ogg",
+    "sha256": "3409042acbfaebc24c1a6327dc073e36f9250841712e96c5040da566a97df73c"
+   },
+   "license_evidence": {
+    "file": "/home/user/Fabrica-de-shorts/runs/2026-12-28/v1-B7/sfx/biblioteca/evidence/kenney-rpg/acquisition.json",
+    "sha256": "df97ca5836684f7dd9fc1274aecfde86bb158f409969e21a9a0f644c29bef6f2"
+   },
+   "rights_status": "cleared_for_declared_use",
+   "declared_use": "Efecto en short vertical publicado en TikTok/YouTube Shorts/Instagram"
+  },
+  {
+   "id": "sfx-birds-bed",
+   "start": 10.12,
+   "end": 10.42,
+   "purpose": "Sonido causal del evento birds-bed",
+   "source": {
+    "file": "/home/user/Fabrica-de-shorts/runs/2026-12-28/v1-B7/sfx/biblioteca/audio/isaiah-birds/birds-isaiah658_0.ogg",
+    "sha256": "359e4e3f9da9d75aac64cede511c7e3ef8b461f9d9f8c230f8f80e44c4b3e35f"
+   },
+   "license_evidence": {
+    "file": "/home/user/Fabrica-de-shorts/runs/2026-12-28/v1-B7/sfx/biblioteca/evidence/isaiah-birds/acquisition.json",
+    "sha256": "8d75be129180993b8a62c252afa5fdf639eec03228edce3c0ed49444b0baa366"
+   },
+   "rights_status": "cleared_for_declared_use",
+   "declared_use": "Efecto en short vertical publicado en TikTok/YouTube Shorts/Instagram"
+  },
+  {
+   "id": "sfx-pull-1",
+   "start": 11.53,
+   "end": 11.83,
+   "purpose": "Sonido causal del evento pull-1",
+   "source": {
+    "file": "/home/user/Fabrica-de-shorts/runs/2026-12-28/v1-B7/sfx/biblioteca/audio/kenney-interface/pluck_001.ogg",
+    "sha256": "be97ec4893a02d6eccfb678daa76c83e34cb2583b834ec2593d2641def739fa4"
+   },
+   "license_evidence": {
+    "file": "/home/user/Fabrica-de-shorts/runs/2026-12-28/v1-B7/sfx/biblioteca/evidence/kenney-interface/acquisition.json",
+    "sha256": "8d194a2b1223cd00c62b564861a31fb92594bd9437b7f070d16237ffdbb41499"
+   },
+   "rights_status": "cleared_for_declared_use",
+   "declared_use": "Efecto en short vertical publicado en TikTok/YouTube Shorts/Instagram"
+  },
+  {
+   "id": "sfx-drop-1",
+   "start": 12.39,
+   "end": 12.690000000000001,
+   "purpose": "Sonido causal del evento drop-1",
+   "source": {
+    "file": "/home/user/Fabrica-de-shorts/runs/2026-12-28/v1-B7/sfx/biblioteca/audio/kenney-impact/impactSoft_medium_001.ogg",
+    "sha256": "7642a4fd43e547afe4f7adfadb3dabb681c0ff512f52c1674bae30a726841faf"
+   },
+   "license_evidence": {
+    "file": "/home/user/Fabrica-de-shorts/runs/2026-12-28/v1-B7/sfx/biblioteca/evidence/kenney-impact/acquisition.json",
+    "sha256": "6bf5346b2072407a7d73e67b345c0ce6cdb8ca50f04d5a9212b1def8a711bed3"
+   },
+   "rights_status": "cleared_for_declared_use",
+   "declared_use": "Efecto en short vertical publicado en TikTok/YouTube Shorts/Instagram"
+  },
+  {
+   "id": "sfx-pull-2",
+   "start": 12.83,
+   "end": 13.13,
+   "purpose": "Sonido causal del evento pull-2",
+   "source": {
+    "file": "/home/user/Fabrica-de-shorts/runs/2026-12-28/v1-B7/sfx/biblioteca/audio/kenney-interface/pluck_002.ogg",
+    "sha256": "c977fe249ff42d1c93a552b33abc13a8399df3879fa510475426e5c4bbac1da9"
+   },
+   "license_evidence": {
+    "file": "/home/user/Fabrica-de-shorts/runs/2026-12-28/v1-B7/sfx/biblioteca/evidence/kenney-interface/acquisition.json",
+    "sha256": "8d194a2b1223cd00c62b564861a31fb92594bd9437b7f070d16237ffdbb41499"
+   },
+   "rights_status": "cleared_for_declared_use",
+   "declared_use": "Efecto en short vertical publicado en TikTok/YouTube Shorts/Instagram"
+  },
+  {
+   "id": "sfx-drop-2",
+   "start": 13.43,
+   "end": 13.73,
+   "purpose": "Sonido causal del evento drop-2",
+   "source": {
+    "file": "/home/user/Fabrica-de-shorts/runs/2026-12-28/v1-B7/sfx/biblioteca/audio/kenney-impact/impactSoft_medium_001.ogg",
+    "sha256": "7642a4fd43e547afe4f7adfadb3dabb681c0ff512f52c1674bae30a726841faf"
+   },
+   "license_evidence": {
+    "file": "/home/user/Fabrica-de-shorts/runs/2026-12-28/v1-B7/sfx/biblioteca/evidence/kenney-impact/acquisition.json",
+    "sha256": "6bf5346b2072407a7d73e67b345c0ce6cdb8ca50f04d5a9212b1def8a711bed3"
+   },
+   "rights_status": "cleared_for_declared_use",
+   "declared_use": "Efecto en short vertical publicado en TikTok/YouTube Shorts/Instagram"
+  },
+  {
+   "id": "sfx-tie",
+   "start": 14.08,
+   "end": 14.38,
+   "purpose": "Sonido causal del evento tie",
+   "source": {
+    "file": "/home/user/Fabrica-de-shorts/runs/2026-12-28/v1-B7/sfx/biblioteca/audio/kenney-rpg/cloth1.ogg",
+    "sha256": "ddb93a3671233f95da0e0b10367f082f7eb42fa6caaddcf776410aa8833c747d"
+   },
+   "license_evidence": {
+    "file": "/home/user/Fabrica-de-shorts/runs/2026-12-28/v1-B7/sfx/biblioteca/evidence/kenney-rpg/acquisition.json",
+    "sha256": "df97ca5836684f7dd9fc1274aecfde86bb158f409969e21a9a0f644c29bef6f2"
+   },
+   "rights_status": "cleared_for_declared_use",
+   "declared_use": "Efecto en short vertical publicado en TikTok/YouTube Shorts/Instagram"
+  },
+  {
+   "id": "sfx-ann-step-1",
+   "start": 15.243,
+   "end": 15.543000000000001,
+   "purpose": "Sonido causal del evento ann-step-1",
+   "source": {
+    "file": "/home/user/Fabrica-de-shorts/runs/2026-12-28/v1-B7/sfx/biblioteca/audio/kenney-impact/footstep_carpet_000.ogg",
+    "sha256": "b9524658b52a99a20590f8feefc103088637fd13ea8ec35811aee785e1f2f330"
+   },
+   "license_evidence": {
+    "file": "/home/user/Fabrica-de-shorts/runs/2026-12-28/v1-B7/sfx/biblioteca/evidence/kenney-impact/acquisition.json",
+    "sha256": "6bf5346b2072407a7d73e67b345c0ce6cdb8ca50f04d5a9212b1def8a711bed3"
+   },
+   "rights_status": "cleared_for_declared_use",
+   "declared_use": "Efecto en short vertical publicado en TikTok/YouTube Shorts/Instagram"
+  },
+  {
+   "id": "sfx-ann-step-2",
+   "start": 15.577,
+   "end": 15.877,
+   "purpose": "Sonido causal del evento ann-step-2",
+   "source": {
+    "file": "/home/user/Fabrica-de-shorts/runs/2026-12-28/v1-B7/sfx/biblioteca/audio/kenney-impact/footstep_carpet_001.ogg",
+    "sha256": "9af3c3f76705107339e72036e4053bdca3eaa50ad31c8c929f42ce8d40e5d781"
+   },
+   "license_evidence": {
+    "file": "/home/user/Fabrica-de-shorts/runs/2026-12-28/v1-B7/sfx/biblioteca/evidence/kenney-impact/acquisition.json",
+    "sha256": "6bf5346b2072407a7d73e67b345c0ce6cdb8ca50f04d5a9212b1def8a711bed3"
+   },
+   "rights_status": "cleared_for_declared_use",
+   "declared_use": "Efecto en short vertical publicado en TikTok/YouTube Shorts/Instagram"
+  },
+  {
+   "id": "sfx-ann-step-3",
+   "start": 15.91,
+   "end": 16.21,
+   "purpose": "Sonido causal del evento ann-step-3",
+   "source": {
+    "file": "/home/user/Fabrica-de-shorts/runs/2026-12-28/v1-B7/sfx/biblioteca/audio/kenney-impact/footstep_carpet_000.ogg",
+    "sha256": "b9524658b52a99a20590f8feefc103088637fd13ea8ec35811aee785e1f2f330"
+   },
+   "license_evidence": {
+    "file": "/home/user/Fabrica-de-shorts/runs/2026-12-28/v1-B7/sfx/biblioteca/evidence/kenney-impact/acquisition.json",
+    "sha256": "6bf5346b2072407a7d73e67b345c0ce6cdb8ca50f04d5a9212b1def8a711bed3"
+   },
+   "rights_status": "cleared_for_declared_use",
+   "declared_use": "Efecto en short vertical publicado en TikTok/YouTube Shorts/Instagram"
+  },
+  {
+   "id": "sfx-pointer-pick",
+   "start": 16.01,
+   "end": 16.310000000000002,
+   "purpose": "Sonido causal del evento pointer-pick",
+   "source": {
+    "file": "/home/user/Fabrica-de-shorts/runs/2026-12-28/v1-B7/sfx/biblioteca/audio/kenney-impact/impactWood_light_001.ogg",
+    "sha256": "4b76bf3ccc8e60d19188f3165b778a7817786faa6887c55d9049bcbeef3b425f"
+   },
+   "license_evidence": {
+    "file": "/home/user/Fabrica-de-shorts/runs/2026-12-28/v1-B7/sfx/biblioteca/evidence/kenney-impact/acquisition.json",
+    "sha256": "6bf5346b2072407a7d73e67b345c0ce6cdb8ca50f04d5a9212b1def8a711bed3"
+   },
+   "rights_status": "cleared_for_declared_use",
+   "declared_use": "Efecto en short vertical publicado en TikTok/YouTube Shorts/Instagram"
+  },
+  {
+   "id": "sfx-tap-1",
+   "start": 16.47,
+   "end": 16.77,
+   "purpose": "Sonido causal del evento tap-1",
+   "source": {
+    "file": "/home/user/Fabrica-de-shorts/runs/2026-12-28/v1-B7/sfx/biblioteca/audio/kenney-impact/impactWood_light_002.ogg",
+    "sha256": "b183cf7a5bd783817e0e4b82af34ac6658fa1927049089dadc8b15c2ecc771dc"
+   },
+   "license_evidence": {
+    "file": "/home/user/Fabrica-de-shorts/runs/2026-12-28/v1-B7/sfx/biblioteca/evidence/kenney-impact/acquisition.json",
+    "sha256": "6bf5346b2072407a7d73e67b345c0ce6cdb8ca50f04d5a9212b1def8a711bed3"
+   },
+   "rights_status": "cleared_for_declared_use",
+   "declared_use": "Efecto en short vertical publicado en TikTok/YouTube Shorts/Instagram"
+  },
+  {
+   "id": "sfx-melt-drip-1",
+   "start": 17.01,
+   "end": 17.310000000000002,
+   "purpose": "Sonido causal del evento melt-drip-1",
+   "source": {
+    "file": "/home/user/Fabrica-de-shorts/runs/2026-12-28/v1-B7/sfx/biblioteca/audio/rubberduck-water-40/bubble_02.ogg",
+    "sha256": "7992a1a4637ea727b177b3edbc086ec280167d67a8fad010bb8fb58893b2e2f2"
+   },
+   "license_evidence": {
+    "file": "/home/user/Fabrica-de-shorts/runs/2026-12-28/v1-B7/sfx/biblioteca/evidence/rubberduck-water-40/acquisition.json",
+    "sha256": "17882f53f501f988f58ccbd5f74db47228185bf99a8b443b6cc0ba76b6f3e312"
+   },
+   "rights_status": "cleared_for_declared_use",
+   "declared_use": "Efecto en short vertical publicado en TikTok/YouTube Shorts/Instagram"
+  },
+  {
+   "id": "sfx-melt-drip-2",
+   "start": 17.36,
+   "end": 17.66,
+   "purpose": "Sonido causal del evento melt-drip-2",
+   "source": {
+    "file": "/home/user/Fabrica-de-shorts/runs/2026-12-28/v1-B7/sfx/biblioteca/audio/rubberduck-water-40/bubble_02.ogg",
+    "sha256": "7992a1a4637ea727b177b3edbc086ec280167d67a8fad010bb8fb58893b2e2f2"
+   },
+   "license_evidence": {
+    "file": "/home/user/Fabrica-de-shorts/runs/2026-12-28/v1-B7/sfx/biblioteca/evidence/rubberduck-water-40/acquisition.json",
+    "sha256": "17882f53f501f988f58ccbd5f74db47228185bf99a8b443b6cc0ba76b6f3e312"
+   },
+   "rights_status": "cleared_for_declared_use",
+   "declared_use": "Efecto en short vertical publicado en TikTok/YouTube Shorts/Instagram"
+  },
+  {
+   "id": "sfx-tap-2",
+   "start": 17.69,
+   "end": 17.990000000000002,
+   "purpose": "Sonido causal del evento tap-2",
+   "source": {
+    "file": "/home/user/Fabrica-de-shorts/runs/2026-12-28/v1-B7/sfx/biblioteca/audio/kenney-impact/impactWood_light_003.ogg",
+    "sha256": "cdfbe8af2fe7ff9ee28f337a0a989deee0f327620da456c8413644880e9d0004"
+   },
+   "license_evidence": {
+    "file": "/home/user/Fabrica-de-shorts/runs/2026-12-28/v1-B7/sfx/biblioteca/evidence/kenney-impact/acquisition.json",
+    "sha256": "6bf5346b2072407a7d73e67b345c0ce6cdb8ca50f04d5a9212b1def8a711bed3"
+   },
+   "rights_status": "cleared_for_declared_use",
+   "declared_use": "Efecto en short vertical publicado en TikTok/YouTube Shorts/Instagram"
+  },
+  {
+   "id": "sfx-bug-poof",
+   "start": 18.91,
+   "end": 19.21,
+   "purpose": "Sonido causal del evento bug-poof",
+   "source": {
+    "file": "/home/user/Fabrica-de-shorts/runs/2026-12-28/v1-B7/sfx/biblioteca/audio/kenney-interface/minimize_001.ogg",
+    "sha256": "8481912bc7fa5828924a00ef15b6cd613b994956e0817bd3122065c9b2896d2d"
+   },
+   "license_evidence": {
+    "file": "/home/user/Fabrica-de-shorts/runs/2026-12-28/v1-B7/sfx/biblioteca/evidence/kenney-interface/acquisition.json",
+    "sha256": "8d194a2b1223cd00c62b564861a31fb92594bd9437b7f070d16237ffdbb41499"
+   },
+   "rights_status": "cleared_for_declared_use",
+   "declared_use": "Efecto en short vertical publicado en TikTok/YouTube Shorts/Instagram"
+  },
+  {
+   "id": "sfx-tap-3",
+   "start": 19.38,
+   "end": 19.68,
+   "purpose": "Sonido causal del evento tap-3",
+   "source": {
+    "file": "/home/user/Fabrica-de-shorts/runs/2026-12-28/v1-B7/sfx/biblioteca/audio/kenney-impact/impactWood_light_002.ogg",
+    "sha256": "b183cf7a5bd783817e0e4b82af34ac6658fa1927049089dadc8b15c2ecc771dc"
+   },
+   "license_evidence": {
+    "file": "/home/user/Fabrica-de-shorts/runs/2026-12-28/v1-B7/sfx/biblioteca/evidence/kenney-impact/acquisition.json",
+    "sha256": "6bf5346b2072407a7d73e67b345c0ce6cdb8ca50f04d5a9212b1def8a711bed3"
+   },
+   "rights_status": "cleared_for_declared_use",
+   "declared_use": "Efecto en short vertical publicado en TikTok/YouTube Shorts/Instagram"
+  },
+  {
+   "id": "sfx-street-bed",
+   "start": 21.06,
+   "end": 21.36,
+   "purpose": "Sonido causal del evento street-bed",
+   "source": {
+    "file": "/home/user/Fabrica-de-shorts/runs/2026-12-28/v1-B7/sfx/biblioteca/audio/kresiek-amb-outside/amb_outdoor1_loop.ogg",
+    "sha256": "5af2486b996457462cebb0f50beeb7014a9ca973b00605171c05b11671124fc6"
+   },
+   "license_evidence": {
+    "file": "/home/user/Fabrica-de-shorts/runs/2026-12-28/v1-B7/sfx/biblioteca/evidence/kresiek-amb-outside/acquisition.json",
+    "sha256": "f5537e46bc76545e9af758c9339dcc5a7d46d7311bcba6f036c3a5ff37340cd3"
+   },
+   "rights_status": "cleared_for_declared_use",
+   "declared_use": "Efecto en short vertical publicado en TikTok/YouTube Shorts/Instagram"
+  },
+  {
+   "id": "sfx-window-1",
+   "start": 21.21,
+   "end": 21.51,
+   "purpose": "Sonido causal del evento window-1",
+   "source": {
+    "file": "/home/user/Fabrica-de-shorts/runs/2026-12-28/v1-B7/sfx/biblioteca/audio/kenney-interface/switch_003.ogg",
+    "sha256": "ca12dd32103f401481d5aff56d5e9831174e99bb577139c09b07d046eb8b837e"
+   },
+   "license_evidence": {
+    "file": "/home/user/Fabrica-de-shorts/runs/2026-12-28/v1-B7/sfx/biblioteca/evidence/kenney-interface/acquisition.json",
+    "sha256": "8d194a2b1223cd00c62b564861a31fb92594bd9437b7f070d16237ffdbb41499"
+   },
+   "rights_status": "cleared_for_declared_use",
+   "declared_use": "Efecto en short vertical publicado en TikTok/YouTube Shorts/Instagram"
+  },
+  {
+   "id": "sfx-window-2",
+   "start": 21.441,
+   "end": 21.741,
+   "purpose": "Sonido causal del evento window-2",
+   "source": {
+    "file": "/home/user/Fabrica-de-shorts/runs/2026-12-28/v1-B7/sfx/biblioteca/audio/kenney-interface/switch_003.ogg",
+    "sha256": "ca12dd32103f401481d5aff56d5e9831174e99bb577139c09b07d046eb8b837e"
+   },
+   "license_evidence": {
+    "file": "/home/user/Fabrica-de-shorts/runs/2026-12-28/v1-B7/sfx/biblioteca/evidence/kenney-interface/acquisition.json",
+    "sha256": "8d194a2b1223cd00c62b564861a31fb92594bd9437b7f070d16237ffdbb41499"
+   },
+   "rights_status": "cleared_for_declared_use",
+   "declared_use": "Efecto en short vertical publicado en TikTok/YouTube Shorts/Instagram"
+  },
+  {
+   "id": "sfx-window-3",
+   "start": 21.748,
+   "end": 22.048000000000002,
+   "purpose": "Sonido causal del evento window-3",
+   "source": {
+    "file": "/home/user/Fabrica-de-shorts/runs/2026-12-28/v1-B7/sfx/biblioteca/audio/kenney-interface/switch_003.ogg",
+    "sha256": "ca12dd32103f401481d5aff56d5e9831174e99bb577139c09b07d046eb8b837e"
+   },
+   "license_evidence": {
+    "file": "/home/user/Fabrica-de-shorts/runs/2026-12-28/v1-B7/sfx/biblioteca/evidence/kenney-interface/acquisition.json",
+    "sha256": "8d194a2b1223cd00c62b564861a31fb92594bd9437b7f070d16237ffdbb41499"
+   },
+   "rights_status": "cleared_for_declared_use",
+   "declared_use": "Efecto en short vertical publicado en TikTok/YouTube Shorts/Instagram"
+  },
+  {
+   "id": "sfx-window-4",
+   "start": 22.133,
+   "end": 22.433,
+   "purpose": "Sonido causal del evento window-4",
+   "source": {
+    "file": "/home/user/Fabrica-de-shorts/runs/2026-12-28/v1-B7/sfx/biblioteca/audio/kenney-interface/switch_003.ogg",
+    "sha256": "ca12dd32103f401481d5aff56d5e9831174e99bb577139c09b07d046eb8b837e"
+   },
+   "license_evidence": {
+    "file": "/home/user/Fabrica-de-shorts/runs/2026-12-28/v1-B7/sfx/biblioteca/evidence/kenney-interface/acquisition.json",
+    "sha256": "8d194a2b1223cd00c62b564861a31fb92594bd9437b7f070d16237ffdbb41499"
+   },
+   "rights_status": "cleared_for_declared_use",
+   "declared_use": "Efecto en short vertical publicado en TikTok/YouTube Shorts/Instagram"
+  },
+  {
+   "id": "sfx-sign-8m",
+   "start": 23.02,
+   "end": 23.32,
+   "purpose": "Sonido causal del evento sign-8m",
+   "source": {
+    "file": "/home/user/Fabrica-de-shorts/runs/2026-12-28/v1-B7/sfx/biblioteca/audio/kenney-impact/impactSoft_medium_000.ogg",
+    "sha256": "7d3ba0bb5e60a11b5d3e558c141303dcf494256675fbf753c0d252d2cf0481e3"
+   },
+   "license_evidence": {
+    "file": "/home/user/Fabrica-de-shorts/runs/2026-12-28/v1-B7/sfx/biblioteca/evidence/kenney-impact/acquisition.json",
+    "sha256": "6bf5346b2072407a7d73e67b345c0ce6cdb8ca50f04d5a9212b1def8a711bed3"
+   },
+   "rights_status": "cleared_for_declared_use",
+   "declared_use": "Efecto en short vertical publicado en TikTok/YouTube Shorts/Instagram"
+  },
+  {
+   "id": "sfx-teapot-lift",
+   "start": 25.01,
+   "end": 25.310000000000002,
+   "purpose": "Sonido causal del evento teapot-lift",
+   "source": {
+    "file": "/home/user/Fabrica-de-shorts/runs/2026-12-28/v1-B7/sfx/biblioteca/audio/kenney-impact/impactGlass_light_000.ogg",
+    "sha256": "d750cf88097d0c3e69920e6e14496e1444e1a9da01aa4cca8f5ec8cb44c57b4f"
+   },
+   "license_evidence": {
+    "file": "/home/user/Fabrica-de-shorts/runs/2026-12-28/v1-B7/sfx/biblioteca/evidence/kenney-impact/acquisition.json",
+    "sha256": "6bf5346b2072407a7d73e67b345c0ce6cdb8ca50f04d5a9212b1def8a711bed3"
+   },
+   "rights_status": "cleared_for_declared_use",
+   "declared_use": "Efecto en short vertical publicado en TikTok/YouTube Shorts/Instagram"
+  },
+  {
+   "id": "sfx-tea-pour",
+   "start": 25.21,
+   "end": 25.51,
+   "purpose": "Sonido causal del evento tea-pour",
+   "source": {
+    "file": "/home/user/Fabrica-de-shorts/runs/2026-12-28/v1-B7/sfx/biblioteca/audio/rubberduck-water-40/loop_water_01.ogg",
+    "sha256": "11ebdc63e0178f4de48167570e51a60a9ce968451ce60ff49a3c1faceabf1e0b"
+   },
+   "license_evidence": {
+    "file": "/home/user/Fabrica-de-shorts/runs/2026-12-28/v1-B7/sfx/biblioteca/evidence/rubberduck-water-40/acquisition.json",
+    "sha256": "17882f53f501f988f58ccbd5f74db47228185bf99a8b443b6cc0ba76b6f3e312"
+   },
+   "rights_status": "cleared_for_declared_use",
+   "declared_use": "Efecto en short vertical publicado en TikTok/YouTube Shorts/Instagram"
+  },
+  {
+   "id": "sfx-teapot-down",
+   "start": 25.96,
+   "end": 26.26,
+   "purpose": "Sonido causal del evento teapot-down",
+   "source": {
+    "file": "/home/user/Fabrica-de-shorts/runs/2026-12-28/v1-B7/sfx/biblioteca/audio/kenney-impact/impactGlass_light_000.ogg",
+    "sha256": "d750cf88097d0c3e69920e6e14496e1444e1a9da01aa4cca8f5ec8cb44c57b4f"
+   },
+   "license_evidence": {
+    "file": "/home/user/Fabrica-de-shorts/runs/2026-12-28/v1-B7/sfx/biblioteca/evidence/kenney-impact/acquisition.json",
+    "sha256": "6bf5346b2072407a7d73e67b345c0ce6cdb8ca50f04d5a9212b1def8a711bed3"
+   },
+   "rights_status": "cleared_for_declared_use",
+   "declared_use": "Efecto en short vertical publicado en TikTok/YouTube Shorts/Instagram"
+  },
+  {
+   "id": "sfx-tin-up",
+   "start": 25.78,
+   "end": 26.080000000000002,
+   "purpose": "Sonido causal del evento tin-up",
+   "source": {
+    "file": "/home/user/Fabrica-de-shorts/runs/2026-12-28/v1-B7/sfx/biblioteca/audio/kenney-impact/impactTin_medium_000.ogg",
+    "sha256": "f4bbee66ca191ec744b84fc07ac9ed2a6fda955d51cfed8360f12b62815d3cbd"
+   },
+   "license_evidence": {
+    "file": "/home/user/Fabrica-de-shorts/runs/2026-12-28/v1-B7/sfx/biblioteca/evidence/kenney-impact/acquisition.json",
+    "sha256": "6bf5346b2072407a7d73e67b345c0ce6cdb8ca50f04d5a9212b1def8a711bed3"
+   },
+   "rights_status": "cleared_for_declared_use",
+   "declared_use": "Efecto en short vertical publicado en TikTok/YouTube Shorts/Instagram"
+  },
+  {
+   "id": "sfx-qmark-1",
+   "start": 26.23,
+   "end": 26.53,
+   "purpose": "Sonido causal del evento qmark-1",
+   "source": {
+    "file": "/home/user/Fabrica-de-shorts/runs/2026-12-28/v1-B7/sfx/biblioteca/audio/kenney-interface/question_001.ogg",
+    "sha256": "abb8f9e4eb2071491b0b15f84ee302386b1847609310c1b000ae174639a6cc5a"
+   },
+   "license_evidence": {
+    "file": "/home/user/Fabrica-de-shorts/runs/2026-12-28/v1-B7/sfx/biblioteca/evidence/kenney-interface/acquisition.json",
+    "sha256": "8d194a2b1223cd00c62b564861a31fb92594bd9437b7f070d16237ffdbb41499"
+   },
+   "rights_status": "cleared_for_declared_use",
+   "declared_use": "Efecto en short vertical publicado en TikTok/YouTube Shorts/Instagram"
+  },
+  {
+   "id": "sfx-tin-down",
+   "start": 27.21,
+   "end": 27.51,
+   "purpose": "Sonido causal del evento tin-down",
+   "source": {
+    "file": "/home/user/Fabrica-de-shorts/runs/2026-12-28/v1-B7/sfx/biblioteca/audio/kenney-impact/impactTin_medium_001.ogg",
+    "sha256": "84253095543c094d83cd749f42ecfbc96e356b60385f18a192c18eafb25b3cc6"
+   },
+   "license_evidence": {
+    "file": "/home/user/Fabrica-de-shorts/runs/2026-12-28/v1-B7/sfx/biblioteca/evidence/kenney-impact/acquisition.json",
+    "sha256": "6bf5346b2072407a7d73e67b345c0ce6cdb8ca50f04d5a9212b1def8a711bed3"
+   },
+   "rights_status": "cleared_for_declared_use",
+   "declared_use": "Efecto en short vertical publicado en TikTok/YouTube Shorts/Instagram"
+  },
+  {
+   "id": "sfx-handset-up",
+   "start": 28.02,
+   "end": 28.32,
+   "purpose": "Sonido causal del evento handset-up",
+   "source": {
+    "file": "/home/user/Fabrica-de-shorts/runs/2026-12-28/v1-B7/sfx/biblioteca/audio/owlish-home-202/Phone/Phone1.wav",
+    "sha256": "5c562a456a5ca41137731230fbd2d47f6303f228784c95460416dc2cf1104cb9"
+   },
+   "license_evidence": {
+    "file": "/home/user/Fabrica-de-shorts/runs/2026-12-28/v1-B7/sfx/biblioteca/evidence/owlish-home-202/acquisition.json",
+    "sha256": "945262cb9be63059f72567aa6a4e37b4cef52a9ab647132ab33c526f83ac3eb6"
+   },
+   "rights_status": "cleared_for_declared_use",
+   "declared_use": "Efecto en short vertical publicado en TikTok/YouTube Shorts/Instagram"
+  },
+  {
+   "id": "sfx-dial-tick-1",
+   "start": 29.09,
+   "end": 29.39,
+   "purpose": "Sonido causal del evento dial-tick-1",
+   "source": {
+    "file": "/home/user/Fabrica-de-shorts/runs/2026-12-28/v1-B7/sfx/biblioteca/audio/kenney-interface/click_003.ogg",
+    "sha256": "2fa929138bc3a0f432696588f66eac94b8f6d463905ec8808c6461ce4b054292"
+   },
+   "license_evidence": {
+    "file": "/home/user/Fabrica-de-shorts/runs/2026-12-28/v1-B7/sfx/biblioteca/evidence/kenney-interface/acquisition.json",
+    "sha256": "8d194a2b1223cd00c62b564861a31fb92594bd9437b7f070d16237ffdbb41499"
+   },
+   "rights_status": "cleared_for_declared_use",
+   "declared_use": "Efecto en short vertical publicado en TikTok/YouTube Shorts/Instagram"
+  },
+  {
+   "id": "sfx-dial-tick-2",
+   "start": 29.16,
+   "end": 29.46,
+   "purpose": "Sonido causal del evento dial-tick-2",
+   "source": {
+    "file": "/home/user/Fabrica-de-shorts/runs/2026-12-28/v1-B7/sfx/biblioteca/audio/kenney-interface/click_003.ogg",
+    "sha256": "2fa929138bc3a0f432696588f66eac94b8f6d463905ec8808c6461ce4b054292"
+   },
+   "license_evidence": {
+    "file": "/home/user/Fabrica-de-shorts/runs/2026-12-28/v1-B7/sfx/biblioteca/evidence/kenney-interface/acquisition.json",
+    "sha256": "8d194a2b1223cd00c62b564861a31fb92594bd9437b7f070d16237ffdbb41499"
+   },
+   "rights_status": "cleared_for_declared_use",
+   "declared_use": "Efecto en short vertical publicado en TikTok/YouTube Shorts/Instagram"
+  },
+  {
+   "id": "sfx-dial-tick-3",
+   "start": 29.23,
+   "end": 29.53,
+   "purpose": "Sonido causal del evento dial-tick-3",
+   "source": {
+    "file": "/home/user/Fabrica-de-shorts/runs/2026-12-28/v1-B7/sfx/biblioteca/audio/kenney-interface/click_003.ogg",
+    "sha256": "2fa929138bc3a0f432696588f66eac94b8f6d463905ec8808c6461ce4b054292"
+   },
+   "license_evidence": {
+    "file": "/home/user/Fabrica-de-shorts/runs/2026-12-28/v1-B7/sfx/biblioteca/evidence/kenney-interface/acquisition.json",
+    "sha256": "8d194a2b1223cd00c62b564861a31fb92594bd9437b7f070d16237ffdbb41499"
+   },
+   "rights_status": "cleared_for_declared_use",
+   "declared_use": "Efecto en short vertical publicado en TikTok/YouTube Shorts/Instagram"
+  },
+  {
+   "id": "sfx-dial-tick-4",
+   "start": 29.3,
+   "end": 29.6,
+   "purpose": "Sonido causal del evento dial-tick-4",
+   "source": {
+    "file": "/home/user/Fabrica-de-shorts/runs/2026-12-28/v1-B7/sfx/biblioteca/audio/kenney-interface/click_003.ogg",
+    "sha256": "2fa929138bc3a0f432696588f66eac94b8f6d463905ec8808c6461ce4b054292"
+   },
+   "license_evidence": {
+    "file": "/home/user/Fabrica-de-shorts/runs/2026-12-28/v1-B7/sfx/biblioteca/evidence/kenney-interface/acquisition.json",
+    "sha256": "8d194a2b1223cd00c62b564861a31fb92594bd9437b7f070d16237ffdbb41499"
+   },
+   "rights_status": "cleared_for_declared_use",
+   "declared_use": "Efecto en short vertical publicado en TikTok/YouTube Shorts/Instagram"
+  },
+  {
+   "id": "sfx-dial-tick-5",
+   "start": 29.37,
+   "end": 29.67,
+   "purpose": "Sonido causal del evento dial-tick-5",
+   "source": {
+    "file": "/home/user/Fabrica-de-shorts/runs/2026-12-28/v1-B7/sfx/biblioteca/audio/kenney-interface/click_003.ogg",
+    "sha256": "2fa929138bc3a0f432696588f66eac94b8f6d463905ec8808c6461ce4b054292"
+   },
+   "license_evidence": {
+    "file": "/home/user/Fabrica-de-shorts/runs/2026-12-28/v1-B7/sfx/biblioteca/evidence/kenney-interface/acquisition.json",
+    "sha256": "8d194a2b1223cd00c62b564861a31fb92594bd9437b7f070d16237ffdbb41499"
+   },
+   "rights_status": "cleared_for_declared_use",
+   "declared_use": "Efecto en short vertical publicado en TikTok/YouTube Shorts/Instagram"
+  },
+  {
+   "id": "sfx-ring-1",
+   "start": 29.97,
+   "end": 30.27,
+   "purpose": "Sonido causal del evento ring-1",
+   "source": {
+    "file": "/home/user/Fabrica-de-shorts/runs/2026-12-28/v1-B7/sfx/biblioteca/audio/owlish-home-202/Phone/Phone2.wav",
+    "sha256": "fdf9ac0d5d43a2cc80d03ac8d252692ad9618e2ed536004f4cf8f44d7f5f523f"
+   },
+   "license_evidence": {
+    "file": "/home/user/Fabrica-de-shorts/runs/2026-12-28/v1-B7/sfx/biblioteca/evidence/owlish-home-202/acquisition.json",
+    "sha256": "945262cb9be63059f72567aa6a4e37b4cef52a9ab647132ab33c526f83ac3eb6"
+   },
+   "rights_status": "cleared_for_declared_use",
+   "declared_use": "Efecto en short vertical publicado en TikTok/YouTube Shorts/Instagram"
+  },
+  {
+   "id": "sfx-ring-2",
+   "start": 30.09,
+   "end": 30.39,
+   "purpose": "Sonido causal del evento ring-2",
+   "source": {
+    "file": "/home/user/Fabrica-de-shorts/runs/2026-12-28/v1-B7/sfx/biblioteca/audio/owlish-home-202/Phone/Phone2.wav",
+    "sha256": "fdf9ac0d5d43a2cc80d03ac8d252692ad9618e2ed536004f4cf8f44d7f5f523f"
+   },
+   "license_evidence": {
+    "file": "/home/user/Fabrica-de-shorts/runs/2026-12-28/v1-B7/sfx/biblioteca/evidence/owlish-home-202/acquisition.json",
+    "sha256": "945262cb9be63059f72567aa6a4e37b4cef52a9ab647132ab33c526f83ac3eb6"
+   },
+   "rights_status": "cleared_for_declared_use",
+   "declared_use": "Efecto en short vertical publicado en TikTok/YouTube Shorts/Instagram"
+  },
+  {
+   "id": "sfx-ring-3",
+   "start": 30.39,
+   "end": 30.69,
+   "purpose": "Sonido causal del evento ring-3",
+   "source": {
+    "file": "/home/user/Fabrica-de-shorts/runs/2026-12-28/v1-B7/sfx/biblioteca/audio/owlish-home-202/Phone/Phone2.wav",
+    "sha256": "fdf9ac0d5d43a2cc80d03ac8d252692ad9618e2ed536004f4cf8f44d7f5f523f"
+   },
+   "license_evidence": {
+    "file": "/home/user/Fabrica-de-shorts/runs/2026-12-28/v1-B7/sfx/biblioteca/evidence/owlish-home-202/acquisition.json",
+    "sha256": "945262cb9be63059f72567aa6a4e37b4cef52a9ab647132ab33c526f83ac3eb6"
+   },
+   "rights_status": "cleared_for_declared_use",
+   "declared_use": "Efecto en short vertical publicado en TikTok/YouTube Shorts/Instagram"
+  },
+  {
+   "id": "sfx-ring-4",
+   "start": 30.51,
+   "end": 30.810000000000002,
+   "purpose": "Sonido causal del evento ring-4",
+   "source": {
+    "file": "/home/user/Fabrica-de-shorts/runs/2026-12-28/v1-B7/sfx/biblioteca/audio/owlish-home-202/Phone/Phone2.wav",
+    "sha256": "fdf9ac0d5d43a2cc80d03ac8d252692ad9618e2ed536004f4cf8f44d7f5f523f"
+   },
+   "license_evidence": {
+    "file": "/home/user/Fabrica-de-shorts/runs/2026-12-28/v1-B7/sfx/biblioteca/evidence/owlish-home-202/acquisition.json",
+    "sha256": "945262cb9be63059f72567aa6a4e37b4cef52a9ab647132ab33c526f83ac3eb6"
+   },
+   "rights_status": "cleared_for_declared_use",
+   "declared_use": "Efecto en short vertical publicado en TikTok/YouTube Shorts/Instagram"
+  },
+  {
+   "id": "sfx-ring-5",
+   "start": 30.81,
+   "end": 31.11,
+   "purpose": "Sonido causal del evento ring-5",
+   "source": {
+    "file": "/home/user/Fabrica-de-shorts/runs/2026-12-28/v1-B7/sfx/biblioteca/audio/owlish-home-202/Phone/Phone2.wav",
+    "sha256": "fdf9ac0d5d43a2cc80d03ac8d252692ad9618e2ed536004f4cf8f44d7f5f523f"
+   },
+   "license_evidence": {
+    "file": "/home/user/Fabrica-de-shorts/runs/2026-12-28/v1-B7/sfx/biblioteca/evidence/owlish-home-202/acquisition.json",
+    "sha256": "945262cb9be63059f72567aa6a4e37b4cef52a9ab647132ab33c526f83ac3eb6"
+   },
+   "rights_status": "cleared_for_declared_use",
+   "declared_use": "Efecto en short vertical publicado en TikTok/YouTube Shorts/Instagram"
+  },
+  {
+   "id": "sfx-ring-6",
+   "start": 30.93,
+   "end": 31.23,
+   "purpose": "Sonido causal del evento ring-6",
+   "source": {
+    "file": "/home/user/Fabrica-de-shorts/runs/2026-12-28/v1-B7/sfx/biblioteca/audio/owlish-home-202/Phone/Phone2.wav",
+    "sha256": "fdf9ac0d5d43a2cc80d03ac8d252692ad9618e2ed536004f4cf8f44d7f5f523f"
+   },
+   "license_evidence": {
+    "file": "/home/user/Fabrica-de-shorts/runs/2026-12-28/v1-B7/sfx/biblioteca/evidence/owlish-home-202/acquisition.json",
+    "sha256": "945262cb9be63059f72567aa6a4e37b4cef52a9ab647132ab33c526f83ac3eb6"
+   },
+   "rights_status": "cleared_for_declared_use",
+   "declared_use": "Efecto en short vertical publicado en TikTok/YouTube Shorts/Instagram"
+  },
+  {
+   "id": "sfx-ring-7",
+   "start": 31.23,
+   "end": 31.53,
+   "purpose": "Sonido causal del evento ring-7",
+   "source": {
+    "file": "/home/user/Fabrica-de-shorts/runs/2026-12-28/v1-B7/sfx/biblioteca/audio/owlish-home-202/Phone/Phone2.wav",
+    "sha256": "fdf9ac0d5d43a2cc80d03ac8d252692ad9618e2ed536004f4cf8f44d7f5f523f"
+   },
+   "license_evidence": {
+    "file": "/home/user/Fabrica-de-shorts/runs/2026-12-28/v1-B7/sfx/biblioteca/evidence/owlish-home-202/acquisition.json",
+    "sha256": "945262cb9be63059f72567aa6a4e37b4cef52a9ab647132ab33c526f83ac3eb6"
+   },
+   "rights_status": "cleared_for_declared_use",
+   "declared_use": "Efecto en short vertical publicado en TikTok/YouTube Shorts/Instagram"
+  },
+  {
+   "id": "sfx-ring-8",
+   "start": 31.35,
+   "end": 31.650000000000002,
+   "purpose": "Sonido causal del evento ring-8",
+   "source": {
+    "file": "/home/user/Fabrica-de-shorts/runs/2026-12-28/v1-B7/sfx/biblioteca/audio/owlish-home-202/Phone/Phone2.wav",
+    "sha256": "fdf9ac0d5d43a2cc80d03ac8d252692ad9618e2ed536004f4cf8f44d7f5f523f"
+   },
+   "license_evidence": {
+    "file": "/home/user/Fabrica-de-shorts/runs/2026-12-28/v1-B7/sfx/biblioteca/evidence/owlish-home-202/acquisition.json",
+    "sha256": "945262cb9be63059f72567aa6a4e37b4cef52a9ab647132ab33c526f83ac3eb6"
+   },
+   "rights_status": "cleared_for_declared_use",
+   "declared_use": "Efecto en short vertical publicado en TikTok/YouTube Shorts/Instagram"
+  },
+  {
+   "id": "sfx-ring-9",
+   "start": 31.65,
+   "end": 31.95,
+   "purpose": "Sonido causal del evento ring-9",
+   "source": {
+    "file": "/home/user/Fabrica-de-shorts/runs/2026-12-28/v1-B7/sfx/biblioteca/audio/owlish-home-202/Phone/Phone2.wav",
+    "sha256": "fdf9ac0d5d43a2cc80d03ac8d252692ad9618e2ed536004f4cf8f44d7f5f523f"
+   },
+   "license_evidence": {
+    "file": "/home/user/Fabrica-de-shorts/runs/2026-12-28/v1-B7/sfx/biblioteca/evidence/owlish-home-202/acquisition.json",
+    "sha256": "945262cb9be63059f72567aa6a4e37b4cef52a9ab647132ab33c526f83ac3eb6"
+   },
+   "rights_status": "cleared_for_declared_use",
+   "declared_use": "Efecto en short vertical publicado en TikTok/YouTube Shorts/Instagram"
+  },
+  {
+   "id": "sfx-ring-10",
+   "start": 31.77,
+   "end": 32.07,
+   "purpose": "Sonido causal del evento ring-10",
+   "source": {
+    "file": "/home/user/Fabrica-de-shorts/runs/2026-12-28/v1-B7/sfx/biblioteca/audio/owlish-home-202/Phone/Phone2.wav",
+    "sha256": "fdf9ac0d5d43a2cc80d03ac8d252692ad9618e2ed536004f4cf8f44d7f5f523f"
+   },
+   "license_evidence": {
+    "file": "/home/user/Fabrica-de-shorts/runs/2026-12-28/v1-B7/sfx/biblioteca/evidence/owlish-home-202/acquisition.json",
+    "sha256": "945262cb9be63059f72567aa6a4e37b4cef52a9ab647132ab33c526f83ac3eb6"
+   },
+   "rights_status": "cleared_for_declared_use",
+   "declared_use": "Efecto en short vertical publicado en TikTok/YouTube Shorts/Instagram"
+  },
+  {
+   "id": "sfx-plug-1",
+   "start": 30.42,
+   "end": 30.720000000000002,
+   "purpose": "Sonido causal del evento plug-1",
+   "source": {
+    "file": "/home/user/Fabrica-de-shorts/runs/2026-12-28/v1-B7/sfx/biblioteca/audio/kenney-rpg/metalClick.ogg",
+    "sha256": "9851a69d0c613e13bceef08060ecc4148f098ef487927cbebe270d642398a3b3"
+   },
+   "license_evidence": {
+    "file": "/home/user/Fabrica-de-shorts/runs/2026-12-28/v1-B7/sfx/biblioteca/evidence/kenney-rpg/acquisition.json",
+    "sha256": "df97ca5836684f7dd9fc1274aecfde86bb158f409969e21a9a0f644c29bef6f2"
+   },
+   "rights_status": "cleared_for_declared_use",
+   "declared_use": "Efecto en short vertical publicado en TikTok/YouTube Shorts/Instagram"
+  },
+  {
+   "id": "sfx-plug-2",
+   "start": 31.12,
+   "end": 31.42,
+   "purpose": "Sonido causal del evento plug-2",
+   "source": {
+    "file": "/home/user/Fabrica-de-shorts/runs/2026-12-28/v1-B7/sfx/biblioteca/audio/kenney-rpg/metalClick.ogg",
+    "sha256": "9851a69d0c613e13bceef08060ecc4148f098ef487927cbebe270d642398a3b3"
+   },
+   "license_evidence": {
+    "file": "/home/user/Fabrica-de-shorts/runs/2026-12-28/v1-B7/sfx/biblioteca/evidence/kenney-rpg/acquisition.json",
+    "sha256": "df97ca5836684f7dd9fc1274aecfde86bb158f409969e21a9a0f644c29bef6f2"
+   },
+   "rights_status": "cleared_for_declared_use",
+   "declared_use": "Efecto en short vertical publicado en TikTok/YouTube Shorts/Instagram"
+  },
+  {
+   "id": "sfx-bubble-plant",
+   "start": 31.19,
+   "end": 31.490000000000002,
+   "purpose": "Sonido causal del evento bubble-plant",
+   "source": {
+    "file": "/home/user/Fabrica-de-shorts/runs/2026-12-28/v1-B7/sfx/biblioteca/audio/kenney-interface/question_002.ogg",
+    "sha256": "46056f10c70dda860e93bd27b66f4d33c0b7154eff28def06471b50028efa5b3"
+   },
+   "license_evidence": {
+    "file": "/home/user/Fabrica-de-shorts/runs/2026-12-28/v1-B7/sfx/biblioteca/evidence/kenney-interface/acquisition.json",
+    "sha256": "8d194a2b1223cd00c62b564861a31fb92594bd9437b7f070d16237ffdbb41499"
+   },
+   "rights_status": "cleared_for_declared_use",
+   "declared_use": "Efecto en short vertical publicado en TikTok/YouTube Shorts/Instagram"
+  },
+  {
+   "id": "sfx-hang-up",
+   "start": 32.86,
+   "end": 33.16,
+   "purpose": "Sonido causal del evento hang-up",
+   "source": {
+    "file": "/home/user/Fabrica-de-shorts/runs/2026-12-28/v1-B7/sfx/biblioteca/audio/kenney-impact/impactGeneric_light_000.ogg",
+    "sha256": "f0e982611e97512fee5f777986b67e8b435434b601f94992ec044f7e89fb5acb"
+   },
+   "license_evidence": {
+    "file": "/home/user/Fabrica-de-shorts/runs/2026-12-28/v1-B7/sfx/biblioteca/evidence/kenney-impact/acquisition.json",
+    "sha256": "6bf5346b2072407a7d73e67b345c0ce6cdb8ca50f04d5a9212b1def8a711bed3"
+   },
+   "rights_status": "cleared_for_declared_use",
+   "declared_use": "Efecto en short vertical publicado en TikTok/YouTube Shorts/Instagram"
+  },
+  {
+   "id": "sfx-grab-strand",
+   "start": 33.74,
+   "end": 34.04,
+   "purpose": "Sonido causal del evento grab-strand",
+   "source": {
+    "file": "/home/user/Fabrica-de-shorts/runs/2026-12-28/v1-B7/sfx/biblioteca/audio/kenney-interface/pluck_002.ogg",
+    "sha256": "c977fe249ff42d1c93a552b33abc13a8399df3879fa510475426e5c4bbac1da9"
+   },
+   "license_evidence": {
+    "file": "/home/user/Fabrica-de-shorts/runs/2026-12-28/v1-B7/sfx/biblioteca/evidence/kenney-interface/acquisition.json",
+    "sha256": "8d194a2b1223cd00c62b564861a31fb92594bd9437b7f070d16237ffdbb41499"
+   },
+   "rights_status": "cleared_for_declared_use",
+   "declared_use": "Efecto en short vertical publicado en TikTok/YouTube Shorts/Instagram"
+  },
+  {
+   "id": "sfx-plant-plop",
+   "start": 34.57,
+   "end": 34.87,
+   "purpose": "Sonido causal del evento plant-plop",
+   "source": {
+    "file": "/home/user/Fabrica-de-shorts/runs/2026-12-28/v1-B7/sfx/biblioteca/audio/rubberduck-water-40/slime_12.ogg",
+    "sha256": "de5437b5ad2af49f6914679011bb212934986c1e13e9a4c9cf45537490f66f6e"
+   },
+   "license_evidence": {
+    "file": "/home/user/Fabrica-de-shorts/runs/2026-12-28/v1-B7/sfx/biblioteca/evidence/rubberduck-water-40/acquisition.json",
+    "sha256": "17882f53f501f988f58ccbd5f74db47228185bf99a8b443b6cc0ba76b6f3e312"
+   },
+   "rights_status": "cleared_for_declared_use",
+   "declared_use": "Efecto en short vertical publicado en TikTok/YouTube Shorts/Instagram"
+  },
+  {
+   "id": "sfx-can-lift",
+   "start": 35.22,
+   "end": 35.519999999999996,
+   "purpose": "Sonido causal del evento can-lift",
+   "source": {
+    "file": "/home/user/Fabrica-de-shorts/runs/2026-12-28/v1-B7/sfx/biblioteca/audio/kenney-impact/impactTin_medium_002.ogg",
+    "sha256": "c1d2c4f9910d4529581ae56a9a9a01454c4619fbb7d6da7616221d8ec58cc0c4"
+   },
+   "license_evidence": {
+    "file": "/home/user/Fabrica-de-shorts/runs/2026-12-28/v1-B7/sfx/biblioteca/evidence/kenney-impact/acquisition.json",
+    "sha256": "6bf5346b2072407a7d73e67b345c0ce6cdb8ca50f04d5a9212b1def8a711bed3"
+   },
+   "rights_status": "cleared_for_declared_use",
+   "declared_use": "Efecto en short vertical publicado en TikTok/YouTube Shorts/Instagram"
+  },
+  {
+   "id": "sfx-watering",
+   "start": 35.89,
+   "end": 36.19,
+   "purpose": "Sonido causal del evento watering",
+   "source": {
+    "file": "/home/user/Fabrica-de-shorts/runs/2026-12-28/v1-B7/sfx/biblioteca/audio/rubberduck-water-40/loop_water_01.ogg",
+    "sha256": "11ebdc63e0178f4de48167570e51a60a9ce968451ce60ff49a3c1faceabf1e0b"
+   },
+   "license_evidence": {
+    "file": "/home/user/Fabrica-de-shorts/runs/2026-12-28/v1-B7/sfx/biblioteca/evidence/rubberduck-water-40/acquisition.json",
+    "sha256": "17882f53f501f988f58ccbd5f74db47228185bf99a8b443b6cc0ba76b6f3e312"
+   },
+   "rights_status": "cleared_for_declared_use",
+   "declared_use": "Efecto en short vertical publicado en TikTok/YouTube Shorts/Instagram"
+  },
+  {
+   "id": "sfx-can-down",
+   "start": 36.7,
+   "end": 37.0,
+   "purpose": "Sonido causal del evento can-down",
+   "source": {
+    "file": "/home/user/Fabrica-de-shorts/runs/2026-12-28/v1-B7/sfx/biblioteca/audio/kenney-impact/impactTin_medium_001.ogg",
+    "sha256": "84253095543c094d83cd749f42ecfbc96e356b60385f18a192c18eafb25b3cc6"
+   },
+   "license_evidence": {
+    "file": "/home/user/Fabrica-de-shorts/runs/2026-12-28/v1-B7/sfx/biblioteca/evidence/kenney-impact/acquisition.json",
+    "sha256": "6bf5346b2072407a7d73e67b345c0ce6cdb8ca50f04d5a9212b1def8a711bed3"
+   },
+   "rights_status": "cleared_for_declared_use",
+   "declared_use": "Efecto en short vertical publicado en TikTok/YouTube Shorts/Instagram"
+  },
+  {
+   "id": "sfx-arms-cross",
+   "start": 37.11,
+   "end": 37.41,
+   "purpose": "Sonido causal del evento arms-cross",
+   "source": {
+    "file": "/home/user/Fabrica-de-shorts/runs/2026-12-28/v1-B7/sfx/biblioteca/audio/kenney-rpg/cloth1.ogg",
+    "sha256": "ddb93a3671233f95da0e0b10367f082f7eb42fa6caaddcf776410aa8833c747d"
+   },
+   "license_evidence": {
+    "file": "/home/user/Fabrica-de-shorts/runs/2026-12-28/v1-B7/sfx/biblioteca/evidence/kenney-rpg/acquisition.json",
+    "sha256": "df97ca5836684f7dd9fc1274aecfde86bb158f409969e21a9a0f644c29bef6f2"
+   },
+   "rights_status": "cleared_for_declared_use",
+   "declared_use": "Efecto en short vertical publicado en TikTok/YouTube Shorts/Instagram"
+  },
+  {
+   "id": "sfx-droop",
+   "start": 38.48,
+   "end": 38.779999999999994,
+   "purpose": "Sonido causal del evento droop",
+   "source": {
+    "file": "/home/user/Fabrica-de-shorts/runs/2026-12-28/v1-B7/sfx/biblioteca/audio/joedeshon-slide-whistle/79671__joedeshon__slide-whistle-down-01.wav",
+    "sha256": "3e857b2bf1640d51e1cfe2b5a7967c6087da6f589aead349453e4c7e72ab107d"
+   },
+   "license_evidence": {
+    "file": "/home/user/Fabrica-de-shorts/runs/2026-12-28/v1-B7/sfx/biblioteca/evidence/joedeshon-slide-whistle/acquisition.json",
+    "sha256": "93c285aa7c5113b541309c34021fc4e1f886a15601b89b414e1624e4a1c70e38"
+   },
+   "rights_status": "cleared_for_declared_use",
+   "declared_use": "Efecto en short vertical publicado en TikTok/YouTube Shorts/Instagram"
+  },
+  {
+   "id": "sfx-scratch",
+   "start": 38.93,
+   "end": 39.23,
+   "purpose": "Sonido causal del evento scratch",
+   "source": {
+    "file": "/home/user/Fabrica-de-shorts/runs/2026-12-28/v1-B7/sfx/biblioteca/audio/kenney-rpg/cloth3.ogg",
+    "sha256": "a48632d17a4f1416541d261a32a31612e01267144c407fa3ecab3ff410f0085b"
+   },
+   "license_evidence": {
+    "file": "/home/user/Fabrica-de-shorts/runs/2026-12-28/v1-B7/sfx/biblioteca/evidence/kenney-rpg/acquisition.json",
+    "sha256": "df97ca5836684f7dd9fc1274aecfde86bb158f409969e21a9a0f644c29bef6f2"
+   },
+   "rights_status": "cleared_for_declared_use",
+   "declared_use": "Efecto en short vertical publicado en TikTok/YouTube Shorts/Instagram"
+  },
+  {
+   "id": "sfx-wink",
+   "start": 39.73,
+   "end": 40.029999999999994,
+   "purpose": "Sonido causal del evento wink",
+   "source": {
+    "file": "/home/user/Fabrica-de-shorts/runs/2026-12-28/v1-B7/sfx/biblioteca/audio/kenney-interface/glass_002.ogg",
+    "sha256": "08e972c73e53c91d6d310e107e80db60edce78ae47225889a028e628a6f3da49"
+   },
+   "license_evidence": {
+    "file": "/home/user/Fabrica-de-shorts/runs/2026-12-28/v1-B7/sfx/biblioteca/evidence/kenney-interface/acquisition.json",
+    "sha256": "8d194a2b1223cd00c62b564861a31fb92594bd9437b7f070d16237ffdbb41499"
+   },
+   "rights_status": "cleared_for_declared_use",
+   "declared_use": "Efecto en short vertical publicado en TikTok/YouTube Shorts/Instagram"
+  },
+  {
+   "id": "sfx-tv-off",
+   "start": 42.91,
+   "end": 43.209999999999994,
+   "purpose": "Sonido causal del evento tv-off",
+   "source": {
+    "file": "/home/user/Fabrica-de-shorts/runs/2026-12-28/v1-B7/sfx/biblioteca/audio/kenney-interface/minimize_006.ogg",
+    "sha256": "39d7c47855b9642f43548b7b132c20e20a1490c7eb13d10008c32fcb24da19f8"
+   },
+   "license_evidence": {
+    "file": "/home/user/Fabrica-de-shorts/runs/2026-12-28/v1-B7/sfx/biblioteca/evidence/kenney-interface/acquisition.json",
+    "sha256": "8d194a2b1223cd00c62b564861a31fb92594bd9437b7f070d16237ffdbb41499"
+   },
+   "rights_status": "cleared_for_declared_use",
+   "declared_use": "Efecto en short vertical publicado en TikTok/YouTube Shorts/Instagram"
+  },
+  {
+   "id": "sfx-qbig",
+   "start": 43.91,
+   "end": 44.209999999999994,
+   "purpose": "Sonido causal del evento qbig",
+   "source": {
+    "file": "/home/user/Fabrica-de-shorts/runs/2026-12-28/v1-B7/sfx/biblioteca/audio/kenney-interface/question_002.ogg",
+    "sha256": "46056f10c70dda860e93bd27b66f4d33c0b7154eff28def06471b50028efa5b3"
+   },
+   "license_evidence": {
+    "file": "/home/user/Fabrica-de-shorts/runs/2026-12-28/v1-B7/sfx/biblioteca/evidence/kenney-interface/acquisition.json",
+    "sha256": "8d194a2b1223cd00c62b564861a31fb92594bd9437b7f070d16237ffdbb41499"
+   },
+   "rights_status": "cleared_for_declared_use",
+   "declared_use": "Efecto en short vertical publicado en TikTok/YouTube Shorts/Instagram"
+  },
+  {
+   "id": "sfx-cap-tip",
+   "start": 47.57,
+   "end": 47.87,
+   "purpose": "Sonido causal del evento cap-tip",
+   "source": {
+    "file": "/home/user/Fabrica-de-shorts/runs/2026-12-28/v1-B7/sfx/biblioteca/audio/kenney-rpg/cloth2.ogg",
+    "sha256": "8a7451193c38bc05483aec25dd193e163a15d44cf7fff04ac7912573231b0201"
+   },
+   "license_evidence": {
+    "file": "/home/user/Fabrica-de-shorts/runs/2026-12-28/v1-B7/sfx/biblioteca/evidence/kenney-rpg/acquisition.json",
+    "sha256": "df97ca5836684f7dd9fc1274aecfde86bb158f409969e21a9a0f644c29bef6f2"
+   },
+   "rights_status": "cleared_for_declared_use",
+   "declared_use": "Efecto en short vertical publicado en TikTok/YouTube Shorts/Instagram"
+  }
+ ]
+}

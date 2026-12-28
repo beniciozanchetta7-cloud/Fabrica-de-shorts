@@ -1,0 +1,40 @@
+{
+  "veredicto": "SI",
+  "bloqueantes": [],
+  "menores": [
+    "19,3–20,3 s: al entrar el zoom al pizarrón, el rótulo GORGOJO aparece cortado por el borde inferior del marco de la tele (se lee bien recién desde 20,4 s al alejarse la cámara; la voz dice la palabra). Ver qa/revisor-cuadros/gorgojo.png.",
+    "38,96–39,28 s (~8 cuadros): cuando Arthur sube el brazo a rascarse la gorra, el antebrazo cruza la cara y la deja como un patrón confuso de píxeles. Ver qa/revisor-cuadros/face12.png y facetile.png.",
+    "24,7–38 s (planos cerrados de la mesa): la banda de subtítulo tapa las piernas de Arthur y los pies asoman por debajo de la banda; no tapa caras.",
+    "c39 «y se cree que» entra ~0,3 s antes de la voz y c27 «Así que cientos» ~0,2 s antes (aceptable).",
+    "El cartel 8.000.000 no dice 'unos'; la voz sí aclara que es un cálculo ('se calcula… unos ocho millones'). hoaxes.org da 10 millones de audiencia del programa; Wikipedia, ~8 millones estimados."
+  ],
+  "no_verificado": [
+    "Reproducción completa a 1x con imagen en movimiento (el agente solo ve cuadros fijos cada 0,5 s).",
+    "Escucha a 1x: naturalidad de la voz Achird, que cada efecto suene en su acción, volumen de efectos contra la voz, tecleo y fundido del final.",
+    "Calidad del movimiento (anticipación, contactos, pies plantados) entre cuadros.",
+    "Zona segura real de TikTok con la interfaz superpuesta (se estimó con márgenes: subtítulos en y=1320–1458 de 1920 y x=192–888, fuera de la columna de botones; recuadro final arriba en ~9–20% de la altura)."
+  ],
+  "chequeos_hechos": [
+    "Datos contra Wikipedia (Spaghetti-tree hoax) y hoaxes.org: BBC Panorama, 1/4/1957; locutor respetado = Richard Dimbleby; familia en Ticino, Suiza; invierno suave y casi desaparición del gorgojo; ~8 millones de espectadores estimados; 'cientos' llamaron (no millones); respuesta de la lata de salsa de tomate; pasta no era comida cotidiana; 'se cree' que fue la primera broma en TV (hoaxes.org). Todo coincide.",
+    "Whisper small sobre el audio del final.mp4: transcripción idéntica a narracion.txt; los 44 subtítulos concatenados = narración; alineación de cada subtítulo a la voz ≤0,35 s.",
+    "Rótulos en pantalla (1957, MAR 30/31 → ABR 1, GORGOJO, 8.000.000, HASTA LA TELE / PUEDE BROMEAR.) coherentes con la voz.",
+    "Cuadros cada 0,5 s de 0 a 50,67 s (9 hojas en qa/revisor-cuadros/) y cuadros sueltos en cambios de toma y momentos dudosos; detección de escena de ffmpeg no marcó cortes duros (cortes pixelados suaves), se usaron los límites de escena de director.json.",
+    "Subtítulos: una línea, ancho máx 696 px (≤702 = 65%), márgenes ≥192 px, centrados, legibles reducidos a 270 px de ancho; ninguna cara tapada.",
+    "Comparación con la referencia aprobada vendor/skill/assets/b7/approved-portrait/fast-forward-portrait-v3-10s.mp4: misma grilla 180x320 x6, mismo tipo de personaje C blanco, misma banda y fuente de subtítulos.",
+    "Audio: −14,1 LUFS integrados, true peak −1,7 dBTP, LRA 3,2 LU; stem de música en −91 dB (sin música); pausas de voz ≤0,63 s; único silencio largo 47,86–50,67 s en el fundido final.",
+    "Técnica: 1080x1920 (9:16), 24 fps, 50,67 s (<60 s).",
+    "Créditos: el silbato 'Slide whistle down' de Joe DeShon figura como CC BY 3.0 en director.json (efectos.licencias y creditos) y en sfx/biblioteca/CREDITS.md con evidencia de adquisición; el resto de efectos es CC0.",
+    "Skill: completé qa/b7-final-v1/review.json (revisor, derechos de los 38 recursos de audio cleared, reference_match, continuity_story y captions_semantics_sync en pass; reproducción/escucha 1x, principal_motion, geometry_contact, sound_mix_rights y ending en pending) y qa/completeness-review.json (final_delivery, subtítulos pass, música user_waived con la evidencia del usuario, efectos sin verificar por escucha). Volví a correr ambos checks: siguen en exit 1 ('full-speed whole-film playback remains pending' y 'Real picture playback and encoded-audio listening must be recorded'). render.json no se tocó."
+  ],
+  "resumen_para_el_usuario": "El video está bien: los datos de la broma de la BBC son correctos (cientos de llamadas, unos 8 millones de espectadores estimados) y lo que dice la voz coincide con los subtítulos. Hay detalles chicos: la palabra GORGOJO aparece cortada un segundo y Arthur tiene la cara rara un instante cuando se rasca la gorra. Lo que no pude hacer es mirarlo y escucharlo de corrido: eso te toca a vos en el portal, y hasta que lo hagas la skill lo deja bloqueado.",
+  "creditos": [
+    "Slide whistle down - Joe DeShon (joedeshon) (https://opengameart.org/content/slide-whistle-down), CC-BY-3.0 (https://creativecommons.org/licenses/by/3.0/). Original audio unchanged.",
+    "Narración: voz \"Achird\" de Google Gemini TTS (gemini-3.1-flash-tts-preview) — crédito informativo, no obligatorio.",
+    "Efectos CC0 (sin atribución obligatoria): Kenney (Interface, Impact, RPG Audio), OwlishMedia (202 More Sound Effects), rubberduck (water), isaiah658 (birds), Kresiek (ambient outdoor) — detalle en sfx/biblioteca/CREDITS.md."
+  ],
+  "skill_checks": {
+    "b7-review check": "exit 1 — full-speed whole-film playback remains pending",
+    "b-delivery-completeness check": "exit 1 — Real picture playback and encoded-audio listening must be recorded",
+    "requiere_humano": "Sí: ver y escuchar el final.mp4 completo a 1x y registrarlo (full_playback, full_listening, principal_motion, geometry_contact, sound_mix_rights, ending; en completeness: actual_picture_playback/actual_encoded_audio_listening, full_scope_review y efectos). Recién ahí los checks pueden pasar y render.json pasar a ok."
+  }
+}

@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Mezcla B7 (v2 2026-12-26, copiada de la aprobada runs/2026-12-25/v1-B7): voz + SFX de la lista EVENTS + tecleo del final. Sin música (decisión 2026-12-13): se quitó la rama opcional de música; la pista musica.wav queda en silencio.
+"""Mezcla B7 (v1 2026-12-28, copiada sin cambios de lógica de la aprobada runs/2026-12-26/v2-B7, que viene de plantillas/B7): voz + SFX de la lista EVENTS + tecleo del final. Sin música (decisión 2026-12-13): se quitó la rama opcional de música; la pista musica.wav queda en silencio.
 Uso: python3 mix_b7.py picture.mp4 final.mp4
 """
 import os

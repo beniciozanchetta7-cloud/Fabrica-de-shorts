@@ -1,0 +1,178 @@
+{
+ "video": "v1",
+ "fecha": "2026-12-28",
+ "estilo": "B7",
+ "estado": "listo_para_render",
+ "titulo": "La vez que la tele mostró espaguetis creciendo en los árboles",
+ "por_que_estilo": "Asignado por el orquestador (contexto.json: v1 → B7, idea-1). Encaja: es una historia con lugar, personajes y giro (la broma), contada con objetos que cambian de estado por acciones visibles: la tele que se prende y se apaga, el almanaque que llega al 1 de abril, fideos arrancados de la rama, la lata levantada, el teléfono de disco, la central que se llena de llamadas, el fideo plantado y regado que se dobla. Lo que se ve 'en la tele de 1957' va en blanco y negro dentro del marco de madera del televisor, para separar la transmisión de la casa del espectador.",
+ "formato": {
+  "ratio": "9:16",
+  "lienzo_logico": [
+   180,
+   320
+  ],
+  "escala": 6,
+  "salida": [
+   1080,
+   1920
+  ],
+  "fps": 24,
+  "duracion_s": 50.67,
+  "fin_voz_s": 44.82,
+  "inicio_final_tipeado_s": 45.27,
+  "tope_pedido": "< 60 s (cumple: 50.67 s)",
+  "actores": "capa 90x160 ampliada 2x (sin cambios de la plantilla), huesos fijos, contactos con reach() que falla si no llega (botón, almanaque, fideos, puntero, tetera, lata, tubo, disco, clavijas, regadera); caminatas de perfil con pie de apoyo fijo (clase Walk): Arthur 1 paso de 0.6 s, locutor 3 pasos de 0.33 s",
+  "gramatica_visual": "sin cambios: alfabeto B7 aprobado + mapa de tildes del proyecto, banda de subtítulo y=220-242, margen 32 (máx. 116/180)"
+ },
+ "plano_de_partida": "plantillas/B7 (render_b7.py, plan_b7.py, lib/ copiados); mix_b7.py y los ayudantes Walk/zoom_mix/hanging_sign/chequeo de caras tomados de la versión aprobada runs/2026-12-26/v2-B7 (misma plantilla, sin rama de música y con ajuste a -14 LUFS).",
+ "reparto": {
+  "Arthur (espectador británico)": "gorra plana de tweed + chaleco tejido verde",
+  "Cosechador suizo": "sombrero de paja + delantal azul",
+  "Cosechadora suiza": "pañuelo rojo + canasta en las manos",
+  "Locutor": "pelo peinado + saco oscuro con corbata roja (guiña al final)",
+  "Telefonista": "vincha de auriculares con micrófono + rodete"
+ },
+ "escenas": [
+  {
+   "id": "hook",
+   "inicio": 0.0,
+   "fin": 5.88,
+   "accion": "Arthur aprieta el botón de la tele de consola; árbol con espaguetis en la pantalla; baja el cartel 1957; se acerca asombrado; la cámara entra a la pantalla"
+  },
+  {
+   "id": "news",
+   "inicio": 5.88,
+   "fin": 10.12,
+   "accion": "Locutor serio con bandera británica en la tele; Arthur arranca dos hojas del almanaque hasta ABR 1 (círculo rojo)"
+  },
+  {
+   "id": "harvest",
+   "inicio": 10.12,
+   "fin": 13.78,
+   "accion": "En la tele (B/N): familia suiza cosecha fideos del árbol y los pone en la canasta (dos veces)"
+  },
+  {
+   "id": "announcer",
+   "inicio": 13.78,
+   "fin": 21.06,
+   "accion": "Locutor: corbata, micrófono, camina al pizarrón; con el puntero: sol tibio, nieve derretida, gorgojo que se va y desaparece, cruz roja + GORGOJO, arbolito lleno de fideos"
+  },
+  {
+   "id": "viewers",
+   "inicio": 21.06,
+   "fin": 24.69,
+   "accion": "Calle de noche: la cámara sale de una ventana y se encienden las ventanas con brillo de tele; cartel 8.000.000"
+  },
+  {
+   "id": "pasta",
+   "inicio": 24.69,
+   "fin": 27.7,
+   "accion": "Arthur sirve té y levanta una lata de espaguetis, la mira de costado (?) y la deja"
+  },
+  {
+   "id": "dial",
+   "inicio": 27.7,
+   "fin": 29.92,
+   "accion": "Levanta el tubo del teléfono de disco y marca (el disco vuelve con tics)"
+  },
+  {
+   "id": "switchboard",
+   "inicio": 29.92,
+   "fin": 32.1,
+   "accion": "Central: lamparitas y timbres; la telefonista enchufa dos clavijas; globo de ? → maceta con arbolito de espaguetis"
+  },
+  {
+   "id": "answer",
+   "inicio": 32.1,
+   "fin": 37.9,
+   "accion": "Cuelga, planta un fideo en la lata de salsa de tomate, lo riega y se cruza de brazos"
+  },
+  {
+   "id": "droop",
+   "inicio": 37.9,
+   "fin": 39.28,
+   "accion": "El fideo se dobla (silbato que baja); Arthur triste se rasca la gorra"
+  },
+  {
+   "id": "wink",
+   "inicio": 39.28,
+   "fin": 43.5,
+   "accion": "El locutor guiña en la tele; Arthur se ríe y señala; la tele se apaga en un punto blanco"
+  },
+  {
+   "id": "question",
+   "inicio": 43.5,
+   "fin": 45.27,
+   "accion": "Sube un ? dorado sobre la tele apagada; Arthur ofrece la palma al espectador"
+  },
+  {
+   "id": "ending",
+   "inicio": 45.27,
+   "fin": 50.67,
+   "accion": "Reflexión tipeada HASTA LA TELE / PUEDE BROMEAR. con pulso; Arthur se levanta la gorra un instante; fundido"
+  }
+ ],
+ "reglas_fabrica": {
+  "sin_musica": "mix_b7.py sin rama de música: musica.wav sale en silencio. Prueba de mezcla con imagen negra provisoria (descartada): -14.1 LUFS integrados, pico -1.7 dBFS.",
+  "sin_imagenes_generadas": "todo dibujado con código (Pillow) sobre la grilla de 1 px; ninguna imagen generada ni bitmap externo.",
+  "caras_libres": "render_b7.py check: 1216 cuadros sin texto/cartel/globo sobre caras.",
+  "inactividad_principal": "plan_b7.py mide la acción principal declarada de punta a punta: máximo 2.3 s sin acción (tope 2.5).",
+  "acciones_dentro_del_beat": "plan_b7.py falla si anticipación/disparo/respuesta/asentado, una acción principal o un sonido salen de su beat: los 13 beats pasan."
+ },
+ "subtitulos": {
+  "cantidad": 44,
+  "una_linea": true,
+  "ancho_max_px_logicos": 116,
+  "ancho_max_pct": 64.4,
+  "margen_min_px_logicos": 32,
+  "alineados_a": "audio/words.json (123/123 palabras de la voz)",
+  "nota": "Grupos cortos por sentido y pausas. 'Día de los Inocentes' no entra en una línea (137 px): se parte 'del Día de' / 'los Inocentes,'. '¿Vos te la' entra 0.3 s antes de la voz para no parpadear."
+ },
+ "final": {
+  "reflexion": [
+   "HASTA LA TELE",
+   "PUEDE BROMEAR."
+  ],
+  "tipeo": "2 cuadros por letra desde 45.27 s, pulso suave y fundido a negro a 50.67 s; Arthur se levanta la gorra (pies fijos)",
+  "nota": "Sin tildes (no hacen falta): el ayudante del final usa el alfabeto base."
+ },
+ "voz": {
+  "nombre": "Achird",
+  "proveedor": "gemini",
+  "modelo": "gemini-3.1-flash-tts-preview",
+  "duracion_s": 45.2,
+  "archivo": "audio/narration.wav",
+  "sha256": "604b1451dd2e5eda132e6f04d6b6097ecf40809943bee2b3773ef3e2119d516d",
+  "alineacion": "whisper small (local) alineado al texto exacto. La primera pasada de tools/voz.py colapsó las últimas 53 palabras en 27.36-27.76 s; se re-alineó localmente el tramo desde 27.0 s (sin otra llamada de red ni regrabación). Original guardado en audio/words.whisper-original.json. 123/123 palabras con pareja.",
+  "intentos_fallidos": [],
+  "historial": "voz.py se corrió con --voz Achird y una copia del historial en el scratchpad (el director del B9 de hoy corre en paralelo); la entrada {Achird, runs/2026-12-28/v1-B7/audio} se agregó al final de runs/historial-voces.json con flock, sin tocar la de Will (v2-B9).",
+  "distinta_a": "Puck (última voz de la noche anterior, 2026-12-27) y Will (B9 de hoy). Asignada por el orquestador.",
+  "credito": "Narración: voz \"Achird\" de Google Gemini TTS (gemini-3.1-flash-tts-preview), generada para este video; sin atribución obligatoria"
+ },
+ "musica": {
+  "estado": "user_waived",
+  "evidencia": "docs/evidencia/usuario-sin-musica.md",
+  "sha256_evidencia": "6d89135333294aa97e21c9dfb1ba2c2e541a5c072036ac53d276c6eeb9bea3a6",
+  "instruccion": "no le agregues musica, despues la pongo yo por separado",
+  "nota": "Sin música ni melodías; el silbato de émbolo es un efecto de un golpe (el fideo que se cae)."
+ },
+ "ambiente": "pájaros (isaiah-birds, -30 dB) en la cosecha suiza; exterior nocturno (kresiek amb outdoor, -31 dB) en la calle de los espectadores; el resto, Foley causal",
+ "efectos": {
+  "fuente": "Biblioteca de la skill exportada con audio-library.mjs export a sfx/biblioteca (audio-selection.json con hashes, CREDITS.md, evidencia de licencias)",
+  "eventos": 68,
+  "licencias": "Todos CC0 salvo el silbato: Slide whistle down - Joe DeShon (joedeshon), CC BY 3.0 (atribución obligatoria, ver créditos)",
+  "timbre_central": "No hay timbre de teléfono en la biblioteca: el sonar de la central usa el pitido corto owlish Phone2 repetido de a pares (CC0), con las campanitas dibujadas que tiemblan en cada pitido."
+ },
+ "creditos": [
+  "Narración: voz \"Achird\" de Google Gemini TTS (gemini-3.1-flash-tts-preview)",
+  "Slide whistle down - Joe DeShon (joedeshon) (https://opengameart.org/content/slide-whistle-down), CC-BY-3.0 (https://creativecommons.org/licenses/by/3.0/). Original audio unchanged.",
+  "Efectos CC0: Kenney (Interface, Impact, RPG audio), OwlishMedia (202 more sound effects), rubberduck (water), isaiah658 (birds), Kresiek (ambient outdoor) — detalle en sfx/biblioteca/CREDITS.md"
+ ],
+ "para_render": [
+  "python3 director/render_b7.py check",
+  "python3 director/render_b7.py video output/final.mp4   (deja output/final.picture.mp4 y qa/caption-bounds-logical.json)",
+  "python3 director/mix_b7.py output/final.picture.mp4 output/final.mp4",
+  "python3 director/plan_b7.py",
+  "node vendor/skill/scripts/b7-review.mjs init/check"
+ ]
+}
