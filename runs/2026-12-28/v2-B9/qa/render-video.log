@@ -1,0 +1,10 @@
+reloj: lapicera 0.00-7.90 (corte 8.415000000000001) ritmo x1.00
+linea: lapicera 8.42-10.46 (corte 11.329) ritmo x1.00
+tierra: lapicera 11.33-19.93 (corte 22.034) ritmo x1.00
+mundo: lapicera 22.03-28.41 (corte 28.747999999999998) ritmo x1.00
+decision: lapicera 28.75-38.93 (corte 39.243) ritmo x1.03
+regalo: lapicera 39.24-44.97 (corte 47.2) ritmo x1.00
+   AVISO rótulo tarde: reloj/a-23 +0.47s
+   AVISO rótulo tarde: linea/b-2017 +0.42s
+   AVISO rótulo tarde: mundo/d-hora-arg +0.53s
+   AVISO rótulo tarde: regalo/f-60 +0.37s

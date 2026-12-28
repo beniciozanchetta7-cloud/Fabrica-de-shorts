@@ -79,5 +79,13 @@
   {
     "voz": "Puck",
     "salida": "runs/2026-12-27/v2-B9/audio"
+  },
+  {
+    "voz": "Will",
+    "salida": "runs/2026-12-28/v2-B9/audio"
+  },
+  {
+    "voz": "Achird",
+    "salida": "runs/2026-12-28/v1-B7/audio"
   }
 ]

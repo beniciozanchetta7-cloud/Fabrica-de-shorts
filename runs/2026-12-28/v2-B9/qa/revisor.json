@@ -1,0 +1,29 @@
+{
+  "veredicto": "SI",
+  "bloqueantes": [],
+  "menores": [
+    "Duración 47,17 s (voz 45,56 s): ~2 s por encima del ~45 s del estilo B9; la skill no lo trata como bloqueante y queda < 60 s.",
+    "Cuatro rótulos entran 0,37–0,53 s después de su palabra (a-23 en 4,86 s; b-2017 en 8,93 s; d-hora-arg en 27,52 s; f-60 en 40,24 s), como avisó el director. Se leen bien igual.",
+    "Escena 'tierra' (17–22 s): el bloque '+1 s' se suma a la barra del Sol para emparejarla con la barra 'hora'. En la realidad el segundo se agrega al reloj (UTC) para que espere al Sol. El dibujo no tiene números y no lleva a un dato falso, pero conceptualmente queda al revés.",
+    "Algunos elementos quedan pegados al borde derecho de la zona segura lógica x=20…340: '00:00 UTC' (23,5–28,7 s, termina en x≈339 y arriba, y≈77/640, cerca de la barra superior de TikTok), '2035' (x≈338) y el recuadro de selección de la bandera en 35,5 s (x≈347). Nada se corta y todo queda por encima de la columna de botones de TikTok, pero conviene dejar más margen.",
+    "Subtítulos en y=478/640, más arriba que en la referencia V30 (≈527–548). Es una decisión del director, buena para TikTok; la anoto solo como diferencia con la referencia."
+  ],
+  "no_verificado": [
+    "Escucha a 1× (el agente no puede oír): timbre, dicción y naturalidad de la voz Will quedan para el usuario en el portal.",
+    "Movimiento a velocidad real: miré cuadros cada 0,5 s y algunos cuadros completos, no todos los cuadros ni reproducción continua. No pude confirmar la fluidez del trazo y de los dos arrastres a 1×.",
+    "La fecha exacta de adopción (15/10/2026) solo aparece en fuentes secundarias (Euronews y otras) porque la página del BIPM no la muestra. El video no la dice: solo dice 'este año', que es correcto."
+  ],
+  "chequeos_hechos": [
+    "Datos: IERS Bulletin C 52 (6/7/2016) confirma el segundo intercalar positivo con la secuencia 2016-12-31 23:59:59 → 23:59:60 → 2017-01-01 00:00:00 UTC.",
+    "Datos: BIPM, Resolución 5 de la 28.ª CGPM (2026) (bipm.org/en/cgpm-2026/resolution-5): 'continuous UTC will become effective on 20 May 2027' y |UT1−UTC| máximo de 3600 s. Recuerda la Res. 4 de 2022 ('in, or before, 2035'). Coincide con 'En 2022… hacia 2035' y 'Este año se fijó la fecha: mayo de 2027'. Euronews (16/10/2026) y otros medios ubican la adopción en la CGPM del 13 al 15/10/2026.",
+    "Datos: IERS Bulletin C 72 (6/7/2026) dice que NO habrá segundo intercalar a fines de diciembre de 2026 y que UTC−TAI = −37 s desde el 1/1/2017. Con el UTC continuo desde el 20/5/2027, no queda ninguna fecha posible (fines de junio de 2027 ya cae después). 'Probablemente fue el último' es prudente y correcto.",
+    "Datos: Argentina usó UTC−3 sin horario de verano en 2016, así que 23:59:60 UTC = 20:59:60 hora argentina, 'casi las nueve de la noche'. El rótulo 20:59:60 en 27,5 s es correcto.",
+    "Voz, subtítulos y rótulos: la transcripción con whisper (small, es) coincide palabra por palabra con narracion.txt. Los subtítulos (cuadros cada 0,5 s) siguen el texto en una línea y bien sincronizados. Los rótulos (31/12/2016, 23:59:60, 2016/2017, +1 s, 00:00 UTC, Argentina, 20:59:60, 2022, 2035, mayo 2027, sin saltos, el último) coinciden con lo que se dice.",
+    "Cuadros: 94 cuadros de final.mp4 (cada 0,5 s, de 0 a 46,5 s), incluidos los cortes 8,42/11,33/22,03/28,75/39,24 s, más cuadros completos en 24, 35,6 y 45 s comparados con approved-portrait-v30.mp4 (20 s). Hay una sola lapicera visible, mismo trazo, tipografía y paleta negro/rojo/gris que la V30, nada cortado ni encimado, cortes limpios y final con dibujo completo, sin negro ni fundido.",
+    "Arrastres de edición (requeridos por B9): bloque '+1 s' seleccionado → arrastrado → encastrado al final de la barra del Sol (19,5–21,5 s); bandera arrastrada de 2035 a 2027 (35,5–36,5 s), con cursor y recuadro de selección.",
+    "Muñeco (43–47 s): figura de palitos con la mano levantada y '?', proporciones correctas y apoyada. Copas (10–11 s) apoyadas sobre la línea.",
+    "Técnica: ffprobe da H.264 1080×1920 9:16, 24 fps, AAC 48 kHz estéreo y 47,167 s. ebur128 da −14,2 LUFS integrados, pico verdadero −1,4 dBTP y LRA 2,6 LU. silencedetect (−45 dB, 0,7 s) no encuentra silencios internos; solo la cola final de 45,27 a 47,15 s (1,9 s, con el dibujo completo en pantalla). Sin música, como se pidió.",
+    "Criterios de la skill: vendor/skill/references/b9-live-sketch-acceptance.md (6 compuertas) y b9-live-sketch.md (zona segura y arrastre)."
+  ],
+  "resumen_para_el_usuario": "El video está bien: los datos coinciden con las fuentes oficiales (IERS y la Resolución 5 de la CGPM 2026 del BIPM, que fija el UTC sin saltos desde el 20 de mayo de 2027), y la hora argentina 20:59:60 es correcta. La voz, los subtítulos y los dibujos coinciden, todo se lee y nada queda cortado, y el audio está a −14 LUFS sin música ni cortes. Detalles menores: dura 47 s en vez de ~45, algunos rótulos entran medio segundo tarde y un par quedan pegados al borde derecho. Falta que lo escuches y lo mires a velocidad normal en el portal."
+}

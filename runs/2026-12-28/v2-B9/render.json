@@ -1,0 +1,70 @@
+{
+ "video": "v2-B9",
+ "fecha": "2026-12-28",
+ "estilo": "B9",
+ "estado": "ok",
+ "motivo": "Render y mezcla completos según para_render; chequeo de trazos de la skill en pass; formato y sonoridad dentro de especificación. Revisión 1x (6 compuertas B9 + b-delivery-completeness) queda para el revisor.",
+ "archivo": "output/final.mp4",
+ "sha256": "b58cda391da644db6e8ff1bd489f698dd58443272b7b496e2303d38677de46cb",
+ "tamano_bytes": 1795256,
+ "duracion_s": 47.167,
+ "cuadros": 1132,
+ "formato": {
+  "contenedor": "mp4 (faststart)",
+  "video": "H.264 High yuv420p 1080x1920 24 fps",
+  "audio": "AAC-LC 48 kHz estéreo 192 kb/s"
+ },
+ "sonoridad": {
+  "integrada_lufs": -14.2,
+  "pico_verdadero_dbtp": -1.4,
+  "lra_lu": 2.6,
+  "metodo": "ffmpeg ebur128 peak=true sobre output/final.mp4"
+ },
+ "musica": "ninguna (user_waived, docs/evidencia/usuario-sin-musica.md)",
+ "metadatos": "sin etiquetas de formato/stream (map_metadata -1, bitexact, sin cadenas Lavf/Lavc/x264, SEI de x264 removido); solo quedan los átomos estructurales obligatorios (hdlr, ftyp).",
+ "pasos": [
+  "render_b9.py sheet qa/sheet-render.png (mirada: ok)",
+  "render_b9.py strokes qa/strokes.json",
+  "b9_check_stroke_schedule.py → qa/stroke-schedule-review.json",
+  "render_b9.py video output/v2-B9.picture.mp4",
+  "mix_b9.py output/v2-B9.picture.mp4 output/final.mp4 (deja audio/mezcla.wav)",
+  "re-mux final: mismo loudnorm de 2 pasadas de mix_b9.py sobre audio/mezcla.wav, AAC bitexact, video copiado sin SEI, sin metadatos"
+ ],
+ "chequeos": [
+  {
+   "nombre": "b9_check_stroke_schedule.py",
+   "resultado": "pass",
+   "detalle": "293 trazos, 6 escenas, pico 1, 0 solapamientos",
+   "reporte": "qa/stroke-schedule-review.json"
+  },
+  {
+   "nombre": "hoja de cuadros (sheet)",
+   "resultado": "ok",
+   "detalle": "todo dentro del lienzo y sobre el subtítulo",
+   "archivo": "qa/sheet-render.png"
+  },
+  {
+   "nombre": "ffprobe/decodificación completa",
+   "resultado": "pass",
+   "detalle": "1080x1920, 24/1, 1132 cuadros, AAC 48k estéreo, decodifica sin errores"
+  },
+  {
+   "nombre": "ebur128",
+   "resultado": "pass",
+   "detalle": "-14.2 LUFS, -1.4 dBTP"
+  },
+  {
+   "nombre": "b-delivery-completeness.mjs init/check",
+   "resultado": "not_checked",
+   "detalle": "plantilla creada en qa/completeness-review.json; check: 'Declare local_preview or final_delivery scope'. Requiere revisión 1x con sonido (no hecha por render) → revisor."
+  }
+ ],
+ "avisos": [
+  "render_b9.py: rótulos tardíos >0.35 s ya conocidos por el director: a-23 +0.47, b-2017 +0.42, d-hora-arg +0.53, f-60 +0.37",
+  "voz 45.56 s, ~0.6 s sobre el tope ~45 s de B9 (video 47.17 s < 60 s)"
+ ],
+ "intermedios": {
+  "output/v2-B9.picture.mp4": "60db0bb78e07a435ca8082e33c337fd7e8069692c3fd5a51e81484d389d96b7c"
+ },
+ "generado_utc": "2026-12-28T06:26:10Z"
+}

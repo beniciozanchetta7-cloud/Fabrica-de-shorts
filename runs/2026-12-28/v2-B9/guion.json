@@ -1,0 +1,77 @@
+{
+ "idea_elegida": "idea-2",
+ "por_que": "Asignada para v2-B9 en contexto.json. Es una explicación con diagrama simple (reloj que marca 23:59:60, Tierra vs. reloj atómico, línea de tiempo con un casillero de más) ideal para pizarra, y llega justo en la cuenta regresiva de Año Nuevo. Se diferencia de 'Los 10 días que nunca existieron' porque el mecanismo es el giro de la Tierra, no el calendario. Sin música por indicación del pedido.",
+ "titulo": "El Año Nuevo que duró un segundo más",
+ "narracion": "El treinta y uno de diciembre de dos mil dieciséis, el reloj oficial marcó veintitrés, cincuenta y nueve, sesenta. Un segundo extra antes del Año Nuevo. Es que la Tierra no gira siempre al mismo ritmo, pero los relojes atómicos sí. Para que la hora no se despegara del Sol, cada tanto se sumaba un segundo. Fue a medianoche en hora universal: en Argentina eran casi las nueve de la noche. En dos mil veintidós se decidió dejar de agregarlos hacia dos mil treinta y cinco. Este año se fijó la fecha: mayo de dos mil veintisiete. Ese segundo probablemente fue el último. ¿Vos qué harías con un segundo de regalo?",
+ "beats": [
+  {
+   "id": "b1",
+   "parte": "gancho",
+   "texto": "El treinta y uno de diciembre de dos mil dieciséis, el reloj oficial marcó veintitrés, cincuenta y nueve, sesenta.",
+   "idea_visual": "Un reloj digital dibujado a mano que pasa de 23:59:59 a 23:59:60; el '60' se marca con un círculo y un signo de pregunta."
+  },
+  {
+   "id": "b2",
+   "parte": "desarrollo",
+   "texto": "Un segundo extra antes del Año Nuevo.",
+   "idea_visual": "Línea de tiempo: 2016 → 2017, con un casillero chiquito de más justo antes del brindis."
+  },
+  {
+   "id": "b3",
+   "parte": "desarrollo",
+   "texto": "Es que la Tierra no gira siempre al mismo ritmo, pero los relojes atómicos sí.",
+   "idea_visual": "A la izquierda la Tierra girando con una flecha que se estira y se achica; a la derecha un reloj atómico con un tic parejo."
+  },
+  {
+   "id": "b4",
+   "parte": "desarrollo",
+   "texto": "Para que la hora no se despegara del Sol, cada tanto se sumaba un segundo.",
+   "idea_visual": "Dos relojes que se van separando; una mano agrega un bloque '+1 s' y los vuelve a juntar."
+  },
+  {
+   "id": "b5",
+   "parte": "desarrollo",
+   "texto": "Fue a medianoche en hora universal: en Argentina eran casi las nueve de la noche.",
+   "idea_visual": "Globo con la línea de medianoche en Greenwich; en Argentina un relojito marcando 20:59:60 y la mesa todavía sin brindar."
+  },
+  {
+   "id": "b6",
+   "parte": "desarrollo",
+   "texto": "En dos mil veintidós se decidió dejar de agregarlos hacia dos mil treinta y cinco.",
+   "idea_visual": "Calendario 2022 con un sello 'basta de +1 s' y una flecha hacia 2035."
+  },
+  {
+   "id": "b7",
+   "parte": "desarrollo",
+   "texto": "Este año se fijó la fecha: mayo de dos mil veintisiete.",
+   "idea_visual": "La flecha se corrige y apunta a 'mayo 2027'; la línea del tiempo sigue derecha, sin saltos."
+  },
+  {
+   "id": "b8",
+   "parte": "cierre",
+   "texto": "Ese segundo probablemente fue el último. ¿Vos qué harías con un segundo de regalo?",
+   "idea_visual": "Vuelve el reloj 23:59:60 con un moño de regalo; signo de pregunta con la misma línea."
+  }
+ ],
+ "palabras": 111,
+ "duracion_estimada_s": 44,
+ "fuentes": [
+  "https://hpiers.obspm.fr/iers/bul/bulc/bulletinc.52",
+  "https://www.nist.gov/pml/time-and-frequency-division/leap-seconds-faqs",
+  "https://www.timeanddate.com/time/leapseconds.html",
+  "https://www.bipm.org/en/cgpm-2022/resolution-4",
+  "https://www.bipm.org/en/cgpm-2026/resolution-5",
+  "https://www.euronews.com/next/2026/10/16/global-timekeeping-rules-change-leap-second-scrapped-from-2027",
+  "https://en.wikipedia.org/wiki/Leap_second"
+ ],
+ "caption": "El 31/12/2016 el reloj oficial marcó 23:59:60: ese año duró un segundo más. ¿Qué harías vos con un segundo de regalo?",
+ "hashtags": [
+  "#AñoNuevo",
+  "#sabiasque",
+  "#ciencia",
+  "#curiosidades",
+  "#segundointercalar"
+ ],
+ "creditos": [],
+ "verificacion": "1) Segundo intercalar positivo al final del 31/12/2016, con la secuencia 23h 59m 59s → 23h 59m 60s → 1/1/2017 0h 0m 0s UTC: IERS Bulletin C 52 (6/7/2016); timeanddate. 2) Fue el último agregado hasta hoy: timeanddate, Euronews (16/10/2026), Wikipedia. 3) La Tierra no gira a ritmo constante y los relojes atómicos sí son estables; el segundo se suma para que UTC no se aleje de la hora solar (UT1), dentro de 0,9 s: NIST FAQ, timeanddate. No se dice que la Tierra 'se frena cada año' (la fuente aclara que el ritmo fluctúa). 4) Fue en hora universal (UTC), simultáneo en todo el mundo; Argentina estaba en UTC−3 sin horario de verano en 2016, así que fue a las 20:59:60 ('casi las nueve de la noche'): cálculo a partir de UTC−3, no de una fuente que lo diga explícito. 5) En 2022 la 27.ª CGPM (Resolución 4) decidió ampliar la diferencia máxima UT1−UTC 'en 2035 o antes', es decir, dejar de agregar segundos intercalares: BIPM. 6) El 15/10/2026 la 28.ª CGPM (Resolución 5) fijó que el UTC continuo rige desde el 20 de mayo de 2027, con tolerancia de una hora: BIPM, Euronews. 7) 'Probablemente fue el último': suavizado a propósito, porque la Resolución 5 no dice textualmente que nunca más habrá uno y junio de 2027 seguía siendo fecha posible según el IERS (Bulletin C 72, vía resultados de búsqueda); Wikipedia indica que no se esperan más."
+}

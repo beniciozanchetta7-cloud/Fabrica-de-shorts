@@ -1,0 +1,84 @@
+{
+ "idea_elegida": "idea-1",
+ "por_que": "Es la idea asignada a v1 (B7) en contexto.json y la de mayor puntaje. Hoy, 28 de diciembre, es el Día de los Inocentes en el mundo hispano, y la broma de los espaguetis es una historia con escena, personajes y giro final, ideal para el teatro de píxeles de B7. idea-2 queda para B9 (v2).",
+ "titulo": "La vez que la tele mostró espaguetis creciendo en los árboles",
+ "narracion": "En mil novecientos cincuenta y siete, la tele mostró espaguetis creciendo en los árboles. Lo pasó un noticiero británico serio, un primero de abril. Una familia en Suiza sacaba fideos de las ramas. Un locutor respetado contaba que, tras un invierno suave, casi había desaparecido el gorgojo del espagueti. Se calcula que lo vieron unos ocho millones de personas. Y allá la pasta no era comida de todos los días. Así que cientos llamaron para preguntar cómo tener su propia planta. La respuesta: pongan un espagueti en una lata de salsa de tomate y esperen lo mejor. Era su broma del Día de los Inocentes, y se cree que fue la primera en la historia de la tele. ¿Vos te la habrías creído?",
+ "beats": [
+  {
+   "id": "b1",
+   "parte": "gancho",
+   "texto": "En mil novecientos cincuenta y siete, la tele mostró espaguetis creciendo en los árboles.",
+   "idea_visual": "Pantalla de TV vieja en píxeles: un árbol con espaguetis colgando de las ramas; rótulo «1957»."
+  },
+  {
+   "id": "b2",
+   "parte": "desarrollo",
+   "texto": "Lo pasó un noticiero británico serio, un primero de abril.",
+   "idea_visual": "Una tele con antena se enciende; al lado, un calendario arranca hojas hasta «1 de abril»."
+  },
+  {
+   "id": "b3",
+   "parte": "desarrollo",
+   "texto": "Una familia en Suiza sacaba fideos de las ramas.",
+   "idea_visual": "Stickman con sombrero de paja y otro con canasta descuelgan espaguetis del árbol y los ponen en la canasta; montañas al fondo."
+  },
+  {
+   "id": "b4",
+   "parte": "desarrollo",
+   "texto": "Un locutor respetado contaba que, tras un invierno suave, casi había desaparecido el gorgojo del espagueti.",
+   "idea_visual": "Stickman locutor de saco y corbata frente a un micrófono, serio; un sol tibio sobre la nieve que se derrite y un bichito que se aleja y desaparece."
+  },
+  {
+   "id": "b5",
+   "parte": "desarrollo",
+   "texto": "Se calcula que lo vieron unos ocho millones de personas.",
+   "idea_visual": "Muchas ventanitas de casas con el brillo de la tele adentro; la cámara se aleja y aparecen más y más."
+  },
+  {
+   "id": "b6",
+   "parte": "desarrollo",
+   "texto": "Y allá la pasta no era comida de todos los días.",
+   "idea_visual": "Una mesa inglesa con té y tostadas; una lata de espaguetis con salsa aparece como algo raro, con un signo de pregunta."
+  },
+  {
+   "id": "b7",
+   "parte": "desarrollo",
+   "texto": "Así que cientos llamaron para preguntar cómo tener su propia planta.",
+   "idea_visual": "Varios stickmen con teléfonos de disco; los cables llegan a una central donde suenan muchos teléfonos a la vez."
+  },
+  {
+   "id": "b8",
+   "parte": "desarrollo",
+   "texto": "La respuesta: pongan un espagueti en una lata de salsa de tomate y esperen lo mejor.",
+   "idea_visual": "Un stickman mete un fideo en una lata de salsa, la riega con una regadera y espera mirando, de brazos cruzados."
+  },
+  {
+   "id": "b9",
+   "parte": "cierre",
+   "texto": "Era su broma del Día de los Inocentes, y se cree que fue la primera en la historia de la tele.",
+   "idea_visual": "La lata no crece nada; el locutor guiña un ojo a cámara y la tele se apaga en un punto blanco."
+  },
+  {
+   "id": "b10",
+   "parte": "cierre",
+   "texto": "¿Vos te la habrías creído?",
+   "idea_visual": "Signo de pregunta en píxeles sobre la tele apagada."
+  }
+ ],
+ "palabras": 123,
+ "duracion_estimada_s": 49,
+ "fuentes": [
+  "https://en.wikipedia.org/wiki/Spaghetti-tree_hoax",
+  "https://hoaxes.org/archive/permalink/the_swiss_spaghetti_harvest/"
+ ],
+ "caption": "En 1957 un noticiero serio mostró espaguetis creciendo en los árboles… y mucha gente se lo creyó. ¿Vos habrías caído?",
+ "hashtags": [
+  "#DiaDeLosInocentes",
+  "#QueLaInocenciaTeValga",
+  "#historia",
+  "#sabiasque",
+  "#curiosidades"
+ ],
+ "creditos": [],
+ "verificacion": "Verificado hoy (2026-12-28) abriendo ambas fuentes. (1) Wikipedia: 'three-minute hoax report broadcast on April Fools' Day 1957 by the BBC current-affairs programme Panorama' → 1957, primero de abril, noticiero británico serio (programa de actualidad). (2) Wikipedia: 'a family in the canton of Ticino in southern Switzerland gathering a bumper spaghetti harvest' → familia en Suiza sacando fideos de las ramas. (3) Wikipedia: voz en off de 'respected broadcaster Richard Dimbleby' → 'un locutor respetado' (sin nombrarlo). (4) Wikipedia y hoaxes.org: cosecha abundante tras 'a mild winter' y 'virtual disappearance of the spaghetti weevil' → invierno suave y casi desaparecido el gorgojo. (5) Wikipedia: 'An estimated eight million people watched' → 'Se calcula que... unos ocho millones' (estimado, como pide el riesgo). (6) Wikipedia: 'Pasta was not an everyday food in 1950s Britain'; hoaxes.org: 'spaghetti was not a widely eaten food in Britain during the 1950s' → 'la pasta no era comida de todos los días'. (7) hoaxes.org: 'Hundreds of people phoned the BBC wanting to know how they could grow their own spaghetti tree' → 'cientos llamaron para preguntar cómo tener su propia planta' (se corrigió el gancho de tendencias, que decía 'millones llamaron': fueron cientos; Wikipedia agrega que otros llamaron para cuestionar la nota, por eso no se dice que todos se la creyeron). (8) Ambas: 'place a sprig of spaghetti in a tin of tomato sauce and hope for the best' → 'La respuesta: pongan un espagueti en una lata de salsa de tomate y esperen lo mejor'. (9) hoaxes.org: 'It is also believed to be the first time the medium of television was used to stage an April Fool's Day hoax' → 'se cree que fue la primera broma así en la historia de la tele' (suavizado; Wikipedia no lo afirma). (10) 'su broma del Día de los Inocentes': el 1 de abril (April Fools' Day) es el día de bromas del mundo anglosajón; equivalencia de contexto, apoyada en iProfesional para el 28/12. No se atribuye el origen de la idea (camarógrafo vs. otras versiones, disputado), no se nombra a Dimbleby y la BBC no aparece en la narración. Sin música."
+}

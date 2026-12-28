@@ -1,0 +1,393 @@
+{
+ "video": "v2",
+ "fecha": "2026-12-28",
+ "estilo": "B9",
+ "estado": "listo_para_render",
+ "titulo": "El Año Nuevo que duró un segundo más",
+ "por_que_estilo": "Asignado por el orquestador (v2 → B9, voz Will). Encaja: es una explicación de mecanismo con diagramas simples que se dibujan con una sola lapicera (reloj 23:59:60, línea de tiempo con un casillero de más, Tierra irregular vs. reloj atómico parejo, globo con la medianoche UTC, plazo 2035 → mayo 2027). Paleta fija negro/rojo/gris.",
+ "formato": {
+  "ratio": "9:16",
+  "lienzo_logico": [
+   360,
+   640
+  ],
+  "escala": 3,
+  "salida": [
+   1080,
+   1920
+  ],
+  "fps": 24,
+  "duracion_s": 47.2,
+  "cuadros": 1132,
+  "fin_voz_s": 45.557,
+  "gramatica_visual": "Motor de la plantilla B9 aprobada (render_b9.py copiado de runs/2026-12-27/v2-B9/director, que es la plantilla + arreglos de tildes/erase/also; lib = plantillas/B9/lib sin cambios): una lapicera global por lienzo, Hershey futural, subtítulo gris y=478 cap 13, UI de arrastre de la plantilla, cortes limpios, final en lienzo blanco completo sin fundido."
+ },
+ "escenas": [
+  {
+   "id": "reloj",
+   "inicio": 0.0,
+   "fin": 8.42,
+   "lapicera": [
+    -0.06,
+    7.9
+   ],
+   "voz": "El treinta y uno de diciembre de dos mil dieciséis, el reloj oficial marcó veintitrés, cincuenta y nueve, sesenta.",
+   "accion": "'31/12/2016' arriba desde el cuadro 0; reloj digital con patitas en 'reloj' + 'hora oficial'; se escribe '23:' en 'veintitrés', '59:' en 'cincuenta', '59' en 'nueve'; EDICIÓN de texto: el último '59' se borra (deshacer acotado) y se escribe '60' en rojo en 'sesenta'; círculo rojo al 60 y '?' rojo."
+  },
+  {
+   "id": "linea",
+   "inicio": 8.42,
+   "fin": 11.33,
+   "lapicera": [
+    8.36,
+    10.46
+   ],
+   "voz": "Un segundo extra antes del Año Nuevo.",
+   "accion": "Línea de tiempo con flecha, marca de medianoche, '2016' y '2017'; casillero rojo de más justo antes de la medianoche + '+1 s' en 'extra'; dos copas que brindan apoyadas sobre la línea en 'Año Nuevo'."
+  },
+  {
+   "id": "tierra",
+   "inicio": 11.33,
+   "fin": 22.03,
+   "lapicera": [
+    11.87,
+    19.93
+   ],
+   "voz": "Es que la Tierra no gira siempre al mismo ritmo, pero los relojes atómicos sí. Para que la hora no se despegara del Sol, cada tanto se sumaba un segundo.",
+   "accion": "Tierra (contorno + continentes) en 'Tierra' y rótulo; flecha de giro larga en 'gira' y otra corta en 'mismo' + 'irregular' en 'ritmo'; reloj atómico (caja + átomo) en 'relojes atómicos' y 6 tics parejos en 'sí' + 'parejo'. Abajo: barra 'hora' (más larga) y barra del Sol (más corta) en 'despegara'/'Sol'; marca roja del hueco; bloque rojo '+1 s' en 'cada tanto'; ARRASTRE en 'sumaba': el bloque se selecciona y entra en el hueco al final de la barra del Sol (las dos terminan juntas)."
+  },
+  {
+   "id": "mundo",
+   "inicio": 22.03,
+   "fin": 28.75,
+   "lapicera": [
+    21.97,
+    28.41
+   ],
+   "voz": "Fue a medianoche en hora universal: en Argentina eran casi las nueve de la noche.",
+   "accion": "Globo con ecuador; meridiano de Greenwich rojo en 'medianoche' + '00:00 UTC' en 'universal'; punto rojo en Argentina + rótulo; relojito '20:59:60' en 'casi las nueve'; luna en 'noche'."
+  },
+  {
+   "id": "decision",
+   "inicio": 28.75,
+   "fin": 39.24,
+   "lapicera": [
+    28.69,
+    38.93
+   ],
+   "voz": "En dos mil veintidós se decidió dejar de agregarlos hacia dos mil treinta y cinco. Este año se fijó la fecha: mayo de dos mil veintisiete.",
+   "accion": "Calendario '2022' en 'veintidós'; '+1 s' en 'dejar' tachado en rojo en 'agregarlos'; línea 2022 → 2035 en 'hacia' con '2035' y bandera roja del plazo en 'cinco'; marca de 2027 en 'fijó'; ARRASTRE en 'fecha': la bandera se corre de 2035 a 2027; 'mayo 2027' rojo en 'mayo'; recta roja desde 2027 + 'sin saltos'."
+  },
+  {
+   "id": "regalo",
+   "inicio": 39.24,
+   "fin": 47.2,
+   "lapicera": [
+    39.18,
+    44.97
+   ],
+   "voz": "Ese segundo probablemente fue el último. ¿Vos qué harías con un segundo de regalo?",
+   "accion": "Reloj nuevo '23:59:' + '60' rojo en 'segundo'; 'el último' rojo en 'último'; persona con la mano levantada en '¿Vos' y '?' en 'harías'; moño de regalo rojo sobre el reloj en 'regalo'. Final: lienzo completo en blanco ~2.2 s, sin fundido."
+  }
+ ],
+ "ediciones_en_vivo": {
+  "arrastres": [
+   {
+    "escena": "tierra",
+    "objeto": "c-bloque",
+    "t0": 20.45,
+    "t1": 21.4,
+    "dx_logico": 30,
+    "dy_logico": -52
+   },
+   {
+    "escena": "decision",
+    "objeto": "e-bandera",
+    "t0": 35.95,
+    "t1": 36.85,
+    "dx_logico": -172.3,
+    "dy_logico": 0
+   }
+  ],
+  "por_que": "tierra: el '+1 s' se lleva al hueco para que la hora no se despegue del Sol (el bloque y su rótulo se mueven juntos, ~60 px lógicos = 180 px de salida). decision: la bandera del plazo se corre de 2035 a mayo 2027 (172 px lógicos = 517 px de salida). La lapicera se detiene en cada operación; selección, cursor, movimiento continuo y soltar visibles (cuadros revisados en qa/sheet-claves.png).",
+  "borrado": "reloj: el '59' de los segundos se deshace (0.3 s) y se escribe '60' en rojo: es la edición que cuenta el gancho; no es una segunda lapicera."
+ },
+ "rotulos": {
+  "regla": "cada rótulo empieza con su palabra; render_b9.py avisa si el atraso pasa 0.35 s (qa/strokes.json → 'rotulos').",
+  "mayores_a_0_35": [
+   {
+    "scene": "reloj",
+    "gid": "a-23",
+    "palabra": 4.389,
+    "empieza": 4.864,
+    "atraso": 0.475
+   },
+   {
+    "scene": "linea",
+    "gid": "b-2017",
+    "palabra": 8.515,
+    "empieza": 8.932,
+    "atraso": 0.417
+   },
+   {
+    "scene": "mundo",
+    "gid": "d-hora-arg",
+    "palabra": 26.983,
+    "empieza": 27.515,
+    "atraso": 0.532
+   },
+   {
+    "scene": "regalo",
+    "gid": "f-60",
+    "palabra": 39.868,
+    "empieza": 40.238,
+    "atraso": 0.37
+   }
+  ]
+ },
+ "cambios_respecto_del_guion": [
+  "b5: en vez de la mesa sin brindar se dibuja una luna ('noche') junto al relojito 20:59:60: entra en el tiempo de la frase y se lee mejor.",
+  "b6: el 'sello basta de +1 s' es un '+1 s' tachado en rojo; la flecha hacia 2035 es una línea de tiempo 2022 → 2035 con la bandera del plazo.",
+  "b7: 'la flecha se corrige' = la bandera se ARRASTRA de 2035 a 2027; luego recta roja 'sin saltos'.",
+  "b8: el '?' acompaña a una persona con la mano levantada (pregunta al espectador), no al reloj.",
+  "b2 y b4 comparten idea de '+1 s'; el arrastre real está en b4 (bloque al hueco)."
+ ],
+ "subtitulos": {
+  "cantidad": 26,
+  "una_linea": true,
+  "ancho_max_logico": 293.7,
+  "limite": 320,
+  "alineados_a": "audio/words.json (build_caps verifica igualdad palabra por palabra)",
+  "fin_ultimo_s": 46.01
+ },
+ "voz": {
+  "nombre": "Will",
+  "proveedor": "elevenlabs",
+  "modelo": "eleven_multilingual_v2",
+  "voice_id": "bIHbv24MWmeRgasZH58o",
+  "duracion_s": 45.558,
+  "archivo": "audio/narration.wav",
+  "alineacion": "elevenlabs with-timestamps (por caracteres); 111/111 palabras",
+  "eleccion": "Asignada por el orquestador (contexto.json v2 → Will). Una sola llamada a tools/voz.py --voz Will, sin fallos. 45.56 s: apenas por encima del tope ~45 s de B9 (no se regrabó: la voz aceptada no se regenera). La entrada en runs/historial-voces.json se agregó en un solo paso bajo flock (voz.py escribió en una copia temporal para no pisar la entrada de v1-B7).",
+  "credito": "Voz: Will (ElevenLabs)."
+ },
+ "musica": {
+  "estado": "user_waived",
+  "evidencia": "docs/evidencia/usuario-sin-musica.md",
+  "sha256_evidencia": "6d89135333294aa97e21c9dfb1ba2c2e541a5c072036ac53d276c6eeb9bea3a6",
+  "nota": "mix_b9.py no acepta pista de música"
+ },
+ "efectos": {
+  "origen": "Biblioteca de la skill exportada hoy con vendor/skill/scripts/audio-library.mjs export → sfx/biblioteca/ (Kenney Interface: click_002, drop_002, glass_002, pluck_001, confirmation_001, tick_001), con CREDITS.md, audio-selection.json, evidencia y licencia.",
+  "licencia": "CC0-1.0 (atribución no requerida)",
+  "ediciones": "ninguna (solo nivel bajo la voz)",
+  "eventos": [
+   [
+    "a-23",
+    4.86,
+    "tick_001.ogg",
+    -20
+   ],
+   [
+    "a-59m",
+    5.64,
+    "tick_001.ogg",
+    -20
+   ],
+   [
+    "a-59s",
+    6.22,
+    "tick_001.ogg",
+    -20
+   ],
+   [
+    "borrar-59-a-60",
+    6.66,
+    "click_002.ogg",
+    -18
+   ],
+   [
+    "a-60",
+    7.06,
+    "glass_002.ogg",
+    -18
+   ],
+   [
+    "a-circulo",
+    7.53,
+    "pluck_001.ogg",
+    -18
+   ],
+   [
+    "b-casillero",
+    9.31,
+    "pluck_001.ogg",
+    -18
+   ],
+   [
+    "b-copas",
+    9.95,
+    "glass_002.ogg",
+    -16
+   ],
+   [
+    "c-giro-corto",
+    13.43,
+    "pluck_001.ogg",
+    -20
+   ],
+   [
+    "c-tic0",
+    15.9,
+    "tick_001.ogg",
+    -21
+   ],
+   [
+    "c-tic1",
+    15.99,
+    "tick_001.ogg",
+    -21
+   ],
+   [
+    "c-tic2",
+    16.09,
+    "tick_001.ogg",
+    -21
+   ],
+   [
+    "c-tic3",
+    16.18,
+    "tick_001.ogg",
+    -21
+   ],
+   [
+    "c-tic4",
+    16.28,
+    "tick_001.ogg",
+    -21
+   ],
+   [
+    "c-tic5",
+    16.37,
+    "tick_001.ogg",
+    -21
+   ],
+   [
+    "c-hueco",
+    19.25,
+    "pluck_001.ogg",
+    -19
+   ],
+   [
+    "grab-c-bloque",
+    20.45,
+    "click_002.ogg",
+    -14
+   ],
+   [
+    "drop-c-bloque",
+    21.4,
+    "drop_002.ogg",
+    -13
+   ],
+   [
+    "d-meridiano",
+    22.8,
+    "pluck_001.ogg",
+    -18
+   ],
+   [
+    "d-arg",
+    25.76,
+    "glass_002.ogg",
+    -19
+   ],
+   [
+    "d-luna",
+    28.2,
+    "glass_002.ogg",
+    -20
+   ],
+   [
+    "e-tachar",
+    31.35,
+    "pluck_001.ogg",
+    -17
+   ],
+   [
+    "e-bandera",
+    33.04,
+    "pluck_001.ogg",
+    -19
+   ],
+   [
+    "grab-e-bandera",
+    35.95,
+    "click_002.ogg",
+    -14
+   ],
+   [
+    "drop-e-bandera",
+    36.85,
+    "drop_002.ogg",
+    -13
+   ],
+   [
+    "e-recta",
+    38.0,
+    "confirmation_001.ogg",
+    -20
+   ],
+   [
+    "f-60",
+    40.24,
+    "glass_002.ogg",
+    -18
+   ],
+   [
+    "f-q",
+    43.7,
+    "pluck_001.ogg",
+    -19
+   ],
+   [
+    "f-mono",
+    44.44,
+    "confirmation_001.ogg",
+    -17
+   ]
+  ]
+ },
+ "creditos_texto": "Voz: Will (ElevenLabs). Efectos: Kenney (kenney.nl), CC0.",
+ "imagenes_generadas": "ninguna",
+ "fuentes_guion": [
+  "https://hpiers.obspm.fr/iers/bul/bulc/bulletinc.52",
+  "https://www.nist.gov/pml/time-and-frequency-division/leap-seconds-faqs",
+  "https://www.timeanddate.com/time/leapseconds.html",
+  "https://www.bipm.org/en/cgpm-2022/resolution-4",
+  "https://www.bipm.org/en/cgpm-2026/resolution-5",
+  "https://www.euronews.com/next/2026/10/16/global-timekeeping-rules-change-leap-second-scrapped-from-2027",
+  "https://en.wikipedia.org/wiki/Leap_second"
+ ],
+ "codigo": {
+  "carpeta": "director/",
+  "copiado_de": "runs/2026-12-27/v2-B9/director/render_b9.py (motor = plantilla B9 + arreglos ya usados); lib/ de plantillas/B9/lib",
+  "cambios": [
+   "render_b9.py: DUR 47.2, 6 escenas nuevas y 26 subtítulos; helpers clock_box(), rot_ellipse(), arc_arrow(), bar(), glass(), moon(), flag(), bow() con las mismas primitivas",
+   "mix_b9.py: tabla CUES de eventos nuevos (tics del reloj, brindis, arrastres, borrado), loudnorm de dos pasadas como el 27/12"
+  ]
+ },
+ "para_render": [
+  "cd /home/user/Fabrica-de-shorts/runs/2026-12-28/v2-B9 && mkdir -p output",
+  "nice -n 10 python3 director/render_b9.py sheet qa/sheet-render.png",
+  "python3 director/render_b9.py strokes qa/strokes.json && python3 ../../../vendor/skill/scripts/b9_check_stroke_schedule.py $PWD/qa/strokes.json --report $PWD/qa/stroke-schedule-review.json",
+  "nice -n 10 python3 director/render_b9.py video output/v2-B9.picture.mp4",
+  "nice -n 10 python3 director/mix_b9.py output/v2-B9.picture.mp4 output/final.mp4   # sin música; deja audio/mezcla.wav"
+ ],
+ "qa_director": "b9_check_stroke_schedule.py: pass (293 trazos, 6 escenas, pico 1, 0 solapamientos). Hojas qa/sheet.png y qa/sheet-claves.png revisadas: todo dentro del lienzo y por encima del subtítulo, copas apoyadas en la línea, rótulos sin pisarse, final completo en blanco. Prueba qa/preview.mp4 (NO es el final): 1080x1920, 24 fps, 47.17 s, -14.2 LUFS, pico -1.4 dBFS; cuadros de los dos arrastres revisados en el video (qa/cuadros-arrastre.png). Sin escucha a 1x.",
+ "pendiente": [
+  "Render final y mezcla (agente de render) con para_render; qa/preview.* es solo prueba del director",
+  "Escucha a 1x y revisión B9 de 6 compuertas + b-delivery-completeness con música user_waived",
+  "Voz 45.56 s, ~0.6 s por encima del tope ~45 s de B9 (video 47.2 s, < 60 s)"
+ ]
+}

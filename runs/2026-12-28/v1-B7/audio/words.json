@@ -1,0 +1,744 @@
+{
+  "words": [
+    {
+      "word": "En",
+      "start": 0.0,
+      "end": 0.42,
+      "matched": true
+    },
+    {
+      "word": "mil",
+      "start": 0.42,
+      "end": 0.58,
+      "matched": true
+    },
+    {
+      "word": "novecientos",
+      "start": 0.58,
+      "end": 1.3,
+      "matched": true
+    },
+    {
+      "word": "cincuenta",
+      "start": 1.3,
+      "end": 1.68,
+      "matched": true
+    },
+    {
+      "word": "y",
+      "start": 1.68,
+      "end": 1.76,
+      "matched": true
+    },
+    {
+      "word": "siete,",
+      "start": 1.76,
+      "end": 2.08,
+      "matched": true
+    },
+    {
+      "word": "la",
+      "start": 2.44,
+      "end": 2.68,
+      "matched": true
+    },
+    {
+      "word": "tele",
+      "start": 2.68,
+      "end": 2.94,
+      "matched": true
+    },
+    {
+      "word": "mostró",
+      "start": 2.94,
+      "end": 3.42,
+      "matched": true
+    },
+    {
+      "word": "espaguetis",
+      "start": 3.42,
+      "end": 4.28,
+      "matched": true
+    },
+    {
+      "word": "creciendo",
+      "start": 4.28,
+      "end": 4.84,
+      "matched": true
+    },
+    {
+      "word": "en",
+      "start": 4.84,
+      "end": 5.0,
+      "matched": true
+    },
+    {
+      "word": "los",
+      "start": 5.0,
+      "end": 5.12,
+      "matched": true
+    },
+    {
+      "word": "árboles.",
+      "start": 5.12,
+      "end": 5.58,
+      "matched": true
+    },
+    {
+      "word": "Lo",
+      "start": 6.08,
+      "end": 6.42,
+      "matched": true
+    },
+    {
+      "word": "pasó",
+      "start": 6.42,
+      "end": 6.62,
+      "matched": true
+    },
+    {
+      "word": "un",
+      "start": 6.62,
+      "end": 6.86,
+      "matched": true
+    },
+    {
+      "word": "noticiero",
+      "start": 6.86,
+      "end": 7.3,
+      "matched": true
+    },
+    {
+      "word": "británico",
+      "start": 7.3,
+      "end": 7.82,
+      "matched": true
+    },
+    {
+      "word": "serio,",
+      "start": 7.82,
+      "end": 8.16,
+      "matched": true
+    },
+    {
+      "word": "un",
+      "start": 8.54,
+      "end": 8.68,
+      "matched": true
+    },
+    {
+      "word": "primero",
+      "start": 8.68,
+      "end": 9.14,
+      "matched": true
+    },
+    {
+      "word": "de",
+      "start": 9.14,
+      "end": 9.32,
+      "matched": true
+    },
+    {
+      "word": "abril.",
+      "start": 9.32,
+      "end": 9.6,
+      "matched": true
+    },
+    {
+      "word": "Una",
+      "start": 10.32,
+      "end": 10.54,
+      "matched": true
+    },
+    {
+      "word": "familia",
+      "start": 10.54,
+      "end": 10.94,
+      "matched": true
+    },
+    {
+      "word": "en",
+      "start": 10.94,
+      "end": 11.1,
+      "matched": true
+    },
+    {
+      "word": "Suiza",
+      "start": 11.1,
+      "end": 11.48,
+      "matched": true
+    },
+    {
+      "word": "sacaba",
+      "start": 11.48,
+      "end": 12.14,
+      "matched": true
+    },
+    {
+      "word": "fideos",
+      "start": 12.14,
+      "end": 12.66,
+      "matched": true
+    },
+    {
+      "word": "de",
+      "start": 12.66,
+      "end": 12.78,
+      "matched": true
+    },
+    {
+      "word": "las",
+      "start": 12.78,
+      "end": 12.98,
+      "matched": true
+    },
+    {
+      "word": "ramas.",
+      "start": 12.98,
+      "end": 13.38,
+      "matched": true
+    },
+    {
+      "word": "Un",
+      "start": 13.98,
+      "end": 14.16,
+      "matched": true
+    },
+    {
+      "word": "locutor",
+      "start": 14.16,
+      "end": 14.54,
+      "matched": true
+    },
+    {
+      "word": "respetado",
+      "start": 14.54,
+      "end": 15.16,
+      "matched": true
+    },
+    {
+      "word": "contaba",
+      "start": 15.16,
+      "end": 15.62,
+      "matched": true
+    },
+    {
+      "word": "que,",
+      "start": 15.62,
+      "end": 15.84,
+      "matched": true
+    },
+    {
+      "word": "tras",
+      "start": 16.1,
+      "end": 16.2,
+      "matched": true
+    },
+    {
+      "word": "un",
+      "start": 16.2,
+      "end": 16.42,
+      "matched": true
+    },
+    {
+      "word": "invierno",
+      "start": 16.42,
+      "end": 16.76,
+      "matched": true
+    },
+    {
+      "word": "suave,",
+      "start": 16.76,
+      "end": 17.22,
+      "matched": true
+    },
+    {
+      "word": "casi",
+      "start": 17.64,
+      "end": 17.88,
+      "matched": true
+    },
+    {
+      "word": "había",
+      "start": 17.88,
+      "end": 18.22,
+      "matched": true
+    },
+    {
+      "word": "desaparecido",
+      "start": 18.22,
+      "end": 18.96,
+      "matched": true
+    },
+    {
+      "word": "el",
+      "start": 18.96,
+      "end": 19.28,
+      "matched": true
+    },
+    {
+      "word": "gorgojo",
+      "start": 19.28,
+      "end": 19.88,
+      "matched": true
+    },
+    {
+      "word": "del",
+      "start": 19.88,
+      "end": 20.08,
+      "matched": true
+    },
+    {
+      "word": "espagueti.",
+      "start": 20.08,
+      "end": 20.74,
+      "matched": true
+    },
+    {
+      "word": "Se",
+      "start": 21.26,
+      "end": 21.54,
+      "matched": true
+    },
+    {
+      "word": "calcula",
+      "start": 21.54,
+      "end": 22.0,
+      "matched": true
+    },
+    {
+      "word": "que",
+      "start": 22.0,
+      "end": 22.1,
+      "matched": true
+    },
+    {
+      "word": "lo",
+      "start": 22.1,
+      "end": 22.22,
+      "matched": true
+    },
+    {
+      "word": "vieron",
+      "start": 22.22,
+      "end": 22.46,
+      "matched": true
+    },
+    {
+      "word": "unos",
+      "start": 22.46,
+      "end": 22.72,
+      "matched": true
+    },
+    {
+      "word": "ocho",
+      "start": 22.72,
+      "end": 23.34,
+      "matched": true
+    },
+    {
+      "word": "millones",
+      "start": 23.34,
+      "end": 23.66,
+      "matched": true
+    },
+    {
+      "word": "de",
+      "start": 23.66,
+      "end": 23.94,
+      "matched": true
+    },
+    {
+      "word": "personas.",
+      "start": 23.94,
+      "end": 24.32,
+      "matched": true
+    },
+    {
+      "word": "Y",
+      "start": 24.88,
+      "end": 25.14,
+      "matched": true
+    },
+    {
+      "word": "allá",
+      "start": 25.14,
+      "end": 25.34,
+      "matched": true
+    },
+    {
+      "word": "la",
+      "start": 25.34,
+      "end": 25.58,
+      "matched": true
+    },
+    {
+      "word": "pasta",
+      "start": 25.58,
+      "end": 25.86,
+      "matched": true
+    },
+    {
+      "word": "no",
+      "start": 25.86,
+      "end": 26.08,
+      "matched": true
+    },
+    {
+      "word": "era",
+      "start": 26.08,
+      "end": 26.18,
+      "matched": true
+    },
+    {
+      "word": "comida",
+      "start": 26.18,
+      "end": 26.5,
+      "matched": true
+    },
+    {
+      "word": "de",
+      "start": 26.5,
+      "end": 26.68,
+      "matched": true
+    },
+    {
+      "word": "todos",
+      "start": 26.68,
+      "end": 26.88,
+      "matched": true
+    },
+    {
+      "word": "los",
+      "start": 26.88,
+      "end": 27.1,
+      "matched": true
+    },
+    {
+      "word": "días.",
+      "start": 27.1,
+      "end": 27.36,
+      "matched": true
+    },
+    {
+      "word": "Así",
+      "start": 27.88,
+      "end": 28.08,
+      "matched": true
+    },
+    {
+      "word": "que",
+      "start": 28.08,
+      "end": 28.28,
+      "matched": true
+    },
+    {
+      "word": "cientos",
+      "start": 28.28,
+      "end": 28.74,
+      "matched": true
+    },
+    {
+      "word": "llamaron",
+      "start": 28.74,
+      "end": 29.24,
+      "matched": true
+    },
+    {
+      "word": "para",
+      "start": 29.24,
+      "end": 29.42,
+      "matched": true
+    },
+    {
+      "word": "preguntar",
+      "start": 29.42,
+      "end": 30.04,
+      "matched": true
+    },
+    {
+      "word": "cómo",
+      "start": 30.04,
+      "end": 30.44,
+      "matched": true
+    },
+    {
+      "word": "tener",
+      "start": 30.44,
+      "end": 30.82,
+      "matched": true
+    },
+    {
+      "word": "su",
+      "start": 30.82,
+      "end": 31.02,
+      "matched": true
+    },
+    {
+      "word": "propia",
+      "start": 31.02,
+      "end": 31.24,
+      "matched": true
+    },
+    {
+      "word": "planta.",
+      "start": 31.24,
+      "end": 31.74,
+      "matched": true
+    },
+    {
+      "word": "La",
+      "start": 32.3,
+      "end": 32.48,
+      "matched": true
+    },
+    {
+      "word": "respuesta:",
+      "start": 32.48,
+      "end": 32.76,
+      "matched": true
+    },
+    {
+      "word": "pongan",
+      "start": 33.54,
+      "end": 33.9,
+      "matched": true
+    },
+    {
+      "word": "un",
+      "start": 33.9,
+      "end": 34.02,
+      "matched": true
+    },
+    {
+      "word": "espagueti",
+      "start": 34.02,
+      "end": 34.6,
+      "matched": true
+    },
+    {
+      "word": "en",
+      "start": 34.6,
+      "end": 34.7,
+      "matched": true
+    },
+    {
+      "word": "una",
+      "start": 34.7,
+      "end": 34.88,
+      "matched": true
+    },
+    {
+      "word": "lata",
+      "start": 34.88,
+      "end": 35.16,
+      "matched": true
+    },
+    {
+      "word": "de",
+      "start": 35.16,
+      "end": 35.32,
+      "matched": true
+    },
+    {
+      "word": "salsa",
+      "start": 35.32,
+      "end": 35.56,
+      "matched": true
+    },
+    {
+      "word": "de",
+      "start": 35.56,
+      "end": 35.74,
+      "matched": true
+    },
+    {
+      "word": "tomate",
+      "start": 35.74,
+      "end": 36.14,
+      "matched": true
+    },
+    {
+      "word": "y",
+      "start": 36.14,
+      "end": 36.5,
+      "matched": true
+    },
+    {
+      "word": "esperen",
+      "start": 36.5,
+      "end": 37.0,
+      "matched": true
+    },
+    {
+      "word": "lo",
+      "start": 37.0,
+      "end": 37.1,
+      "matched": true
+    },
+    {
+      "word": "mejor.",
+      "start": 37.1,
+      "end": 37.36,
+      "matched": true
+    },
+    {
+      "word": "Era",
+      "start": 38.18,
+      "end": 38.38,
+      "matched": true
+    },
+    {
+      "word": "su",
+      "start": 38.38,
+      "end": 38.58,
+      "matched": true
+    },
+    {
+      "word": "broma",
+      "start": 38.58,
+      "end": 38.86,
+      "matched": true
+    },
+    {
+      "word": "del",
+      "start": 38.86,
+      "end": 39.1,
+      "matched": true
+    },
+    {
+      "word": "Día",
+      "start": 39.1,
+      "end": 39.32,
+      "matched": true
+    },
+    {
+      "word": "de",
+      "start": 39.32,
+      "end": 39.46,
+      "matched": true
+    },
+    {
+      "word": "los",
+      "start": 39.46,
+      "end": 39.58,
+      "matched": true
+    },
+    {
+      "word": "Inocentes,",
+      "start": 39.58,
+      "end": 40.16,
+      "matched": true
+    },
+    {
+      "word": "y",
+      "start": 40.16,
+      "end": 40.72,
+      "matched": true
+    },
+    {
+      "word": "se",
+      "start": 40.72,
+      "end": 40.82,
+      "matched": true
+    },
+    {
+      "word": "cree",
+      "start": 40.82,
+      "end": 41.04,
+      "matched": true
+    },
+    {
+      "word": "que",
+      "start": 41.04,
+      "end": 41.18,
+      "matched": true
+    },
+    {
+      "word": "fue",
+      "start": 41.18,
+      "end": 41.36,
+      "matched": true
+    },
+    {
+      "word": "la",
+      "start": 41.36,
+      "end": 41.48,
+      "matched": true
+    },
+    {
+      "word": "primera",
+      "start": 41.48,
+      "end": 42.0,
+      "matched": true
+    },
+    {
+      "word": "en",
+      "start": 42.0,
+      "end": 42.16,
+      "matched": true
+    },
+    {
+      "word": "la",
+      "start": 42.16,
+      "end": 42.26,
+      "matched": true
+    },
+    {
+      "word": "historia",
+      "start": 42.26,
+      "end": 42.56,
+      "matched": true
+    },
+    {
+      "word": "de",
+      "start": 42.56,
+      "end": 42.74,
+      "matched": true
+    },
+    {
+      "word": "la",
+      "start": 42.74,
+      "end": 42.86,
+      "matched": true
+    },
+    {
+      "word": "tele.",
+      "start": 42.86,
+      "end": 43.1,
+      "matched": true
+    },
+    {
+      "word": "¿Vos",
+      "start": 43.86,
+      "end": 44.04,
+      "matched": true
+    },
+    {
+      "word": "te",
+      "start": 44.04,
+      "end": 44.16,
+      "matched": true
+    },
+    {
+      "word": "la",
+      "start": 44.16,
+      "end": 44.24,
+      "matched": true
+    },
+    {
+      "word": "habrías",
+      "start": 44.24,
+      "end": 44.5,
+      "matched": true
+    },
+    {
+      "word": "creído?",
+      "start": 44.5,
+      "end": 44.82,
+      "matched": true
+    }
+  ],
+  "method": "whisper small (local) alineado al texto exacto; tramo 27.88-44.82 s re-alineado localmente (Whisper small sobre el recorte desde 27.0 s) porque la primera pasada colapsó las últimas 53 palabras en 27.36-27.76 s",
+  "matched": 123
+}

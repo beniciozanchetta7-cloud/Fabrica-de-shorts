@@ -1,0 +1,560 @@
+{
+  "words": [
+    {
+      "word": "El",
+      "start": 0.0,
+      "end": 0.151
+    },
+    {
+      "word": "treinta",
+      "start": 0.186,
+      "end": 0.488
+    },
+    {
+      "word": "y",
+      "start": 0.546,
+      "end": 0.569
+    },
+    {
+      "word": "uno",
+      "start": 0.615,
+      "end": 0.731
+    },
+    {
+      "word": "de",
+      "start": 0.766,
+      "end": 0.836
+    },
+    {
+      "word": "diciembre",
+      "start": 0.871,
+      "end": 1.358
+    },
+    {
+      "word": "de",
+      "start": 1.393,
+      "end": 1.463
+    },
+    {
+      "word": "dos",
+      "start": 1.498,
+      "end": 1.649
+    },
+    {
+      "word": "mil",
+      "start": 1.73,
+      "end": 1.904
+    },
+    {
+      "word": "dieciséis,",
+      "start": 1.962,
+      "end": 2.856
+    },
+    {
+      "word": "el",
+      "start": 3.065,
+      "end": 3.181
+    },
+    {
+      "word": "reloj",
+      "start": 3.251,
+      "end": 3.518
+    },
+    {
+      "word": "oficial",
+      "start": 3.541,
+      "end": 3.982
+    },
+    {
+      "word": "marcó",
+      "start": 4.04,
+      "end": 4.331
+    },
+    {
+      "word": "veintitrés,",
+      "start": 4.389,
+      "end": 5.317
+    },
+    {
+      "word": "cincuenta",
+      "start": 5.642,
+      "end": 6.188
+    },
+    {
+      "word": "y",
+      "start": 6.211,
+      "end": 6.235
+    },
+    {
+      "word": "nueve,",
+      "start": 6.269,
+      "end": 6.908
+    },
+    {
+      "word": "sesenta.",
+      "start": 7.082,
+      "end": 8.011
+    },
+    {
+      "word": "Un",
+      "start": 8.615,
+      "end": 8.777
+    },
+    {
+      "word": "segundo",
+      "start": 8.835,
+      "end": 9.242
+    },
+    {
+      "word": "extra",
+      "start": 9.311,
+      "end": 9.648
+    },
+    {
+      "word": "antes",
+      "start": 9.683,
+      "end": 9.927
+    },
+    {
+      "word": "del",
+      "start": 9.95,
+      "end": 10.054
+    },
+    {
+      "word": "Año",
+      "start": 10.101,
+      "end": 10.263
+    },
+    {
+      "word": "Nuevo.",
+      "start": 10.298,
+      "end": 10.925
+    },
+    {
+      "word": "Es",
+      "start": 11.529,
+      "end": 11.691
+    },
+    {
+      "word": "que",
+      "start": 11.738,
+      "end": 11.807
+    },
+    {
+      "word": "la",
+      "start": 11.865,
+      "end": 11.935
+    },
+    {
+      "word": "Tierra",
+      "start": 12.016,
+      "end": 12.295
+    },
+    {
+      "word": "no",
+      "start": 12.353,
+      "end": 12.434
+    },
+    {
+      "word": "gira",
+      "start": 12.481,
+      "end": 12.713
+    },
+    {
+      "word": "siempre",
+      "start": 12.771,
+      "end": 13.142
+    },
+    {
+      "word": "al",
+      "start": 13.166,
+      "end": 13.212
+    },
+    {
+      "word": "mismo",
+      "start": 13.259,
+      "end": 13.526
+    },
+    {
+      "word": "ritmo,",
+      "start": 13.595,
+      "end": 14.187
+    },
+    {
+      "word": "pero",
+      "start": 14.396,
+      "end": 14.605
+    },
+    {
+      "word": "los",
+      "start": 14.64,
+      "end": 14.768
+    },
+    {
+      "word": "relojes",
+      "start": 14.814,
+      "end": 15.197
+    },
+    {
+      "word": "atómicos",
+      "start": 15.267,
+      "end": 15.801
+    },
+    {
+      "word": "sí.",
+      "start": 15.836,
+      "end": 16.417
+    },
+    {
+      "word": "Para",
+      "start": 17.113,
+      "end": 17.345
+    },
+    {
+      "word": "que",
+      "start": 17.403,
+      "end": 17.485
+    },
+    {
+      "word": "la",
+      "start": 17.543,
+      "end": 17.612
+    },
+    {
+      "word": "hora",
+      "start": 17.659,
+      "end": 17.845
+    },
+    {
+      "word": "no",
+      "start": 17.903,
+      "end": 17.996
+    },
+    {
+      "word": "se",
+      "start": 18.042,
+      "end": 18.112
+    },
+    {
+      "word": "despegara",
+      "start": 18.158,
+      "end": 18.634
+    },
+    {
+      "word": "del",
+      "start": 18.68,
+      "end": 18.808
+    },
+    {
+      "word": "Sol,",
+      "start": 18.878,
+      "end": 19.412
+    },
+    {
+      "word": "cada",
+      "start": 19.563,
+      "end": 19.818
+    },
+    {
+      "word": "tanto",
+      "start": 19.888,
+      "end": 20.178
+    },
+    {
+      "word": "se",
+      "start": 20.236,
+      "end": 20.306
+    },
+    {
+      "word": "sumaba",
+      "start": 20.352,
+      "end": 20.701
+    },
+    {
+      "word": "un",
+      "start": 20.759,
+      "end": 20.828
+    },
+    {
+      "word": "segundo.",
+      "start": 20.886,
+      "end": 21.78
+    },
+    {
+      "word": "Fue",
+      "start": 22.384,
+      "end": 22.709
+    },
+    {
+      "word": "a",
+      "start": 22.756,
+      "end": 22.779
+    },
+    {
+      "word": "medianoche",
+      "start": 22.848,
+      "end": 23.592
+    },
+    {
+      "word": "en",
+      "start": 23.673,
+      "end": 23.766
+    },
+    {
+      "word": "hora",
+      "start": 23.812,
+      "end": 23.975
+    },
+    {
+      "word": "universal:",
+      "start": 24.009,
+      "end": 24.915
+    },
+    {
+      "word": "en",
+      "start": 25.612,
+      "end": 25.716
+    },
+    {
+      "word": "Argentina",
+      "start": 25.763,
+      "end": 26.331
+    },
+    {
+      "word": "eran",
+      "start": 26.366,
+      "end": 26.54
+    },
+    {
+      "word": "casi",
+      "start": 26.61,
+      "end": 26.877
+    },
+    {
+      "word": "las",
+      "start": 26.935,
+      "end": 27.063
+    },
+    {
+      "word": "nueve",
+      "start": 27.133,
+      "end": 27.423
+    },
+    {
+      "word": "de",
+      "start": 27.458,
+      "end": 27.516
+    },
+    {
+      "word": "la",
+      "start": 27.562,
+      "end": 27.632
+    },
+    {
+      "word": "noche.",
+      "start": 27.678,
+      "end": 28.444
+    },
+    {
+      "word": "En",
+      "start": 29.048,
+      "end": 29.199
+    },
+    {
+      "word": "dos",
+      "start": 29.257,
+      "end": 29.42
+    },
+    {
+      "word": "mil",
+      "start": 29.501,
+      "end": 29.652
+    },
+    {
+      "word": "veintidós",
+      "start": 29.698,
+      "end": 30.221
+    },
+    {
+      "word": "se",
+      "start": 30.256,
+      "end": 30.337
+    },
+    {
+      "word": "decidió",
+      "start": 30.395,
+      "end": 30.778
+    },
+    {
+      "word": "dejar",
+      "start": 30.836,
+      "end": 31.126
+    },
+    {
+      "word": "de",
+      "start": 31.184,
+      "end": 31.231
+    },
+    {
+      "word": "agregarlos",
+      "start": 31.254,
+      "end": 31.777
+    },
+    {
+      "word": "hacia",
+      "start": 31.835,
+      "end": 32.044
+    },
+    {
+      "word": "dos",
+      "start": 32.09,
+      "end": 32.253
+    },
+    {
+      "word": "mil",
+      "start": 32.345,
+      "end": 32.554
+    },
+    {
+      "word": "treinta",
+      "start": 32.624,
+      "end": 32.937
+    },
+    {
+      "word": "y",
+      "start": 32.972,
+      "end": 33.007
+    },
+    {
+      "word": "cinco.",
+      "start": 33.042,
+      "end": 33.854
+    },
+    {
+      "word": "Este",
+      "start": 34.551,
+      "end": 34.899
+    },
+    {
+      "word": "año",
+      "start": 34.969,
+      "end": 35.236
+    },
+    {
+      "word": "se",
+      "start": 35.294,
+      "end": 35.375
+    },
+    {
+      "word": "fijó",
+      "start": 35.433,
+      "end": 35.724
+    },
+    {
+      "word": "la",
+      "start": 35.77,
+      "end": 35.84
+    },
+    {
+      "word": "fecha:",
+      "start": 35.898,
+      "end": 36.548
+    },
+    {
+      "word": "mayo",
+      "start": 37.059,
+      "end": 37.384
+    },
+    {
+      "word": "de",
+      "start": 37.43,
+      "end": 37.488
+    },
+    {
+      "word": "dos",
+      "start": 37.546,
+      "end": 37.697
+    },
+    {
+      "word": "mil",
+      "start": 37.79,
+      "end": 37.987
+    },
+    {
+      "word": "veintisiete.",
+      "start": 38.057,
+      "end": 39.102
+    },
+    {
+      "word": "Ese",
+      "start": 39.543,
+      "end": 39.81
+    },
+    {
+      "word": "segundo",
+      "start": 39.868,
+      "end": 40.402
+    },
+    {
+      "word": "probablemente",
+      "start": 40.472,
+      "end": 41.203
+    },
+    {
+      "word": "fue",
+      "start": 41.273,
+      "end": 41.482
+    },
+    {
+      "word": "el",
+      "start": 41.505,
+      "end": 41.587
+    },
+    {
+      "word": "último.",
+      "start": 41.668,
+      "end": 42.33
+    },
+    {
+      "word": "¿Vos",
+      "start": 43.026,
+      "end": 43.398
+    },
+    {
+      "word": "qué",
+      "start": 43.467,
+      "end": 43.56
+    },
+    {
+      "word": "harías",
+      "start": 43.583,
+      "end": 43.943
+    },
+    {
+      "word": "con",
+      "start": 44.013,
+      "end": 44.118
+    },
+    {
+      "word": "un",
+      "start": 44.187,
+      "end": 44.245
+    },
+    {
+      "word": "segundo",
+      "start": 44.292,
+      "end": 44.652
+    },
+    {
+      "word": "de",
+      "start": 44.698,
+      "end": 44.744
+    },
+    {
+      "word": "regalo?",
+      "start": 44.791,
+      "end": 45.557
+    }
+  ],
+  "method": "elevenlabs with-timestamps (alineación por caracteres)"
+}

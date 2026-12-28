@@ -1,0 +1,100 @@
+{
+  "fecha": "2026-12-28",
+  "fuentes_consultadas": [
+    {"url": "https://ads.tiktok.com/business/creativecenter/inspiration/popular/hashtag/pc/es", "consultado": "2026-12-28", "hallazgo": "La página no cargó contenido sin iniciar sesión (solo menú). Sin datos de hashtags: se usaron otras fuentes."},
+    {"url": "https://www.que.es/2026/12/25/tendencias-navidenas-tiktok-2026/", "consultado": "2026-12-28", "hallazgo": "Tendencias de fin de año en TikTok centradas en contenido festivo y de preparativos; sin métricas propias de curiosidades en español (sin dato)."},
+    {"url": "https://www.iprofesional.com/recreo/375084-dia-de-los-santos-inocentes-por-que-festejan-el-28-de-diciembre", "consultado": "2026-12-28", "hallazgo": "Hoy 28/12 es el Día de los Inocentes en Hispanoamérica: bromas y noticias falsas en medios, frase 'que la inocencia te valga'. Tema del día para el público argentino."},
+    {"url": "https://en.wikipedia.org/wiki/Spaghetti-tree_hoax", "consultado": "2026-12-28", "hallazgo": "BBC Panorama, 1/4/1957: cosecha falsa de espaguetis en Suiza; ~8 millones de espectadores (estimado), cientos de llamados."},
+    {"url": "https://www.nist.gov/pml/time-and-frequency-division/leap-seconds-faqs", "consultado": "2026-12-28", "hallazgo": "Segundo intercalar: el último se agregó al final del 31/12/2016; no hay otro programado, y en 2022 se decidió abandonarlos hacia 2035."},
+    {"url": "https://www.nationalgeographic.com/history/article/the-new-year-once-started-in-march-heres-why", "consultado": "2026-12-28", "hallazgo": "El año romano empezaba en marzo; desde 153 a.C. los cónsules asumían el 1 de enero; César lo oficializó en el 45 a.C."},
+    {"url": "https://www.teletica.com/mascoticas/que-pasa-en-los-oidos-de-los-animales-cuando-escuchan-fuegos-artificiales_399026", "consultado": "2026-12-28", "hallazgo": "Perros oyen hasta ~45.000 Hz vs ~20.000 Hz humano; tema recurrente cada fin de año en LatAm (pirotecnia)."},
+    {"url": "https://earthsky.org/earth/why-isnt-the-longest-day-of-the-year-the-hottest-day", "consultado": "2026-12-28", "hallazgo": "Desfase estacional: tierra y océanos tardan en calentarse, por eso el máximo de calor llega semanas después del solsticio."},
+    {"url": "https://en.wikipedia.org/wiki/Hiroo_Onoda", "consultado": "2026-12-28", "hallazgo": "Hiroo Onoda siguió en la selva de Lubang hasta marzo de 1974 y solo se rindió cuando su excomandante viajó a relevarlo."}
+  ],
+  "señales_del_usuario": "Sin comentarios todavía. Señal indirecta: 'La nieve de la tele vieja tenía un pedacito del Big Bang' figura descartado en B9 pero subido en B7; se evitan temas de cosmología/señales y todos los temas navideños ya usados (tregua de 1914, Noche de Paz, renos, luces, fuegos artificiales, calendario gregoriano, perihelio).",
+  "ideas": [
+    {
+      "id": "idea-1",
+      "titulo": "El día que la tele convenció a millones de que los fideos crecen en árboles",
+      "tipo": "historia",
+      "gancho": "En 1957, millones de personas llamaron a la tele para preguntar dónde comprar una planta de fideos.",
+      "resumen": "Un noticiero serio de la BBC mostró a una familia suiza 'cosechando' espaguetis de los árboles, con un narrador de máxima credibilidad. Cientos llamaron para pedir plantas; la respuesta fue 'poné un fideo en una lata de salsa y esperá'. Giro final: fue una de las primeras bromas de la historia de la tele, el equivalente a nuestro Día de los Inocentes.",
+      "por_que_ahora": "Hoy es 28 de diciembre, Día de los Inocentes en Argentina y LatAm (iProfesional); los medios hacen bromas y el público busca contenido de bromas famosas.",
+      "fuentes_del_dato": ["https://en.wikipedia.org/wiki/Spaghetti-tree_hoax", "https://hoaxes.org/archive/permalink/the_swiss_spaghetti_harvest/"],
+      "hashtags_sugeridos": ["#DiaDeLosInocentes", "#QueLaInocenciaTeValga", "#historia", "#sabiasque"],
+      "estilos_que_le_quedan": [{"estilo": "B7", "motivo": "Historia con escena, personajes (familia, narrador, espectadores llamando) y giro final."}],
+      "riesgos": "Cifra de 8 millones es estimada: decir 'unos 8 millones'. El origen de la idea está disputado (camarógrafo vs. oficina de turismo): no atribuirlo. Mencionar la BBC solo como contexto, no como protagonista de marca.",
+      "puntaje": {"gancho": 9, "tendencia": 9, "afinidad_usuario": 8, "facilidad_visual": 9, "total": 8.75}
+    },
+    {
+      "id": "idea-2",
+      "titulo": "Hubo un Año Nuevo que duró un segundo más",
+      "tipo": "explicacion",
+      "gancho": "El 31 de diciembre de 2016 los relojes oficiales marcaron 23:59:60.",
+      "resumen": "La Tierra no gira con ritmo perfecto: se frena un poquito por las mareas y otros efectos, y los relojes atómicos no. Para que la hora no se despegue del Sol, se agregaron 'segundos intercalares', el último justo antes del Año Nuevo 2017. Cierre: ya se decidió dejar de agregarlos hacia 2035.",
+      "por_que_ahora": "Cuenta regresiva de Año Nuevo; formato 'por qué pasa X' de explicación corta. Sin dato de popularidad en TikTok.",
+      "fuentes_del_dato": ["https://www.nist.gov/pml/time-and-frequency-division/leap-seconds-faqs", "https://www.timeanddate.com/time/leapseconds.html"],
+      "hashtags_sugeridos": ["#AñoNuevo", "#ciencia", "#sabiasque", "#curiosidades"],
+      "estilos_que_le_quedan": [{"estilo": "B9", "motivo": "Explicación con diagrama simple: Tierra girando, reloj atómico, relojes que se desfasan."}],
+      "riesgos": "Explicar la causa sin exagerar (la desaceleración no es uniforme). Tema de tiempo/calendario cercano a 'Los 10 días que nunca existieron', pero con otro mecanismo.",
+      "puntaje": {"gancho": 9, "tendencia": 8, "afinidad_usuario": 7, "facilidad_visual": 8, "total": 8.0}
+    },
+    {
+      "id": "idea-3",
+      "titulo": "Por qué enero es más caluroso si el día más largo ya pasó",
+      "tipo": "explicacion",
+      "gancho": "El 21 de diciembre tuviste el día con más sol del año… ¿y por qué el calor fuerte llega recién en enero?",
+      "resumen": "El Sol entrega más energía en el solsticio, pero la tierra y sobre todo el mar tardan en calentarse: siguen sumando calor semanas después. Es lo mismo que pasa en un día: la hora más calurosa es a la tarde, no al mediodía.",
+      "por_que_ahora": "Ola de calor de enero en Argentina y solsticio de verano recién pasado; tema cotidiano para el público austral. Sin dato de popularidad.",
+      "fuentes_del_dato": ["https://earthsky.org/earth/why-isnt-the-longest-day-of-the-year-the-hottest-day", "https://en.wikipedia.org/wiki/Seasonal_lag"],
+      "hashtags_sugeridos": ["#verano", "#calor", "#ciencia", "#porque"],
+      "estilos_que_le_quedan": [{"estilo": "B9", "motivo": "Se explica con una olla que tarda en hervir y dos curvas (sol vs. temperatura)."}],
+      "riesgos": "Se acerca a la temática del video del perihelio (Tierra-Sol-estaciones); diferenciarlo bien. No dar cifras de días exactos (varía por lugar).",
+      "puntaje": {"gancho": 8, "tendencia": 8, "afinidad_usuario": 7, "facilidad_visual": 8, "total": 7.75}
+    },
+    {
+      "id": "idea-4",
+      "titulo": "Septiembre significa 'séptimo'… y es el mes 9",
+      "tipo": "historia",
+      "gancho": "Septiembre quiere decir 'séptimo', octubre 'octavo' y diciembre 'décimo'. Entonces, ¿quién corrió el calendario?",
+      "resumen": "En Roma el año arrancaba en marzo, por eso los nombres cuadraban. En el 153 a.C. los cónsules empezaron a asumir el 1 de enero y Julio César lo dejó oficial en el 45 a.C.: los meses quedaron con nombres 'corridos' dos lugares.",
+      "por_que_ahora": "Semana de Año Nuevo: búsquedas de 'por qué el año empieza el 1 de enero'. Sin dato de popularidad.",
+      "fuentes_del_dato": ["https://www.nationalgeographic.com/history/article/the-new-year-once-started-in-march-heres-why", "https://www.history.com/articles/new-year-march-ancient-rome"],
+      "hashtags_sugeridos": ["#AñoNuevo", "#historia", "#sabiasque", "#calendario"],
+      "estilos_que_le_quedan": [{"estilo": "B7", "motivo": "Historia romana con personajes (cónsules, César) y giro."}, {"estilo": "B9", "motivo": "También funciona como explicación con una tira de meses que se desplaza."}],
+      "riesgos": "El motivo exacto del cambio del 153 a.C. no está claro (se asocia a una rebelión en Hispania): decir 'se cree'. Cercano en tema al video de los 10 días del calendario gregoriano.",
+      "puntaje": {"gancho": 8, "tendencia": 8, "afinidad_usuario": 6, "facilidad_visual": 8, "total": 7.5}
+    },
+    {
+      "id": "idea-5",
+      "titulo": "Por qué tu perro escucha la pirotecnia mucho peor que vos",
+      "tipo": "explicacion",
+      "gancho": "Para tu perro, un petardo no suena como para vos: escucha sonidos que vos ni sabés que existen.",
+      "resumen": "Los humanos oímos hasta unos 20.000 Hz y los perros hasta unos 45.000 Hz; además el estruendo es imprevisible y viene con olor a pólvora. Por eso lo vive como una amenaza, no como una fiesta.",
+      "por_que_ahora": "Debate anual de pirotecnia en Argentina antes del 31/12; notas de medios LatAm cada diciembre (Teletica, Diario Uno). Sin dato de TikTok.",
+      "fuentes_del_dato": ["https://www.teletica.com/mascoticas/que-pasa-en-los-oidos-de-los-animales-cuando-escuchan-fuegos-artificiales_399026", "https://www.diariouno.com.ar/sociedad/por-que-mi-perro-le-teme-la-pirotecnia-n1387714"],
+      "hashtags_sugeridos": ["#perros", "#pirotecnia", "#AñoNuevo", "#ciencia"],
+      "estilos_que_le_quedan": [{"estilo": "B9", "motivo": "Diagrama de rangos de audición humano vs. perro, ondas de sonido."}],
+      "riesgos": "Las cifras de audición varían entre fuentes: usar 'más del doble'. No dar consejos veterinarios ni afirmaciones alarmistas. Se cruza con el tema de fuegos artificiales del 24/12 (otro enfoque).",
+      "puntaje": {"gancho": 8, "tendencia": 8, "afinidad_usuario": 6, "facilidad_visual": 8, "total": 7.5}
+    },
+    {
+      "id": "idea-6",
+      "titulo": "El soldado que siguió en guerra 29 años porque nadie le avisó que terminó",
+      "tipo": "historia",
+      "gancho": "La guerra terminó en 1945. Él se enteró en 1974.",
+      "resumen": "Hiroo Onoda recibió la orden de no rendirse jamás en una isla filipina y la cumplió durante 29 años, desconfiando de cada folleto. Lo encontró un joven aventurero y solo bajó las armas cuando su excomandante viajó a darle la orden en persona.",
+      "por_que_ahora": "Formato viral de historias con giro; sin dato de tendencia específica.",
+      "fuentes_del_dato": ["https://en.wikipedia.org/wiki/Hiroo_Onoda", "https://www.historyhit.com/hiroo-onoda-the-japanese-soldier-who-refused-to-surrender/"],
+      "hashtags_sugeridos": ["#historia", "#historiasreales", "#sabiasque"],
+      "estilos_que_le_quedan": [{"estilo": "B7", "motivo": "Narrativa fuerte con un protagonista, tiempo largo y giro final."}],
+      "riesgos": "Hubo muertes de civiles en enfrentamientos: no glorificarlo, mencionarlo con cuidado. Tema bélico, ya hubo uno reciente (tregua de Navidad). Usar stickman, no fotos reales.",
+      "puntaje": {"gancho": 9, "tendencia": 5, "afinidad_usuario": 6, "facilidad_visual": 8, "total": 7.0}
+    }
+  ],
+  "descartadas": [
+    {"tema": "Origen del Día de los Inocentes (matanza de Herodes)", "motivo": "Involucra menores en riesgo/violencia; se aprovecha la fecha con la broma de los fideos."},
+    {"tema": "Copos de nieve, fuegos artificiales, renos, uvas, bola de Año Nuevo, primera tarjeta de Navidad", "motivo": "Ya están en temas recientes."},
+    {"tema": "Tendencias de Navidad de TikTok (bailes, cestas, recetas)", "motivo": "No encajan con la línea de curiosidades/historias y la Navidad ya pasó."}
+  ]
+}
